@@ -1,13 +1,16 @@
 import crypto from 'node:crypto';
+import {activeSourceTreatments,currentSourceCorrectionNoticeRange,historicalFactualReviewWording,sourceFragmentReviewWording,necessaryProofRepairReviewWording} from './source-treatment-state.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 
 const root = path.resolve(import.meta.dirname, '..');
 const dataArg = process.argv.find(arg => arg.startsWith('--data-dir='));
+if (process.env.OPENLOGIC_PRIVATE_DISPOSITIONS && !dataArg) throw new Error('Use --data-dir outside the repository for private review records');
 if (process.argv.some(arg => arg.startsWith('--') && !arg.startsWith('--data-dir='))) {
   throw new Error('Unknown option');
 }
 const dataDir = dataArg ? path.resolve(dataArg.slice(11)) : path.join(root, 'evidence');
+if (process.env.OPENLOGIC_PRIVATE_DISPOSITIONS && (dataDir === root || dataDir.startsWith(root + path.sep))) throw new Error('Private review outputs must stay outside the repository');
 const slash = value => value.replaceAll('\\', '/');
 const readJsonl = name => fs.readFileSync(path.join(dataDir, name), 'utf8').trim().split(/\r?\n/).map(JSON.parse);
 const sha256 = data => crypto.createHash('sha256').update(data).digest('hex');
@@ -24,11 +27,16 @@ const publicArtifact = (relativePath, version_or_ref) => {
     ...(version_or_ref ? {version_or_ref} : {})
   };
 };
+const privateArtifact = (file, version_or_ref) => {
+  if (!process.env.OPENLOGIC_PRIVATE_DISPOSITIONS || dataDir === path.join(root, 'evidence'))
+    throw new Error('Private authority requires private review output');
+  return {path_or_uri: slash(path.resolve(file)), ...fileInfo(file), version_or_ref};
+};
 
 const terms = readJsonl('TERM_DECISIONS.jsonl');
 const passages = Object.fromEntries(readJsonl('CANON_PASSAGES.jsonl').map(item => [item.passage_id, item]));
 const sources = Object.fromEntries(readJsonl('CANON_SOURCES.jsonl').map(item => [item.source_id, item]));
-const corrections = readJsonl('SOURCE_CORRECTIONS.jsonl').filter(item => item.status.startsWith('applied') || item.status === 'source_proof_gap_disclosed_structural_qa_pass');
+const corrections = activeSourceTreatments(readJsonl('SOURCE_CORRECTIONS.jsonl'),root);
 const ledger = readJsonl('SEGMENT_CANON_USE.jsonl');
 const segments = Object.fromEntries(ledger.map(item => [item.segment_id, item]));
 const legacy = JSON.parse(fs.readFileSync(path.join(dataDir, 'EXPERT_REVIEW_LOG.json'), 'utf8')).records;
@@ -108,7 +116,9 @@ const proseRanges = (locator, fallbackStart, fallbackEnd) => {
   return ranges;
 };
 
-const htmlReader = path.join(root, 'output', 'html', 'full', 'index.html');
+const htmlReader = process.env.OPENLOGIC_FULL_HTML_INPUT
+  ? path.resolve(process.env.OPENLOGIC_FULL_HTML_INPUT, 'index.html')
+  : path.join(root, 'output', 'html', 'full', 'index.html');
 const htmlQaPath = path.join(dataDir, 'FULL-HTML-QA.json');
 const htmlQa = fs.existsSync(htmlQaPath) ? JSON.parse(fs.readFileSync(htmlQaPath, 'utf8')) : null;
 const acceptedReader = draftedSourceUnits === sourceUnitTotal && htmlQa?.status === 'COMPLETE_PASS' &&
@@ -263,11 +273,17 @@ const walk = directory => fs.readdirSync(directory, {withFileTypes: true}).flatM
   const full = path.join(directory, entry.name);
   return entry.isDirectory() ? walk(full) : [full];
 });
-const dataFiles = walk(path.join(dataDir, 'source-audits'));
+const dataFiles = [
+  ...walk(path.join(dataDir, 'source-audits')),
+  ...fs.readdirSync(dataDir).filter(name => /^SOL6-.+-(?:REVIEW\.md|FINDINGS\.json)$/u.test(name)).map(name => path.join(dataDir, name))
+];
 const auditArtifact = (expectedSha, basename, version) => {
   const key = `${expectedSha}\0${basename}`;
   if (!auditFileCache.has(key)) {
-    const match = dataFiles.find(file => path.basename(file) === basename && fileInfo(file).sha256 === expectedSha);
+    const match = dataFiles.find(file => {
+      const name = path.basename(file);
+      return (name === basename || (name.startsWith('SOL6-') && name.endsWith(`-${basename}`))) && fileInfo(file).sha256 === expectedSha;
+    });
     auditFileCache.set(key, match ? path.relative(dataDir, match) : null);
   }
   const relativePath = auditFileCache.get(key);
@@ -277,6 +293,8 @@ const auditArtifact = (expectedSha, basename, version) => {
 };
 
 const correctionDecisions = corrections.map(correction => {
+  const managerEstablished = Boolean(correction.manager_review_path);
+  const factualWording = historicalFactualReviewWording(correction)??sourceFragmentReviewWording(correction);
   const record = legacyById[`REV-${correction.finding_id}`];
   if (!record) throw new Error(`Missing legacy record for ${correction.finding_id}`);
   const location = record.implementation_locations[0];
@@ -289,21 +307,47 @@ const correctionDecisions = corrections.map(correction => {
   );
   if (!linkedSegments.length) throw new Error(`Missing correction links for ${correction.finding_id}`);
   const sourceRanges = proseRanges(correction.source_locator, segment.source_start_line, segment.source_end_line);
-  const targetRange = fileRange(correction.target_locator, segment.target_start_line, segment.target_end_line);
+  const targetRange = currentSourceCorrectionNoticeRange(root, correction);
   const decisionId = `te-Telu-IN-${correction.finding_id}`;
   const qualified = correction.qualification?.disposition === 'rejected_false_positive';
-  const proofGap = ['OLTELAMALP-005', 'OLTELAMALP-006', 'OLTELAMCRPB-003', 'OLTELAMCRB-001', 'OLTELAMCRB-003', 'OLTELAMCRPBE-002', 'OLTELAMCRPBE-003', 'OLTELAMCRPBE-004', 'OLTELAMCRPBE-005', 'OLTELAMCRBE-001', 'OLTELAMCRBE-002', 'OLTELAMCRBE-003', 'OLTELAMCRBE-004'].includes(correction.finding_id);
-  const intendedSense = qualified
-    ? `Preserve the valid source construction at ${correction.source_locator}, present its equivalent explicit notation for readability, and record that the historical error classification was rejected as a false positive.`
+  const proofGap = ['OLTELAMALP-005', 'OLTELAMALP-006', 'OLTELAMCRPB-003', 'OLTELAMCRB-001', 'OLTELAMCRB-003', 'OLTELAMCRPBE-002', 'OLTELAMCRPBE-003', 'OLTELAMCRPBE-004', 'OLTELAMCRPBE-005', 'OLTELAMCRBE-001', 'OLTELAMCRBE-002', 'OLTELAMCRBE-003', 'OLTELAMCRBE-004', 'OLTESTCHOICEVITALI-004' ,'OLTEHISSETHILB-001','OLTEHISSETHILB-002','OLTEHISSETHILB-003','OLTEHISSETHILB-004'].includes(correction.finding_id);
+  const privateDisposition = correction.current_treatment_disposition?.notice_policy === 'private_evidence_only'
+    ? correction.current_treatment_disposition : null;
+  const directEvidence = privateDisposition?.review_authority === 'direct_frozen_source';
+  const privateReviewRole = directEvidence ? 'private_frozen_source_witness' : 'private_current_manager_review';
+  const intendedSense = privateDisposition ? privateDisposition.current_body_treatment : qualified
+    ? `Preserve the valid source construction at ${correction.source_locator} and record why the historical error classification was rejected: ${correction.qualification.reason}`
     : proofGap
     ? `Preserve the source argument at ${correction.source_locator}, disclose the identified definition or proof limitation, and do not claim to have supplied a complete proof.`
     : `Repair the audited ${correction.classification.replaceAll('_', ' ')} at ${correction.source_locator}, preserving unaffected notation and argument structure.`;
-  const reviewArtifact = auditArtifact(correction.audit_review_sha256, 'REVIEW.md', correction.audit_id);
-  const findingsArtifact = auditArtifact(correction.audit_findings_sha256, 'FINDINGS.json', correction.finding_id);
+  const privateEstablished = Boolean(privateDisposition?.established_fix);
+  const reviewArtifact = privateEstablished
+    ? privateArtifact(privateDisposition.manager_review_path, privateReviewRole)
+    : managerEstablished
+    ? publicArtifact(correction.manager_review_path.replace(/^evidence\//u, ''), 'manager-established-narrow-fix')
+    : auditArtifact(correction.audit_review_sha256, 'REVIEW.md', correction.audit_id);
+  const findingsArtifact = privateEstablished || managerEstablished ? reviewArtifact
+    : auditArtifact(correction.audit_findings_sha256, 'FINDINGS.json', correction.finding_id);
+  const primaryArtifact = privateEstablished
+    ? privateArtifact(process.env.OPENLOGIC_PRIVATE_DISPOSITIONS, 'private_current_source_disposition')
+    : managerEstablished ? publicArtifact('ESTABLISHED_SOURCE_FIXES.jsonl', 'manager-established-fixes-not-historical-audits') : artifactRefs.corrections;
   const qualificationArtifact = correction.qualification?.review_path
     ? publicArtifact(correction.qualification.review_path.replace(/^evidence\//u, ''), correction.qualification.disposition)
     : null;
-  const evidenceRefs = uniqueArtifacts([artifactRefs.corrections, reviewArtifact, findingsArtifact, ...(qualificationArtifact ? [qualificationArtifact] : [])]);
+  if (qualified && (!qualificationArtifact || qualificationArtifact.sha256 !== correction.qualification.review_path_sha256)) {
+    throw new Error(`Public qualification review hash differs for ${correction.finding_id}; do not substitute the historical consolidation-source hash.`);
+  }
+  const dispositionArtifact = privateDisposition
+    ? privateArtifact(process.env.OPENLOGIC_PRIVATE_DISPOSITIONS, 'private_current_source_disposition')
+    : correction.current_treatment_disposition
+    ? publicArtifact('SOURCE_TREATMENT_DISPOSITIONS.json', 'current_source_treatment_disposition')
+    : null;
+  const currentReviewArtifact = privateDisposition
+    ? privateArtifact(privateDisposition.manager_review_path, privateReviewRole)
+    : correction.current_treatment_disposition?.current_review_path
+    ? publicArtifact(correction.current_treatment_disposition.current_review_path.replace(/^evidence\//u, ''), 'current_source_treatment_review')
+    : null;
+  const evidenceRefs = uniqueArtifacts([primaryArtifact, reviewArtifact, findingsArtifact, ...(qualificationArtifact ? [qualificationArtifact] : []), ...(dispositionArtifact ? [dispositionArtifact] : []), ...(currentReviewArtifact ? [currentReviewArtifact] : [])]);
   const mappedOccurrences = linkedSegments.length === 1
     ? sourceRanges.map(sourceRange => {
         const alignedSegment = ledger.find(item =>
@@ -344,26 +388,26 @@ const correctionDecisions = corrections.map(correction => {
     intended_sense: intendedSense,
     chosen_rendering: correction.body_treatment,
     rationale: qualified
-      ? `A later consolidation review established that the nested source notation is valid because \\cardeq takes two mandatory arguments. The historical audit claim remains traceable, while the target gives the equivalent two explicit comparisons and its adjacent note records the rejected-false-positive disposition.`
+      ? `The review at ${correction.qualification.review_path} rejected the historical defect classification: ${correction.qualification.reason} The historical claim remains traceable; the recorded target treatment is: ${correction.body_treatment}`
       : proofGap
       ? `The bounded source audit identified an unresolved definition or proof limitation. The target keeps the printed argument with an adjacent disclosure; structural QA checks preservation and does not complete the mathematical proof.`
       : `The bounded source audit identified the defect against the frozen source unit and controlling local mathematics. The translation applies only the recorded repair and discloses it adjacent to the affected passage.`,
     authorities_checked: [{
-      authority_id: `${correction.audit_id}:${correction.finding_id}`,
-      citation: `Bounded OpenLogic source audit ${correction.audit_id}, finding ${correction.finding_id}`,
+      authority_id: managerEstablished ? `manager-established:${correction.finding_id}` : `${correction.audit_id}:${correction.finding_id}`,
+      citation: managerEstablished ? `Bounded manager decision ${correction.manager_review_path}` : `Bounded OpenLogic source audit ${correction.audit_id}, finding ${correction.finding_id}`,
       passage_id: correction.finding_id,
       locator: `${correction.source_path}; ${correction.source_locator}`,
       source_sha256: correction.source_sha256,
-      passage_sha256: correction.audit_findings_sha256,
+      passage_sha256: managerEstablished ? correction.manager_review_sha256 : correction.audit_findings_sha256,
       status: 'checked_supports',
       note: qualified
         ? `Historical classification ${correction.classification}, superseded by ${correction.qualification.disposition}; ${correction.body_treatment}.`
         : `${correction.classification}; ${correction.body_treatment}.`
     }],
     alternatives: qualified ? [{
-      rendering: 'Retain the valid nested cardinality construction verbatim.',
+      rendering: correction.qualification.alternative_rendering ?? 'Retain the valid source convention with the qualification stated adjacent to it.',
       disposition: 'viable_alternative',
-      reason: 'It is mathematically valid, but the two explicit comparisons are clearer in the Telugu target.'
+      reason: correction.qualification.alternative_reason ?? correction.qualification.reason
     }] : proofGap ? [{
       rendering: 'Present the source proof as complete without qualifying the unsupported step.',
       disposition: 'rejected',
@@ -375,7 +419,7 @@ const correctionDecisions = corrections.map(correction => {
     }],
     confidence: proofGap ? 'low' : 'high',
     confidence_reason: qualified
-      ? 'The notation expansion and the proof establish mathematical equivalence, and the cited consolidation review rejects the former defect claim; only specialist assessment of Telugu qualification phrasing remains useful.'
+      ? `The cited consolidation review rejects the former defect claim: ${correction.qualification.reason} Specialist assessment of Telugu qualification phrasing remains useful.`
       : proofGap
       ? 'The unresolved definition or proof step was identified against the frozen source; no complete replacement proof has been established, and structural parity is not a proof check.'
       : 'The correction is fixed by the cited source audit, exact source bytes, and correction-aware structural comparison; only specialist assessment of Telugu disclosure phrasing remains useful.',
@@ -412,14 +456,47 @@ const correctionDecisions = corrections.map(correction => {
           ...mappedTargetRange,
           term: correction.finding_id,
           intendedSense,
-          context: linkedSegments.length === 1
-            ? correction.target_locator
-            : `${correction.target_locator}; mapped segment ${alignedSegment.segment_id}`
+          context: `${location.target_file}:${mappedTargetRange.start}-${mappedTargetRange.end}; current notice or mapped segment ${alignedSegment.segment_id}; historical locator ${correction.target_locator}`
         }),
         reader_locator: readerLocator(correction.unit_id),
         evidence_refs: evidenceRefs
       };
-    })
+    }),
+    ...(factualWording ? {
+      ...factualWording.canonical,
+      please_double_check_question: factualWording.question
+    } : {}),
+    ...(correction.treatment_kind ? {
+      intended_sense: `Apply the explicitly recorded ${correction.treatment_kind.replaceAll('_', ' ')} at ${correction.source_locator}; do not automatically classify an intended scoped claim as mathematically false.`,
+      rationale: record.rationale,
+      alternatives: [{
+        rendering: 'మూల ప్రదర్శనను ఉంచి దాని పరిధి లేదా సంకేతాన్ని విడిగా వివరించడం.',
+        disposition: 'viable_alternative',
+        reason: 'నమోదైన పరిమితిని స్పష్టంగా చెప్పినప్పుడు మూల గణిత విషయాన్ని నిలుపుకోవచ్చు; లక్ష్యంలో పక్కనే వివరణ చూపడం మరింత స్పష్టం.'
+      }],
+      confidence_reason: record.uncertainty,
+      expert_review_reason: 'Optional review can assess the scoped Telugu explanation; this treatment is not an independent human certificate or a blanket mathematical-error classification.'
+    } : {}),
+    ...(sourceFragmentReviewWording(correction) ? sourceFragmentReviewWording(correction).canonical : {}),
+    ...(necessaryProofRepairReviewWording(correction) ? necessaryProofRepairReviewWording(correction).canonical : {}),
+    ...(managerEstablished ? {
+      intended_sense: 'Apply only the manager-established correction to the bound carrier symbol in the original definition.',
+      rationale: 'నమోదైన పరిమిత నిర్వాహక నిర్ణయం ఈ స్థిర మూల సాక్ష్యానికి వర్తిస్తుంది. నిర్వచనంలో మూలకాల సమితిని సూచించే సంకేతాన్ని మాత్రమే సరిచేశాం; నిర్వచనమూ చుట్టూ ఉన్న వాదనమూ మారలేదు. ఇది కొత్త మూల పాఠ్య తనిఖీ కార్యక్రమం లేదా ప్రత్యామ్నాయ నిరూపణ కాదు.',
+      alternatives: [{rendering:'నిర్వచనంలో బంధించని X సంకేతాన్ని నిలపడం.',disposition:'rejected',reason:'ఈ నిర్దిష్ట నిర్వాహక నిర్ణయం ప్రకారం నిర్వచనంలోని మూలకాల సమితి A.'}],
+      confidence_reason: 'ఈ నిర్దిష్ట సంకేతానికి నమోదు చేసిన నిర్వాహక నిర్ణయం, మూల సందర్భం ఆధారం. నిర్మాణ సమానత్వం వేరు తనిఖీ; స్వతంత్ర మానవ తెలుగు సమీక్ష లేదా మొత్తం నిరూపణకు ధ్రువీకరణ జరిగిందని చెప్పడం లేదు.'
+    } : {}),
+    ...(privateDisposition ? {
+      intended_sense: privateDisposition.current_body_treatment,
+      rationale: privateDisposition.reason,
+      confidence: !directEvidence && privateDisposition.manager_classification.startsWith('qualified_') ? 'medium' : 'high',
+      confidence_reason: directEvidence
+        ? 'The frozen source and corroborating passages establish this bounded treatment. Manager review is pending.'
+        : 'The hash-bound manager decision supports this bounded correction, clarification or notation treatment only. The current body and source identity are checked separately; no whole-proof or human Telugu certification is claimed.',
+      expert_review_reason: 'Optional review may assess the Telugu body and the exact scope of the recorded disposition. The reader contains no workflow/history notice.',
+      alternatives: [{rendering:'మూల వాదనను నిలిపి, సమర్థించిన నిర్దిష్ట సవరణ లేదా స్పష్టీకరణను మాత్రమే అనువదించడం.',disposition:'viable_alternative',reason:directEvidence ? 'స్థిర మూల పాఠ్యం ఈ పరిమిత సవరణను సమర్థిస్తుంది.' : 'నమోదైన నిర్వాహక నిర్ణయం ఈ పరిమిత సవరణకే వర్తిస్తుంది; ఐచ్ఛిక నిరూపణ విస్తరణకు లేదా కొత్త వాదనకు కాదు.'}],
+      authorities_checked: [{authority_id:(directEvidence ? 'frozen-source-witness:' : 'manager-disposition:')+correction.finding_id,
+        citation:directEvidence ? 'Direct comparison with the frozen source' : 'Bounded private manager disposition',passage_id:correction.finding_id,locator:correction.source_path+'; '+correction.source_locator,source_sha256:correction.source_sha256,passage_sha256:privateDisposition.manager_review_sha256,status:'checked_supports',note:(directEvidence ? privateDisposition.current_classification : privateDisposition.manager_classification)+'; '+privateDisposition.current_body_treatment}]
+    } : {})
   };
 });
 
@@ -460,7 +537,16 @@ const isTeluguDominant = value => {
   return telugu > latin;
 };
 const correctionNote = correction => {
-  const targetPath = path.join(root, ...slash(correction.target_locator.split(':')[0]).split('/'));
+  const disposition = correction.current_treatment_disposition;
+  if (disposition?.notice_policy === 'private_evidence_only') {
+    currentSourceCorrectionNoticeRange(root, correction);
+    if (!hasTelugu(disposition.current_treatment_summary_te))
+      throw new Error(`Missing private Telugu treatment summary for ${correction.finding_id}`);
+    return disposition.current_treatment_summary_te;
+  }
+  // A historical locator can be descriptive or stale; the source identity
+  // determines its paired target, whose balanced notice is inspected below.
+  const targetPath = path.join(root, 'translation', ...slash(correction.source_path).split('/'));
   const source = fs.readFileSync(targetPath, 'utf8');
   const marker = new RegExp(`\\\\sourcecorrection\\s*\\{\\s*${correction.finding_id}\\s*\\}\\s*\\{`, 'gu');
   const match = marker.exec(source);
@@ -645,18 +731,31 @@ const termConfidenceTe = decision => {
 const correctionRationaleTe = decision => {
   const correction = correctionByDecisionId.get(decision.decision_id);
   if (!correction) throw new Error(`Missing primary correction for ${decision.decision_id}`);
+  if (sourceFragmentReviewWording(correction)) return `మూల తునక వాగ్దానం చేసిన నియమాలకు ముందే ముగుస్తుందని ఖచ్చితమైన ఫైలు పోలిక నిర్ధారిస్తుంది. ఆ నియమాలను కల్పించి ఇవ్వలేదు; ఈ గమనిక గణిత నిరూపణ మరమ్మతు కాదు. లక్ష్యంలోని తెలుగు గమనిక:\n\n${sourceNoteQuote(correctionNotes.get(correction.finding_id))}`;
+  if (historicalFactualReviewWording(correction)) return `నమోదైన చారిత్రక ఆధారాలతో ఈ నిర్దిష్ట మూల వాదనకు పరిమిత వాస్తవ సవరణ చేశాం. నిర్మాణ తనిఖీ సంకేతాలు, మిగిలిన పాఠ్య సంరక్షణను మాత్రమే పరీక్షిస్తుంది; అది చారిత్రక సత్యానికి లేదా పూర్తి జీవితచరిత్రకు ధ్రువీకరణ కాదు. లక్ష్య పాఠ్యంలో ఉన్న ఖచ్చితమైన తెలుగు ప్రకటిత గమనిక:\n\n${sourceNoteQuote(correctionNotes.get(correction.finding_id))}`;
+  if (correction.treatment_kind) return `${decision.rationale} లక్ష్య పాఠ్యంలో ఉన్న ఖచ్చితమైన తెలుగు గమనిక:\n\n${sourceNoteQuote(correctionNotes.get(correction.finding_id))}`;
   const lead = decision.provisional
     ? 'స్థిర ఆంగ్ల మూలంలో గుర్తించిన నిర్వచన/నిరూపణ పరిమితిని లక్ష్యంలో పక్కనే ప్రకటించాం; పూర్తి నిరూపణను కొత్తగా ఇచ్చామని చెప్పడం లేదు.'
     : correction.qualification?.disposition === 'rejected_false_positive'
-    ? 'తరువాతి సమీక్ష పూర్వ దోష వర్గీకరణను తిరస్కరించింది. చారిత్రక నమోదు తొలగించకుండా, సమానమైన స్పష్ట రూపాన్ని లక్ష్యంలో చూపాం.'
+    ? `తరువాతి సమీక్ష పూర్వ దోష వర్గీకరణను తిరస్కరించింది; చారిత్రక నమోదును తొలగించలేదు. ${qualificationFieldTe(correction, 'reason_te')} సమీక్ష ఆధారం: ${correction.qualification.review_path}.`
     : 'స్థిర ఆంగ్ల మూలంలోని గుర్తించిన లోపాన్ని సంబంధిత గణిత సందర్భంతో సరిచూసి లక్ష్యంలో పరిమిత సవరణ చేశాం; మిగిలిన సంకేతాలు, వాదన పరిధి మారలేదని నిర్మాణ తనిఖీ పరిశీలిస్తుంది.';
   return `${lead} లక్ష్య పాఠ్యంలో ఉన్న ఖచ్చితమైన తెలుగు ప్రకటిత గమనిక:\n\n${sourceNoteQuote(correctionNotes.get(correction.finding_id))}`;
 };
-const correctionConfidenceTe = decision => decision.provisional
-  ? `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: మూల ఖాళీని గుర్తించి ప్రకటించాం, కానీ దాన్ని పూరించే పూర్తి నిరూపణ స్థాపించలేదు. నిర్మాణ సమానత్వ తనిఖీ గణిత నిరూపణకు బదులు కాదు.`
-  : `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: గుర్తించిన ఈ నిర్దిష్ట సవరణకు మూల బైట్లు, లక్ష్య బైట్లు, మూల-పరిశీలన ఆధారం ఉన్నాయి. ఇది స్వతంత్ర మానవ నిపుణ సమీక్ష జరిగిందని లేదా మొత్తం పాఠ్యం నిర్దోషమని ప్రకటించదు.`;
+const correctionConfidenceTe = decision => {
+  const correction = correctionByDecisionId.get(decision.decision_id);
+  if (sourceFragmentReviewWording(correction)) return `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: మూల ఫైలు ముగింపును తనిఖీ చేశాం. అందులో లేని మార్పు నియమాలకు, పూర్తి గణిత వాదనకు లేదా స్వతంత్ర మానవ సమీక్షకు ఇది ధ్రువీకరణ కాదు.`;
+  if (correction?.treatment_kind) return `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: ${decision.confidence_reason}`;
+  if (correction?.qualification?.disposition === 'rejected_false_positive') return `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: నమోదైన సమీక్ష పూర్వ దోష వర్గీకరణను తిరస్కరించడానికి ఆధారం ఇస్తుంది; కొత్త గణిత లోపాన్ని సరిచేశామని చెప్పడం లేదు. తెలుగు ఉపసంహరణ గమనికను స్వతంత్ర నిపుణుడు పరిశీలించడం ఉపయోగకరం; ఇది మొత్తం పాఠ్యానికి ధ్రువీకరణ కాదు.`;
+  return decision.provisional
+    ? `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: మూల ఖాళీని గుర్తించి ప్రకటించాం, కానీ దాన్ని పూరించే పూర్తి నిరూపణ స్థాపించలేదు. నిర్మాణ సమానత్వ తనిఖీ గణిత నిరూపణకు బదులు కాదు.`
+    : `విశ్వాస స్థాయి ${teConfidence(decision.confidence)}: గుర్తించిన ఈ నిర్దిష్ట సవరణకు మూల బైట్లు, లక్ష్య బైట్లు, మూల-పరిశీలన ఆధారం ఉన్నాయి. ఇది స్వతంత్ర మానవ నిపుణ సమీక్ష జరిగిందని లేదా మొత్తం పాఠ్యం నిర్దోషమని ప్రకటించదు.`;
+};
 const reviewQuestionTe = decision => decision.record_kind === 'terminology'
   ? `మూలంలోని “${oneLine(decision.source_term_or_construction)}”కు “${oneLine(decision.chosen_rendering)}” అనే రూపం ఆంధ్రప్రదేశ్, తెలంగాణల అధికారిక గణిత/తర్క వాడుకలో సహజమైనదీ, సాంకేతికంగా ఖచ్చితమైనదీనా? కాకపోతే ప్రదర్శిత నిర్వచనం, సూత్రాలు, మూల పరిధి మారకుండా వాడాల్సిన నిర్దిష్ట ప్రత్యామ్నాయం ఏమిటి?`
+  : historicalFactualReviewWording(correctionByDecisionId.get(decision.decision_id))
+  ? `${decision.decision_id}లోని నిర్దిష్ట చారిత్రక వాదనకు, నమోదు చేసిన ఆధారాల పరిధికి, తెలుగు ప్రకటిత గమనిక స్పష్టతకు సవరణ సరిపోతుందా? నిర్మాణ సమానత్వాన్ని చారిత్రక ధ్రువీకరణగా లేదా మిగిలిన జీవితచరిత్ర ఆమోదంగా భావించవద్దు.`
+  : sourceFragmentReviewWording(correctionByDecisionId.get(decision.decision_id))
+  ? `${decision.decision_id}లోని తెలుగు గమనిక మూల తునక ఆకస్మిక ముగింపును ఖచ్చితంగా తెలియజేస్తుందా? మూలంలో లేని సమానరూప మార్పు నియమాలను ఇచ్చామని అది సూచించకూడదు.`
   : `${decision.decision_id}కు లక్ష్య పాఠ్యంలో ఇచ్చిన ప్రకటిత సవరణ లేదా మూల-పరిమితి గమనిక, సంబంధిత స్థిర మూల గణితానికి ఖచ్చితంగా సరిపోతుందా? కాకపోతే మూల/లక్ష్య ఫైలు, పంక్తి, సూత్రాన్ని చూపి ఏ నిర్దిష్ట మార్పు కావాలో తెలియజేయండి; పరిష్కరించని నిరూపణను పూర్తయిందని ఊహించవద్దు.`;
 const decisionRationaleTe = decision => decision.record_kind === 'terminology' ? termRationaleTe(decision) : correctionRationaleTe(decision);
 const decisionConfidenceTe = decision => decision.record_kind === 'terminology' ? termConfidenceTe(decision) : correctionConfidenceTe(decision);
@@ -674,6 +773,11 @@ const correctionAlternativesTe = {
   'Retain the valid nested cardinality construction verbatim.': ['చెల్లుబాటు అయ్యే అంతర్నిహిత కార్డినాలిటీ నిర్మాణాన్ని యథాతథంగా ఉంచడం.', 'అది గణితపరంగా చెల్లుతుంది; కానీ తెలుగులో రెండు స్పష్ట తులనలను చూపడం మరింత స్పష్టం.'],
   'Present the source proof as complete without qualifying the unsupported step.': ['ఆధారం లేని దశను సూచించకుండా మూల నిరూపణ పూర్తయిందని చూపడం.', 'గుర్తించిన లోటు—నిర్వచనం, పార్శ్వ షరతు లేదా వ్యుత్పత్తి—ఇంకా పూరించలేదు.']
 };
+const qualificationFieldTe = (correction, field) => {
+  const value = correction.qualification?.[field];
+  if (!value || !isTeluguDominant(value)) throw new Error(`Missing native qualification ${field} for ${correction.finding_id}`);
+  return oneLine(value);
+};
 const alternativesTe = decision => {
   if (!decision.alternatives.length) return 'విడి ప్రత్యామ్నాయం ప్రాథమిక నమోదులో లేదు.';
   const termId = decision.record_kind === 'terminology' ? termByDecisionId.get(decision.decision_id)?.term_id : null;
@@ -681,6 +785,11 @@ const alternativesTe = decision => {
   if (reviewed && reviewed.length !== decision.alternatives.length) throw new Error(`Telugu alternative count differs for ${termId}`);
   if (termId && Number(termId.slice(-3)) <= 80 && !reviewed) throw new Error(`Missing early Telugu alternatives for ${termId}`);
   return decision.alternatives.map((item, index) => {
+    const primary = correctionByDecisionId.get(decision.decision_id);
+    if (primary?.qualification?.disposition === 'rejected_false_positive') {
+      if (index !== 0 || decision.alternatives.length !== 1) throw new Error(`Unexpected qualified alternative count for ${decision.decision_id}`);
+      return `${qualificationFieldTe(primary, 'alternative_rendering_te')} (${teAlternativeDisposition(item)}: ${qualificationFieldTe(primary, 'alternative_reason_te')})`;
+    }
     const correction = decision.record_kind === 'source_correction' ? correctionAlternativesTe[item.rendering] : null;
     if (correction && item.reason !== ({
       'Translate the defective source wording or formula verbatim.': 'That would knowingly reproduce the audited defect and conflict with the controlling local mathematics.',

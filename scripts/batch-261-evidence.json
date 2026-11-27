@@ -5,12 +5,44 @@
   "unit_order": 612,
   "source_path": "content/methods/proofs/resources.tex",
   "blocks": 11,
-  "linguistic_blocks": [5,6,7,8,9],
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
   "previous_segments": 9063,
   "previous_terms": 301,
   "expected_corrections": 528,
-  "canon_default": ["TE-P004", "TE-P024", "TE-P025"],
-  "consultation_phase": "ఇతర వనరుల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ/గణిత తర్కణ పదాలు, స్థానిక విద్యా భాష పోల్చాం; అన్ని పుస్తక శీర్షికలు, ఏడాది ఉటంకింపులు, నాలుగు పాఠ్య లింకులు, మూడు వీడియో URLలను యథాతథంగా తనిఖీ చేశాం.",
-  "evidence_limit": "బాహ్య URLలు, ఉచిత లభ్యత వాదనలు మూల కాలపు సమాచారం; ప్రస్తుత ఆన్‌లైన్ లభ్యతను తిరిగి తనిఖీ చేయలేదు. పుస్తక శీర్షికలను శోధన సౌలభ్యం కోసం మూల భాషలో నిలిపాం; సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T302","source_term":"Other Resources; Motivational Videos","telugu":"ఇతర వనరులు; ప్రేరణనిచ్చే వీడియోలు","status":"resource_headings_translated_bibliographic_titles_citations_urls_preserved","passages":["TE-P004","TE-P024","TE-P025"],"basis":"పుస్తకాలు, ఆన్‌లైన్ మార్గదర్శకాలు, వీడియోలు వేరు వేరు విభాగాలుగా నిలిపి, అసలు శీర్షికలు, ఉటంకింపులు, చిరునామాలు మార్చలేదు.","uncertainty":"బాహ్య లింకుల ప్రస్తుత లభ్యత తెలియదు; మూల జాబితా అనువాదమే, కొత్త సిఫారసు కాదు.","borrowing":"English bibliographic titles, citation keys and all source URLs are retained verbatim."}
+  "canon_default": [
+    "TE-P004",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "2026-10-01 తాజా ఏజెంట్ అర్థ సమీక్ష: వనరుల శీర్షికలు, అసలు పుస్తక/మార్గదర్శక పేర్లు, ఉటంకింపు గుర్తులు, అన్ని చిరునామాలు పూర్తిగా పోల్చాం. రెండు ప్రధాన సంస్థ లింకుల ప్రస్తుత లభ్యత తనిఖీ చేశాం; మిగతా లింకుల తాజా లభ్యతను ప్రకటించలేదు.",
+  "evidence_limit": "స్థిర ఆంగ్ల మూలం, ప్రస్తుత తెలుగు లక్ష్యం పూర్తిగా చదివి పోల్చాం. పూర్వ స్థానిక సాక్షుల నమోదు, వాటి పరిమితులనే వాడాం; కొత్త స్థానిక సాక్షి పుటను లేదా స్వతంత్ర మానవ నిపుణ సమ్మతిని ప్రకటించలేదు. నిర్మాణ పరీక్ష గణిత నిరూపణకు ప్రత్యామ్నాయం కాదు; TeX, బ్రౌజర్ దృశ్య నిర్ధారణ వేరు.",
+  "term_decision": {
+    "term_id": "TE-T302",
+    "source_term": "Other Resources; Motivational Videos",
+    "telugu": "ఇతర వనరులు; ప్రేరణనిచ్చే వీడియోలు",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_source_controlled_native_register_partly_attested",
+    "passages": [
+      "TE-P004",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "2026-10-01 పూర్తి మూల–లక్ష్య పోలిక. వనరుల శీర్షికలు, అసలు పుస్తక/మార్గదర్శక పేర్లు, ఉటంకింపు గుర్తులు, అన్ని చిరునామాలు పూర్తిగా పోల్చాం. రెండు ప్రధాన సంస్థ లింకుల ప్రస్తుత లభ్యత తనిఖీ చేశాం; మిగతా లింకుల తాజా లభ్యతను ప్రకటించలేదు. పుస్తకాలు, ఆన్‌లైన్ మార్గదర్శకాలు, వీడియోలు వేరు వేరు విభాగాలుగా నిలిపి, అసలు శీర్షికలు, ఉటంకింపులు, చిరునామాలు మార్చలేదు.",
+    "uncertainty": "పూర్వ స్థానిక పద సాక్షుల పరిమితులు అలాగే ఉన్నాయి; కొత్త స్థానిక పుట లేదా మానవ నిపుణ సమ్మతి లేదు. బాహ్య లింకుల ప్రస్తుత లభ్యత తెలియదు; మూల జాబితా అనువాదమే, కొత్త సిఫారసు కాదు.",
+    "borrowing": "English bibliographic titles, citation keys and all source URLs are retained verbatim.",
+    "historical_status": "resource_headings_translated_bibliographic_titles_citations_urls_preserved",
+    "historical_basis": "పుస్తకాలు, ఆన్‌లైన్ మార్గదర్శకాలు, వీడియోలు వేరు వేరు విభాగాలుగా నిలిపి, అసలు శీర్షికలు, ఉటంకింపులు, చిరునామాలు మార్చలేదు.",
+    "historical_uncertainty": "బాహ్య లింకుల ప్రస్తుత లభ్యత తెలియదు; మూల జాబితా అనువాదమే, కొత్త సిఫారసు కాదు.",
+    "fresh_review_date": "2026-10-01",
+    "fresh_review_path": "evidence/SOL6-REDO-METHODS-PROOFS-REVIEW.md"
+  },
+  "historical_consultation_phase": "ఇతర వనరుల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ/గణిత తర్కణ పదాలు, స్థానిక విద్యా భాష పోల్చాం; అన్ని పుస్తక శీర్షికలు, ఏడాది ఉటంకింపులు, నాలుగు పాఠ్య లింకులు, మూడు వీడియో URLలను యథాతథంగా తనిఖీ చేశాం.",
+  "historical_evidence_limit": "బాహ్య URLలు, ఉచిత లభ్యత వాదనలు మూల కాలపు సమాచారం; ప్రస్తుత ఆన్‌లైన్ లభ్యతను తిరిగి తనిఖీ చేయలేదు. పుస్తక శీర్షికలను శోధన సౌలభ్యం కోసం మూల భాషలో నిలిపాం; సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
+  "corrections_by_block": {}
 }

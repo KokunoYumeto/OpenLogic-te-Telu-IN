@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/natural-deduction.tex",
   "blocks": 7,
   "linguistic_blocks": [
+    1,
     4
   ],
   "previous_segments": 9847,
@@ -17,21 +18,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "అధ్యాయ శీర్షికలో సహజ నిగమనం పదాన్ని పూర్వ విభాగంతో పోల్చి స్థిరపరిచాం; దిగుమతి పథాలు, క్రమం యథాతథంగా ఉంచాం.",
-  "evidence_limit": "అధ్యాయ శీర్షిక మాత్రమే అనువదించబడింది; దిగుమతి పథాలు నిర్మాణాత్మక TeX. దృశ్య TeX తనిఖీ లేదు.",
+  "consultation_phase": "అధ్యాయ శీర్షిక, ఏడు దిగుమతుల క్రమం, ముగింపు హుక్‌ను స్థిర మూలంతో మళ్లీ పోల్చాం; ప్రారంభ వ్యాఖ్యను తెలుగులోకి మార్చాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. స్థిర మూలం, స్థానిక నిరూపణ నిర్మాణం, నమోదైన పరిమిత సాక్ష్యాల ఆధారంగా చేసిన తాజా ఏజెంట్ సమీక్ష మాత్రమే; పూర్తి ప్రథమ క్రమ నిరూపణ కర్నెల్, బ్రౌజర్ దృశ్య అంగీకారం, విజయవంతమైన TeX కంపైల్ కాదు.",
   "term_decision": {
     "term_id": "TE-T354",
     "source_term": "Natural Deduction (chapter heading)",
     "telugu": "సహజ నిగమనం",
-    "status": "natural_deduction_chapter_heading_aligned",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_wrapper_imports_verified",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "పరిచయ విభాగంలోని సహజ నిగమనం పదాన్ని అధ్యాయ శీర్షికలోనూ సమానంగా ఉపయోగించి దిగుమతులను మార్చలేదు.",
+    "basis": "అధ్యాయ శీర్షిక, ఏడు దిగుమతుల క్రమం, ముగింపు హుక్‌ను స్థిర మూలంతో మళ్లీ పోల్చాం; ప్రారంభ వ్యాఖ్యను తెలుగులోకి మార్చాం.",
     "uncertainty": "శీర్షిక పదం భావపారదర్శక తాత్కాలిక ఎంపిక; ప్రత్యక్ష ప్రమాణిత నిఘంటు ఆధారం పరిమితం.",
-    "borrowing": "TeX import paths and pt/nat identifier remain source-identifying."
-  }
+    "borrowing": "TeX import paths and pt/nat identifier remain source-identifying.",
+    "historical_semantic_status": "natural_deduction_chapter_heading_aligned",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "అధ్యాయ శీర్షికలో సహజ నిగమనం పదాన్ని పూర్వ విభాగంతో పోల్చి స్థిరపరిచాం; దిగుమతి పథాలు, క్రమం యథాతథంగా ఉంచాం.",
+  "pre_redo_evidence_limit": "అధ్యాయ శీర్షిక మాత్రమే అనువదించబడింది; దిగుమతి పథాలు నిర్మాణాత్మక TeX. దృశ్య TeX తనిఖీ లేదు."
 }

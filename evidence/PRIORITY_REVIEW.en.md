@@ -1,6 +1,6 @@
 # Priority review
 
-This view contains 70 of 1117 decisions marked urgent or high priority. Review is useful but never a release or translation hold.
+This view contains 75 of 1227 decisions marked urgent or high priority. Review is useful but never a release or translation hold.
 
 Accepted HTML unit anchors are recorded in the canonical register; PDF occurrence pages are not asserted. Exact source and target file/line locators are shown.
 
@@ -36,23 +36,23 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 ## te-Telu-IN-TE-T013 — Russell's paradox / contradiction / comprehension / axiom
 
-- Chosen rendering: రసెల్ వైరుధ్యం / విరోధం / ధర్మసంగ్రహం / స్వీకృతం
+- Chosen rendering: రసెల్ వైరుధ్యం / విరోధం / ధర్మం ఆధారంగా సమితిని ఏర్పరచడం (comprehension) / స్వీకృతం
 
 - Confidence / provisional: low / true
 
-- Occurrences: OLP-0010 translation/content/sets-functions-relations/sets/russells-paradox.tex:22-26; OLP-0010 translation/content/sets-functions-relations/sets/russells-paradox.tex:22-26; OLP-0010 translation/content/sets-functions-relations/sets/russells-paradox.tex:77-82
+- Occurrences: OLP-0010 translation/content/sets-functions-relations/sets/russells-paradox.tex:22-27; OLP-0010 translation/content/sets-functions-relations/sets/russells-paradox.tex:22-27; OLP-0010 translation/content/sets-functions-relations/sets/russells-paradox.tex:78-83
 
-- Review question: Please double-check whether “రసెల్ వైరుధ్యం / విరోధం / ధర్మసంగ్రహం / స్వీకృతం” is idiomatic and technically standard for “Russell's paradox / contradiction / comprehension / axiom” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Review question: Please double-check whether “రసెల్ వైరుధ్యం / విరోధం / ధర్మం ఆధారంగా సమితిని ఏర్పరచడం (comprehension) / స్వీకృతం” is idiomatic and technically standard for “Russell's paradox / contradiction / comprehension / axiom” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## te-Telu-IN-TE-T014 — perfect number / proper divisor / continuum / induction / recursive
 
-- Chosen rendering: పరిపూర్ణ సంఖ్య / నిజ భాజకం / అవిచ్ఛిన్న సమితి / ఆగమనం / పునరావృత్త
+- Chosen rendering: పరిపూర్ణ సంఖ్య / నిజ భాజకం / continuum / ఆగమనం / పునరావృత్త
 
 - Confidence / provisional: low / true
 
 - Occurrences: OLP-0005 translation/content/sets-functions-relations/sets/basics.tex:76-96; OLP-0005 translation/content/sets-functions-relations/sets/basics.tex:76-96
 
-- Review question: Please double-check whether “పరిపూర్ణ సంఖ్య / నిజ భాజకం / అవిచ్ఛిన్న సమితి / ఆగమనం / పునరావృత్త” is idiomatic and technically standard for “perfect number / proper divisor / continuum / induction / recursive” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Review question: Please double-check whether “పరిపూర్ణ సంఖ్య / నిజ భాజకం / continuum / ఆగమనం / పునరావృత్త” is idiomatic and technically standard for “perfect number / proper divisor / continuum / induction / recursive” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## te-Telu-IN-TE-T016 — reflexive / transitive / symmetric / antisymmetric / irreflexive / asymmetric / connected
 
@@ -66,23 +66,23 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 ## te-Telu-IN-TE-T017 — identity / equivalence relation / equivalence class / quotient / preorder / partial order / linear order / strict order
 
-- Chosen rendering: తాదాత్మ్య / తుల్యతా సంబంధం / తుల్యతా వర్గం / వర్గీకృత సమితి / పూర్వక్రమం / పాక్షిక క్రమం / రేఖీయ క్రమం / కఠిన క్రమం
+- Chosen rendering: తాదాత్మ్య / తుల్యతా సంబంధం / తుల్యతా వర్గం / వర్గీకృత సమితి (quotient) / పూర్వక్రమం / పాక్షిక క్రమం / రేఖీయ క్రమం / కఠిన క్రమం
 
 - Confidence / provisional: low / true
 
 - Occurrences: OLP-0015 translation/content/sets-functions-relations/relations/equivalence-relations.tex:16-21; OLP-0015 translation/content/sets-functions-relations/relations/equivalence-relations.tex:30-37; OLP-0016 translation/content/sets-functions-relations/relations/orders.tex:23-26; OLP-0016 translation/content/sets-functions-relations/relations/orders.tex:28-31; OLP-0016 translation/content/sets-functions-relations/relations/orders.tex:33-36; OLP-0016 translation/content/sets-functions-relations/relations/orders.tex:88-91; OLP-0425 translation/content/normal-modal-logic/frame-definability/equivalence-S5.tex:25-31; OLP-0425 translation/content/normal-modal-logic/frame-definability/equivalence-S5.tex:84-95
 
-- Review question: Please double-check whether “తాదాత్మ్య / తుల్యతా సంబంధం / తుల్యతా వర్గం / వర్గీకృత సమితి / పూర్వక్రమం / పాక్షిక క్రమం / రేఖీయ క్రమం / కఠిన క్రమం” is idiomatic and technically standard for “identity / equivalence relation / equivalence class / quotient / preorder / partial order / linear order / strict order” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Review question: Please double-check whether “తాదాత్మ్య / తుల్యతా సంబంధం / తుల్యతా వర్గం / వర్గీకృత సమితి (quotient) / పూర్వక్రమం / పాక్షిక క్రమం / రేఖీయ క్రమం / కఠిన క్రమం” is idiomatic and technically standard for “identity / equivalence relation / equivalence class / quotient / preorder / partial order / linear order / strict order” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## te-Telu-IN-TE-T018 — predicate / proposition / singular term / set-theoretic reductionism / metaphysical identity
 
-- Chosen rendering: విధేయం / ప్రతిజ్ఞావాక్యం / ఏకవస్తు పదం / సమితి-సిద్ధాంత సంక్షేపణవాదం / అధిభౌతిక తాదాత్మ్యం
+- Chosen rendering: విధేయం / ప్రతిజ్ఞావాక్యం / ఒక్కో వస్తువును సూచించే పదం / సమితి సిద్ధాంతానికి కుదించే వాదం (set-theoretic reductionism) / అధిభౌతిక తాదాత్మ్యం
 
 - Confidence / provisional: low / true
 
 - Occurrences: OLP-0013 translation/content/sets-functions-relations/relations/reflections.tex:12-19; OLP-0013 translation/content/sets-functions-relations/relations/reflections.tex:21-42; OLP-0013 translation/content/sets-functions-relations/relations/reflections.tex:61-73
 
-- Review question: Please double-check whether “విధేయం / ప్రతిజ్ఞావాక్యం / ఏకవస్తు పదం / సమితి-సిద్ధాంత సంక్షేపణవాదం / అధిభౌతిక తాదాత్మ్యం” is idiomatic and technically standard for “predicate / proposition / singular term / set-theoretic reductionism / metaphysical identity” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Review question: Please double-check whether “విధేయం / ప్రతిజ్ఞావాక్యం / ఒక్కో వస్తువును సూచించే పదం / సమితి సిద్ధాంతానికి కుదించే వాదం (set-theoretic reductionism) / అధిభౌతిక తాదాత్మ్యం” is idiomatic and technically standard for “predicate / proposition / singular term / set-theoretic reductionism / metaphysical identity” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## te-Telu-IN-TE-T020 — formula / derivation / propositional logic / first-order logic / completeness / computability
 
@@ -90,7 +90,7 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 - Confidence / provisional: low / true
 
-- Occurrences: OLP-0018 translation/content/sets-functions-relations/relations/trees.tex:12-19; OLP-0018 translation/content/sets-functions-relations/relations/trees.tex:135-137
+- Occurrences: OLP-0018 translation/content/sets-functions-relations/relations/trees.tex:12-19; OLP-0018 translation/content/sets-functions-relations/relations/trees.tex:137-139
 
 - Review question: Please double-check whether “సూత్రం / వ్యుత్పత్తి / ప్రతిజ్ఞావాక్యాత్మక తర్కం / మొదటిస్థాయి విధేయ తర్కం / సంపూర్ణత / గణనీయత” is idiomatic and technically standard for “formula / derivation / propositional logic / first-order logic / completeness / computability” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
@@ -110,7 +110,7 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 - Confidence / provisional: low / true
 
-- Occurrences: OLP-0026 translation/content/sets-functions-relations/functions/partial-functions.tex:11; OLP-0026 translation/content/sets-functions-relations/functions/partial-functions.tex:60-68; OLP-0024 translation/content/sets-functions-relations/functions/inverses.tex:53-61; OLP-0024 translation/content/sets-functions-relations/functions/inverses.tex:104-126
+- Occurrences: OLP-0026 translation/content/sets-functions-relations/functions/partial-functions.tex:11; OLP-0026 translation/content/sets-functions-relations/functions/partial-functions.tex:60-68; OLP-0024 translation/content/sets-functions-relations/functions/inverses.tex:53-61; OLP-0024 translation/content/sets-functions-relations/functions/inverses.tex:101-123
 
 - Review question: Please double-check whether “పాక్షిక / సర్వత్ర నిర్వచిత / నిర్వచిత / అనిర్వచిత / సునిర్వచిత / సీరియల్ / ఎడమ విలోమం / కుడి విలోమం / ఎంపిక స్వీకృతం” is idiomatic and technically standard for “partial / total / defined / undefined / well-defined / serial / left inverse / right inverse / Axiom of Choice” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
@@ -596,7 +596,7 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 ## te-Telu-IN-OLTELAMCRPB-003 — OLTELAMCRPB-003: substitution composition proof gap disclosed
 
-- Chosen rendering: retained the displayed source formulas but disclosed missing freshness, definedness and substitution-interchange justification; no complete proof claimed
+- Chosen rendering: Correct the prior notice: fresh representatives are already covered by the explicit global convention in OLP-0364. Retain the separately identified local substitution-commutation omission and historical alpha-substitution proof limitation.
 
 - Confidence / provisional: low / true
 
@@ -636,7 +636,7 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 ## te-Telu-IN-OLTELAMCRPBE-003 — OLTELAMCRPBE-003: eta substitution case omits freshness and definedness justification
 
-- Chosen rendering: retained printed eta-substitution case but disclosed missing freshness, definedness and earlier proof dependency
+- Chosen rendering: Correct the prior notice: fresh representatives are already covered by the explicit global convention in OLP-0364. Retain the separately identified local substitution-commutation omission and historical alpha-substitution proof limitation.
 
 - Confidence / provisional: low / true
 
@@ -646,7 +646,7 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 
 ## te-Telu-IN-OLTELAMCRPBE-004 — OLTELAMCRPBE-004: complete development lemma depends on ambiguous eta clause and prior substitution gap
 
-- Chosen rendering: retained induction shape but disclosed dependence on ambiguous complete development and earlier proof gap
+- Chosen rendering: Identify the omitted eta-to-non-abstraction case as well as the overlapping complete-development clauses; preserve the source argument without claiming a complete replacement proof.
 
 - Confidence / provisional: low / true
 
@@ -703,3 +703,53 @@ Accepted HTML unit anchors are recorded in the canonical register; PDF occurrenc
 - Occurrences: OLP-0372 translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:63
 
 - Review question: Please double-check: తుది సిద్ధాంతం ఆధారపడే పూర్వ నిర్వచన, నిరూపణ పరిమితులు పూర్తి ధ్రువీకరణగా పొరబడకుండా ఉన్నాయా?
+
+## te-Telu-IN-OLTESTCHOICEVITALI-004 — OLTESTCHOICEVITALI-004: overbroad free group claim and omitted exceptional orbits
+
+- Chosen rendering: కనీసం రెండు జనకాలు గల స్వేచ్ఛా సమూహానికి వాదనను పరిమితం చేసి, గోళ భ్రమణ స్థిరబిందువుల పరిష్కారం ఈ రూపరేఖలో లేని నిరూపణ ఖాళీ అని స్పష్టంచేశాం; పూర్తి నిరూపణను ఊహించలేదు.
+
+- Confidence / provisional: low / true
+
+- Occurrences: OLP-0600 translation/content/set-theory/choice/vitali.tex:109
+
+- Review question: Please double-check: Is the paradoxical free-group claim restricted to rank at least two, and is the missing fixed-point treatment on the sphere clearly disclosed rather than presented as proved?
+
+## te-Telu-IN-OLTEHISSETHILB-001 — OLTEHISSETHILB-001: parameter domain wrong and limit existence unproved
+
+- Chosen rendering: పరిమితి నిర్వచనంలో ప్రవేశ సమితిని రేఖఖండంగా సరిచేసి, పరిమితి ఉనికి ఇంకా నిరూపితం కాలేదని ప్రకటించాం.
+
+- Confidence / provisional: low / true
+
+- Occurrences: OLP-0639 translation/content/history/set-theory/hilbert-curve.tex:79
+
+- Review question: Please double-check: Is the parameter x in the unit line rather than the square, with convergence still acknowledged as unproved by the sketch?
+
+## te-Telu-IN-OLTEHISSETHILB-002 — OLTEHISSETHILB-002: dense approximants do not establish surjective pointwise limit
+
+- Chosen rendering: ఉజ్జాయింపు చిత్రాల గడి-దూర అంచనా నుంచి పరిమితి చిత్రం స్థలాన్ని నింపుతుందని అన్యాయంగా తేల్చిన దశను నిరూపణ ఖాళీగా ప్రకటించాం.
+
+- Confidence / provisional: low / true
+
+- Occurrences: OLP-0639 translation/content/history/set-theory/hilbert-curve.tex:89
+
+- Review question: Please double-check: Does the target clearly distinguish the dense approximating images from a proved surjective pointwise limit?
+
+## te-Telu-IN-OLTEHISSETHILB-003 — OLTEHISSETHILB-003: continuity quantifiers reversed
+
+- Chosen rendering: లక్ష్యబిందు చుట్టూ ఏదో ప్రవేశ విరామం కనుగొనడమే అవిచ్ఛిన్నత నిర్వచనం కాదని పక్కనే ప్రకటించాం.
+
+- Confidence / provisional: low / true
+
+- Occurrences: OLP-0639 translation/content/history/set-theory/hilbert-curve.tex:98
+
+- Review question: Please double-check: Is the source’s target-neighborhood condition identified as different from continuity at each input parameter?
+
+## te-Telu-IN-OLTEHISSETHILB-004 — OLTEHISSETHILB-004: continuity proof gap and undefined parametrization
+
+- Chosen rendering: చివరి గడి-విరామ వాదన అవిచ్ఛిన్నతను నిరూపించదని, నిర్దిష్ట పరామితీకరణ/అభిసరణ ఇంకా అవసరమని ప్రకటించాం.
+
+- Confidence / provisional: low / true
+
+- Occurrences: OLP-0639 translation/content/history/set-theory/hilbert-curve.tex:103
+
+- Review question: Please double-check: Does the final grid argument remain labeled an incomplete continuity proof pending specified parametrizations and convergence?

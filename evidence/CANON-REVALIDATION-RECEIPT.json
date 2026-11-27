@@ -70,5 +70,11 @@
   },
   "retention": "The full choice package and recovery snapshots remain in task state; this sanitized receipt binds them without redistributing the manager files or rights-restricted canon originals.",
   "tex_launches": 0,
-  "commit_or_publication_during_revalidation": false
+  "commit_or_publication_during_revalidation": false,
+  "current_applicability": {
+    "status": "historical_receipt_not_current_semantic_certificate",
+    "review_date": "2026-09-30",
+    "review": "evidence/SOL6-REDO-NUMBER-TERMS-REVIEW.md",
+    "note": "Historical validator output and hashes are retained. TE-T010 reversed the rational/irrational mapping; 96 target headwords across 20 units are corrected. This receipt does not certify revised live bytes or the withdrawn mapping."
+  }
 }

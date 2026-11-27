@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/sequents.tex",
   "blocks": 19,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -40,21 +41,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "N1 నుంచి N2కు, తిరిగి N2 నుంచి N1కు సీక్వెంట్ అనువాదం, గుర్తు గల సందర్భాలు, విసర్జన-లేని నియమ ప్రయోగాలు, ఆగమన నిర్మాణం పోల్చాం; మూడు మూల లోపాలు ప్రకటించాం.",
-  "evidence_limit": "సీక్వెంట్-శైలి పదం భావపారదర్శక ఎంపిక; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. మూలం ఇతర నియమ సందర్భాలను సాధనలుగా వదిలింది; వాటిని కల్పించలేదు. TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "సీక్వెంట్ రూప సహజ నిగమన పూర్తి జంటను స్థిర మూలంతో మళ్లీ పోల్చాం. N1 పేర్లు, సూత్ర గుర్తు, ఆగమన N1 ఉపనిరూపణ గుర్తు సవరణలు నిలిపాం. ఉపపత్తి సందర్భాలు, విసర్జన, విసర్జనలేని రెండు నిర్మాణాల పరిమిత సాక్ష్యాలు పోల్చాం; మిగిలిన నియమ సందర్భాలు సాధనలుగానే ఉన్నాయి.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. స్థిర మూల జంట, స్థానిక గుర్తు/సందర్భ/ఎత్తు సాక్ష్యాల తాజా ఏజెంట్ సమీక్ష మాత్రమే; పూర్తి ప్రథమ క్రమ నిరూపణ కర్నెల్, అన్ని సాధన సందర్భాల పరిష్కారం లేదా బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T359",
     "source_term": "natural deduction in sequent style; context; succedent; labelled assumption",
     "telugu": "సీక్వెంట్-శైలి సహజ నిగమనం; సందర్భం; ఫలితభాగం; గుర్తు గల ఉపపత్తి",
-    "status": "N1_N2_sequent_translation_three_source_repairs_disclosed",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_N1_N2_worked_correspondence_and_existing_repairs_retained",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "N1/N2 ద్విదిశ అనురూపత, సందర్భం-ఫలితభాగం భేదం, గుర్తు గల ఉపపత్తి విసర్జన నిలిచాయి; మూడు మూల లోపాలు సరిచేసి ప్రకటించాం.",
+    "basis": "సీక్వెంట్ రూప సహజ నిగమన పూర్తి జంటను స్థిర మూలంతో మళ్లీ పోల్చాం. N1 పేర్లు, సూత్ర గుర్తు, ఆగమన N1 ఉపనిరూపణ గుర్తు సవరణలు నిలిపాం. ఉపపత్తి సందర్భాలు, విసర్జన, విసర్జనలేని రెండు నిర్మాణాల పరిమిత సాక్ష్యాలు పోల్చాం; మిగిలిన నియమ సందర్భాలు సాధనలుగానే ఉన్నాయి.",
     "uncertainty": "సీక్వెంట్-శైలి, ఫలితభాగం పదరూపాలు సందర్భానుసార భావానువాదాలు; మిగిలిన నియమ సందర్భాల నిరూపణ మూలంలో లేదు.",
-    "borrowing": "N1/N2 and G1 system identifiers, sequent symbols and derivation labels remain source-identifying where appropriate."
-  }
+    "borrowing": "N1/N2 and G1 system identifiers, sequent symbols and derivation labels remain source-identifying where appropriate.",
+    "historical_semantic_status": "N1_N2_sequent_translation_three_source_repairs_disclosed",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "N1 నుంచి N2కు, తిరిగి N2 నుంచి N1కు సీక్వెంట్ అనువాదం, గుర్తు గల సందర్భాలు, విసర్జన-లేని నియమ ప్రయోగాలు, ఆగమన నిర్మాణం పోల్చాం; మూడు మూల లోపాలు ప్రకటించాం.",
+  "pre_redo_evidence_limit": "సీక్వెంట్-శైలి పదం భావపారదర్శక ఎంపిక; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. మూలం ఇతర నియమ సందర్భాలను సాధనలుగా వదిలింది; వాటిని కల్పించలేదు. TeX దృశ్య తనిఖీ లేదు."
 }

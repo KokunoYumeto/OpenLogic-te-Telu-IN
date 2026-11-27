@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/propositions-as-types/rules-tN2.tex",
   "blocks": 5,
   "linguistic_blocks": [
+    1,
     4
   ],
   "corrections_by_block": {},
@@ -18,21 +19,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "పట్టిక శీర్షికలు, నియమ/అక్షయ గద్యం పూర్వ సహజ నిగమన పదజాలం, సంప్రదించిన నిరూపణ సాక్ష్యంతో పోల్చాం.",
-  "evidence_limit": "నిర్మాణ QA, నేర పట్టిక పోలిక మాత్రమే; TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "పూర్తి స్థిర మూల-తెలుగు జంటను తాజాగా మళ్లీ చదివి, నిరూపణ పద నిర్మాణం, రక నియమాలు, షరతుల దిశ, ఉదాహరణలు, పూర్వ గుర్తుల సంప్రదాయాలను పోల్చాం.",
+  "evidence_limit": "కొత్త కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పరిమిత రక-సహిత సాక్ష్య పరీక్షలు పూర్తి యాంత్రీకృత రకశాస్త్రం, బ్రౌజర్ లేదా TeX అంగీకారం కావు.",
   "term_decision": {
     "term_id": "TE-T382",
     "source_term": "term-labelled natural deduction rules; axiom; context union",
     "telugu": "పదాలతో గుర్తించిన సహజ నిగమన నియమాలు; అక్షయం; సందర్భాల సమ్మేళనం",
-    "status": "definition_controlled_translation_structural_qa_pass",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_proof_terms_typing",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "సూత్రాలు, నియమ చిహ్నాలు మారవు; పాఠక పట్టిక గద్యం స్థానికీకరించాం.",
-    "uncertainty": "నిర్మాణ QA, నేర పట్టిక పోలిక మాత్రమే; TeX దృశ్య తనిఖీ లేదు.",
-    "borrowing": "Named systems and formal symbols are retained."
-  }
+    "basis": "పూర్తి స్థిర మూల-తెలుగు జంటను తాజాగా మళ్లీ చదివి, నిరూపణ పద నిర్మాణం, రక నియమాలు, షరతుల దిశ, ఉదాహరణలు, పూర్వ గుర్తుల సంప్రదాయాలను పోల్చాం.",
+    "uncertainty": "కొత్త కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పరిమిత రక-సహిత సాక్ష్య పరీక్షలు పూర్తి యాంత్రీకృత రకశాస్త్రం, బ్రౌజర్ లేదా TeX అంగీకారం కావు.",
+    "borrowing": "Named systems and formal symbols are retained.",
+    "historical_semantic_status": "definition_controlled_translation_structural_qa_pass",
+    "fresh_review_date": "2026-10-15"
+  },
+  "pre_redo_consultation_phase": "పట్టిక శీర్షికలు, నియమ/అక్షయ గద్యం పూర్వ సహజ నిగమన పదజాలం, సంప్రదించిన నిరూపణ సాక్ష్యంతో పోల్చాం.",
+  "pre_redo_evidence_limit": "నిర్మాణ QA, నేర పట్టిక పోలిక మాత్రమే; TeX దృశ్య తనిఖీ లేదు."
 }

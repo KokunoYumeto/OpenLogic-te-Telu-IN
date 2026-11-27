@@ -5,21 +5,43 @@
   "unit_order": 567,
   "source_path": "content/set-theory/replacement/strength.tex",
   "blocks": 9,
-  "linguistic_blocks": [3, 4, 5, 6, 7, 8],
+  "linguistic_blocks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
   "previous_segments": 8379,
   "previous_terms": 256,
   "expected_corrections": 488,
-  "canon_default": ["TE-P004", "TE-P005", "TE-P008", "TE-P018"],
-  "consultation_phase": "ప్రతిస్థాపన బలం మూలం, తెలుగు లక్ష్యం, పూర్వ Z/ZF/క్రమసంఖ్య/నమూనా పదాలు, స్థానిక సమితి/తర్క సాక్షులు ఎదురెదురు చూశాం; సూత్ర పరిధి పరిమితి, V-స్థాయి నమూనా, omega-plus-omega సుక్రమ ఉదాహరణ, స్థాయిక్రమ ఎత్తు వాదన తనిఖీ చేశాం.",
-  "evidence_limit": "TE-P004/005/008/018 సాధారణ సమితి/క్రమ/తర్క పదాలకు మాత్రమే సాక్షులు; సూత్ర పరిధి పరిమితి ప్రత్యేక నిర్వచన నియంత్రితం. మూల స్థిరత్వ వాదన మూల పరిధిలోనే ఉంచాం; సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
+  "canon_default": [
+    "TE-P004",
+    "TE-P005",
+    "TE-P008",
+    "TE-P018"
+  ],
+  "consultation_phase": "2026-09-30 ZF నేపథ్యంలోని V_omega+omega నమూనా వాదన, Mకు పరిమాణకారకాల పరిమితి, సరి-తరువాత-బేసి సుక్రమం నిలిచాయి; వాన్ న్యూమన్ పేరు ఏకరూపంగా సరిచేశాం.",
+  "evidence_limit": "2026-09-30 తాజా ఏజెంట్ మూల-లక్ష్య అర్థ సమీక్ష మాత్రమే; తెలుగు సాక్షులు చారిత్రక పూర్వ సంప్రదింపులవి, కొత్త పదసాక్షి లేదా మానవ నిపుణ ధృవీకరణ కాదు. పరిమిత ప్రతినమూనా పరీక్షలు అనంత సిద్ధాంతాలకు నిరూపణలు కావు. ప్రస్తుత TeX, బ్రౌజర్ దృశ్య ధృవీకరణ లేదు.",
   "term_decision": {
     "term_id": "TE-T257",
     "source_term": "strength of Replacement; formula relativization; very tall hierarchy",
     "telugu": "ప్రతిస్థాపన బలం; సూత్ర పరిధి పరిమితి; ఎత్తైన స్థాయిక్రమం",
-    "status": "formula_relativization_definition_controlled_set_register_attested",
-    "passages": ["TE-P004", "TE-P005", "TE-P008", "TE-P018"],
-    "basis": "పరిమాణకారకాలను Mకు పరిమితం చేసే రెండు ప్రత్యామ్నాయాలు, V_omega+omega నమూనా, సరి/బేసి సంఖ్యల సుక్రమం, ప్రతిస్థాపన బలం నిలిచాయి.",
-    "uncertainty": "relativizationకు ప్రత్యక్ష సాక్షి లేదు; నిర్వచనమే పద నియంత్రణ.",
-    "borrowing": "Theory and ordinal macros remain source-controlled."
-  }
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P004",
+      "TE-P005",
+      "TE-P008",
+      "TE-P018"
+    ],
+    "basis": "ZF నేపథ్యంలోని V_omega+omega నమూనా వాదన, Mకు పరిమాణకారకాల పరిమితి, సరి-తరువాత-బేసి సుక్రమం నిలిచాయి; వాన్ న్యూమన్ పేరు ఏకరూపంగా సరిచేశాం.",
+    "uncertainty": "2026-09-30 తాజా ఏజెంట్ మూల-లక్ష్య అర్థ సమీక్ష మాత్రమే; తెలుగు సాక్షులు చారిత్రక పూర్వ సంప్రదింపులవి, కొత్త పదసాక్షి లేదా మానవ నిపుణ ధృవీకరణ కాదు. పరిమిత ప్రతినమూనా పరీక్షలు అనంత సిద్ధాంతాలకు నిరూపణలు కావు. ప్రస్తుత TeX, బ్రౌజర్ దృశ్య ధృవీకరణ లేదు.",
+    "borrowing": "Theory and ordinal macros remain source-controlled.",
+    "historical_status": "formula_relativization_definition_controlled_set_register_attested",
+    "historical_basis": "పరిమాణకారకాలను Mకు పరిమితం చేసే రెండు ప్రత్యామ్నాయాలు, V_omega+omega నమూనా, సరి/బేసి సంఖ్యల సుక్రమం, ప్రతిస్థాపన బలం నిలిచాయి.",
+    "historical_uncertainty": "relativizationకు ప్రత్యక్ష సాక్షి లేదు; నిర్వచనమే పద నియంత్రణ."
+  },
+  "historical_consultation_phase": "ప్రతిస్థాపన బలం మూలం, తెలుగు లక్ష్యం, పూర్వ Z/ZF/క్రమసంఖ్య/నమూనా పదాలు, స్థానిక సమితి/తర్క సాక్షులు ఎదురెదురు చూశాం; సూత్ర పరిధి పరిమితి, V-స్థాయి నమూనా, omega-plus-omega సుక్రమ ఉదాహరణ, స్థాయిక్రమ ఎత్తు వాదన తనిఖీ చేశాం.",
+  "historical_evidence_limit": "TE-P004/005/008/018 సాధారణ సమితి/క్రమ/తర్క పదాలకు మాత్రమే సాక్షులు; సూత్ర పరిధి పరిమితి ప్రత్యేక నిర్వచన నియంత్రితం. మూల స్థిరత్వ వాదన మూల పరిధిలోనే ఉంచాం; సమగ్ర TeX దృశ్య తనిఖీ లేదు."
 }

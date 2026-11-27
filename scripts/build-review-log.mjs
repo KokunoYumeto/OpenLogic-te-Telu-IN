@@ -1,13 +1,17 @@
 import fs from 'node:fs';
+import {activeSourceTreatments,currentSourceCorrectionNoticeRange,historicalFactualReviewWording,sourceFragmentReviewWording,necessaryProofRepairReviewWording} from './source-treatment-state.mjs';
 import path from 'node:path';
+import crypto from 'node:crypto';
 
 const root=path.resolve(import.meta.dirname,'..');
 const dataArg=process.argv.find(a=>a.startsWith('--data-dir='));
+if(process.env.OPENLOGIC_PRIVATE_DISPOSITIONS && !dataArg)throw new Error('Use --data-dir outside the repository for private review records');
 if(process.argv.some(a=>a.startsWith('--')&&!a.startsWith('--data-dir=')))throw new Error('Unknown option');
 const dataDir=dataArg?path.resolve(dataArg.slice(11)):path.join(root,'evidence');
+if(process.env.OPENLOGIC_PRIVATE_DISPOSITIONS && (dataDir===root||dataDir.startsWith(root+path.sep)))throw new Error('Private review outputs must stay outside the repository');
 const jsonl=name=>fs.readFileSync(path.join(dataDir,name),'utf8').trim().split(/\r?\n/).map(JSON.parse);
 const terms=jsonl('TERM_DECISIONS.jsonl'),passages=Object.fromEntries(jsonl('CANON_PASSAGES.jsonl').map(x=>[x.passage_id,x]));
-const corrections=jsonl('SOURCE_CORRECTIONS.jsonl').filter(c=>c.status.startsWith('applied')||c.status==='source_proof_gap_disclosed_structural_qa_pass'),ledger=jsonl('SEGMENT_CANON_USE.jsonl');
+const corrections=activeSourceTreatments(jsonl('SOURCE_CORRECTIONS.jsonl'),root),ledger=jsonl('SEGMENT_CANON_USE.jsonl');
 const sourceManifest=jsonl('SOURCE_MANIFEST.jsonl');
 const sourceUnitTotal=sourceManifest.length;
 const draftedSourceUnits=sourceManifest.filter(item=>fs.existsSync(path.join(root,'translation',...item.source_path.replaceAll('\\','/').split('/')))).length;
@@ -22,7 +26,7 @@ const locations={
  'TE-T007':[L('content/sets-functions-relations/relations/trees.tex',13,20,12,19,'logic','తర్కశాస్త్ర')],
  'TE-T008':[L('content/sets-functions-relations/sets/important-sets.tex',18,18,17,17,'natural numbers','సహజ సంఖ్యల'),L('content/sets-functions-relations/sets/important-sets.tex',20,20,19,19,'integers','పూర్ణ సంఖ్యల'),L('content/sets-functions-relations/sets/important-sets.tex',40,42,41,42,'positive integers','ధన పూర్ణ సంఖ్యల')],
  'TE-T009':[L('content/sets-functions-relations/sets/unions-and-intersections.tex',34,36,35,37,'Union','సమ్మేళనం'),L('content/sets-functions-relations/sets/unions-and-intersections.tex',71,73,74,76,'Intersection','ఛేదనం'),L('content/sets-functions-relations/sets/unions-and-intersections.tex',77,78,80,80,'disjoint','వియుక్త'),L('content/sets-functions-relations/sets/unions-and-intersections.tex',162,164,165,167,'Difference','భేదం')],
- 'TE-T010':[L('content/sets-functions-relations/sets/important-sets.tex',22,24,21,23,'rationals','కరణీయ సంఖ్యల'),L('content/sets-functions-relations/sets/important-sets.tex',24,24,23,23,'real numbers','వాస్తవ సంఖ్యల')],
+ 'TE-T010':[L('content/sets-functions-relations/sets/important-sets.tex',22,24,21,23,'rationals','అకరణీయ సంఖ్యల'),L('content/sets-functions-relations/sets/important-sets.tex',24,24,23,23,'real numbers','వాస్తవ సంఖ్యల')],
  'TE-T011':[L('content/sets-functions-relations/sets/important-sets.tex',46,50,46,51,'Strings','సంకేతమాలలు'),L('content/sets-functions-relations/sets/important-sets.tex',62,65,63,66,'Infinite sequences','అనంత క్రమాలు')],
  'TE-T012':[L('content/sets-functions-relations/sets/pairs-and-products.tex',14,17,14,17,'ordered','క్రమిత జత'),L('content/sets-functions-relations/sets/pairs-and-products.tex',47,49,48,51,'ordered $n$-tuples','క్రమిత $n$-బహుళకాలు'),L('content/sets-functions-relations/sets/pairs-and-products.tex',52,54,55,57,'Cartesian product','కార్టీజియన్ లబ్ధం')],
  'TE-T013':[L('content/sets-functions-relations/sets/russells-paradox.tex',21,25,22,26,'comprehension','ధర్మసంగ్రహం'),L('content/sets-functions-relations/sets/russells-paradox.tex',24,25,25,26,"Russell's",'రసెల్ వైరుధ్యం'),L('content/sets-functions-relations/sets/russells-paradox.tex',76,76,82,82,'axioms','స్వీకృతాలను')],
@@ -37,10 +41,10 @@ const locations={
  'TE-T022':[L('content/sets-functions-relations/functions/function-basics.tex',29,39,29,39,'codomain','సహప్రవేశం')],
  'TE-T023':[L('content/sets-functions-relations/functions/function-kinds.tex',29,36,28,36,'surjective','surjective'),L('content/sets-functions-relations/functions/function-kinds.tex',64,67,63,66,'injective','injective'),L('content/sets-functions-relations/functions/function-kinds.tex',99,115,96,113,'bijective','bijective')],
  'TE-T024':[L('content/sets-functions-relations/functions/partial-functions.tex',12,34,11,35,'Partial Functions','పాక్షిక ప్రమేయాలు'),L('content/sets-functions-relations/functions/partial-functions.tex',63,72,65,74,'serial','సీరియల్'),L('content/sets-functions-relations/functions/inverses.tex',57,59,57,59,'left inverse','ఎడమ విలోమం'),L('content/sets-functions-relations/functions/inverses.tex',110,110,121,121,'Axiom of Choice','ఎంపిక స్వీకృతం')],
- 'TE-T025':[L('content/sets-functions-relations/functions/function-kinds.tex',77,80,75,78,'constant function','స్థిర ప్రమేయం')],
+ 'TE-T025':[L('content/sets-functions-relations/functions/function-kinds.tex',77,80,75,78,'constant function','స్థిర ప్రమేయం'),L('content/sets-functions-relations/functions/function-kinds.tex',80,82,79,81,'identity function','తత్సమ ప్రమేయం')],
  'TE-T026':[L('content/sets-functions-relations/size-of-sets/enumerability.tex',27,32,27,32,'enumeration','లెక్కింపు'),L('content/sets-functions-relations/size-of-sets/enumerability-alt.tex',39,43,39,43,'\\emph{enumeration}','\\emph{లెక్కింపు}')],
- 'TE-T027':[L('content/sets-functions-relations/size-of-sets/introduction.tex',13,19,13,19,'size','పరిమాణం'),L('content/sets-functions-relations/size-of-sets/equinumerous-sets.tex',29,32,28,31,'\\emph{equinumerous}','\\emph{సమసంఖ్యాకం}')],
- 'TE-T028':[L('content/sets-functions-relations/size-of-sets/zig-zag.tex',59,64,59,64,'zig-zag method','జిగ్‌జాగ్ పద్ధతి'),L('content/sets-functions-relations/size-of-sets/pairing.tex',51,56,53,58,'pairing function','జతీకరణ ప్రమేయం'),L('content/sets-functions-relations/size-of-sets/non-enumerability.tex',39,41,38,40,'diagonal method','వికర్ణ పద్ధతి'),L('content/sets-functions-relations/size-of-sets/reduction.tex',27,31,27,31,'\\emph{reducing}','\\emph{తగ్గించడం}'),L('content/sets-functions-relations/size-of-sets/schroder-bernstein.tex',11,11,11,11,'Schr\\"oder-Bernstein','ష్రోడర్--బెర్న్‌స్టైన్')],
+ 'TE-T027':[L('content/sets-functions-relations/size-of-sets/introduction.tex',13,19,13,19,'size','పరిమాణం'),L('content/sets-functions-relations/size-of-sets/equinumerous-sets.tex',29,32,28,31,'\\emph{equinumerous}','\\emph{సమసంఖ్యాకం (equinumerous)}')],
+ 'TE-T028':[L('content/sets-functions-relations/size-of-sets/zig-zag.tex',59,64,59,64,'zig-zag method','జిగ్‌జాగ్ పద్ధతి'),L('content/sets-functions-relations/size-of-sets/pairing.tex',51,56,53,58,'pairing function','జతీకరణ ప్రమేయం'),L('content/sets-functions-relations/size-of-sets/pairing.tex',60,63,61,64,'\\emph{decode}','సంకేతాన్ని విప్పి (decode)'),L('content/sets-functions-relations/size-of-sets/non-enumerability.tex',39,41,38,40,'diagonal method','వికర్ణ పద్ధతి'),L('content/sets-functions-relations/size-of-sets/reduction.tex',27,31,27,31,'\\emph{reducing}','\\emph{తగ్గించడం}'),L('content/sets-functions-relations/size-of-sets/schroder-bernstein.tex',11,11,11,11,'Schr\\"oder-Bernstein','ష్రోడర్--బెర్న్‌స్టైన్')],
  'TE-T029':[L('content/sets-functions-relations/arithmetization/arithmetization.tex',8,8,8,8,'Arithmetization','అంకగణితీకరణ'),L('content/sets-functions-relations/arithmetization/checking-details.tex',24,24,23,25,'commutative ring','వినిమయ వలయం'),L('content/sets-functions-relations/arithmetization/checking-details.tex',131,135,135,139,'ordered field','క్రమిత క్షేత్రం')],
  'TE-T030':[L('content/sets-functions-relations/arithmetization/reals.tex',74,74,76,81,'Completeness Property','సంపూర్ణతా ధర్మం'),L('content/sets-functions-relations/arithmetization/cuts.tex',26,29,26,29,'\\emph{cut}','\\emph{కోత}'),L('content/sets-functions-relations/arithmetization/cauchy.tex',83,87,78,82,'\\emph{Cauchy sequence}','\\emph{కౌషీ క్రమం}')],
  'TE-T031':[L('content/sets-functions-relations/infinite/dedekind-algebra.tex',82,88,94,101,'Dedekind algebra','డెడెకిండ్ బీజగణితం'),L('content/sets-functions-relations/infinite/dedekind-algebra.tex',91,96,104,109,'Dedekind infinite','డెడెకిండ్ అనంత'),L('content/sets-functions-relations/infinite/dedekind-algebra.tex',41,50,45,61,'$f$-\\emph{closed}','$f$-\\emph{సంవృతం}'),L('content/sets-functions-relations/infinite/dedekind-induction.tex',16,20,16,21,'Arithmetical induction','అంకగణిత ఆగమనం'),L('content/sets-functions-relations/infinite/dedekinds-proof.tex',36,39,32,36,'isomorphic','సమరూపాలు')],
@@ -166,7 +170,7 @@ locations['TE-T066']=[
 ];
 locations['TE-T067']=[
  L('content/computability/computability-theory/non-comp-set.tex',10,18,10,18,'There Are Non-Computable Sets','గణనీయంకాని సమితులు ఉన్నాయి'),
- L('content/computability/computability-theory/ce-closed-cup-cap.tex',11,15,11,15,'Closed under Union and Intersection','సంయోగం, ఛేదనం కింద సంవృతాలు'),
+ L('content/computability/computability-theory/ce-closed-cup-cap.tex',11,15,11,15,'Closed under Union and Intersection','సమ్మేళనం, ఛేదనం కింద సంవృతాలు'),
  L('content/computability/computability-theory/complement-ce.tex',10,15,10,15,'not Closed under Complement','పూరకం కింద సంవృతాలు కావు'),
  L('content/computability/computability-theory/reducibility.tex',50,60,52,62,'many-one reduction','అనేకం-ఒకటి తగ్గింపు'),
  L('content/computability/computability-theory/complete-ce-sets.tex',10,18,10,18,'Complete Computably Enumerable Sets','సంపూర్ణ గణనీయంగా లెక్కించదగిన సమితులు'),
@@ -1580,7 +1584,7 @@ locations['TE-T266']=[
 ];
 locations['TE-T267']=[
  L('content/set-theory/ord-arithmetic/using-addition.tex',6,6,6,6,'Using Ordinal Addition','క్రమసంఖ్య కూడిక వినియోగం'),
- L('content/set-theory/ord-arithmetic/using-addition.tex',77,77,62,62,'equinumerous','సమసంఖ్యకాలు'),
+ L('content/set-theory/ord-arithmetic/using-addition.tex',77,77,62,62,'equinumerous','సమసంఖ్యాకాలు'),
  L('content/set-theory/ord-arithmetic/using-addition.tex',78,78,63,63,'Dedekind infinite','డెడెకిండ్ అనంతం')
 ];
 locations['TE-T268']=[
@@ -2517,37 +2521,37 @@ alternatives['TE-T239']=['మూడు చిత్రాలూ, omega/omega+1/o
 alternatives['TE-T240']=['సంపర్కితత్వం, కనిష్ఠ/అత్యల్ప భేదం, కఠిన క్రమధర్మాలు, సుక్రమ ఆగమన విపర్యయ నిరూపణ నిలపడం (ఎంపిక)','కనిష్ఠాన్ని నిర్వచన దశలోనే అత్యల్పంతో సమానమని ఊహించడం (తిరస్కరణ)','సూత్రాల్లో పరామితులను నిషేధించడం (తిరస్కరణ)'];
 alternatives['TE-T241']=['నిర్వచన-నియంత్రిత క్రమ-సమరూపత, తనకన్నా చిన్న ఆరంభ ఖండం, సమరూపత ఏకైకత్వం/పోలిక నిరూపణలు, f పరిధి మూల లోపం ప్రకటించి సరిచేయడం (ఎంపిక)','properను క్రమం గల ఖండంగా తప్పుగా అనువదించడం (తిరస్కరణ)','f నిర్వచన సమితి B_b2 అని మూల లోపాన్ని నిలపడం (తిరస్కరణ)'];
 alternatives['TE-T242']=['క్రమరకం రెండు ఆశిత సూత్రాలు, సంక్రామక/సభ్యత్వ-సుక్రమ నిర్వచనం, తొలి క్రమసంఖ్యలు, ప్రతినిధి ఎంపిక జాగ్రత్త నిలపడం (ఎంపిక)','క్రమరకపు ఆశిత సూత్రాలను ఇక్కడే నిరూపిత సిద్ధాంతాలుగా చెప్పడం (తిరస్కరణ)','సహజ సంఖ్యల సమితి ప్రతినిధినే తాత్త్విక ఏకైక సంఖ్యగా ప్రకటించడం (తిరస్కరణ)'];
-alternatives['TE-T243']=['అతిపరిమిత ఆగమనం, త్రివిధత, బురాలి-ఫోర్టీ వైరుధ్యం, అవరోహణ/ఉపసమితి ఫలితాలు నిలిపి phi-సంతృప్తి అత్యల్ప సాక్షి లోపాన్ని ప్రకటించి సరిచేయడం (ఎంపిక)','సూత్రం phiనే క్రమసంఖ్య మూలకంగా చూపడం (తిరస్కరణ)','అన్ని క్రమసంఖ్యలు ఒక సమితి అని చెప్పడం (తిరస్కరణ)'];
+alternatives['TE-T243']=['అతిపరిమిత ఆగమనం, త్రివిధత, బురాలి-ఫోర్టీ వైరుధ్యం నిలిపి, సందర్భానుసార అత్యల్ప సాక్షి పఠనాన్ని స్పష్టం చేసి పూర్వ దోష వర్గీకరణను ఉపసంహరించడం (ఎంపిక)','చెల్లే సంక్షిప్త సూత్ర పఠనాన్ని నిర్ధారిత మూల దోషంగా ప్రకటించడం (తిరస్కరణ)','అన్ని క్రమసంఖ్యలు ఒక సమితి అని చెప్పడం (తిరస్కరణ)'];
 alternatives['TE-T244']=['ప్రతిస్థాపన పథకంలో ప్రతి xకు ఏకైక y, పద-చిత్ర పర్యవసానం, సమితి-ప్రమేయ చిత్రం భేదం నిలపడం (ఎంపిక)','సూత్రం ఏకైకత షరతును తొలగించడం (తిరస్కరణ)','ప్రతిస్థాపన Z-minusలోనే వ్యుత్పన్నమని చెప్పడం (తిరస్కరణ)'];
 alternatives['TE-T245']=['ZF-minusను Z-minusతో పాటు ప్రతిస్థాపనగా నిర్వచించి ఫ్రెంకెల్/స్కోలెమ్ ఆపాదనల తేడా నిలపడం (ఎంపిక)','ప్రతిస్థాపన సమర్థన ఇప్పటికే పూర్తయిందని చెప్పడం (తిరస్కరణ)','తొలి కచ్చిత రూపకల్పనను ఫ్రెంకెల్‌కే ఆపాదించడం (తిరస్కరణ)'];
-alternatives['TE-T246']=['ప్రతిస్థాపనతో ఏకైక క్రమసంఖ్య ప్రతినిధి, క్రమరక నిర్వచనం, సమానత్వ/సభ్యత్వ లక్షణాలు నిలిపి రెండు మూల సూత్ర లోపాలను ప్రకటించి సరిచేయడం (ఎంపిక)','క్రమయుగ్మ నిర్మాణాన్ని ప్రమేయపు లక్ష్య సమితిగా వదలడం (తిరస్కరణ)','నిర్వచితం కాని f(alpha)పై ద్విసోపాధికాన్ని నిరూపితంగా చూపడం (తిరస్కరణ)'];
+alternatives['TE-T246']=['ఏకైక క్రమసంఖ్య ప్రతినిధి, క్రమరక లక్షణాలు నిలిపి; చెల్లే నిర్మాణ బాణం వర్గీకరణను ఉపసంహరించి, నిర్వచితం కాని విలువను నివారించే వేరు సవరణకు రెండు దిశల వివరణ ఇవ్వడం (ఎంపిక)','క్రమ నిర్మాణాన్ని సూచించే చెల్లే సమరూపత బాణాన్ని నిర్ధారిత లక్ష్య సమితి దోషంగా ప్రకటించడం (తిరస్కరణ)','నిర్వచితం కాని f(alpha)పై ద్విసోపాధికాన్ని నిరూపితంగా చూపడం (తిరస్కరణ)'];
 alternatives['TE-T247']=['ఉత్తరవర్తి, సీమా అనే వేరు క్రమసంఖ్య రూపాలు, మూడు-సందర్భాల ఆగమనం, కనిష్ఠ కఠిన పై హద్దు నిలపడం (ఎంపిక)','సీమాను పరిమితమైన సంఖ్యగా అర్థమయ్యే పదంతో కలపడం (తిరస్కరణ)','కఠిన, కఠినంకాని పై హద్దులను కలపడం (తిరస్కరణ)'];
 alternatives['TE-T248']=['దశలు, స్థాయిలు శీర్షికను ఆరు మూల దిగుమతులతో నిలపడం (ఎంపిక)','స్థాయి, దశను నిర్వచనం ముందే ఒకటిగా ప్రకటించడం (తిరస్కరణ)','దిగుమతి పథాలు అనువదించడం (తిరస్కరణ)'];
 alternatives['TE-T249']=['V-alpha మూడు పునరావృత్త సమీకరణాలు, నమూనా/అంతర్గత నిర్వచన భేదం నిలపడం (ఎంపిక)','సీమా దశలో ముందరి దశల ఛేదనం పెట్టడం (తిరస్కరణ)','ఉనికి నిరూపణ ఈ నిర్వచనంతోనే పూర్తయిందని చెప్పడం (తిరస్కరణ)'];
-alternatives['TE-T250']=['పరిమిత/సాధారణ/సరళ అతిపరిమిత పునరావృత్తి, ఉజ్జాయింపు నిర్వచన భేదాలు నిలపడం (ఎంపిక)','పద పథకాన్ని సమితి ప్రమేయంగా చూపడం (తిరస్కరణ)','శూన్య ప్రమేయానికి మూల విభజన లోపాన్ని చెప్పకుండా వదలడం (తిరస్కరణ)'];
-alternatives['TE-T251']=['సమర్థమైనది అనే పదాన్ని మూల ద్విసోపాధిక నిర్వచనంతో కట్టడం (ఎంపిక)','potentను నిర్దిష్టంగా ప్రామాణిక తెలుగు పదమని చెప్పడం (తిరస్కరణ)','సంక్రమణను సంచితత్వంతో కలపడం (తిరస్కరణ)'];
-alternatives['TE-T252']=['పునాది, నియమితత్వం స్వయంసిద్ధ సూత్రాలను వేరు చేసి సంక్రమణ ఆవరణను పునరావృత్తితో నిర్వచించడం (ఎంపిక)','రెండు సూత్రాలు ఒకే వాక్యమని చూపడం (తిరస్కరణ)','మూల b/B చిహ్న లోపాన్ని మౌనంగా వదలడం (తిరస్కరణ)'];
-alternatives['TE-T253']=['Z/ZF సిద్ధాంతాల చేర్పుల నిర్వచనాలు, Z-minus/ZF-minus సాపేక్ష భేదం నిలపడం (ఎంపిక)','Z-minusలో నియమితత్వం పునాదికి సమానమని ప్రకటించడం (తిరస్కరణ)','V-alpha నిర్వచనానికి ప్రతిస్థాపన అవసరాన్ని వదలడం (తిరస్కరణ)'];
-alternatives['TE-T254']=['స్థాయిని కనిష్ఠ దశతో నిర్వచించి సభ్యత్వ ఆగమనం, సుప్రీమం సంబంధం నిలపడం (ఎంపిక)','స్థాయిని దశల సంఖ్యగానే నిర్వచించడం (తిరస్కరణ)','మూల వైరుధ్య ముగింపును ప్రకటించకుండా అనుసరించడం (తిరస్కరణ)'];
+alternatives['TE-T250']=['హద్దుగల/సాధారణ/సరళ అతిపరిమిత పునరావృత్తి, ఉజ్జాయింపు నిర్వచన భేదాలు నిలపడం (ఎంపిక)','క్రమసంఖ్య హద్దు తప్పనిసరిగా పరిమితమని చూపడం (తిరస్కరణ)','పద పథకాన్ని సమితి ప్రమేయంగా చూపడం లేదా శూన్య శాఖ లోపాన్ని వదలడం (తిరస్కరణ)'];
+alternatives['TE-T251']=['సమర్థమైనది అనే పదాన్ని మూల ద్విసోపాధిక నిర్వచనంతో కట్టడం (ఎంపిక)','potentను ప్రామాణిక తెలుగు పదమని చెప్పడం (తిరస్కరణ)','సంక్రామకత్వాన్ని సంచితత్వంతో కలపడం (తిరస్కరణ)'];
+alternatives['TE-T252']=['పునాది, నియమితత్వం సూత్రాలను వేరు చేసి సంక్రామక సంవృతాన్ని పునరావృత్తితో నిర్వచించడం (ఎంపిక)','రెండు సూత్రాలు ఒకే వాక్యమని లేదా ఇక్కడ పునాది ఊహ అవసరం లేదని చూపడం (తిరస్కరణ)','మూల b/B చిహ్న లోపాన్ని మౌనంగా వదలడం (తిరస్కరణ)'];
+alternatives['TE-T253']=['Z/ZF చేర్పులు నిలిపి, మొత్తం దశల ఉనికి నిరూపణను మొదటి-క్రమ సూత్రం రాయగలగడం నుంచి వేరు చేయడం (ఎంపిక)','దశల ఉనికి నిరూపించలేకపోతే సూత్రానికి అర్థమే ఉండదని చెప్పడం (తిరస్కరణ)','దశల మొత్తం నిర్వచనానికి కావలసిన ఉనికి ఆధారాన్ని వదలడం (తిరస్కరణ)'];
+alternatives['TE-T254']=['స్థాయిని కనిష్ఠ ఉపసమితి దశ సూచికతో నిర్వచించి సభ్యత్వ ఆగమనం, సుప్రీమం సంబంధం నిలపడం (ఎంపిక)','స్థాయిని తొలి సభ్యత్వ దశ సూచికగా చూపడం (తిరస్కరణ)','మూల వైరుధ్య ముగింపును ప్రకటించకుండా అనుసరించడం (తిరస్కరణ)'];
 alternatives['TE-T255']=['ప్రతిస్థాపన అధ్యాయ శీర్షికను పూర్వ పదంతో ఏకరూపంగా నిలపడం (ఎంపిక)','దిగుమతి పథాలను స్థానికీకరించడం (తిరస్కరణ)','అధ్యాయ డ్రైవర్‌లో ఉపవిభాగ నిరూపణలు చేర్చడం (తిరస్కరణ)'];
 alternatives['TE-T256']=['బాహ్య సమర్థనను ఫలితాలతో, అంతర్గత సమర్థనను భావనలతో కట్టడం (ఎంపిక)','రెండు సమర్థనలను ఒకటిగా కలపడం (తిరస్కరణ)','ప్రతిస్థాపన బలం వ్యాఖ్యను తగ్గించడం (తిరస్కరణ)'];
 alternatives['TE-T257']=['పరిధి పరిమితిని Mకు రెండు పరిమాణకారకాల కట్టుతో నిర్వచించి స్థాయిక్రమ ఎత్తు వాదన నిలపడం (ఎంపిక)','నమూనా సమితిని మొత్తం విశ్వంగా చెప్పడం (తిరస్కరణ)','సరి/బేసి సుక్రమాన్ని సాధారణ సంఖ్యాక్రమంగా కలపడం (తిరస్కరణ)'];
-alternatives['TE-T258']=['LT స్థరానికి, rank స్థాయికి వేరు పదాలు ఉంచి బాహ్య సమర్థనపై రెండు అభ్యంతరాలు నిలపడం (ఎంపిక)','LT, Zrను ZFతో సమబలంగా చూపడం (తిరస్కరణ)','సుసంగతతపై సందేహాన్ని అసంగతి నిరూపణగా చెప్పడం (తిరస్కరణ)'];
-alternatives['TE-T259']=['పరిమాణ పరిమితి సూత్రాన్ని మరీ ఎక్కువ కాని వస్తువుల సమితి రూపంలో, దశ భావనతో ఉద్రిక్తతతో ఉంచడం (ఎంపిక)','రస్సెల్ సమితి పెద్దదిగా ఉండటం నిరూపితమని చెప్పడం (తిరస్కరణ)','పగ్ ఉపమానాన్ని వదలడం (తిరస్కరణ)'];
-alternatives['TE-T260']=['సంపూర్ణ అనంతత్వం, సహాంత్యత నిషేధం భేదాన్ని నిలిపి సాంకేతిక అడ్డంకి ప్రకటించడం (ఎంపిక)','సుక్రమ ప్రాతినిధ్యం ప్రతిస్థాపనకు సమానమని చెప్పడం (తిరస్కరణ)','Zలో దశ నిర్వచన సమస్యను మూసివేయడం (తిరస్కరణ)'];
-alternatives['TE-T261']=['ప్రతిబింబన పథక ద్విసోపాధిక సూత్రం, ఆరంభ ఖండ పరిమితీకరణను నిలపడం (ఎంపిక)','పథకాన్ని ఒక్క సూత్రంగా చెప్పడం (తిరస్కరణ)','సమర్థన ప్రయత్నాన్ని నిరూపిత నిర్ణయంగా చూపడం (తిరస్కరణ)'];
+alternatives['TE-T258']=['LT స్థరం, rank స్థాయి భేదం, రెండు బాహ్య అభ్యంతరాలు, పునరావృత్తి ఒక రూపం అనే పరిమితి నిలపడం (ఎంపిక)','Zrలో అన్ని వర్గ పునరావృత్తులూ నిరూపితమని చెప్పడం (తిరస్కరణ)','సుసంగతతపై సందేహాన్ని అసంగతి నిరూపణగా చెప్పడం (తిరస్కరణ)'];
+alternatives['TE-T259']=['పరిమాణ అసమానత్వానికి ఎంపిక స్వీకృతం అనే అదనపు ఊహను ప్రకటించి, పగ్ వాదనలో అన్నిటినీ, వాటినే అనే అర్థం నిలపడం (ఎంపిక)','సంగ్రస్త ప్రమేయం ఒక్కటితోనే వెనుకకు ఒకటి-ఒకటి ప్రమేయం వస్తుందని చెప్పడం (తిరస్కరణ)','పగ్ వాదనలో అన్నీ అనే దిశను పోగొట్టి మాత్రమే అనడం (తిరస్కరణ)'];
+alternatives['TE-T260']=['సహాంత్యతను ఎంత ఎత్తుకైనా చేరడంగా ఉంచి, దశల సూత్రం రాయడం వర్సెస్ అన్ని దశల ఉనికి భేదం ప్రకటించడం (ఎంపిక)','సహాంత్యత అంటే అన్ని దశలను విలువలుగా జాబితా చేయడమే అనడం (తిరస్కరణ)','ఔపచారికీకరణ అభ్యాసాన్ని అనువాదంలో పరిష్కరించడం (తిరస్కరణ)'];
+alternatives['TE-T261']=['ప్రతి alpha తరువాత beta ఉండాలనే హద్దులేని ఎత్తును గద్యమూ నిలపడం (ఎంపిక)','కేవలం అనంత సంఖ్యలో ఖండాలు ఉంటే సరిపోతుందని చెప్పడం (తిరస్కరణ)','సమర్థన ప్రయత్నాన్ని నిరూపిత నిర్ణయంగా చూపడం (తిరస్కరణ)'];
 alternatives['TE-T262']=['బలహీన ప్రతిబింబనం, నిరపేక్షత, పైగీత సంకేతాలను వాటి స్థానిక నిరూపణ పాత్రలతో నిలపడం (ఎంపిక)','0/1 యుక్తిని ఒక్క సూత్ర ప్రతిబింబనగా తగ్గించడం (తిరస్కరణ)','మూల మూడు సూత్ర లోపాలను ప్రకటించకుండా అనుసరించడం (తిరస్కరణ)'];
-alternatives['TE-T263']=['పరిమిత స్వయంసిద్ధీకరణకు ZFలోపల/గురించి నిరూపణ భేదం, సంక్రమణ నమూనా వాదన నిలపడం (ఎంపిక)','T అసంగత ఫలితాన్ని ZF స్వయంగా అసంగతమని చదవడం (తిరస్కరణ)','మూల తప్పు పరిమితీకరణ పైసూచికను వదలడం (తిరస్కరణ)'];
+alternatives['TE-T263']=['ZF గురించి ఫలితం అనే పరిధి, శూన్యం కాని నమూనా అవసరం, సమర్థత గల సంక్రామక నమూనాల కనిష్ఠత, M పైసూచికను ప్రకటించి నిలపడం (ఎంపిక)','సంక్రామకత ఒక్కటే ప్రతి వేరుచేయు సందర్భాన్ని ఇస్తుందని చెప్పడం (తిరస్కరణ)','సవరించిన అభ్యాసాన్ని అనువాదంలో పరిష్కరించడం (తిరస్కరణ)'];
 alternatives['TE-T264']=['క్రమసంఖ్య అంకగణితం శీర్షికతో ఐదు దిగుమతులు నిలపడం (ఎంపిక)','దిగుమతి పథాలను అనువదించడం (తిరస్కరణ)','డ్రైవరులో కొత్త సిద్ధాంతాలు రాయడం (తిరస్కరణ)'];
 alternatives['TE-T265']=['వెన్నెముక ఉపమానం, క్రమసంఖ్య అంకగణిత కొత్త పాత్ర వేరు చేయడం (ఎంపిక)','omega కూడికలను ఇప్పటికే ఔపచారికంగా నిర్వచించామని చెప్పడం (తిరస్కరణ)','రెండు మార్గాల్లో ఒకటినే ముందుగా స్వీకరించడం (తిరస్కరణ)'];
-alternatives['TE-T266']=['విచ్ఛిన్న సమ్మేళనం, విలోమ నిఘంటు క్రమం ద్వారా కూడిక నిర్మాణం, పునరావృత్త మార్గం భేదం నిలపడం (ఎంపిక)','క్రమసంఖ్య కూడికను కమ్యూటేటివ్‌గా చెప్పడం (తిరస్కరణ)','మూల రెండు తప్పు సమ్మేళనాలను ప్రకటించకుండా ఉంచడం (తిరస్కరణ)'];
+alternatives['TE-T266']=['విచ్ఛిన్న సమ్మేళనం, దాని కార్టీషియన్ వర్గంపై సంబంధం ద్వారా కూడిక నిర్మాణం, పునరావృత్త మార్గం భేదం నిలపడం (ఎంపిక)','క్రమసంఖ్య కూడికను కమ్యూటేటివ్‌గా చెప్పడం (తిరస్కరణ)','మూల తప్పు సమ్మేళనాలు లేదా సంబంధ రక లోపాన్ని ప్రకటించకుండా ఉంచడం (తిరస్కరణ)'];
 alternatives['TE-T267']=['ఆరు స్థాయి లెక్కల సమానత్వ/అసమానత్వ భేదం, ఐదు అనంతత్వ సమానార్థకాలు నిలపడం (ఎంపిక)','గుణిత స్థాయి అసమానత్వాన్ని ఎల్లప్పుడూ సమానత్వంగా మార్చడం (తిరస్కరణ)','రెండవ అభ్యాస సంబంధ లోపాన్ని మౌనంగా వదలడం (తిరస్కరణ)'];
-alternatives['TE-T268']=['కార్టీషియన్ గుణితపు విలోమ నిఘంటు క్రమరకంగా గుణకారాన్ని, శూన్య మినహాయింపును నిలపడం (ఎంపిక)','శూన్య ఎడమ గుణకానికి తప్పు కఠిన సుప్రీమాన్ని వర్తింపజేయడం (తిరస్కరణ)','గుణకారాన్ని క్రమమార్పిడి ధర్మంతో చూపడం (తిరస్కరణ)'];
-alternatives['TE-T269']=['ధనాత్మక ఆధార పరిమిత మద్దతు ప్రమేయ నిర్మాణం, అన్ని ఆధారాల పునరావృత్తి నిర్వచనం వేరు ఉంచడం (ఎంపిక)','ఘాత/ఆధార ప్రమేయ రకాలను తిరగరాయడం (తిరస్కరణ)','శూన్య ఆధారంలోని నిర్మాణాత్మక/పునరావృత్తి తేడాను దాచడం (తిరస్కరణ)'];
+alternatives['TE-T268']=['కార్టీషియన్ గుణితపు విలోమ నిఘంటు క్రమరకంగా గుణకారాన్ని, శూన్య ఎడమ గుణకం యొక్క స్పష్టమైన విలువను నిలపడం (ఎంపిక)','శూన్య ఎడమ గుణకానికి తప్పు కఠిన సుప్రీమాన్ని వర్తింపజేయడం లేదా విలువను వదలడం (తిరస్కరణ)','గుణకారాన్ని క్రమమార్పిడి ధర్మంతో చూపడం (తిరస్కరణ)'];
+alternatives['TE-T269']=['అన్ని ఆధారాలకు పరిమిత మద్దతు ప్రమేయ నిర్మాణం, ధనాత్మక పూర్వ ఘాతాల సీమా సమ్మేళనంతో పునరావృత్తి నిర్వచనం నిలపడం (ఎంపిక)','ఘాత/ఆధార ప్రమేయ రకాలను తిరగరాయడం (తిరస్కరణ)','శూన్య ఆధార నిర్వచన లోపాన్ని సవరించకుండా అభ్యాసాన్ని మాత్రమే పరిమితం చేయడం (తిరస్కరణ)'];
 alternatives['TE-T270']=['కార్డినల్ సంఖ్యలు అనే వివరణాత్మక శీర్షిక (ఎంపిక)','క్రమసంఖ్యలు అని కలపడం (తిరస్కరణ)','దిగుమతి పథాలను అనువదించడం (తిరస్కరణ)'];
-alternatives['TE-T271']=['కార్డినాలిటీ సమానత్వాన్ని ద్వైజెక్షన్ సమసంఖ్యకత్వంతో అప్పుడూ అప్పుడే అనుసంధానించడం (ఎంపిక)','క్రమ-సమరూపతనే పరిమాణ సమానత్వంగా తీసుకోవడం (తిరస్కరణ)','హ్యూమ్ సూత్రాన్ని కాంటర్ సూత్రంతో మాటలేకుండా సమానీకరించడం (తిరస్కరణ)'];
-alternatives['TE-T272']=['అత్యల్ప సమసంఖ్యక క్రమసంఖ్య నిర్వచనాన్ని సుక్రమపరచదగిన సమితులకు షరతుగా ఉంచడం (ఎంపిక)','ZFలోనే ప్రతి సమితి కార్డినాలిటీ ఉందని చెప్పడం (తిరస్కరణ)','చిత్రంలోని ఇంజెక్షన్‌ను ద్వైజెక్షన్‌గా మార్చడం (తిరస్కరణ)'];
-alternatives['TE-T273']=['ZFCను ZFతో సుక్రమపరచడం చేర్పుగా, ఎంపిక సమానత్వం ZF పరిధిలోనే చెప్పడం (ఎంపిక)','ఎంపికను ఇప్పటికే చేర్చిన వేరే స్వయంసిద్ధంగా జాబితా చేయడం (తిరస్కరణ)','విభజన/ప్రతిస్థాపన పథకాలను ఒకే ఉదాహరణగా తగ్గించడం (తిరస్కరణ)'];
+alternatives['TE-T271']=['కార్డినాలిటీ సమానత్వాన్ని ద్విగుణ ప్రమేయ సమసంఖ్యాకత్వంతో అప్పుడూ అప్పుడే అనుసంధానించడం (ఎంపిక)','క్రమ-సమరూపతనే పరిమాణ సమానత్వంగా తీసుకోవడం (తిరస్కరణ)','హ్యూమ్ సూత్రాన్ని కాంటర్ సూత్రంతో మాటలేకుండా సమానీకరించడం (తిరస్కరణ)'];
+alternatives['TE-T272']=['అత్యల్ప సమసంఖ్యాక క్రమసంఖ్య నిర్వచనాన్ని సుక్రమపరచదగిన సమితులకు షరతుగా ఉంచడం (ఎంపిక)','ZFలోనే ప్రతి సమితి కార్డినాలిటీ ఉందని చెప్పడం (తిరస్కరణ)','చిత్రంలోని ఒకటి-ఒకటి ప్రమేయాన్ని ద్విగుణ ప్రమేయంగా మార్చడం (తిరస్కరణ)'];
+alternatives['TE-T273']=['ZFCను ZFకు సుక్రమపరచడం చేర్పుగా, ఎంపిక సమానత్వం ZF పరిధిలోనే చెప్పడం (ఎంపిక)','ఎంపికను ఇప్పటికే చేర్చిన వేరే స్వయంసిద్ధంగా జాబితా చేయడం (తిరస్కరణ)','వేరుచేయు/ప్రతిస్థాపన పథకాల అన్ని సందర్భాలను ఒకే ఉదాహరణగా తగ్గించడం (తిరస్కరణ)'];
 alternatives['TE-T274']=['లెక్కించదగిన/లెక్కించలేని భేదాన్ని ఒమేగా కార్డినాలిటీ సరిహద్దుతో నిలపడం (ఎంపిక)','లెక్కించదగిన అన్ని క్రమసంఖ్యలనే కార్డినల్ సంఖ్యలుగా చెప్పడం (తిరస్కరణ)','సహజ సంఖ్య కాని ప్రతి సమితిని అనంతమని చెప్పడం (తిరస్కరణ)'];
 alternatives['TE-T275']=['పూర్వ స్వవర్గానవలంబిత/స్వవర్గావలంబిత పదాలతో సమితి-విధేయ రకభేదం నిలపడం (ఎంపిక)','హ్యూమ్ సూత్రాన్ని కాంటర్ సూత్రంతో రకభేదం లేకుండా కలపడం (తిరస్కరణ)','మౌలిక నియమం Vకు ఉన్న అసంగతతను హ్యూమ్ సూత్రానికీ ఆపాదించడం (తిరస్కరణ)'];
 alternatives['TE-T276']=['పూర్వ కార్డినల్, అంకగణిత పదాలతో శీర్షికను ఇవ్వడం (ఎంపిక)','క్రమసంఖ్య అంకగణితంగా మార్చడం (తిరస్కరణ)','దిగుమతి పథాలను అనువదించడం (తిరస్కరణ)'];
@@ -2710,7 +2714,8 @@ const termRecords=terms.map(d=>{
  const rationale=[d.basis,d.decision,d.scope,d.borrowing].filter(Boolean).join(' ');
  const uncertainty=d.uncertainty??`Not separately graded in the original record; evidence status is ${d.status}, and optional specialist review remains open.`;
  const confidence=/high/i.test(uncertainty)?'mixed_provisional':/low/i.test(uncertainty)?'moderate':'not_separately_graded';
- return {review_id:'REV-'+d.term_id,record_type:'terminology_or_sense_decision',scope_completion:completion,language:'Telugu',script:'Telu',locale:'te-Telu-IN',term_id:d.term_id,source_term:d.source_term,chosen_wording:d.telugu,chosen_sense:d.scope??'The precise extension is fixed by the adjacent OpenLogic definition and formulas.',evidence_status:d.status,confidence,review_priority:/high/i.test(uncertainty)?'high':'standard',expert_review_status:'provisional_pending_optional_specialist_review_no_hold',implementation_locations:locations[d.term_id].map(detailedLocation),actual_authorities_checked:checked,not_checked_or_not_found:notChecked,rationale,alternatives_considered_or_recorded:alternatives[d.term_id]??['No separate alternative was recorded in the primary decision; retain the current reversible wording unless a specialist supplies a source-grounded replacement.'],uncertainty,rationale_phase:phase,precise_review_questions:[`Please double-check whether “${d.telugu}” is idiomatic and technically standard for “${d.source_term}” in Telugu logic/mathematics across Andhra Pradesh and Telangana.`,`If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?`],translation_hold:false};
+ const reviewPhase=d.status?.startsWith('fresh_agent_semantic_review')?(d.fresh_review_date??'2026-09-30')+' తాజా ఏజెంట్ మూల/లక్ష్య సమీక్ష; ప్రస్తుత పదనిర్ణయ ఆధారం ప్రాథమిక నమోదులో ఉంది. పేర్కొన్న కానాన్ తనిఖీలు చారిత్రక సాక్షులు మాత్రమే; ఈ పునఃసమీక్షలో కొత్త తెలుగు పేజీ సంప్రదింపు లేదా స్వతంత్ర నిపుణ ధృవీకరణ ప్రకటించలేదు.':d.status?.startsWith('fresh_agent_factual_review_in_progress')?(d.partial_review_date??'తేదీ విడిగా నమోదు కాలేదు')+' పాక్షిక వాస్తవ/అనువాద పరిశీలన; పూర్తి అధ్యాయ ఆమోదం కాదు. ప్రస్తుత ఎంపిక, మిగిలిన ప్రశ్నలు ప్రాథమిక నమోదులో ఉన్నాయి; కానాన్ సాక్షులు చారిత్రకమైనవే, కొత్త స్థానిక లేదా మానవ ధ్రువీకరణ లేదు.':phase;
+ return {review_id:'REV-'+d.term_id,record_type:'terminology_or_sense_decision',scope_completion:completion,language:'Telugu',script:'Telu',locale:'te-Telu-IN',term_id:d.term_id,source_term:d.source_term,chosen_wording:d.telugu,chosen_sense:d.scope??'The precise extension is fixed by the adjacent OpenLogic definition and formulas.',evidence_status:d.status,confidence,review_priority:/high/i.test(uncertainty)?'high':'standard',expert_review_status:'provisional_pending_optional_specialist_review_no_hold',implementation_locations:locations[d.term_id].map(detailedLocation),actual_authorities_checked:checked,not_checked_or_not_found:notChecked,rationale,alternatives_considered_or_recorded:alternatives[d.term_id]??['No separate alternative was recorded in the primary decision; retain the current reversible wording unless a specialist supplies a source-grounded replacement.'],uncertainty,rationale_phase:reviewPhase,precise_review_questions:[`Please double-check whether “${d.telugu}” is idiomatic and technically standard for “${d.source_term}” in Telugu logic/mathematics across Andhra Pradesh and Telangana.`,`If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?`],translation_hold:false};
 });
 const correctionQuestions={
 "OLTESFRINDINT-001":"Is the disclosure precise: Replace the erroneous leading 2k by k^2. Also localize the two reader-facing equation tags in the same display; disclose the combined display atom delta.",
@@ -3163,18 +3168,30 @@ const correctionQuestions={
  ,'OLTESTPRED-001':'Does the prose expansion of the Russell-set predicate describe sets that are not self-membered, matching x∉x rather than its double negation?'
  ,'OLTESTPRED-002':'Does following the cited authors mean accepting the vicious-circle principle and therefore introducing predicative comprehension?'
  ,'OLTESTORDISO-001':'Does the isomorphism f : A_{a_2} -> B_{b_2} have B_{b_2} as its range rather than its domain, making b_1 < b_2 follow from b_1 = f(a_1)?'
- ,'OLTESTORDBASIC-001':'Does the corrected least-witness proof choose the membership-least member satisfying phi within the witness ordinal, ensuring no earlier ordinal satisfies phi?'
- ,'OLTESTORDTYPE-001':'Does the order-isomorphism underlying function map the ordinal beta into the set B, rather than into the ordered-pair structure <B, lessdot>?'
+ ,'OLTESTORDBASIC-001':'Does the Telugu qualification preserve the valid contextual reading of the least phi-satisfying witness and clearly withdraw the historical formula-as-element defect claim?'
+ ,'OLTESTORDTYPE-001':'Does the Telugu qualification distinguish a valid arrow naming the target ordered structure from the equivalent explicit carrier notation, without calling the former a codomain error?'
  ,'OLTESTORDTYPE-002':'Does the existential initial-segment equivalence avoid f(alpha) when alpha is outside beta and establish both directions using restriction and ordinal uniqueness?'
+ ,'OLTESTORDREP-001':'Does the domain clarification restrict f(x) to arguments in dom(f), without presenting the valid Replacement scheme as defective?'
+ ,'OLTESTORDTYPE-003':'Does the supplementary graph argument justify Replacement on b-to-pair and explain why distinct segment types make the inverse graph a bijection?'
+ ,'OLTESTORDTYPE-004':'Do the two proof directions guard f(alpha) by alpha in beta and use the inverse image plus ordinal-isomorphism identity for the converse?'
+ ,'OLTESTORDOPPS-001':'Does the proof supplement compare the union of successors to every strict ordinal upper bound and correctly include the empty family with least bound zero?'
  ,'OLTESTSPINREC-001':'Does the auxiliary xi term assign A to the empty function, which has ordinal domain zero, so the subsequent recursion base case is defined?'
+ ,'OLTESTSPINREC-002':'Does the limit proof use uniqueness and Replacement to form a set of coherent approximations, and justify its union domain and the successor index below the limit?'
+ ,'OLTESTSPINREC-003':'Does the term totalization leave ordinal recurrence unchanged, while the set-graph warning uses Separation on ordinal inputs rather than conflating a term with a set function?'
  ,'OLTESTSPINFOUND-001':'Does the supremum in the transitive-set lemma range over the selected set B, rather than the unintroduced lowercase b?'
+ ,'OLTESTSPINFOUND-002':'Is Replacement applied only to good members with a unique least stage, and does potency supply the final membership inference under the Foundation assumption?'
+ ,'OLTESTSPINZF-001':'Does the qualification distinguish an expressible candidate-stage formula from proving a total hierarchy definition, without asserting that weak Z proves all stages exist?'
  ,'OLTESTSPINRANK-001':'Does the converse stage/rank proof exclude rank(x)=alpha, instead of contradicting its premise that x is in V_alpha?'
+ ,'OLTESTSPINRANK-002':'Does rank remain the least subset-stage index, with first membership at its successor, while both formal exercises remain unsolved?'
  ,'OLTESTREPLREFP-001':'Is the auxiliary witness-stage implication a balanced formula after removing the source’s extra closing parenthesis?'
  ,'OLTESTREPLREFP-002':'Does the omega-indexed union defining S range over S_m, matching its bound index and the following witness argument?'
  ,'OLTESTREPLREFP-003':'Is the existential predicate in the Replacement theorem’s set-builder expression properly closed, matching the proof’s final equality?'
  ,'OLTESTREPLFINITE-001':'Is N-is-transitive relativized to the surrounding transitive model M, making the next ambient transitivity step valid?'
  ,'OLTESTORDADD-001':'Does the successor-isomorphism codomain use ordinary union of the already tagged alpha and singleton components, as required by the disjoint-sum definition?'
  ,'OLTESTORDADD-002':'Does the zero-addition calculation eliminate the empty product 0 times {1}, rather than replacing it with the nonempty singleton {0}?'
+ ,'OLTESTORDADD-003':'Does the explicit reverse-lexicographic relation range over pairs of tagged elements in the Cartesian square, rather than over single tagged elements?'
+ ,'OLTESTORDMULT-002':'Does the recursive specification state the value for every zero-left-factor product, completing the earlier guard rather than claiming a second source defect?'
+ ,'OLTESTORDEXPO-003':'Does the positive-index limit union agree with the finite-support construction at zero base, restore the all-base exercise and preserve the superseded guard as historical evidence?'
  ,'OLTESTORDUSEADD-001':'Does the second product-rank exercise explicitly request equality at the lemma’s upper bound, filling its missing relation sign?'
  ,'OLTESTORDMULT-001':'Is the strict-supremum limit clause restricted to nonzero left factors, with zero left multiplication handled separately?'
  ,'OLTESTORDEXPO-001':'Do the finite-support functions map exponent beta to base alpha, with support and last-difference indices drawn from beta, so their order type matches alpha^beta?'
@@ -3223,11 +3240,12 @@ const correctionQuestions={
  ,'OLTEHISSETHILB-002':'Does the target clearly distinguish the dense approximating images from a proved surjective pointwise limit?'
  ,'OLTEHISSETHILB-003':'Is the source’s target-neighborhood condition identified as different from continuity at each input parameter?'
  ,'OLTEHISSETHILB-004':'Does the final grid argument remain labeled an incomplete continuity proof pending specified parametrizations and convergence?'
- ,'OLTEFOLAXDPRV-001':'Is the second listed proposition distinguished from the opposite implication actually derived in its source proof?'
- ,'OLTEFOLAXDPRV-002':'Is the conjunction-elimination display’s incorrect disjunction conclusion disclosed without changing its protected formula?'
- ,'OLTEFOLAXDPRV-003':'Is the undefined Gamma_1 in the modus-ponens conclusion explained as a finite-support slip?'
- ,'OLTEFOLAXDPRV-004':'Is the weak-generalization axiom case understood as referring to each A_i rather than only final A?'
- ,'OLTEFOLAXDPRV-005':'Is the free-for lemma’s opening substitution mismatch with its stated target formula disclosed?'
+ ,'OLTEFOLAXDPRV-001':'Does the repaired four-line derivation assume A and conclude not A, proving the stated implication rather than its opposite?'
+ ,'OLTEFOLAXDPRV-002':'Does conjunction projection now conclude A in its actual MP row, with the departure disclosed beside it?'
+ ,'OLTEFOLAXDPRV-003':'Does the final MP subset assertion use the common finite Gamma_0 already selected, without an undefined Gamma_1?'
+ ,'OLTEFOLAXDPRV-004':'Does the weak-generalization axiom case now test the current A_i rather than only final A?'
+ ,'OLTEFOLAXDPRV-005':'Does the free-for lemma proof now start with A[y/c], matching its stated target and subsequent argument?'
+ ,'OLTEFOLAXDPRV-006':'Does the universal quantifier cover only the antecedent in the repaired instantiation implication, with freshness and free-for guards retained?'
  ,'OLTELAMSYNCONV-001':'Is the source fragment’s promised but absent formal alpha-conversion rule disclosed without inventing the missing material?'
  ,'OLTEMODBASENSA-001':'Is the source’s L_N/L notation switch identified without silently redefining the arithmetic language?'
  ,'OLTEMODBASENSA-002':'Does the separated-block argument conclude x*<y rather than merely repeat x<y?'
@@ -3325,8 +3343,12 @@ const correctionQuestions={
 const correctionRecords=corrections.map(c=>{
  const segments=ledger.filter(s=>s.unit_id===c.unit_id&&s.source_corrections?.includes(c.finding_id));
  if(!segments.length)throw new Error('Missing correction segment '+c.finding_id);
- const sourcePath=c.source_path,targetPath=c.target_locator.replace(/^translation\//,'').replace(/:\d.*$/,'');
+ // Historical locators are preserved evidence, not authoritative file paths.
+ // The paired target identity comes from the frozen source manifest contract;
+ // its current line range is resolved from the live adjacent notice below.
+ const sourcePath=c.source_path,targetPath=c.source_path;
  const targetFile=`translation/${targetPath}`;
+ const currentNotice=currentSourceCorrectionNoticeRange(root,c);
  const locations=segments.map(segment=>({
   unit_id:c.unit_id,
   section_path:sourcePath.replace(/^content\//,'').replace(/\.tex$/,''),
@@ -3334,7 +3356,7 @@ const correctionRecords=corrections.map(c=>{
   target_file:targetFile,
   segment_id:segment.segment_id,
   source_locator:segments.length===1?c.source_locator:`lines ${segment.source_start_line}-${segment.source_end_line}; mapped segment within audited scope ${c.source_locator}`,
-  target_locator:segments.length===1?c.target_locator:`${targetFile}:${segment.target_start_line}-${segment.target_end_line}`,
+  target_locator:segments.length===1?`${targetFile}:${currentNotice.start}-${currentNotice.end}`:`${targetFile}:${segment.target_start_line}-${segment.target_end_line}`,
   source_unit_sha256:c.source_sha256,
   translation_unit_sha256:segment.translation_unit_sha256,
   source_segment_sha256:segment.source_segment_sha256,
@@ -3342,11 +3364,72 @@ const correctionRecords=corrections.map(c=>{
   final_printed_page:null,
   pagination_status:'pending_coherent_reader_pagination'
  }));
- const rawQuestion=correctionQuestions[c.finding_id]??`whether the Telugu disclosure for ${c.finding_id} is mathematically precise and idiomatic.`;
+ const factualWording=historicalFactualReviewWording(c)??sourceFragmentReviewWording(c);
+ const rawQuestion=factualWording?.question??correctionQuestions[c.finding_id]??`whether the Telugu disclosure for ${c.finding_id} is mathematically precise and idiomatic.`;
  const question=/^Please double-check/i.test(rawQuestion)?rawQuestion:`Please double-check: ${rawQuestion}`;
  const qualified=c.qualification?.disposition==='rejected_false_positive';
- const unresolvedProof=['OLTELAMALP-005','OLTELAMALP-006','OLTELAMCRPB-003','OLTELAMCRB-001','OLTELAMCRB-003','OLTELAMCRPBE-002','OLTELAMCRPBE-003','OLTELAMCRPBE-004','OLTELAMCRPBE-005','OLTELAMCRBE-001','OLTELAMCRBE-002','OLTELAMCRBE-003','OLTELAMCRBE-004','OLTESTCHOICEVITALI-004','OLTEPTPTYNOR-007','OLTEPTPTYNOR-009','OLTEPTSEQMG3I-002'].includes(c.finding_id);
- return {review_id:'REV-'+c.finding_id,record_type:'source_correction_decision',scope_completion:completion,language:'Telugu',script:'Telu',locale:'te-Telu-IN',finding_id:c.finding_id,classification:c.classification,...(c.qualification?{qualification:c.qualification}:{}),confidence:unresolvedProof?'source_proof_gap_disclosed_not_repaired':'high_mathematical_repair_moderate_disclosure_wording',review_priority:unresolvedProof?'high':'medium',expert_review_status:unresolvedProof?'source_proof_gap_disclosed_structural_qa_passed_full_proof_pending_no_translation_hold':qualified?'historical_error_classification_rejected_equivalent_notation_qa_passed_disclosure_wording_open_for_optional_review_no_hold':'mathematical_correction_qa_passed_disclosure_wording_open_for_optional_review_no_hold',implementation_locations:locations,actual_authorities_checked:[{audit_id:c.audit_id,audit_review_sha256:c.audit_review_sha256,audit_findings_sha256:c.audit_findings_sha256},...(qualified?[{qualification_review_sha256:c.qualification.consolidation_review_sha256,disposition:c.qualification.disposition,review_path:c.qualification.review_path}]:[]),{source_revision:'9620cc73f9c8e0ad003c514a5d3748f29611c4c0',source_path:c.source_path,source_sha256:c.source_sha256}],not_checked_or_not_found:[unresolvedProof?'మూల సిద్ధాంతానికి పూర్తి స్వతంత్ర నిరూపణ ఇంకా నమోదు కాలేదు; నిర్మాణాత్మక QA నిరూపణను ధృవీకరించదు.':qualified?'No independent human subject expert has reviewed the Telugu qualification wording yet; the equivalent notation and false-positive disposition were checked by the consolidation review and correction-aware structural QA.':'No independent human subject expert has reviewed the Telugu disclosure wording yet; the mathematical treatment was checked by the recorded source audit and correction-aware structural QA.'],rationale:c.body_treatment,alternatives_considered_or_recorded:unresolvedProof?['మూల నిరూపణలోని అన్యాయ దశను నిరూపితంగా ప్రకటించడం (తిరస్కరణ)','మూల దశను పరిశీలన కోసం ఉంచి ఖాళీని పక్కనే ప్రకటించడం (ఎంపిక)','బలపరిచిన ఆగమన పరికల్పనతో పూర్తి నిరూపణను తరువాతి సమీక్షలో ఇవ్వడం (ఇంకా చేయలేదు)']:qualified?['Retain the valid nested cardinality construction verbatim (viable, but the explicit pair is clearer in the target).','Present the two equivalent explicit comparisons and disclose the rejected historical classification (chosen).']:['Translate the defective source claim verbatim (rejected because it would knowingly reproduce the defect).','Apply the recorded minimal mathematical repair and disclose it adjacent to the translated claim (chosen).'],uncertainty:unresolvedProof?'మూల వాదనలో నిరూపణ ఖాళీ నిర్ధారితమైనది; పూర్తి సిద్ధాంత నిరూపణ ఇంకా లేదు.':qualified?'Low for mathematical equivalence and the rejected-false-positive disposition; optional review remains useful for the clarity of its Telugu qualification.':'Low for the recorded mathematical repair; optional review remains useful for the clarity of its Telugu disclosure.',rationale_phase:unresolvedProof?'మూల పాఠ్యాన్ని నేరుగా పరిశీలించి నిరూపణ ఖాళీని అనువాదంలో ప్రకటించాం; నిర్మాణాత్మక QA సూత్రాల సంరక్షణను మాత్రమే పరీక్షించింది.':qualified?'Historical audit record retained and qualified by the 2026-09-19 consolidation review, followed by correction-aware batch QA.':'Contemporaneous application of the recorded source audit, followed by correction-aware batch QA.',precise_review_questions:[question],translation_hold:false,status:c.status};
+ if(qualified){
+  const reviewPath=path.join(dataDir,c.qualification.review_path.replace(/^evidence\//u,''));
+  const currentReviewHash=crypto.createHash('sha256').update(fs.readFileSync(reviewPath)).digest('hex');
+  if(currentReviewHash!==c.qualification.review_path_sha256)throw new Error('Public qualification review hash differs for '+c.finding_id);
+ }
+ const unresolvedProof=['OLTELAMALP-005','OLTELAMALP-006','OLTELAMCRPB-003','OLTELAMCRB-001','OLTELAMCRB-003','OLTELAMCRPBE-002','OLTELAMCRPBE-003','OLTELAMCRPBE-004','OLTELAMCRPBE-005','OLTELAMCRBE-001','OLTELAMCRBE-002','OLTELAMCRBE-003','OLTELAMCRBE-004','OLTESTCHOICEVITALI-004','OLTEPTPTYNOR-007','OLTEPTPTYNOR-009','OLTEPTSEQMG3I-002' ,'OLTEHISSETHILB-001','OLTEHISSETHILB-002','OLTEHISSETHILB-003','OLTEHISSETHILB-004'].includes(c.finding_id) && c.current_treatment_disposition?.source_proof_gap_repaired !== true;
+const record = {review_id:'REV-'+c.finding_id,record_type:'source_correction_decision',scope_completion:completion,language:'Telugu',script:'Telu',locale:'te-Telu-IN',finding_id:c.finding_id,classification:c.classification,...(c.qualification?{qualification:c.qualification}:{}),confidence:unresolvedProof?'source_proof_gap_disclosed_not_repaired':qualified?'high_equivalence_confidence_moderate_qualification_wording':'high_mathematical_repair_moderate_disclosure_wording',review_priority:unresolvedProof?'high':'medium',expert_review_status:unresolvedProof?'source_proof_gap_disclosed_structural_qa_passed_full_proof_pending_no_translation_hold':qualified?'historical_error_classification_rejected_equivalent_notation_qa_passed_disclosure_wording_open_for_optional_review_no_hold':'mathematical_correction_qa_passed_disclosure_wording_open_for_optional_review_no_hold',implementation_locations:locations,actual_authorities_checked:[{audit_id:c.audit_id,audit_review_sha256:c.audit_review_sha256,audit_findings_sha256:c.audit_findings_sha256},...(qualified?[{qualification_review_sha256:c.qualification.review_path_sha256,consolidation_source_review_sha256:c.qualification.consolidation_review_sha256,disposition:c.qualification.disposition,review_path:c.qualification.review_path}]:[]),{source_revision:'9620cc73f9c8e0ad003c514a5d3748f29611c4c0',source_path:c.source_path,source_sha256:c.source_sha256}],not_checked_or_not_found:[unresolvedProof?'మూల సిద్ధాంతానికి పూర్తి స్వతంత్ర నిరూపణ ఇంకా నమోదు కాలేదు; నిర్మాణాత్మక QA నిరూపణను ధృవీకరించదు.':qualified?'No independent human subject expert has reviewed the Telugu qualification wording yet; the equivalent notation and false-positive disposition were checked by the consolidation review and correction-aware structural QA.':'No independent human subject expert has reviewed the Telugu disclosure wording yet; the mathematical treatment was checked by the recorded source audit and correction-aware structural QA.'],rationale:c.body_treatment,alternatives_considered_or_recorded:unresolvedProof?['మూల నిరూపణలోని అన్యాయ దశను నిరూపితంగా ప్రకటించడం (తిరస్కరణ)','మూల దశను పరిశీలన కోసం ఉంచి ఖాళీని పక్కనే ప్రకటించడం (ఎంపిక)','బలపరిచిన ఆగమన పరికల్పనతో పూర్తి నిరూపణను తరువాతి సమీక్షలో ఇవ్వడం (ఇంకా చేయలేదు)']:qualified?['Retain the source notation or construction (valid; no mathematical error established).','Keep the equivalent target presentation and explicitly disclose the rejected historical error classification (chosen).']:['Translate the defective source claim verbatim (rejected because it would knowingly reproduce the defect).','Apply the recorded minimal mathematical repair and disclose it adjacent to the translated claim (chosen).'],uncertainty:unresolvedProof?'మూల వాదనలో నిరూపణ ఖాళీ నిర్ధారితమైనది; పూర్తి సిద్ధాంత నిరూపణ ఇంకా లేదు.':qualified?'Low for mathematical equivalence and the rejected-false-positive disposition; optional review remains useful for the clarity of its Telugu qualification.':'Low for the recorded mathematical repair; optional review remains useful for the clarity of its Telugu disclosure.',rationale_phase:unresolvedProof?'మూల పాఠ్యాన్ని నేరుగా పరిశీలించి నిరూపణ ఖాళీని అనువాదంలో ప్రకటించాం; నిర్మాణాత్మక QA సూత్రాల సంరక్షణను మాత్రమే పరీక్షించింది.':qualified?`Historical audit record retained and qualified by the hash-bound review at ${c.qualification.review_path}, followed by correction-aware batch QA.`:'Contemporaneous application of the recorded source audit, followed by correction-aware batch QA.',precise_review_questions:[question],translation_hold:false,status:c.status};
+ if(factualWording) Object.assign(record,factualWording.legacy);
+ if(c.finding_id==='OLTESTCHOICEVITALI-004'){
+  record.alternatives_considered_or_recorded=['కనీసం రెండు జనకాల పరిమితిని చేర్చి, గోళ చర్యలో స్థిరబిందు అపవాద సమితి దశను పరిష్కరించని ఖాళీగా ప్రకటించడం (ఎంపిక).','స్థిరబిందు అపవాద కక్ష్యల పూర్తి నిర్మాణాన్ని తరువాతి గణిత పరిశీలనలో నిరూపించడం (ఇంకా చేయలేదు).','రూపరేఖనే పూర్తి నిరూపణగా ప్రకటించడం (తిరస్కరణ).'];
+ }
+ if(/^OLTEHISSETHILB-00[1-4]$/.test(c.finding_id)){
+  record.alternatives_considered_or_recorded=['ప్రవేశ సమితి సవరణను నిలిపి, పరిమితి లేదా అవిచ్ఛిన్నత దశను ఇంకా పరిష్కారం కాని ఖాళీగా ప్రకటించడం (ఎంపిక).','నిర్దిష్ట అనుకూల పరామితీకరణ, అవసరమైన అభిసరణ ఆధారాలతో పూర్తి నిరూపణను వేరే పరిశీలనలో ఇవ్వడం (ఇంకా చేయలేదు).','చిత్రాల రూపరేఖనే పూర్తి నిరూపణగా ప్రకటించడం (తిరస్కరణ).'];
+ }
+ if(c.current_treatment_disposition){
+  record.current_treatment_disposition={finding_id:c.finding_id,status:c.current_treatment_disposition.status,review_path:c.current_treatment_disposition.current_review_path};
+  record.rationale_phase=qualified
+   ? 'Historical primary audit retained. The current hash-bound disposition withdraws the former error claim and preserves equivalent target notation; no new mathematical repair is claimed.'
+   : 'Historical primary audit retained. The current hash-bound disposition states the implemented treatment separately from its historical description; removed optional explanations are not new source defects.';
+  record.actual_authorities_checked.push({current_disposition_path:'evidence/SOURCE_TREATMENT_DISPOSITIONS.json',current_disposition_sha256:crypto.createHash('sha256').update(fs.readFileSync(path.join(dataDir,'SOURCE_TREATMENT_DISPOSITIONS.json'))).digest('hex'),review_path:c.current_treatment_disposition.current_review_path});
+ }
+ if(c.treatment_kind){
+  const kinds={scope_clarification:'వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు.',interpretive_qualification:'మూల వ్యాఖ్యను దాని ఉద్దేశిత భావం, నేపథ్యం, ఆధార పరిమితులతో స్పష్టం చేశాం; దాన్ని మరింత బలమైన నిరూపిత వాదనగా చూపడం లేదు.',proof_supplement:'అవసరమైన సహాయక వివరణ లేదా వాదనతో మూల ప్రదర్శనను పూరించాం; ఉద్దేశిత సూత్రాన్ని తప్పని లేదా మొత్తం పాఠ్యానికి ధ్రువీకరణ ఇచ్చామని చెప్పడం లేదు.',notation_correction:'సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు.',reference_correction:'తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు.',proof_bound_correction:'ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు.',proof_operand_correction:'చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం.',necessary_missing_case_repair:'నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు.'};
+  const kind=kinds[c.treatment_kind];
+  if(!kind)throw new Error('Unknown explicit correction treatment '+c.treatment_kind);
+  Object.assign(record,{
+   source_treatment_kind:c.treatment_kind,
+   confidence:'high_scoped_treatment_moderate_disclosure_wording',
+   expert_review_status:c.treatment_kind+'_qa_passed_disclosure_wording_open_for_optional_review_no_hold',
+   rationale:kind+' '+c.body_treatment,
+   alternatives_considered_or_recorded:['మూల ప్రదర్శనను ఉంచి దాని పరిధి లేదా సంకేతాన్ని విడిగా వివరించడం (పరిశీలించదగిన ఎంపిక).','లక్ష్య పాఠ్యంలో నమోదైన పరిమిత వివరణను పక్కనే చూపడం (ఎంపిక).'],
+   uncertainty:'ఈ నిర్దిష్ట పరిధి, సహాయక వాదన లేదా సంకేత ఎంపిక మూల-లక్ష్య పోలిక ఆధారితం. తెలుగు గమనికకు స్వతంత్ర మానవ నిపుణ సమీక్ష లేదు; నిర్మాణ తనిఖీ మొత్తం గణిత పాఠ్యానికి ధ్రువీకరణ కాదు.',
+   rationale_phase:'ప్రస్తుత పూర్తిపాఠ్య మూల-లక్ష్య పరిశీలనలో సవరణ రకాన్ని వేరు చేసి, ఖచ్చితమైన బైట్లతో ఆధారాన్ని కట్టాం; ప్రతి గమనికను గణిత దోష మరమ్మతుగా వర్గీకరించలేదు.'
+  });
+ }
+ if(sourceFragmentReviewWording(c)) Object.assign(record,sourceFragmentReviewWording(c).legacy);
+ if(necessaryProofRepairReviewWording(c)) Object.assign(record,necessaryProofRepairReviewWording(c).legacy);
+ if(c.manager_review_path) Object.assign(record,{
+  actual_authorities_checked:[{review_path:c.manager_review_path,review_sha256:c.manager_review_sha256},{source_revision:'9620cc73f9c8e0ad003c514a5d3748f29611c4c0',source_path:c.source_path,source_sha256:c.source_sha256}],
+  rationale_phase:'Bounded manager-supported correction requested during translation; recorded separately from historical audits. No source-audit programme or replacement proof.',
+  alternatives_considered_or_recorded:['నిర్వచనంలో బంధించని సంకేతాన్ని నిలపడం (నిర్దిష్ట నిర్వాహక నిర్ణయంలో తిరస్కరించారు).','నమోదైన సంకేత సవరణను మాత్రమే చేసి చుట్టూ ఉన్న నిర్వచనాన్ని నిలపడం (ఎంపిక).'],
+  not_checked_or_not_found:['No independent human Telugu-language certification or whole-proof acceptance is claimed.'],
+  expert_review_status:'manager_supported_narrow_fix_disclosure_open_for_optional_review_no_hold'
+ });
+ if(c.current_treatment_disposition?.notice_policy==='private_evidence_only'){
+  const d=c.current_treatment_disposition;
+   const directEvidence=d.review_authority==='direct_frozen_source';
+  Object.assign(record,{
+   rationale:d.current_body_treatment,
+   confidence:directEvidence ? 'bounded_direct_frozen_source_evidence' : 'bounded_manager_disposition_not_whole_translation_acceptance',
+   expert_review_status:directEvidence ? 'direct_frozen_source_evidence_manager_review_pending' : 'manager_disposition_integrated_private_evidence_body_locator',
+   actual_authorities_checked:[{review_path:d.manager_review_path,review_sha256:d.manager_review_sha256,classification:directEvidence ? d.current_classification : d.manager_classification},{source_revision:'9620cc73f9c8e0ad003c514a5d3748f29611c4c0',source_path:c.source_path,source_sha256:c.source_sha256}],
+   rationale_phase:directEvidence
+     ? 'The frozen source and corroborating passages support this bounded treatment. Manager review is pending.'
+     : 'The hash-bound manager decision governs this current treatment. Historical claims remain preserved separately. The reader contains the translated body without workflow or history notices.',
+   alternatives_considered_or_recorded:[directEvidence
+     ? 'మూల వాదనను నిలిపి, స్థిర మూల పాఠ్యం సమర్థించే నిర్దిష్ట సవరణను మాత్రమే ఉంచడం.'
+     : 'మూల వాదనను నిలిపి, నిర్వాహకుడు సమర్థించిన నిర్దిష్ట సవరణ లేదా స్పష్టీకరణను మాత్రమే అనువాదంలో ఉంచడం.'],
+   uncertainty:'The decision concerns only the recorded correction, scope clarification or notation normalization, not complete mathematics or independent Telugu-language certification.'
+  });
+ }
+ return record;
 });
 const records=[...termRecords,...correctionRecords];
 const jsonText=records.map(x=>JSON.stringify(x)).join('\n')+'\n';
@@ -3356,7 +3439,7 @@ const machineText=JSON.stringify(machine,null,2)+'\n';
 fs.writeFileSync(path.join(dataDir,'EXPERT_REVIEW_LOG.json'),machineText);
 const md=['# Optional expert-review log','',`Status: **partial — ${draftedSourceUnits} of ${sourceUnitTotal} draft units**. This log contains ${termRecords.length} terminology/sense decisions and ${correctionRecords.length} source-correction decisions. Every item remains open to optional specialist review, but **no item is a translation hold**. Work continues even when a dictionary or expert is unavailable.`,'','Locale/script: **te-Telu-IN / Telu**. Final printed/PDF pages are explicitly marked pending until each cited source unit is integrated into the coherent reader and final pagination exists; exact unit, section, file and line locators remain available now.','',`“Attested” means only that the specifically listed native page was actually inspected for the stated scope. It does not mean a human expert endorsed the final edition. The terminology rationales below were reconstructed retrospectively from primary records and exact current files; source-correction entries come from the contemporaneous audit.`,'','Companions: `EXPERT_REVIEW_PRIORITY.md`, `EXPERT_REVIEW_OCCURRENCES.csv`, `EXPERT_REVIEW_LOG.json`, and line-oriented `EXPERT_REVIEW_LOG.jsonl`.',''];
 for(const r of records){
- md.push(`## ${r.review_id} — ${r.source_term??r.finding_id}`,'',`- Status: ${r.expert_review_status}`,'',`- Locale/script: ${r.locale} / ${r.script}`,'',`- Confidence/priority: ${r.confidence} / ${r.review_priority}`,'',`- Chosen wording/treatment: ${r.chosen_wording??r.rationale}`,'',`- Exact implementation: ${r.implementation_locations.map(x=>`${x.unit_id}; ${x.section_path}; ${x.source_locator} ↔ ${x.target_locator} (${x.segment_id}); printed/PDF page ${x.final_printed_page??'pending'}`).join('; ')}`,'',`- Authorities actually checked: ${r.actual_authorities_checked.map(x=>x.passage_id?`${x.passage_id}, PDF ${x.pdf_page}, printed ${x.printed_page}, ${x.region}`:`${x.audit_id??x.source_revision}`).join('; ')}`,'',`- Not checked/not found: ${r.not_checked_or_not_found.join(' ')}`,'',`- Rationale: ${r.rationale}`,'',`- Alternatives: ${r.alternatives_considered_or_recorded.join('; ')}`,'',`- Uncertainty: ${r.uncertainty}`,'',`- Please double-check: ${r.precise_review_questions.join(' ')}`,'');
+ md.push(`## ${r.review_id} — ${r.source_term??r.finding_id}`,'',`- Status: ${r.expert_review_status}`,'',`- Locale/script: ${r.locale} / ${r.script}`,'',`- Confidence/priority: ${r.confidence} / ${r.review_priority}`,'',`- Chosen wording/treatment: ${r.chosen_wording??r.rationale}`,'',`- Exact implementation: ${r.implementation_locations.map(x=>`${x.unit_id}; ${x.section_path}; ${x.source_locator} ↔ ${x.target_locator} (${x.segment_id}); printed/PDF page ${x.final_printed_page??'pending'}`).join('; ')}`,'',`- Authorities actually checked: ${r.actual_authorities_checked.map(x=>x.passage_id?`${x.passage_id}, PDF ${x.pdf_page}, printed ${x.printed_page}, ${x.region}`:`${x.audit_id??x.source_revision??x.current_disposition_path??x.review_path}`).join('; ')}`,'',`- Not checked/not found: ${r.not_checked_or_not_found.join(' ')}`,'',`- Rationale: ${r.rationale}`,'',`- Alternatives: ${r.alternatives_considered_or_recorded.join('; ')}`,'',`- Uncertainty: ${r.uncertainty}`,'',`- Please double-check: ${r.precise_review_questions.join(' ')}`,'');
 }
 fs.writeFileSync(path.join(dataDir,'EXPERT_REVIEW_LOG.md'),md.join('\n').trimEnd()+'\n');
 const priorityRecords=records.filter(r=>r.review_priority==='high'||r.review_priority==='medium');

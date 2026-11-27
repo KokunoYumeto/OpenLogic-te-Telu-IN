@@ -5,12 +5,40 @@
   "unit_order": 657,
   "source_path": "content/proof-theory/cut-elimination/cut-elimination.tex",
   "blocks": 7,
-  "linguistic_blocks": [4],
+  "linguistic_blocks": [
+    1,
+    4
+  ],
   "previous_segments": 9738,
   "previous_terms": 346,
   "expected_corrections": 559,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "కట్ తొలగింపు అధ్యాయ శీర్షికను స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ సిద్ధాంత పదాలతో పోల్చాం; ఐదు దిగుమతుల పేర్లు, క్రమం మారలేదని తనిఖీ చేశాం.",
-  "evidence_limit": "ఇది అధ్యాయ ఆవరకం మాత్రమే; దిగుమతి విభాగాల పూర్తి అనువాదం/నిరూపణలను ఈ యూనిట్ ఒక్కటే ధృవీకరించదు. TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T347","source_term":"Cut Elimination chapter heading","telugu":"కట్ తొలగింపు","status":"cut_elimination_chapter_wrapper","passages":["TE-P008","TE-P018","TE-P024","TE-P025"],"basis":"అధ్యాయ శీర్షిక తెలుగు; ఐదు దిగుమతులు, పథాలు, హుక్ మూల క్రమంలోనే ఉన్నాయి.","uncertainty":"ఈ ఆవరకం దిగుమతుల అంతర్గత నిరూపణ నాణ్యతను ధృవీకరించదు.","borrowing":"Cut is retained as the established proof-theory loanword; import filenames remain source-identifying."}
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "మొత్తం స్థిర మూలం, తెలుగు అధ్యాయ ఆవరకం తాజాగా పోల్చాం. శీర్షిక, ఐదు దిగుమతుల పేర్లు, క్రమం, హుక్ తనిఖీ చేశాం; వ్యాఖ్య శీర్షికను స్థానికీకరించాం.",
+  "evidence_limit": "ఇది ఆవరకం మాత్రమే; దిగుమతుల అంతర్గత నిరూపణలను ఈ యూనిట్ ధృవీకరించదు. కొత్త కానన్ సంప్రదింపు లేదు; దృశ్య, విజయవంతమైన TeX తనిఖీలు పెండింగ్.",
+  "term_decision": {
+    "term_id": "TE-T347",
+    "source_term": "Cut Elimination chapter heading",
+    "telugu": "కట్ తొలగింపు",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "కట్ తొలగింపు అధ్యాయ శీర్షిక, ఐదు దిగుమతులు, హుక్ మూల క్రమంలో నిలిచాయని తాజాగా తనిఖీ చేశాం; కొత్త కానన్ ధృవీకరణ కాదు.",
+    "uncertainty": "ఇది ఆవరకం మాత్రమే; దిగుమతుల అంతర్గత నిరూపణలను ఈ యూనిట్ ధృవీకరించదు. కొత్త కానన్ సంప్రదింపు లేదు; దృశ్య, విజయవంతమైన TeX తనిఖీలు పెండింగ్.",
+    "borrowing": "Cut is retained as the established proof-theory loanword; import filenames remain source-identifying.",
+    "historical_status": "cut_elimination_chapter_wrapper",
+    "historical_basis": "అధ్యాయ శీర్షిక తెలుగు; ఐదు దిగుమతులు, పథాలు, హుక్ మూల క్రమంలోనే ఉన్నాయి.",
+    "historical_uncertainty": "ఈ ఆవరకం దిగుమతుల అంతర్గత నిరూపణ నాణ్యతను ధృవీకరించదు.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "కట్ తొలగింపు అధ్యాయ శీర్షికను స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ సిద్ధాంత పదాలతో పోల్చాం; ఐదు దిగుమతుల పేర్లు, క్రమం మారలేదని తనిఖీ చేశాం.",
+  "historical_evidence_limit": "ఇది అధ్యాయ ఆవరకం మాత్రమే; దిగుమతి విభాగాల పూర్తి అనువాదం/నిరూపణలను ఈ యూనిట్ ఒక్కటే ధృవీకరించదు. TeX దృశ్య తనిఖీ లేదు."
 }

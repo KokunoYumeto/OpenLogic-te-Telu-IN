@@ -5,12 +5,44 @@
   "unit_order": 650,
   "source_path": "content/lambda-calculus/lambda-definability/lists.tex",
   "blocks": 10,
-  "linguistic_blocks": [4,5,6,7,8,9,10],
+  "linguistic_blocks": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
   "previous_segments": 9604,
   "previous_terms": 339,
   "expected_corrections": 547,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "లాంబ్డా జాబితాల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ చర్చి సంఖ్యలు/సంచయం/జాబితా పదాలు పోల్చాం; కుడివైపు మడత సంకేతీకరణ, Sum/Len నిర్వచనాలు, రెండు సాధనలు తనిఖీ చేశాం.",
-  "evidence_limit": "Len, తిరగదోసే ప్రమేయం మూలంలో సాధనలుగానే ఉన్నాయి; ఇక్కడ సమాధానాలు చేర్చలేదు. TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T340","source_term":"Church-encoded list; accumulator; right fold; Sum and Len","telugu":"చర్చి-సంకేతిత జాబితా; సంచయకం; కుడివైపు మడత; Sum, Len","status":"lambda_list_fold_encoding_source_controlled","passages":["TE-P008","TE-P018","TE-P024","TE-P025"],"basis":"జాబితా లాంబ్డా సంకేతనం, సంచయక వివరణ, కుడివైపు మడత, Sum/Len ప్రదర్శిత పదాలు, సాధనలు నిలిచాయి.","uncertainty":"సాధనల సమాధానాలు ఈ మూలంలో లేవు; జాబితా తిరగదోసే నిర్మాణం ఇక్కడ నిరూపితం కాదు.","borrowing":"Church, Sum, Len and lambda-term notation remain source-identifying."}
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "2026-10-01 తాజా ఏజెంట్ పూర్తి మూల/లక్ష్య సమీక్ష. కుడివైపు మడత క్రమం, Sum/Len పదాలు నిలిచాయి; చర్చ్ వ్యక్తినామం సరిచేశాం. పరిమిత పరీక్షల్లో నిజమైన బీటా సంక్షేపణం వాడాం. కొత్త కానాన్ సంప్రదింపు లేదా స్వతంత్ర మానవ ధ్రువీకరణ లేదు.",
+  "evidence_limit": "సాధనల సమాధానాలను పాఠ్యంలో చేర్చలేదు; పరిమిత సంక్షేపణ పరీక్ష మొత్తం లాంబ్డా కలనానికి ధ్రువీకరణ కాదు. TeX లేదా బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T340",
+    "source_term": "Church-encoded list; accumulator; right fold; Sum and Len",
+    "telugu": "చర్చ్-సంకేతిత జాబితా; సంచయకం; కుడివైపు మడత; Sum, Len",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "కుడివైపు మడత క్రమం, Sum/Len పదాలు నిలిచాయి; చర్చ్ వ్యక్తినామం సరిచేశాం. పరిమిత పరీక్షల్లో నిజమైన బీటా సంక్షేపణం వాడాం.",
+    "uncertainty": "సాధనల సమాధానాలను పాఠ్యంలో చేర్చలేదు; పరిమిత సంక్షేపణ పరీక్ష మొత్తం లాంబ్డా కలనానికి ధ్రువీకరణ కాదు. పూర్వ కానాన్ సాక్షులు చారిత్రకమైనవే; కొత్త మానవ ధ్రువీకరణ లేదు.",
+    "borrowing": "Church, Sum, Len and lambda-term notation remain source-identifying.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "లాంబ్డా జాబితాల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ చర్చి సంఖ్యలు/సంచయం/జాబితా పదాలు పోల్చాం; కుడివైపు మడత సంకేతీకరణ, Sum/Len నిర్వచనాలు, రెండు సాధనలు తనిఖీ చేశాం.",
+  "historical_evidence_limit": "Len, తిరగదోసే ప్రమేయం మూలంలో సాధనలుగానే ఉన్నాయి; ఇక్కడ సమాధానాలు చేర్చలేదు. TeX దృశ్య తనిఖీ లేదు.",
+  "fresh_review_path": "evidence/SOL6-REDO-LEGACY-SECTIONS-REVIEW.md"
 }

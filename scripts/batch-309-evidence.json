@@ -5,13 +5,46 @@
   "unit_order": 660,
   "source_path": "content/proof-theory/cut-elimination/intuitionistic.tex",
   "blocks": 1,
-  "linguistic_blocks": [1],
-  "corrections_by_block": {"1": ["OLTEPTCUTAUX-001", "OLTEPTCUTAUX-002", "OLTEPTCUTAUX-003"]},
+  "linguistic_blocks": [
+    1
+  ],
+  "corrections_by_block": {
+    "1": [
+      "OLTEPTCUTAUX-001",
+      "OLTEPTCUTAUX-002",
+      "OLTEPTCUTAUX-003"
+    ]
+  },
   "previous_segments": 9795,
   "previous_terms": 349,
   "expected_corrections": 569,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "విడిగా ఉన్న అంతఃప్రజ్ఞాత్మక కట్ తునక స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ కట్ ఎత్తు/స్థాయి/నిరూపణ పదాలు పోల్చాం; నాలుగు వృక్షాలు, రెండు నిర్దిష్ట సంకేత లోపాలు, చివరి అసంగత గద్యాన్ని తనిఖీ చేశాం.",
-  "evidence_limit": "ఇది అధ్యాయ ఆవరకం లేని సహాయక తునక; చివరి కట్ సందర్భ గణన మూలంలో అసంగతమైనందున పూర్తి నిరూపణగా ధృవీకరించలేదు. TeX దృశ్య/స్వతంత్ర compilation లేదు.",
-  "term_decision": {"term_id":"TE-T350","source_term":"implication cut reduction; cut height; cut rank in detached auxiliary fragment","telugu":"అన్వయ కట్ సంక్షేపణం; కట్ ఎత్తు; కట్ స్థాయి","status":"auxiliary_fragment_two_notation_repairs_and_unresolved_proof_defect","passages":["TE-P008","TE-P018","TE-P024","TE-P025"],"basis":"ఒక-బ్లాక్ సహాయక తునక నాలుగు వృక్షాలతో అనువదించాం; B! మరియు cutr సరిచేసి ప్రకటించాం, చివరి వృక్ష అసంగతిని ప్రకటించి మూలరూపంలో ఉంచాం.","uncertainty":"చివరి కట్ వృక్షాలు సాధారణ Cut నియమంతో సరిపోవు; ఈ తునకను ధృవీకరించిన నిరూపణగా చూడరాదు.","borrowing":"Cut, G3c, proof-tree and lemma identifiers remain source-identifying."}
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "2026-10-01న పూర్తి ఒక-బ్లాక్ స్థిర మూలం, తెలుగు లక్ష్యం, G3c నియమాలు, బలహీనీకరణ/సంకోచన ఫలితాలు, రెండు కట్ స్థాయి మాక్రో నిర్వచనాలు మళ్లీ చదివాం; చివరి Cut సందర్భ గణనను నిజంగా సరిచేసి, cutr నిర్వచించబడలేదనే పూర్వ వాదనను ఉపసంహరించాం.",
+  "evidence_limit": "నాలుగు సాధారణ Cut నిగమనాల సందర్భ గణన, స్థానిక ఆగమన కొలతలు, మూల మాక్రో సమానతను పరీక్షించాం; పూర్తి మొదటి-క్రమ నిరూపణ కర్నెల్ లేదా అంతఃప్రజ్ఞాత్మక నిరూపణ ధృవీకరణ కాదు. అధ్యాయ ఆవరకం చేర్చలేదు; TeX అమరిక మూల అంచనాకు ముందే విఫలమైంది.",
+  "term_decision": {
+    "term_id": "TE-T350",
+    "source_term": "implication cut reduction; cut height; cut rank in detached auxiliary fragment",
+    "telugu": "అన్వయ కట్ సంక్షేపణం; కట్ ఎత్తు; కట్ స్థాయి",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "B! అక్షర క్రమ సవరణ నిలిచింది; cutr, cutrank రెండూ ఒకే నిర్వచనం ఉన్నందున మూల cutr నిలిపి పూర్వ లోప వాదనను ఉపసంహరించాం. చివరి సాధారణ Cutలో రెండు సందర్భాల మొత్తాన్ని, దానికి ముందు/తరువాతి గద్య సీక్వెంట్‌లను సరిచేశాం.",
+    "uncertainty": "పరిమిత స్థానిక నిగమన, గణన పరీక్షలు పూర్తి కట్ తొలగింపు నిరూపణకు సమానం కావు; తునక బహుళ ఉత్తరాంగ G3c రూపంలోనే ఉంది. కొత్త తెలుగు నిపుణ సాక్ష్యం లేదా దృశ్య TeX నిర్ధారణ లేదు.",
+    "borrowing": "Cut, G3c, proof-tree and lemma identifiers remain source-identifying.",
+    "historical_status": "auxiliary_fragment_two_notation_repairs_and_unresolved_proof_defect",
+    "historical_basis": "ఒక-బ్లాక్ సహాయక తునక నాలుగు వృక్షాలతో అనువదించాం; B! మరియు cutr సరిచేసి ప్రకటించాం, చివరి వృక్ష అసంగతిని ప్రకటించి మూలరూపంలో ఉంచాం.",
+    "historical_uncertainty": "చివరి కట్ వృక్షాలు సాధారణ Cut నియమంతో సరిపోవు; ఈ తునకను ధృవీకరించిన నిరూపణగా చూడరాదు.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "విడిగా ఉన్న అంతఃప్రజ్ఞాత్మక కట్ తునక స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ కట్ ఎత్తు/స్థాయి/నిరూపణ పదాలు పోల్చాం; నాలుగు వృక్షాలు, రెండు నిర్దిష్ట సంకేత లోపాలు, చివరి అసంగత గద్యాన్ని తనిఖీ చేశాం.",
+  "historical_evidence_limit": "ఇది అధ్యాయ ఆవరకం లేని సహాయక తునక; చివరి కట్ సందర్భ గణన మూలంలో అసంగతమైనందున పూర్తి నిరూపణగా ధృవీకరించలేదు. TeX దృశ్య/స్వతంత్ర compilation లేదు."
 }

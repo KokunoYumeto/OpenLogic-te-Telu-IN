@@ -1,6 +1,6 @@
 # Priority optional expert-review view
 
-Scope: **partial — 722 of 722 draft units**. This view selects 759 of 1117 open decisions whose nomenclature is highly provisional or whose correction disclosure merits a human clarity check. It creates no translation hold.
+Scope: **partial — 722 of 722 draft units**. This view selects 869 of 1227 open decisions whose nomenclature is highly provisional or whose correction disclosure merits a human clarity check. It creates no translation hold.
 
 Final printed/PDF pages remain pending coherent-reader pagination; exact unit, section, file and line locators are supplied.
 
@@ -38,31 +38,31 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: high / mixed_provisional
 
-- Chosen wording/treatment: రసెల్ వైరుధ్యం / విరోధం / ధర్మసంగ్రహం / స్వీకృతం
+- Chosen wording/treatment: రసెల్ వైరుధ్యం / విరోధం / ధర్మం ఆధారంగా సమితిని ఏర్పరచడం (comprehension) / స్వీకృతం
 
-- Occurrences: OLP-0010; sets-functions-relations/sets/russells-paradox; translation/content/sets-functions-relations/sets/russells-paradox.tex:22-26; printed/PDF page pending; OLP-0010; sets-functions-relations/sets/russells-paradox; translation/content/sets-functions-relations/sets/russells-paradox.tex:22-26; printed/PDF page pending; OLP-0010; sets-functions-relations/sets/russells-paradox; translation/content/sets-functions-relations/sets/russells-paradox.tex:77-82; printed/PDF page pending
+- Occurrences: OLP-0010; sets-functions-relations/sets/russells-paradox; translation/content/sets-functions-relations/sets/russells-paradox.tex:22-27; printed/PDF page pending; OLP-0010; sets-functions-relations/sets/russells-paradox; translation/content/sets-functions-relations/sets/russells-paradox.tex:22-27; printed/PDF page pending; OLP-0010; sets-functions-relations/sets/russells-paradox; translation/content/sets-functions-relations/sets/russells-paradox.tex:78-83; printed/PDF page pending
 
-- Please double-check: Please double-check whether “రసెల్ వైరుధ్యం / విరోధం / ధర్మసంగ్రహం / స్వీకృతం” is idiomatic and technically standard for “Russell's paradox / contradiction / comprehension / axiom” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Please double-check: Please double-check whether “రసెల్ వైరుధ్యం / విరోధం / ధర్మం ఆధారంగా సమితిని ఏర్పరచడం (comprehension) / స్వీకృతం” is idiomatic and technically standard for “Russell's paradox / contradiction / comprehension / axiom” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## REV-TE-T014 — perfect number / proper divisor / continuum / induction / recursive
 
 - Priority/confidence: high / mixed_provisional
 
-- Chosen wording/treatment: పరిపూర్ణ సంఖ్య / నిజ భాజకం / అవిచ్ఛిన్న సమితి / ఆగమనం / పునరావృత్త
+- Chosen wording/treatment: పరిపూర్ణ సంఖ్య / నిజ భాజకం / continuum / ఆగమనం / పునరావృత్త
 
 - Occurrences: OLP-0005; sets-functions-relations/sets/basics; translation/content/sets-functions-relations/sets/basics.tex:76-96; printed/PDF page pending; OLP-0005; sets-functions-relations/sets/basics; translation/content/sets-functions-relations/sets/basics.tex:76-96; printed/PDF page pending
 
-- Please double-check: Please double-check whether “పరిపూర్ణ సంఖ్య / నిజ భాజకం / అవిచ్ఛిన్న సమితి / ఆగమనం / పునరావృత్త” is idiomatic and technically standard for “perfect number / proper divisor / continuum / induction / recursive” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Please double-check: Please double-check whether “పరిపూర్ణ సంఖ్య / నిజ భాజకం / continuum / ఆగమనం / పునరావృత్త” is idiomatic and technically standard for “perfect number / proper divisor / continuum / induction / recursive” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## REV-TE-T018 — predicate / proposition / singular term / set-theoretic reductionism / metaphysical identity
 
 - Priority/confidence: high / mixed_provisional
 
-- Chosen wording/treatment: విధేయం / ప్రతిజ్ఞావాక్యం / ఏకవస్తు పదం / సమితి-సిద్ధాంత సంక్షేపణవాదం / అధిభౌతిక తాదాత్మ్యం
+- Chosen wording/treatment: విధేయం / ప్రతిజ్ఞావాక్యం / ఒక్కో వస్తువును సూచించే పదం / సమితి సిద్ధాంతానికి కుదించే వాదం (set-theoretic reductionism) / అధిభౌతిక తాదాత్మ్యం
 
 - Occurrences: OLP-0013; sets-functions-relations/relations/reflections; translation/content/sets-functions-relations/relations/reflections.tex:12-19; printed/PDF page pending; OLP-0013; sets-functions-relations/relations/reflections; translation/content/sets-functions-relations/relations/reflections.tex:21-42; printed/PDF page pending; OLP-0013; sets-functions-relations/relations/reflections; translation/content/sets-functions-relations/relations/reflections.tex:61-73; printed/PDF page pending
 
-- Please double-check: Please double-check whether “విధేయం / ప్రతిజ్ఞావాక్యం / ఏకవస్తు పదం / సమితి-సిద్ధాంత సంక్షేపణవాదం / అధిభౌతిక తాదాత్మ్యం” is idiomatic and technically standard for “predicate / proposition / singular term / set-theoretic reductionism / metaphysical identity” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
+- Please double-check: Please double-check whether “విధేయం / ప్రతిజ్ఞావాక్యం / ఒక్కో వస్తువును సూచించే పదం / సమితి సిద్ధాంతానికి కుదించే వాదం (set-theoretic reductionism) / అధిభౌతిక తాదాత్మ్యం” is idiomatic and technically standard for “predicate / proposition / singular term / set-theoretic reductionism / metaphysical identity” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
 ## REV-TE-T020 — formula / derivation / propositional logic / first-order logic / completeness / computability
 
@@ -70,7 +70,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సూత్రం / వ్యుత్పత్తి / ప్రతిజ్ఞావాక్యాత్మక తర్కం / మొదటిస్థాయి విధేయ తర్కం / సంపూర్ణత / గణనీయత
 
-- Occurrences: OLP-0018; sets-functions-relations/relations/trees; translation/content/sets-functions-relations/relations/trees.tex:12-19; printed/PDF page pending; OLP-0018; sets-functions-relations/relations/trees; translation/content/sets-functions-relations/relations/trees.tex:135-137; printed/PDF page pending
+- Occurrences: OLP-0018; sets-functions-relations/relations/trees; translation/content/sets-functions-relations/relations/trees.tex:12-19; printed/PDF page pending; OLP-0018; sets-functions-relations/relations/trees; translation/content/sets-functions-relations/relations/trees.tex:137-139; printed/PDF page pending
 
 - Please double-check: Please double-check whether “సూత్రం / వ్యుత్పత్తి / ప్రతిజ్ఞావాక్యాత్మక తర్కం / మొదటిస్థాయి విధేయ తర్కం / సంపూర్ణత / గణనీయత” is idiomatic and technically standard for “formula / derivation / propositional logic / first-order logic / completeness / computability” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
@@ -544,13 +544,123 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Please double-check: Please double-check whether “ద్వితీయ క్రమ సంబంధ చరం; ద్వితీయ క్రమ ప్రమేయ చరం; విలువ కేటాయింపు ఆధారిత వ్యక్తీకరణ” is idiomatic and technically standard for “second-order relation variable; second-order function variable; assignment-dependent expressibility” in Telugu logic/mathematics across Andhra Pradesh and Telangana. If not, what exact replacement should be used while leaving the displayed definition, formulas and source scope unchanged?
 
+## REV-OLTENMLFRDFOL-002 — OLTENMLFRDFOL-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Restrict a_i=i to i<=k and interpret every remaining constant by domain element 1.
+
+- Occurrences: OLP-0424; normal-modal-logic/frame-definability/first-order-definability; translation/content/normal-modal-logic/frame-definability/first-order-definability.tex:86-90; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFRDFOL-002 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFRDST-003 — OLTENMLFRDST-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: State a capture-avoiding fresh-variable convention for every recursive modal clause.
+
+- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:34-39; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFRDST-003 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFRDST-004 — OLTENMLFRDST-004
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Keep the original frame domain and binary relation fixed while varying unary predicate interpretations.
+
+- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:112-130; printed/PDF page pending; OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:132-144; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFRDST-004 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFRDST-005 — OLTENMLFRDST-005
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Add the selected assignment [s] to the free-variable satisfaction statement.
+
+- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:158-191; printed/PDF page pending; OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:193-204; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFRDST-005 is mathematically precise and idiomatic.
+
+## REV-OLTEMVLMUL-007 — OLTEMVLMUL-007
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Retain the printed matrix and source mathematical symbol; replace the mistaken system name by a descriptive modified-Lukasiewicz name, with an adjacent standard-RM3 distinction and checked modus-ponens counterexample.
+
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:248-249; printed/PDF page pending; OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:251-276; printed/PDF page pending; OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:278-286; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEMVLMUL-007 is mathematically precise and idiomatic.
+
+## REV-OLTEMVLINF-005 — OLTEMVLINF-005
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Limit the converse to finite premises and disclose an infinite-premise rational 1/n counterexample; preserve the valid forward proposition and all truth functions.
+
+- Occurrences: OLP-0400; many-valued-logic/infinite-valued-logics/lukasiewicz; translation/content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex:121-136; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEMVLINF-005 is mathematically precise and idiomatic.
+
+## REV-OLTEMVLINF-006 — OLTEMVLINF-006
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Limit the converse to finite premises and disclose an infinite-premise descending-chain counterexample; preserve the valid forward proposition and all truth functions.
+
+- Occurrences: OLP-0401; many-valued-logic/infinite-valued-logics/goedel; translation/content/many-valued-logic/infinite-valued-logics/goedel.tex:118-133; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEMVLINF-006 is mathematically precise and idiomatic.
+
+## REV-OLTELAMCOMP-009 — OLTELAMCOMP-009
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Preserve the valid closure theorem and frozen-source construction, but qualify its claimed proof for arbitrary partial functions and add an adjacent checked counterexample. No replacement general proof is claimed.
+
+- Occurrences: OLP-0352; lambda-calculus/introduction/composition; translation/content/lambda-calculus/introduction/composition.tex:27-27; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-009 is mathematically precise and idiomatic.
+
+## REV-OLTELAMCOMP-010 — OLTELAMCOMP-010
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Preserve the valid closure theorem and frozen-source construction, but qualify its claimed proof for arbitrary partial functions and add an adjacent checked counterexample. No replacement general proof is claimed.
+
+- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:81-97; printed/PDF page pending; OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:99-145; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-010 is mathematically precise and idiomatic.
+
+## REV-OLTELAMCOMP-011 — OLTELAMCOMP-011
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Preserve the valid closure theorem and frozen-source construction, but qualify its claimed proof for arbitrary partial functions and add an adjacent checked counterexample. No replacement general proof is claimed.
+
+- Occurrences: OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:20-31; printed/PDF page pending; OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:33-49; printed/PDF page pending; OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:51-63; printed/PDF page pending; OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:65-70; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-011 is mathematically precise and idiomatic.
+
+## REV-OLTELAMLDFARF-004 — OLTELAMLDFARF-004
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Eta-expand the result as lambda f x. e b f x so exponent zero beta-reduces to Church one; preserve positive-exponent values and disclose the exact source defect next to the corrected display.
+
+- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:142-142; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMLDFARF-004 is mathematically precise and idiomatic.
+
 ## REV-OLFUN-001 — OLFUN-001
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: corrected theorem adds nonempty A; adjacent sourcecorrection macro discloses omission, counterexample and exact condition
+- Chosen wording/treatment: Add the nonempty A hypothesis only to the injective-implies-left-inverse proposition; retain the original proof and a short omission notice. Remove the optional counterexample and exact general-condition exposition from the live notice; historical evidence and recovery archive preserve them.
 
-- Occurrences: OLP-0024; sets-functions-relations/functions/inverses; translation/content/sets-functions-relations/functions/inverses.tex:63-71; printed/PDF page pending; OLP-0024; sets-functions-relations/functions/inverses; translation/content/sets-functions-relations/functions/inverses.tex:73-92; printed/PDF page pending
+- Occurrences: OLP-0024; sets-functions-relations/functions/inverses; translation/content/sets-functions-relations/functions/inverses.tex:63-68; printed/PDF page pending; OLP-0024; sets-functions-relations/functions/inverses; translation/content/sets-functions-relations/functions/inverses.tex:70-89; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu correction state the exact condition “A nonempty or B empty” and make the empty-domain counterexample immediately clear?
 
@@ -558,9 +668,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: positive selector corrected to nonnegative (principal); adjacent sourcecorrection distinguishes the still-correct positive-integer two-root sentence
+- Chosen wording/treatment: Use nonnegative square root in the selector phrase; preserve the preceding two-roots statement for positive integers and the zero-inclusive natural-number convention.
 
-- Occurrences: OLP-0021; sets-functions-relations/functions/function-basics; translation/content/sets-functions-relations/functions/function-basics.tex:64-75; printed/PDF page pending
+- Occurrences: OLP-0021; sets-functions-relations/functions/function-basics; translation/content/sets-functions-relations/functions/function-basics.tex:72-74; printed/PDF page pending
 
 - Please double-check: Please double-check: Is “nonnegative (principal) square root” rendered unambiguously while preserving the separate positive-integer statement?
 
@@ -568,9 +678,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: input variable normalized to x in prose and formulas already expressed in x; adjacent sourcecorrection identifies alpha-equivalent repair
+- Chosen wording/treatment: Use x consistently in the g(x) example's input sentence; retain n in the next paragraph.
 
-- Occurrences: OLP-0021; sets-functions-relations/functions/function-basics; translation/content/sets-functions-relations/functions/function-basics.tex:100-109; printed/PDF page pending
+- Occurrences: OLP-0021; sets-functions-relations/functions/function-basics; translation/content/sets-functions-relations/functions/function-basics.tex:107-109; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the alpha-equivalent n-to-x normalization disclosed clearly without suggesting a mathematical change?
 
@@ -578,7 +688,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: graph described as a relation between A and B contained in A×B; adjacent sourcecorrection explains why relation on A×B is a different type
+- Chosen wording/treatment: Describe the graph as a relation between A and B contained in A times B; preserve the graph formula and extensionality proof.
 
 - Occurrences: OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:23-30; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:59-79; printed/PDF page pending
 
@@ -586,11 +696,11 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 ## REV-OLFUN-005 — OLFUN-005
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: explicit function restriction retained; exact-counterpart claim qualified to distinguish input-only restriction from two-coordinate relation restriction
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. Preserve both correct displayed restriction definitions and the original links. Retain exactly one short adjacent qualification: function restriction limits inputs; the prior relation restriction limits both coordinates. No extra examples or argument.
 
-- Occurrences: OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:81-82; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:84-87; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:89-92; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:94-107; printed/PDF page pending
+- Occurrences: OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:81-82; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:84-87; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:89-92; printed/PDF page pending; OLP-0023; sets-functions-relations/functions/functions-relations; translation/content/sets-functions-relations/functions/functions-relations.tex:94-105; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the note clearly distinguish input-only function restriction from two-coordinate relation restriction R∩C²?
 
@@ -600,7 +710,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: difference definition repaired to different definition; adjacent sourcecorrection discloses the one-word repair
 
-- Occurrences: OLP-0027; sets-functions-relations/size-of-sets/size-of-sets-complete; translation/content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex; printed/PDF page pending
+- Occurrences: OLP-0027; sets-functions-relations/size-of-sets/size-of-sets-complete; translation/content/sets-functions-relations/size-of-sets/size-of-sets-complete.tex:48-49; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu editorial note clearly identify the source adjective typo without overstating its importance?
 
@@ -610,7 +720,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added -3 below f(7), fixed by the displayed -ceil(6/2); adjacent sourcecorrection discloses repair
 
-- Occurrences: OLP-0029; sets-functions-relations/size-of-sets/enumerability; translation/content/sets-functions-relations/size-of-sets/enumerability.tex; printed/PDF page pending
+- Occurrences: OLP-0029; sets-functions-relations/size-of-sets/enumerability; translation/content/sets-functions-relations/size-of-sets/enumerability.tex:150-152; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the repaired table visibly place -3 beneath f(7), with the note tied to the controlling ceiling formula?
 
@@ -620,7 +730,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: less-than-k wording repaired to at-most-k while preserving k(k+1)/2 and the pairing formula; adjacent sourcecorrection discloses repair
 
-- Occurrences: OLP-0031; sets-functions-relations/size-of-sets/pairing; translation/content/sets-functions-relations/size-of-sets/pairing.tex; printed/PDF page pending
+- Occurrences: OLP-0031; sets-functions-relations/size-of-sets/pairing; translation/content/sets-functions-relations/size-of-sets/pairing.tex:44-47; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the triangular-number explanation now say at most k while preserving k(k+1)/2?
 
@@ -630,7 +740,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated complement in Nat of a finite subset of Nat; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0031; sets-functions-relations/size-of-sets/pairing; translation/content/sets-functions-relations/size-of-sets/pairing.tex; printed/PDF page pending
+- Occurrences: OLP-0031; sets-functions-relations/size-of-sets/pairing; translation/content/sets-functions-relations/size-of-sets/pairing.tex:96-98; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu cofinite definition unambiguously describe a complement in Nat of a finite subset of Nat?
 
@@ -640,7 +750,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: inverse typed on ran(f), with enumerability conclusion; inverse itself called an enumeration only under surjectivity onto Nat; adjacent sourcecorrection discloses repair
 
-- Occurrences: OLP-0031; sets-functions-relations/size-of-sets/pairing; translation/content/sets-functions-relations/size-of-sets/pairing.tex; printed/PDF page pending
+- Occurrences: OLP-0031; sets-functions-relations/size-of-sets/pairing; translation/content/sets-functions-relations/size-of-sets/pairing.tex:117-120; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the repaired exercise distinguish the inverse on ran(f) from an enumeration whose domain is all of Nat?
 
@@ -650,7 +760,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: second pair repaired from <0,2> to <0,1>, matching the array and formula; adjacent sourcecorrection discloses repair
 
-- Occurrences: OLP-0032; sets-functions-relations/size-of-sets/pairing-alt; translation/content/sets-functions-relations/size-of-sets/pairing-alt.tex; printed/PDF page pending
+- Occurrences: OLP-0032; sets-functions-relations/size-of-sets/pairing-alt; translation/content/sets-functions-relations/size-of-sets/pairing-alt.tex:81-83; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the repaired first-row procedure identify (0,1) as the second pair, matching the table?
 
@@ -660,7 +770,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: duplicated <2,m> repaired to successive <2,m>, <3,m>; adjacent sourcecorrection discloses repair
 
-- Occurrences: OLP-0032; sets-functions-relations/size-of-sets/pairing-alt; translation/content/sets-functions-relations/size-of-sets/pairing-alt.tex; printed/PDF page pending
+- Occurrences: OLP-0032; sets-functions-relations/size-of-sets/pairing-alt; translation/content/sets-functions-relations/size-of-sets/pairing-alt.tex:84-86; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the alternate pairing prose advance from the (2,m) family to the (3,m) family exactly as the table does?
 
@@ -680,7 +790,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made h(n) an actual infinite binary sequence by appending an infinite tail of ones; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0034; sets-functions-relations/size-of-sets/reduction; translation/content/sets-functions-relations/size-of-sets/reduction.tex:98-107; printed/PDF page pending
+- Occurrences: OLP-0034; sets-functions-relations/size-of-sets/reduction; translation/content/sets-functions-relations/size-of-sets/reduction.tex:103-106; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the repaired h(n) example visibly denote an infinite binary sequence while preserving the reduction-direction warning?
 
@@ -690,7 +800,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced both premature g(x)=y occurrences with f(x)=y; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0035; sets-functions-relations/size-of-sets/equinumerous-sets; translation/content/sets-functions-relations/size-of-sets/equinumerous-sets.tex:69-96; printed/PDF page pending
+- Occurrences: OLP-0035; sets-functions-relations/size-of-sets/equinumerous-sets; translation/content/sets-functions-relations/size-of-sets/equinumerous-sets.tex:93-95; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both empty-set branches refer to the given bijection f rather than the not-yet-defined enumeration g?
 
@@ -700,7 +810,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: quantified the arbitrary-element conclusion over every x in A; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0036; sets-functions-relations/size-of-sets/comparing-size; translation/content/sets-functions-relations/size-of-sets/comparing-size.tex:83-106; printed/PDF page pending
+- Occurrences: OLP-0036; sets-functions-relations/size-of-sets/comparing-size; translation/content/sets-functions-relations/size-of-sets/comparing-size.tex:93-96; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Cantor proof quantify its diagonal conclusion over every x in A and make non-surjectivity immediate?
 
@@ -710,7 +820,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: described s_n(m) as the mth digit of the nth string, matching the array; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0039; sets-functions-relations/size-of-sets/non-enumerability-alt; translation/content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex:58-68; printed/PDF page pending
+- Occurrences: OLP-0039; sets-functions-relations/size-of-sets/non-enumerability-alt; translation/content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex:64-67; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu prose identify s_n(m) as the mth digit of the nth string, matching the array?
 
@@ -720,7 +830,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the complementary 1-to-0 and 0-to-1 cases; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0039; sets-functions-relations/size-of-sets/non-enumerability-alt; translation/content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex:78-87; printed/PDF page pending
+- Occurrences: OLP-0039; sets-functions-relations/size-of-sets/non-enumerability-alt; translation/content/sets-functions-relations/size-of-sets/non-enumerability-alt.tex:83-85; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the diagonal construction state the complementary 1-to-0 and 0-to-1 changes unambiguously?
 
@@ -740,7 +850,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used s-r consistently with both controlling occurrences; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0043; sets-functions-relations/arithmetization/rationals; translation/content/sets-functions-relations/arithmetization/rationals.tex:62; printed/PDF page pending
+- Occurrences: OLP-0043; sets-functions-relations/arithmetization/rationals; translation/content/sets-functions-relations/arithmetization/rationals.tex:62-64; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the rational-order explanation use s-r consistently with both controlling occurrences and preserve the nonnegative-numerator, positive-denominator condition?
 
@@ -750,7 +860,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the stray character only; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0044; sets-functions-relations/arithmetization/reals; translation/content/sets-functions-relations/arithmetization/reals.tex:95; printed/PDF page pending
+- Occurrences: OLP-0044; sets-functions-relations/arithmetization/reals; translation/content/sets-functions-relations/arithmetization/reals.tex:95-97; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu note make clear that only a stray less-than character was removed from ordinary prose?
 
@@ -760,7 +870,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced 0 superscript R with the chapter-consistent embedded zero 0_Real; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0045; sets-functions-relations/arithmetization/cuts; translation/content/sets-functions-relations/arithmetization/cuts.tex:110; printed/PDF page pending
+- Occurrences: OLP-0045; sets-functions-relations/arithmetization/cuts; translation/content/sets-functions-relations/arithmetization/cuts.tex:110-113; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the multiplication formula use the embedded real zero 0_Real consistently with the surrounding construction?
 
@@ -770,7 +880,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: attributed existence of a member to the stated non-emptiness of S; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0045; sets-functions-relations/arithmetization/cuts; translation/content/sets-functions-relations/arithmetization/cuts.tex:71; printed/PDF page pending
+- Occurrences: OLP-0045; sets-functions-relations/arithmetization/cuts; translation/content/sets-functions-relations/arithmetization/cuts.tex:71-74; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the completeness proof correctly attribute existence of a member of S to non-emptiness rather than boundedness?
 
@@ -780,7 +890,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: identified reals with equivalence classes under Realequiv; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0048; sets-functions-relations/arithmetization/cauchy; translation/content/sets-functions-relations/arithmetization/cauchy.tex:118; printed/PDF page pending
+- Occurrences: OLP-0048; sets-functions-relations/arithmetization/cauchy; translation/content/sets-functions-relations/arithmetization/cauchy.tex:118-122; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Cauchy construction distinguish the equivalence relation from the real objects, which are its equivalence classes?
 
@@ -790,7 +900,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: compared the represented real with 0_Real rather than 0_Rat; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0048; sets-functions-relations/arithmetization/cauchy; translation/content/sets-functions-relations/arithmetization/cauchy.tex:155; printed/PDF page pending
+- Occurrences: OLP-0048; sets-functions-relations/arithmetization/cauchy; translation/content/sets-functions-relations/arithmetization/cauchy.tex:155-158; printed/PDF page pending
 
 - Please double-check: Please double-check: Is positivity of a represented real compared with 0_Real rather than the differently typed 0_Rat?
 
@@ -820,7 +930,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the required containing-zero condition fixed by the preceding repeated-application clause and following closure definition; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0051; sets-functions-relations/infinite/dedekind-algebra; translation/content/sets-functions-relations/infinite/dedekind-algebra.tex:38; printed/PDF page pending
+- Occurrences: OLP-0051; sets-functions-relations/infinite/dedekind-algebra; translation/content/sets-functions-relations/infinite/dedekind-algebra.tex:38-42; printed/PDF page pending
 
 - Please double-check: Please double-check: Does condition 3-prime explicitly require the least successor-closed set to contain zero, ruling out the empty set?
 
@@ -856,7 +966,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 ## REV-OLTEINF-005 — OLTEINF-005
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
 - Chosen wording/treatment: presents the valid source chain as the two explicit comparisons A equinumerous with B and B equinumerous with C for readability; the adjacent sourcecorrection discloses the equivalent notation and rejects the prior error classification
 
@@ -880,7 +990,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: closed the inner defTrue test with its empty false arm before closing the outer tag test; adjacent sourcecorrection discloses the TeX-structure repair
 
-- Occurrences: OLP-0058; propositional-logic/syntax-and-semantics/formulas; translation/content/propositional-logic/syntax-and-semantics/formulas.tex:48; printed/PDF page pending
+- Occurrences: OLP-0058; propositional-logic/syntax-and-semantics/formulas; translation/content/propositional-logic/syntax-and-semantics/formulas.tex:48-51; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu disclosure identify the malformed nested tag arms and make clear that only their brace/empty-arm closure was repaired?
 
@@ -890,7 +1000,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the unmatched right parenthesis while retaining the not-A-or-B abbreviation; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0058; propositional-logic/syntax-and-semantics/formulas; translation/content/propositional-logic/syntax-and-semantics/formulas.tex:166; printed/PDF page pending
+- Occurrences: OLP-0058; propositional-logic/syntax-and-semantics/formulas; translation/content/propositional-logic/syntax-and-semantics/formulas.tex:166-169; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the material-conditional abbreviation read exactly as not A or B after removal of the source’s unmatched closing parenthesis?
 
@@ -900,7 +1010,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced semantic equivalence by the chapter's syntactic-identity symbol in the formation proof; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0060; propositional-logic/syntax-and-semantics/formation-sequences; translation/content/propositional-logic/syntax-and-semantics/formation-sequences.tex:138; printed/PDF page pending
+- Occurrences: OLP-0060; propositional-logic/syntax-and-semantics/formation-sequences; translation/content/propositional-logic/syntax-and-semantics/formation-sequences.tex:138-141; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the formation-sequence proof use syntactic identity, rather than semantic equivalence, for literal identity of symbol strings?
 
@@ -910,7 +1020,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made the explanatory clause refer to the already fixed formula A rather than some formula; adjacent sourcecorrection discloses the scope repair
 
-- Occurrences: OLP-0061; propositional-logic/syntax-and-semantics/valuations-sat; translation/content/propositional-logic/syntax-and-semantics/valuations-sat.tex:143; printed/PDF page pending
+- Occurrences: OLP-0061; propositional-logic/syntax-and-semantics/valuations-sat; translation/content/propositional-logic/syntax-and-semantics/valuations-sat.tex:144-148; printed/PDF page pending
 
 - Please double-check: Please double-check: Does Local Determination unambiguously restrict agreement to variables occurring in the one fixed formula A?
 
@@ -920,7 +1030,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used an independent final index n for the succedent sequence; adjacent sourcecorrection discloses the formula repair
 
-- Occurrences: OLP-0065; first-order-logic/proof-systems/sequent-calculus; translation/content/first-order-logic/proof-systems/sequent-calculus.tex:23; printed/PDF page pending
+- Occurrences: OLP-0065; first-order-logic/proof-systems/sequent-calculus; translation/content/first-order-logic/proof-systems/sequent-calculus.tex:23-26; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the general sequent use independent final indices m and n, consistently with either side being independently empty?
 
@@ -930,7 +1040,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: passed only the conjunction operator to the false-conjunction rule-label macro; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0067; first-order-logic/proof-systems/tableaux; translation/content/first-order-logic/proof-systems/tableaux.tex:41; printed/PDF page pending
+- Occurrences: OLP-0067; first-order-logic/proof-systems/tableaux; translation/content/first-order-logic/proof-systems/tableaux.tex:41-45; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the false-conjunction tableau rule pass only the conjunction operator to the documented rule-label macro?
 
@@ -940,7 +1050,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: labelled both children of the true conjunction with the true-conjunction rule while retaining line reference 2; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0067; first-order-logic/proof-systems/tableaux; translation/content/first-order-logic/proof-systems/tableaux.tex:69; printed/PDF page pending
+- Occurrences: OLP-0067; first-order-logic/proof-systems/tableaux; translation/content/first-order-logic/proof-systems/tableaux.tex:69-73; printed/PDF page pending
 
 - Please double-check: Please double-check: Are both children produced from the true conjunction on line 2 labelled with the true-conjunction rule and the same line reference?
 
@@ -950,7 +1060,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: required membership in Gamma for every displayed index rather than for merely some index; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0067; first-order-logic/proof-systems/tableaux; translation/content/first-order-logic/proof-systems/tableaux.tex:81; printed/PDF page pending
+- Occurrences: OLP-0067; first-order-logic/proof-systems/tableaux; translation/content/first-order-logic/proof-systems/tableaux.tex:81-85; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the tableau inconsistency definition require every displayed finite premise B_i, rather than merely some one premise, to belong to Gamma?
 
@@ -970,7 +1080,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the missing negation on B in both candidates so they match the end-sequent and following displayed inferences; one adjacent sourcecorrection discloses the repeated repair
 
-- Occurrences: OLP-0075; first-order-logic/sequent-calculus/proving-things; translation/content/first-order-logic/sequent-calculus/proving-things.tex:182; printed/PDF page pending
+- Occurrences: OLP-0075; first-order-logic/sequent-calculus/proving-things; translation/content/first-order-logic/sequent-calculus/proving-things.tex:182-186; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both prose candidate premises contain not-A-or-not-B, matching the end-sequent and the two displayed inferences?
 
@@ -980,7 +1090,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named the sequent calculus rather than natural deduction, as fixed by the path, IDs and LK definitions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0077; first-order-logic/sequent-calculus/proof-theoretic-notions; translation/content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex:12; printed/PDF page pending
+- Occurrences: OLP-0077; first-order-logic/sequent-calculus/proof-theoretic-notions; translation/content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex:12-16; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the editorial scope note identify the sequent calculus, consistently with the chapter path, identifiers and LK definitions?
 
@@ -990,7 +1100,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named the full lower sequent A-and-B,Gamma entails Delta rather than only Gamma entails Delta; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0081; first-order-logic/sequent-calculus/soundness; translation/content/first-order-logic/sequent-calculus/soundness.tex:167; printed/PDF page pending
+- Occurrences: OLP-0081; first-order-logic/sequent-calculus/soundness; translation/content/first-order-logic/sequent-calculus/soundness.tex:167-171; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the left-conjunction soundness case conclude that the full lower sequent A-and-B,Gamma entails Delta is valid?
 
@@ -1000,7 +1110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the sequent symbol between Pi and Lambda in the cut-case reasoning; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0081; first-order-logic/sequent-calculus/soundness; translation/content/first-order-logic/sequent-calculus/soundness.tex:316; printed/PDF page pending
+- Occurrences: OLP-0081; first-order-logic/sequent-calculus/soundness; translation/content/first-order-logic/sequent-calculus/soundness.tex:316-320; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the cut case use the residual sequent Pi entails Lambda rather than a set difference?
 
@@ -1010,7 +1120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named the one, two or three upper nodes as sentences rather than sequents, as required by the same definition and every displayed rule; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0085; first-order-logic/natural-deduction/rules-and-proofs; translation/content/first-order-logic/natural-deduction/rules-and-proofs.tex:42; printed/PDF page pending
+- Occurrences: OLP-0085; first-order-logic/natural-deduction/rules-and-proofs; translation/content/first-order-logic/natural-deduction/rules-and-proofs.tex:42-44; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired definition consistently treats every natural-deduction tree node as a sentence, not a sequent.
 
@@ -1030,7 +1140,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: referred to the sentence in the conclusion rather than a nonexistent end-sequent, as fixed by the chapter's sentence-tree definition; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0089; first-order-logic/natural-deduction/proving-things; translation/content/first-order-logic/natural-deduction/proving-things.tex:67; printed/PDF page pending
+- Occurrences: OLP-0089; first-order-logic/natural-deduction/proving-things; translation/content/first-order-logic/natural-deduction/proving-things.tex:67-70; printed/PDF page pending
 
 - Please double-check: Please double-check that “the sentence in the conclusion” is the correct natural-deduction wording here, with no end-sequent object implied.
 
@@ -1040,7 +1150,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: placed the structure token in the FOL branch and native valuation wording in the propositional branch while preserving both symbols; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0095; first-order-logic/natural-deduction/soundness; translation/content/first-order-logic/natural-deduction/soundness.tex:99; printed/PDF page pending
+- Occurrences: OLP-0095; first-order-logic/natural-deduction/soundness; translation/content/first-order-logic/natural-deduction/soundness.tex:99-102; printed/PDF page pending
 
 - Please double-check: Please double-check that the FOL branch names a structure M and the propositional branch a valuation v, with both satisfaction readings preserved.
 
@@ -1060,7 +1170,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: split A-or-B and not-B into separate true-signed assumptions while retaining false A; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0103; first-order-logic/tableaux/proving-things; translation/content/first-order-logic/tableaux/proving-things.tex:445; printed/PDF page pending
+- Occurrences: OLP-0103; first-order-logic/tableaux/proving-things; translation/content/first-order-logic/tableaux/proving-things.tex:445-449; printed/PDF page pending
 
 - Please double-check: Please double-check that the initial tableau assumptions are three separate signed formulas: true A-or-B, false B, and false A.
 
@@ -1070,7 +1180,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: referred to lines 1 and 4, matching the reusable true universal and false existential in the adjacent trees; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0104; first-order-logic/tableaux/proving-things-quant; translation/content/first-order-logic/tableaux/proving-things-quant.tex:289; printed/PDF page pending
+- Occurrences: OLP-0104; first-order-logic/tableaux/proving-things-quant; translation/content/first-order-logic/tableaux/proving-things-quant.tex:289-294; printed/PDF page pending
 
 - Please double-check: Please double-check that the reusable quantifier lines are identified as lines 1 and 4, matching the two completed tableaux.
 
@@ -1080,7 +1190,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: placed the D-list in set braces before asserting it is a finite subset of Gamma; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0105; first-order-logic/tableaux/proof-theoretic-notions; translation/content/first-order-logic/tableaux/proof-theoretic-notions.tex:110; printed/PDF page pending
+- Occurrences: OLP-0105; first-order-logic/tableaux/proof-theoretic-notions; translation/content/first-order-logic/tableaux/proof-theoretic-notions.tex:110-114; printed/PDF page pending
 
 - Please double-check: Please double-check that each finite premise family is displayed as a set contained in Gamma.
 
@@ -1090,7 +1200,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used independent final index m for Gamma_1, matching the immediately following display and rest of the proof; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0106; first-order-logic/tableaux/provability-consistency; translation/content/first-order-logic/tableaux/provability-consistency.tex:28; printed/PDF page pending
+- Occurrences: OLP-0106; first-order-logic/tableaux/provability-consistency; translation/content/first-order-logic/tableaux/provability-consistency.tex:28-32; printed/PDF page pending
 
 - Please double-check: Please double-check that Gamma_1 uses the same terminal index m in its definition and both later occurrences.
 
@@ -1100,7 +1210,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: applied true-negation to true not-A, used the newly inserted line rather than a false fixed number, and removed the stray TeX character; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0106; first-order-logic/tableaux/provability-consistency; translation/content/first-order-logic/tableaux/provability-consistency.tex:107; printed/PDF page pending
+- Occurrences: OLP-0106; first-order-logic/tableaux/provability-consistency; translation/content/first-order-logic/tableaux/provability-consistency.tex:107-114; printed/PDF page pending
 
 - Please double-check: Please double-check that true negation is applied to a true signed negation and that its conclusion is added on a fresh generic line.
 
@@ -1130,7 +1240,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: identified line 3 as true A(s_1), matching the displayed equality and following substitution calculation; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0110; first-order-logic/tableaux/identity; translation/content/first-order-logic/tableaux/identity.tex:71; printed/PDF page pending
+- Occurrences: OLP-0110; first-order-logic/tableaux/identity; translation/content/first-order-logic/tableaux/identity.tex:71-75; printed/PDF page pending
 
 - Please double-check: Please double-check that the symmetry explanation identifies line 3 as true A(s_1), matching the displayed tableau.
 
@@ -1140,7 +1250,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named line 2 as eq(s_1,s_2), which is A(s_2) under the stated A(x)=eq(s_1,x); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0110; first-order-logic/tableaux/identity; translation/content/first-order-logic/tableaux/identity.tex:95; printed/PDF page pending
+- Occurrences: OLP-0110; first-order-logic/tableaux/identity; translation/content/first-order-logic/tableaux/identity.tex:95-99; printed/PDF page pending
 
 - Please double-check: Please double-check that the transitivity explanation identifies line 2 as s_1 equals s_2, matching the displayed tableau.
 
@@ -1150,7 +1260,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the true sign in the true-equality conclusion while retaining the separately stated analogous false case; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0111; first-order-logic/tableaux/soundness-identity; translation/content/first-order-logic/tableaux/soundness-identity.tex:45; printed/PDF page pending
+- Occurrences: OLP-0111; first-order-logic/tableaux/soundness-identity; translation/content/first-order-logic/tableaux/soundness-identity.tex:45-50; printed/PDF page pending
 
 - Please double-check: Please double-check that the true-equality soundness conclusion carries the true sign, with the analogous false case still stated separately.
 
@@ -1160,7 +1270,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed only the dangling comma after the two signed assumptions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0108; first-order-logic/tableaux/provability-quantifiers; translation/content/first-order-logic/tableaux/provability-quantifiers.tex:85; printed/PDF page pending
+- Occurrences: OLP-0108; first-order-logic/tableaux/provability-quantifiers; translation/content/first-order-logic/tableaux/provability-quantifiers.tex:85-88; printed/PDF page pending
 
 - Please double-check: Please double-check that only the dangling comma after the two signed assumptions was removed and no tableau formula changed.
 
@@ -1170,7 +1280,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the formula-metavariable marker in !B_i = !A, matching the displayed derivation and preceding references; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0118; first-order-logic/axiomatic-deduction/proof-theoretic-notions; translation/content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex:87; printed/PDF page pending
+- Occurrences: OLP-0118; first-order-logic/axiomatic-deduction/proof-theoretic-notions; translation/content/first-order-logic/axiomatic-deduction/proof-theoretic-notions.tex:87-90; printed/PDF page pending
 
 - Please double-check: Please double-check that the transitivity proof consistently names the indexed formula as !B_i, matching the displayed concatenated derivation.
 
@@ -1180,7 +1290,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: wrote the well-formed membership statement !B in Gamma union {!A}; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0119; first-order-logic/axiomatic-deduction/deduction-theorem; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem.tex:73; printed/PDF page pending
+- Occurrences: OLP-0119; first-order-logic/axiomatic-deduction/deduction-theorem; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem.tex:73-76; printed/PDF page pending
 
 - Please double-check: Please double-check that the length-one derivation case now states the complete membership proposition !B in Gamma union {!A}.
 
@@ -1190,7 +1300,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the missing final parenthesis to balance the nested composition conditional; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0119; first-order-logic/axiomatic-deduction/deduction-theorem; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem.tex:122; printed/PDF page pending
+- Occurrences: OLP-0119; first-order-logic/axiomatic-deduction/deduction-theorem; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem.tex:122-124; printed/PDF page pending
 
 - Please double-check: Please double-check that derived-facts item (a) has exactly the balanced parentheses required by its nested composition conditional.
 
@@ -1200,7 +1310,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the missing final parenthesis to balance the quantified meta-conditional; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0120; first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex:50; printed/PDF page pending
+- Occurrences: OLP-0120; first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex:49-52; printed/PDF page pending
 
 - Please double-check: Please double-check that the quantified meta-conditional closes both nested consequent parentheses without changing any connective.
 
@@ -1210,7 +1320,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: concluded Gamma proves A implies B, preserving the discharged antecedent required by the theorem; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0120; first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex:54; printed/PDF page pending
+- Occurrences: OLP-0120; first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers; translation/content/first-order-logic/axiomatic-deduction/deduction-theorem-quantifiers.tex:53-56; printed/PDF page pending
 
 - Please double-check: Please double-check that the universal-quantifier case concludes Gamma proves A implies B, exactly matching the deduction theorem target.
 
@@ -1220,7 +1330,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated Gamma proves not-A by reflexivity before the two modus-ponens applications; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0121; first-order-logic/axiomatic-deduction/provability-consistency; translation/content/first-order-logic/axiomatic-deduction/provability-consistency.tex:73; printed/PDF page pending
+- Occurrences: OLP-0121; first-order-logic/axiomatic-deduction/provability-consistency; translation/content/first-order-logic/axiomatic-deduction/provability-consistency.tex:73-76; printed/PDF page pending
 
 - Please double-check: Please double-check that reflexivity explicitly supplies Gamma proves not-A before the two modus-ponens applications.
 
@@ -1230,7 +1340,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named ax:land2 for the second projection while preserving the source's erroneous ax:land1 reference inside the adjacent disclosure note
 
-- Occurrences: OLP-0122; first-order-logic/axiomatic-deduction/provability-propositional; translation/content/first-order-logic/axiomatic-deduction/provability-propositional.tex:35; printed/PDF page pending
+- Occurrences: OLP-0122; first-order-logic/axiomatic-deduction/provability-propositional; translation/content/first-order-logic/axiomatic-deduction/provability-propositional.tex:35-38; printed/PDF page pending
 
 - Please double-check: Please double-check that the left conjunction projection uses ax:land1 and the right projection uses ax:land2.
 
@@ -1240,7 +1350,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named ax:lnot2 for the displayed instance while retaining the source's erroneous ax:lnot1 reference inside the adjacent disclosure note
 
-- Occurrences: OLP-0122; first-order-logic/axiomatic-deduction/provability-propositional; translation/content/first-order-logic/axiomatic-deduction/provability-propositional.tex:56; printed/PDF page pending
+- Occurrences: OLP-0122; first-order-logic/axiomatic-deduction/provability-propositional; translation/content/first-order-logic/axiomatic-deduction/provability-propositional.tex:56-59; printed/PDF page pending
 
 - Please double-check: Please double-check that not-A implies (A implies false) is attributed to ax:lnot2, not the contraposition axiom.
 
@@ -1250,7 +1360,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated derivability of top as an axiom and applied modus ponens to the derived conditional; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0123; first-order-logic/axiomatic-deduction/provability-quantifiers; translation/content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex:33; printed/PDF page pending
+- Occurrences: OLP-0123; first-order-logic/axiomatic-deduction/provability-quantifiers; translation/content/first-order-logic/axiomatic-deduction/provability-quantifiers.tex:33-37; printed/PDF page pending
 
 - Please double-check: Please double-check that the last strong-generalization step uses the top axiom and modus ponens rather than invoking the deduction theorem again.
 
@@ -1270,7 +1380,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted the proposition to closed terms, matching ax:id1's stated schema scope; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0125; first-order-logic/axiomatic-deduction/identity; translation/content/first-order-logic/axiomatic-deduction/identity.tex:41; printed/PDF page pending
+- Occurrences: OLP-0125; first-order-logic/axiomatic-deduction/identity; translation/content/first-order-logic/axiomatic-deduction/identity.tex:41-44; printed/PDF page pending
 
 - Please double-check: Please double-check that reflexive identity is claimed only for closed terms, matching the stated scope of ax:id1.
 
@@ -1280,7 +1390,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the contradictory atomic restriction so condition (b) ranges over every sentence, matching the controlling definition and construction; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0128; first-order-logic/completeness/outline; translation/content/first-order-logic/completeness/outline.tex:71; printed/PDF page pending
+- Occurrences: OLP-0128; first-order-logic/completeness/outline; translation/content/first-order-logic/completeness/outline.tex:71-74; printed/PDF page pending
 
 - Please double-check: Please double-check that condition (b) ranges over every sentence, matching the complete-set definition rather than the source adjective atomic.
 
@@ -1290,7 +1400,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the argument x_n in A_n(x_n), matching the surrounding formulas and recalled definition; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0130; first-order-logic/completeness/henkin-expansions; translation/content/first-order-logic/completeness/henkin-expansions.tex:149; printed/PDF page pending
+- Occurrences: OLP-0130; first-order-logic/completeness/henkin-expansions; translation/content/first-order-logic/completeness/henkin-expansions.tex:149-152; printed/PDF page pending
 
 - Please double-check: Please double-check that the recalled universal formula retains the argument x_n in A_n(x_n), matching the surrounding Henkin formulas.
 
@@ -1300,7 +1410,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted t to a closed term, matching the term-model domain and induction proof; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:84; printed/PDF page pending
+- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:84-87; printed/PDF page pending
 
 - Please double-check: Please double-check that the term-value lemma is explicitly restricted to closed terms, matching the term-model domain and proof.
 
@@ -1310,7 +1420,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used B rather than A in the concluding universal membership formula, matching the induction-case header and preceding formulas; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:267; printed/PDF page pending
+- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:267-269; printed/PDF page pending
 
 - Please double-check: Please double-check that the universal Truth Lemma case concludes with forall x B(x), matching its case formula and preceding instances.
 
@@ -1320,7 +1430,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the closed-term qualification in both universal equivalences, matching the cited propositions and term-model domain; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:261; printed/PDF page pending
+- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:261-263; printed/PDF page pending
 
 - Please double-check: Please double-check that both universal-case equivalences quantify over closed terms, matching the cited propositions.
 
@@ -1330,7 +1440,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the closed-term qualification in both existential equivalences, matching the cited propositions and term-model domain; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:277; printed/PDF page pending
+- Occurrences: OLP-0132; first-order-logic/completeness/construction-of-model; translation/content/first-order-logic/completeness/construction-of-model.tex:277-279; printed/PDF page pending
 
 - Please double-check: Please double-check that both existential-case equivalences require at least one closed term, matching the cited propositions.
 
@@ -1340,7 +1450,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the duplicate comma after t_{i+1}, leaving the single argument separator required by the parallel term; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0133; first-order-logic/completeness/identity; translation/content/first-order-logic/completeness/identity.tex:72; printed/PDF page pending
+- Occurrences: OLP-0133; first-order-logic/completeness/identity; translation/content/first-order-logic/completeness/identity.tex:72-74; printed/PDF page pending
 
 - Please double-check: Please double-check that only the duplicate comma after t_(i+1) was removed from the function term and no argument changed.
 
@@ -1350,7 +1460,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: typed Gamma as a set of sentences and A as one sentence, matching the finite-subset and entailment clauses; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0135; first-order-logic/completeness/compactness; translation/content/first-order-logic/completeness/compactness.tex:38; printed/PDF page pending
+- Occurrences: OLP-0135; first-order-logic/completeness/compactness; translation/content/first-order-logic/completeness/compactness.tex:38-40; printed/PDF page pending
 
 - Please double-check: Please double-check that Gamma is typed as a set of sentences and A as one sentence in the Compactness Theorem statement.
 
@@ -1360,7 +1470,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored !B as the missing left operand in the membership formula, matching the scoped sentence and the ensuing subset conclusion; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0131; first-order-logic/completeness/lindenbaums-lemma; translation/content/first-order-logic/completeness/lindenbaums-lemma.tex:85; printed/PDF page pending
+- Occurrences: OLP-0131; first-order-logic/completeness/lindenbaums-lemma; translation/content/first-order-logic/completeness/lindenbaums-lemma.tex:85-87; printed/PDF page pending
 
 - Please double-check: Please double-check that B is restored as the left operand of membership in Gamma_n, matching the scoped sentence and ensuing subset conclusion.
 
@@ -1370,7 +1480,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: closed the universal premise before the premise separator and removed the trailing extra bracket after the conclusion; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0140; first-order-logic/introduction/first-order-logic; translation/content/first-order-logic/introduction/first-order-logic.tex:51-63; printed/PDF page pending
+- Occurrences: OLP-0140; first-order-logic/introduction/first-order-logic; translation/content/first-order-logic/introduction/first-order-logic.tex:59-63; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINT-001 is mathematically precise and idiomatic.
 
@@ -1390,7 +1500,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named predicates rather than constants as the symbols that may have more than one place; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0143; first-order-logic/introduction/satisfaction; translation/content/first-order-logic/introduction/satisfaction.tex:13-30; printed/PDF page pending
+- Occurrences: OLP-0143; first-order-logic/introduction/satisfaction; translation/content/first-order-logic/introduction/satisfaction.tex:27-30; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINT-003 is mathematically precise and idiomatic.
 
@@ -1410,7 +1520,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored v_0 inside the P atom under the universal quantifier; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0146; first-order-logic/introduction/substitution; translation/content/first-order-logic/introduction/substitution.tex:13-33; printed/PDF page pending
+- Occurrences: OLP-0146; first-order-logic/introduction/substitution; translation/content/first-order-logic/introduction/substitution.tex:29-33; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINT-005 is mathematically precise and idiomatic.
 
@@ -1420,7 +1530,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the unmatched closing parenthesis after B; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0152; first-order-logic/syntax-and-semantics/terms-formulas; translation/content/first-order-logic/syntax-and-semantics/terms-formulas.tex:147-151; printed/PDF page pending
+- Occurrences: OLP-0152; first-order-logic/syntax-and-semantics/terms-formulas; translation/content/first-order-logic/syntax-and-semantics/terms-formulas.tex:147-150; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSYN-001 is mathematically precise and idiomatic.
 
@@ -1430,7 +1540,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: moved the three right parentheses inside their corresponding math spans; adjacent sourcecorrection discloses the repeated delimiter repair
 
-- Occurrences: OLP-0154; first-order-logic/syntax-and-semantics/main-operator; translation/content/first-order-logic/syntax-and-semantics/main-operator.tex:91-105; printed/PDF page pending
+- Occurrences: OLP-0154; first-order-logic/syntax-and-semantics/main-operator; translation/content/first-order-logic/syntax-and-semantics/main-operator.tex:100-102; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSYN-002 is mathematically precise and idiomatic.
 
@@ -1440,7 +1550,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed the k+1 indexed arguments to k indexed arguments m_1 through m_k; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:41-48; printed/PDF page pending
+- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:45-47; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSYN-003 is mathematically precise and idiomatic.
 
@@ -1450,7 +1560,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed the two proof occurrences from Frm[L_0] to Frm[L], matching the theorem's arbitrary language; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:199-203; printed/PDF page pending
+- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:199-202; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSYN-004 is mathematically precise and idiomatic.
 
@@ -1460,7 +1570,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: clarified the induction hypothesis in prose as a final-index condition; no formal math atom was changed
 
-- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:182-188; printed/PDF page pending
+- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:182-185; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSYN-005 is mathematically precise and idiomatic.
 
@@ -1470,7 +1580,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed semantic equivalence to syntactic identity in the formation-sequence case; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:204-208; printed/PDF page pending
+- Occurrences: OLP-0156; first-order-logic/syntax-and-semantics/formation-sequences; translation/content/first-order-logic/syntax-and-semantics/formation-sequences.tex:204-206; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSYN-006 is mathematically precise and idiomatic.
 
@@ -1480,7 +1590,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: read 'single-two place relation' as 'a single two-place relation' and translated that intended construction; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0161; first-order-logic/syntax-and-semantics/structures; translation/content/first-order-logic/syntax-and-semantics/structures.tex:74-80; printed/PDF page pending
+- Occurrences: OLP-0161; first-order-logic/syntax-and-semantics/structures; translation/content/first-order-logic/syntax-and-semantics/structures.tex:76-76; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSEM-001 is mathematically precise and idiomatic.
 
@@ -1490,7 +1600,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the first of two consecutive equality signs so the displayed chain has one equality per step; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0162; first-order-logic/syntax-and-semantics/covered-structures; translation/content/first-order-logic/syntax-and-semantics/covered-structures.tex:53-56; printed/PDF page pending
+- Occurrences: OLP-0162; first-order-logic/syntax-and-semantics/covered-structures; translation/content/first-order-logic/syntax-and-semantics/covered-structures.tex:53-53; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSEM-002 is mathematically precise and idiomatic.
 
@@ -1500,7 +1610,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed only the stray [s] from the relation interpretation while retaining the assignment on the satisfaction assertion; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:208-214; printed/PDF page pending
+- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:214-214; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSAT-001 is mathematically precise and idiomatic.
 
@@ -1510,7 +1620,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed R(a,x) to the actual antecedent R(x,a) for m = 2, 3, and 4; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:307-315; printed/PDF page pending
+- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:312-312; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSAT-002 is mathematically precise and idiomatic.
 
@@ -1520,7 +1630,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the missing m in the second outer-assignment case; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:328-336; printed/PDF page pending
+- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:333-333; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSAT-003 is mathematically precise and idiomatic.
 
@@ -1530,7 +1640,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed the universal-summary variable from the inner witness n to the outer assignment parameter m; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:351-357; printed/PDF page pending
+- Occurrences: OLP-0163; first-order-logic/syntax-and-semantics/satisfaction; translation/content/first-order-logic/syntax-and-semantics/satisfaction.tex:354-354; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLSAT-004 is mathematically precise and idiomatic.
 
@@ -1540,7 +1650,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed only the second tuple's initial t_i to t_1 so the argument list runs from t_1 through t_k; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0164; first-order-logic/syntax-and-semantics/assignments; translation/content/first-order-logic/syntax-and-semantics/assignments.tex:89-95; printed/PDF page pending
+- Occurrences: OLP-0164; first-order-logic/syntax-and-semantics/assignments; translation/content/first-order-logic/syntax-and-semantics/assignments.tex:95-95; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLASS-001 is mathematically precise and idiomatic.
 
@@ -1550,7 +1660,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: defined s_1' from s_1 and s_2' from s_2 instead of defining both from unindexed s; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0164; first-order-logic/syntax-and-semantics/assignments; translation/content/first-order-logic/syntax-and-semantics/assignments.tex:184-199; printed/PDF page pending
+- Occurrences: OLP-0164; first-order-logic/syntax-and-semantics/assignments; translation/content/first-order-logic/syntax-and-semantics/assignments.tex:190-190; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLASS-002 is mathematically precise and idiomatic.
 
@@ -1560,7 +1670,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed only the repeated second Gamma from the antecedent; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0164; first-order-logic/syntax-and-semantics/assignments; translation/content/first-order-logic/syntax-and-semantics/assignments.tex:249-254; printed/PDF page pending
+- Occurrences: OLP-0164; first-order-logic/syntax-and-semantics/assignments; translation/content/first-order-logic/syntax-and-semantics/assignments.tex:253-253; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLASS-003 is mathematically precise and idiomatic.
 
@@ -1570,7 +1680,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the first of two consecutive equality signs at the display opening and retained the recursive equality chain; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0165; first-order-logic/syntax-and-semantics/extensionality; translation/content/first-order-logic/syntax-and-semantics/extensionality.tex:90-105; printed/PDF page pending
+- Occurrences: OLP-0165; first-order-logic/syntax-and-semantics/extensionality; translation/content/first-order-logic/syntax-and-semantics/extensionality.tex:105-105; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEFOLEXT-001 is mathematically precise and idiomatic.
 
@@ -1580,7 +1690,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored only the missing \Obj marker before the final v_2 and retained the formula otherwise; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0171; first-order-logic/models-theories/expressing-relations; translation/content/first-order-logic/models-theories/expressing-relations.tex:62-67; printed/PDF page pending
+- Occurrences: OLP-0171; first-order-logic/models-theories/expressing-relations; translation/content/first-order-logic/models-theories/expressing-relations.tex:68-68; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired strict-order formula gives its final v_2 the same object-language marker as the other variables, without changing any other symbol.
 
@@ -1590,7 +1700,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed only the inner universal from the malformed \lforall x] to \lforall[x][...] and added an adjacent sourcecorrection disclosure
 
-- Occurrences: OLP-0176; first-order-logic/beyond/many-sorted-logic; translation/content/first-order-logic/beyond/many-sorted-logic.tex:37-44; printed/PDF page pending
+- Occurrences: OLP-0176; first-order-logic/beyond/many-sorted-logic; translation/content/first-order-logic/beyond/many-sorted-logic.tex:44-44; printed/PDF page pending
 
 - Please double-check: Please double-check that the inner many-sorted universal now binds x with the same two optional arguments as the outer universal and that no other display symbol changed.
 
@@ -1600,7 +1710,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced only \Obj with \Atom for the affected relation-variable atom and added an adjacent sourcecorrection disclosure
 
-- Occurrences: OLP-0177; first-order-logic/beyond/second-order-logic; translation/content/first-order-logic/beyond/second-order-logic.tex:51-63; printed/PDF page pending
+- Occurrences: OLP-0177; first-order-logic/beyond/second-order-logic; translation/content/first-order-logic/beyond/second-order-logic.tex:63-63; printed/PDF page pending
 
 - Please double-check: Please double-check that the comprehension explanation uses the atomic-formula constructor for R(t_1,...,t_k), consistently with the surrounding rule.
 
@@ -1610,7 +1720,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the undefined s(x)=s(y) with the declared postfix-successor notation x'=y' and added an adjacent sourcecorrection disclosure
 
-- Occurrences: OLP-0177; first-order-logic/beyond/second-order-logic; translation/content/first-order-logic/beyond/second-order-logic.tex:136-148; printed/PDF page pending
+- Occurrences: OLP-0177; first-order-logic/beyond/second-order-logic; translation/content/first-order-logic/beyond/second-order-logic.tex:148-148; printed/PDF page pending
 
 - Please double-check: Please double-check that the second arithmetic axiom uses the declared postfix successor on x and y, rather than the source sentence’s undefined s.
 
@@ -1620,7 +1730,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed only the stated type of the lambda-bound variable x from sigma to tau and added an adjacent sourcecorrection disclosure
 
-- Occurrences: OLP-0178; first-order-logic/beyond/higher-order-logic; translation/content/first-order-logic/beyond/higher-order-logic.tex:82-91; printed/PDF page pending
+- Occurrences: OLP-0178; first-order-logic/beyond/higher-order-logic; translation/content/first-order-logic/beyond/higher-order-logic.tex:91-91; printed/PDF page pending
 
 - Please double-check: Please double-check that the lambda-bound x is assigned type tau, matching formation rule (6), while s remains type sigma.
 
@@ -1630,7 +1740,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: read is at planning to work as is planning to work; preserved the contributor name, issue reference and intent; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0182; model-theory/model-theory; translation/content/model-theory/model-theory.tex:9-17; printed/PDF page pending
+- Occurrences: OLP-0182; model-theory/model-theory; translation/content/model-theory/model-theory.tex:17-17; printed/PDF page pending
 
 - Please double-check: Please double-check that the Telugu editorial reads the defective phrase as “is planning to work” while preserving the contributor and issue reference.
 
@@ -1640,7 +1750,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the nonempty-carrier condition required by the edition's structure definition; preserved the relation restriction; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0185; model-theory/basics/substructures; translation/content/model-theory/basics/substructures.tex:42-50; printed/PDF page pending
+- Occurrences: OLP-0185; model-theory/basics/substructures; translation/content/model-theory/basics/substructures.tex:49-49; printed/PDF page pending
 
 - Please double-check: Please double-check that the relation-only substructure remark requires N to be non-empty, consistently with OpenLogic’s structure definition.
 
@@ -1650,7 +1760,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed only the affected function interpretation from M to M-prime; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0187; model-theory/basics/isomorphism; translation/content/model-theory/basics/isomorphism.tex:92-101; printed/PDF page pending
+- Occurrences: OLP-0187; model-theory/basics/isomorphism; translation/content/model-theory/basics/isomorphism.tex:101-101; printed/PDF page pending
 
 - Please double-check: Please double-check that the value of the function term in M-prime uses the interpretation of f in M-prime.
 
@@ -1660,7 +1770,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored one closing parenthesis for the outer h application; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0187; model-theory/basics/isomorphism; translation/content/model-theory/basics/isomorphism.tex:103-114; printed/PDF page pending
+- Occurrences: OLP-0187; model-theory/basics/isomorphism; translation/content/model-theory/basics/isomorphism.tex:114-114; printed/PDF page pending
 
 - Please double-check: Please double-check that the first function-term equality closes the outer h application with exactly one restored parenthesis.
 
@@ -1670,7 +1780,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed the even-branch parametrization to n=2r+1 so its range obligations begin at b_0; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0189; model-theory/basics/partial-iso; translation/content/model-theory/basics/partial-iso.tex:64-76; printed/PDF page pending
+- Occurrences: OLP-0189; model-theory/basics/partial-iso; translation/content/model-theory/basics/partial-iso.tex:76-76; printed/PDF page pending
 
 - Please double-check: Please double-check that the even back-and-forth stages now add b_0, b_1, and so on rather than skipping b_0.
 
@@ -1680,7 +1790,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated the source's signature inventory directly and omitted only its conflicting purely relational label; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0189; model-theory/basics/partial-iso; translation/content/model-theory/basics/partial-iso.tex:130-146; printed/PDF page pending
+- Occurrences: OLP-0189; model-theory/basics/partial-iso; translation/content/model-theory/basics/partial-iso.tex:145-145; printed/PDF page pending
 
 - Please double-check: Please double-check that the finite-signature proposition states its predicate, constant, and function inventory without contradicting the earlier purely-relational definition.
 
@@ -1690,7 +1800,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named the common sequence length k and changed the atomic variable-list endpoint from n to k; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0189; model-theory/basics/partial-iso; translation/content/model-theory/basics/partial-iso.tex:163-179; printed/PDF page pending
+- Occurrences: OLP-0189; model-theory/basics/partial-iso; translation/content/model-theory/basics/partial-iso.tex:179-179; printed/PDF page pending
 
 - Please double-check: Please double-check that k is the sequence length while n remains the recursion and quantifier-rank index in I_n.
 
@@ -1710,7 +1820,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the empty-map and already-mapped cases, then retained the source's three order-position cases for a new point; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0190; model-theory/basics/dlo; translation/content/model-theory/basics/dlo.tex:42-65; printed/PDF page pending
+- Occurrences: OLP-0190; model-theory/basics/dlo; translation/content/model-theory/basics/dlo.tex:60-60; printed/PDF page pending
 
 - Please double-check: Please double-check that the dense-order Forth proof now covers both the empty partial map and an already-mapped point before its three new-point cases.
 
@@ -1720,7 +1830,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted the invariant-subset exercise to definability without additional parameters; preserved its automorphism and set-image equation; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0187; model-theory/basics/isomorphism; translation/content/model-theory/basics/isomorphism.tex:137-144; printed/PDF page pending
+- Occurrences: OLP-0187; model-theory/basics/isomorphism; translation/content/model-theory/basics/isomorphism.tex:143-143; printed/PDF page pending
 
 - Please double-check: Please double-check that the automorphism exercise is limited to parameter-free definability, so invariance under every automorphism is valid.
 
@@ -1730,7 +1840,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used a^n and a^m as the two operation arguments so they belong to the declared string domain; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0192; model-theory/models-of-arithmetic/introduction; translation/content/model-theory/models-of-arithmetic/introduction.tex:12-51; printed/PDF page pending
+- Occurrences: OLP-0192; model-theory/models-of-arithmetic/introduction; translation/content/model-theory/models-of-arithmetic/introduction.tex:39-41; printed/PDF page pending
 
 - Please double-check: Please double-check that the two operation arguments are strings a^n and a^m, while the displayed results remain a^(n+m) and a^(nm).
 
@@ -1740,7 +1850,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the length-order interpretation needed to complete the L_A structure and make the stated isomorphism true; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0192; model-theory/models-of-arithmetic/introduction; translation/content/model-theory/models-of-arithmetic/introduction.tex:12-51; printed/PDF page pending
+- Occurrences: OLP-0192; model-theory/models-of-arithmetic/introduction; translation/content/model-theory/models-of-arithmetic/introduction.tex:42-45; printed/PDF page pending
 
 - Please double-check: Please double-check that the added order on strings compares their exponents and completes exactly the claimed arithmetic-language structure.
 
@@ -1750,7 +1860,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored x as the first argument of the binary proof predicate; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0192; model-theory/models-of-arithmetic/introduction; translation/content/model-theory/models-of-arithmetic/introduction.tex:68-89; printed/PDF page pending
+- Occurrences: OLP-0192; model-theory/models-of-arithmetic/introduction; translation/content/model-theory/models-of-arithmetic/introduction.tex:83-86; printed/PDF page pending
 
 - Please double-check: Please double-check that x is restored as the first argument of the binary PA proof predicate in the existential witness formula.
 
@@ -1760,7 +1870,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used range rather than domain in the surjectivity argument; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0193; model-theory/models-of-arithmetic/standard-models; translation/content/model-theory/models-of-arithmetic/standard-models.tex:162-191; printed/PDF page pending
+- Occurrences: OLP-0193; model-theory/models-of-arithmetic/standard-models; translation/content/model-theory/models-of-arithmetic/standard-models.tex:187-190; printed/PDF page pending
 
 - Please double-check: Please double-check that failure of surjectivity is described as omission from the range, not the already total function domain.
 
@@ -1770,7 +1880,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: evaluated c in the expanded structure M^c rather than its reduct M; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0194; model-theory/models-of-arithmetic/non-standard-models; translation/content/model-theory/models-of-arithmetic/non-standard-models.tex:92-112; printed/PDF page pending
+- Occurrences: OLP-0194; model-theory/models-of-arithmetic/non-standard-models; translation/content/model-theory/models-of-arithmetic/non-standard-models.tex:104-107; printed/PDF page pending
 
 - Please double-check: Please double-check that the new constant c is evaluated in the expanded structure M^c rather than the reduct M.
 
@@ -1780,7 +1890,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: handled a finite subset with no c inequality before choosing a largest constrained numeral; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0194; model-theory/models-of-arithmetic/non-standard-models; translation/content/model-theory/models-of-arithmetic/non-standard-models.tex:114-143; printed/PDF page pending
+- Occurrences: OLP-0194; model-theory/models-of-arithmetic/non-standard-models; translation/content/model-theory/models-of-arithmetic/non-standard-models.tex:131-134; printed/PDF page pending
 
 - Please double-check: Please double-check that the finite-subset proof handles the case with no c-inequality before choosing a largest constrained numeral.
 
@@ -1800,7 +1910,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used y=a, the only non-standard element of K, rather than nonexistent b; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0195; model-theory/models-of-arithmetic/models-of-q; translation/content/model-theory/models-of-arithmetic/models-of-q.tex:97-122; printed/PDF page pending
+- Occurrences: OLP-0195; model-theory/models-of-arithmetic/models-of-q; translation/content/model-theory/models-of-arithmetic/models-of-q.tex:115-118; printed/PDF page pending
 
 - Please double-check: Please double-check that the last non-standard K case is y=a, since the domain contains no b.
 
@@ -1810,7 +1920,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the stray y by the branch's fixed second argument a; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0195; model-theory/models-of-arithmetic/models-of-q; translation/content/model-theory/models-of-arithmetic/models-of-q.tex:146-196; printed/PDF page pending
+- Occurrences: OLP-0195; model-theory/models-of-arithmetic/models-of-q; translation/content/model-theory/models-of-arithmetic/models-of-q.tex:189-192; printed/PDF page pending
 
 - Please double-check: Please double-check that the b-plus-a calculation ends with (b plus a)^succ rather than the source’s free y.
 
@@ -1820,7 +1930,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted the unique-predecessor claim to x unequal to zero; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0196; model-theory/models-of-arithmetic/models-of-pa; translation/content/model-theory/models-of-arithmetic/models-of-pa.tex:64-77; printed/PDF page pending
+- Occurrences: OLP-0196; model-theory/models-of-arithmetic/models-of-pa; translation/content/model-theory/models-of-arithmetic/models-of-pa.tex:72-76; printed/PDF page pending
 
 - Please double-check: Please double-check that the unique-predecessor assertion is restricted exactly to nonzero elements.
 
@@ -1840,7 +1950,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made denumerability conditional on the model being countable while retaining density and endpointlessness generally; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0196; model-theory/models-of-arithmetic/models-of-pa; translation/content/model-theory/models-of-arithmetic/models-of-pa.tex:261-293; printed/PDF page pending
+- Occurrences: OLP-0196; model-theory/models-of-arithmetic/models-of-pa; translation/content/model-theory/models-of-arithmetic/models-of-pa.tex:266-271; printed/PDF page pending
 
 - Please double-check: Please double-check that density and endpointlessness remain general while denumerability is conditional on a countable model.
 
@@ -1850,7 +1960,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: constrained x, the ordered pair's first component, rather than unrelated n; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0197; model-theory/models-of-arithmetic/computable-models; translation/content/model-theory/models-of-arithmetic/computable-models.tex:46-91; printed/PDF page pending
+- Occurrences: OLP-0197; model-theory/models-of-arithmetic/computable-models; translation/content/model-theory/models-of-arithmetic/computable-models.tex:72-75; printed/PDF page pending
 
 - Please double-check: Please double-check that the final set builder constrains x, the ordered pair’s first component, rather than unrelated n.
 
@@ -1860,7 +1970,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated that every computable PA model is standard and hence isomorphic to N; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0197; model-theory/models-of-arithmetic/computable-models; translation/content/model-theory/models-of-arithmetic/computable-models.tex:135-144; printed/PDF page pending
+- Occurrences: OLP-0197; model-theory/models-of-arithmetic/computable-models; translation/content/model-theory/models-of-arithmetic/computable-models.tex:138-143; printed/PDF page pending
 
 - Please double-check: Please double-check that Tennenbaum’s theorem rules out computable non-standard PA models and states uniqueness only up to isomorphism.
 
@@ -1880,7 +1990,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored H, the conjunction defined immediately before, in place of undefined delta; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0200; model-theory/interpolation/separation; translation/content/model-theory/interpolation/separation.tex:74-94; printed/PDF page pending
+- Occurrences: OLP-0200; model-theory/interpolation/separation; translation/content/model-theory/interpolation/separation.tex:82-85; printed/PDF page pending
 
 - Please double-check: Please double-check that the first separation proof restores H, the conjunction defined immediately above, rather than retaining the undefined delta.
 
@@ -1890,7 +2000,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: placed S in the existential macro's standard optional argument; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0200; model-theory/interpolation/separation; translation/content/model-theory/interpolation/separation.tex:104-114; printed/PDF page pending
+- Occurrences: OLP-0200; model-theory/interpolation/separation; translation/content/model-theory/interpolation/separation.tex:109-113; printed/PDF page pending
 
 - Please double-check: Please double-check that the existential macro places S in the same optional formula argument used by every adjacent occurrence.
 
@@ -1900,7 +2010,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: enumerated all sentences of the expanded languages required by the later maximality argument; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:41-54; printed/PDF page pending
+- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:48-53; printed/PDF page pending
 
 - Please double-check: Please double-check that the maximal-pair construction enumerates sentences of the expanded languages L-prime-1 and L-prime-2.
 
@@ -1920,7 +2030,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: transported P's M'_1 interpretation along h rather than invoking the nonexistent M'_2 interpretation; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:204-215; printed/PDF page pending
+- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:211-215; printed/PDF page pending
 
 - Please double-check: Please double-check that a predicate exclusive to L1 is transported from its M-prime-1 interpretation, which agrees with the following tuplewise clause.
 
@@ -1930,7 +2040,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: qualified the formula induction by transporting variable assignments along the established isomorphism; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:232-247; printed/PDF page pending
+- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:239-242; printed/PDF page pending
 
 - Please double-check: Please double-check that formula satisfaction across the two domains is compared only after variable assignments are transported along h.
 
@@ -1940,7 +2050,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the full if-and-only-if statement proved by the two directions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0202; model-theory/interpolation/definability; translation/content/model-theory/interpolation/definability.tex:72-81; printed/PDF page pending
+- Occurrences: OLP-0202; model-theory/interpolation/definability; translation/content/model-theory/interpolation/definability.tex:77-80; printed/PDF page pending
 
 - Please double-check: Please double-check that the Beth theorem is stated as the biconditional proved by its explicit-to-implicit and implicit-to-explicit directions.
 
@@ -1950,7 +2060,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the same Atom(P') constructor used in the adjacent entailments; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0202; model-theory/interpolation/definability; translation/content/model-theory/interpolation/definability.tex:104-115; printed/PDF page pending
+- Occurrences: OLP-0202; model-theory/interpolation/definability; translation/content/model-theory/interpolation/definability.tex:111-114; printed/PDF page pending
 
 - Please double-check: Please double-check that the P-prime atomic formula uses the same Atom constructor as all adjacent entailments.
 
@@ -1960,7 +2070,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: supplied the two omitted no-addition stabilization clauses required by the immediately following induction; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:41-81; printed/PDF page pending
+- Occurrences: OLP-0201; model-theory/interpolation/interpolation-proof; translation/content/model-theory/interpolation/interpolation-proof.tex:76-80; printed/PDF page pending
 
 - Please double-check: Please double-check that both recursive sequences explicitly remain unchanged whenever their respective addition condition fails.
 
@@ -1980,7 +2090,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: required finite-sublanguage membership for E; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:69-81; printed/PDF page pending
+- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:76-81; printed/PDF page pending
 
 - Please double-check: Please double-check that the Expansion Property places E in L of the finite sublanguage L-prime before later proofs use that membership.
 
@@ -1990,7 +2100,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made M-prime the renamed L-prime structure corresponding to M; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:85-99; printed/PDF page pending
+- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:95-99; printed/PDF page pending
 
 - Please double-check: Please double-check that the renamed L-prime structure M-prime corresponds to the original structure M, rather than to the language L.
 
@@ -2000,7 +2110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated the atomic-sentence base clause explicitly; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:100-115; printed/PDF page pending
+- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:110-115; printed/PDF page pending
 
 - Please double-check: Please double-check that the Boolean Property supplies the atomic-sentence base case using constants, without presupposing semantics for open formulas.
 
@@ -2010,7 +2120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: placed the quantified result F in the reduced language L-prime; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:116-129; printed/PDF page pending
+- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:125-129; printed/PDF page pending
 
 - Please double-check: Please double-check that binding and removing c places the resulting sentence F in L of the reduced language L-prime.
 
@@ -2020,7 +2130,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: defined the relativized fibre with X, the supplied interpretation of R; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:130-150; printed/PDF page pending
+- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:143-147; printed/PDF page pending
 
 - Please double-check: Please double-check that the relativized domain uses X, the supplied interpretation of the fresh predicate R, instead of the undefined interpretation of R in the original structure.
 
@@ -2030,7 +2140,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: required a nonempty fibre closed under original constant interpretations; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:151-160; printed/PDF page pending
+- Occurrences: OLP-0205; model-theory/lindstrom/abstract-logics; translation/content/model-theory/lindstrom/abstract-logics.tex:152-157; printed/PDF page pending
 
 - Please double-check: Please double-check that relativization is restricted to a nonempty fibre containing every original constant interpretation, exactly as required for an induced substructure.
 
@@ -2060,7 +2170,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: coded membership of the coordinate map in the chosen partial-isomorphism family; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0206; model-theory/lindstrom/ls-property; translation/content/model-theory/lindstrom/ls-property.tex:98-108; printed/PDF page pending
+- Occurrences: OLP-0206; model-theory/lindstrom/ls-property; translation/content/model-theory/lindstrom/ls-property.tex:104-109; printed/PDF page pending
 
 - Please double-check: Please double-check that I codes membership of the coordinate map sending each a_i to b_i in the chosen partial-isomorphism family.
 
@@ -2080,7 +2190,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: classified D-one as an abstract L-sentence and D-two as first-order; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0206; model-theory/lindstrom/ls-property; translation/content/model-theory/lindstrom/ls-property.tex:149-160; printed/PDF page pending
+- Occurrences: OLP-0206; model-theory/lindstrom/ls-property; translation/content/model-theory/lindstrom/ls-property.tex:157-161; printed/PDF page pending
 
 - Please double-check: Please double-check that D-one is an abstract L-sentence obtained by relativization and Boolean closure, while D-two alone is first-order.
 
@@ -2090,7 +2200,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added normality to the finite-rank lemma hypothesis; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:15-26; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:22-26; printed/PDF page pending
 
 - Please double-check: Please double-check that the finite-rank lemma explicitly assumes a normal abstract logic, as required to treat its first-order D inside L.
 
@@ -2100,7 +2210,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used A for the bounded first-order sentence variable; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:30-46; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:43-47; printed/PDF page pending
 
 - Please double-check: Please double-check that A, rather than the abstract sentence E, ranges over bounded-rank first-order sentences in the finite conjunction.
 
@@ -2110,7 +2220,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: selected finite representatives for the Boolean constructions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:47-55; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:52-56; printed/PDF page pending
 
 - Please double-check: Please double-check that the conjunctions and disjunction use one representative from each of finitely many equivalence classes, so they are genuine finite first-order formulas.
 
@@ -2120,7 +2230,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: repaired both D-N subscripts; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:57-68; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:66-69; printed/PDF page pending
 
 - Please double-check: Please double-check that both occurrences of D sub N enclose the full structure symbol N in the subscript.
 
@@ -2130,7 +2240,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added normality to the Lindstrom theorem hypothesis; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:72-81; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:77-82; printed/PDF page pending
 
 - Please double-check: Please double-check that the Lindström theorem explicitly assumes normality in addition to compactness and the Löwenheim--Skolem property.
 
@@ -2170,7 +2280,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the abstract satisfaction relation models-L in the coding sentence; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:155-167; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:168-171; printed/PDF page pending
 
 - Please double-check: Please double-check that the abstract sentence E is evaluated with models-L in both M_n and N_n clauses.
 
@@ -2180,7 +2290,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the fresh constant and finite type forcing a nonstandard index; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:169-184; printed/PDF page pending
+- Occurrences: OLP-0207; model-theory/lindstrom/lindstrom-proof; translation/content/model-theory/lindstrom/lindstrom-proof.tex:183-188; printed/PDF page pending
 
 - Please double-check: Please double-check that the fresh constant d and the full type of numeral inequalities force its value to be a nonstandard index after compactness.
 
@@ -2190,7 +2300,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the forward dependency from h(x) to h(x+1); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0211; computability/recursive-functions/primitive-recursion; translation/content/computability/recursive-functions/primitive-recursion.tex:22-25; printed/PDF page pending
+- Occurrences: OLP-0211; computability/recursive-functions/primitive-recursion; translation/content/computability/recursive-functions/primitive-recursion.tex:25-25; printed/PDF page pending
 
 - Please double-check: Please double-check that the motivating recursion proceeds from h(x) to h(x+1), consistently with every adjacent example and defining equation.
 
@@ -2200,7 +2310,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored n-1 as the final argument index of the n-place function h; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0212; computability/recursive-functions/composition; translation/content/computability/recursive-functions/composition.tex:24-29; printed/PDF page pending
+- Occurrences: OLP-0212; computability/recursive-functions/composition; translation/content/computability/recursive-functions/composition.tex:29-29; printed/PDF page pending
 
 - Please double-check: Please double-check that the composed n-place function h retains arguments x_0 through x_{n-1}, while k continues to count the inner functions supplied to f.
 
@@ -2210,7 +2320,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the title with the primitive-recursive-function meaning used throughout the section; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0213; computability/recursive-functions/pr-functions; translation/content/computability/recursive-functions/pr-functions.tex:10-11; printed/PDF page pending
+- Occurrences: OLP-0213; computability/recursive-functions/pr-functions; translation/content/computability/recursive-functions/pr-functions.tex:11-11; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired title denotes primitive recursive functions, not functions named “primitive recursion.”
 
@@ -2220,7 +2330,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made the construction cumulative by retaining S_i inside S_{i+1}; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0213; computability/recursive-functions/pr-functions; translation/content/computability/recursive-functions/pr-functions.tex:69-79; printed/PDF page pending
+- Occurrences: OLP-0213; computability/recursive-functions/pr-functions; translation/content/computability/recursive-functions/pr-functions.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check that every stage S_{i+1} retains S_i and adds the one-step compositions and primitive recursions, so the union is the intended closure.
 
@@ -2230,7 +2340,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored n as the projection arity symbol used by the adjacent definition; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0212; computability/recursive-functions/composition; translation/content/computability/recursive-functions/composition.tex:37-42; printed/PDF page pending
+- Occurrences: OLP-0212; computability/recursive-functions/composition; translation/content/computability/recursive-functions/composition.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check that the projection family is indexed by its n argument places in the naming sentence, matching the adjacent definition.
 
@@ -2240,7 +2350,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used const_2 in the doubling construction, matching the stated function and displayed composition; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0216; computability/recursive-functions/examples; translation/content/computability/recursive-functions/examples.tex:13-23; printed/PDF page pending
+- Occurrences: OLP-0216; computability/recursive-functions/examples; translation/content/computability/recursive-functions/examples.tex:23-23; printed/PDF page pending
 
 - Please double-check: Please double-check that the doubling construction uses const_2 rather than the unrestricted const_n, matching f(x)=2 times x and the displayed composition.
 
@@ -2250,7 +2360,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named the displayed x less-than-or-equal y relation correctly; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0217; computability/recursive-functions/pr-relations; translation/content/computability/recursive-functions/pr-relations.tex:38-46; printed/PDF page pending
+- Occurrences: OLP-0217; computability/recursive-functions/pr-relations; translation/content/computability/recursive-functions/pr-relations.tex:46-46; printed/PDF page pending
 
 - Please double-check: Please double-check that the displayed x less-than-or-equal y relation is named non-strict order rather than strict less-than.
 
@@ -2260,7 +2370,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: preserved vec x as the parameter vector in the third case; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0218; computability/recursive-functions/bounded-minimization; translation/content/computability/recursive-functions/bounded-minimization.tex:42-51; printed/PDF page pending
+- Occurrences: OLP-0218; computability/recursive-functions/bounded-minimization; translation/content/computability/recursive-functions/bounded-minimization.tex:51-51; printed/PDF page pending
 
 - Please double-check: Please double-check that the third successor-bound case preserves the parameter vector x used by the relation and the other two cases.
 
@@ -2270,7 +2380,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: described the remainder when y is divided by x; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0219; computability/recursive-functions/primes; translation/content/computability/recursive-functions/primes.tex:12-28; printed/PDF page pending
+- Occurrences: OLP-0219; computability/recursive-functions/primes; translation/content/computability/recursive-functions/primes.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check that x divides y is explained through the remainder when y is divided by x, not the reverse operation.
 
@@ -2280,7 +2390,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: separated the nextPrime function name from its argument in both malformed occurrences; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0219; computability/recursive-functions/primes; translation/content/computability/recursive-functions/primes.tex:48-65; printed/PDF page pending
+- Occurrences: OLP-0219; computability/recursive-functions/primes; translation/content/computability/recursive-functions/primes.tex:65-65; printed/PDF page pending
 
 - Please double-check: Please double-check that nextPrime is typeset as a function name followed by its argument in both repaired occurrences.
 
@@ -2290,7 +2400,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: handled x=0 and x=1 directly before applying the prime-product argument at x at least 2; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0219; computability/recursive-functions/primes; translation/content/computability/recursive-functions/primes.tex:67-80; printed/PDF page pending
+- Occurrences: OLP-0219; computability/recursive-functions/primes; translation/content/computability/recursive-functions/primes.tex:80-80; printed/PDF page pending
 
 - Please double-check: Please double-check that x=0 and x=1 are discharged directly before the Euclid product proof assumes a largest prime at most x.
 
@@ -2300,7 +2410,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the malformed empty-tuple application with the asserted sequence-to-code mapping; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0220; computability/recursive-functions/sequences; translation/content/computability/recursive-functions/sequences.tex:26-35; printed/PDF page pending
+- Occurrences: OLP-0220; computability/recursive-functions/sequences; translation/content/computability/recursive-functions/sequences.tex:35-35; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired map explicitly sends a finite tuple to its numeric sequence code and states the injective direction correctly.
 
@@ -2320,7 +2430,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: described the cumulative construction as containing subtrees at distance at most n; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0221; computability/recursive-functions/trees; translation/content/computability/recursive-functions/trees.tex:36-47; printed/PDF page pending
+- Occurrences: OLP-0221; computability/recursive-functions/trees; translation/content/computability/recursive-functions/trees.tex:47-47; printed/PDF page pending
 
 - Please double-check: Please double-check that hSubtreeSeq is described cumulatively as listing subtrees at distance at most n, matching its recurrence.
 
@@ -2330,7 +2440,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used an empty base and added the kth entry in the k-to-k+1 step, so the length call stays in range; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0221; computability/recursive-functions/trees; translation/content/computability/recursive-functions/trees.tex:48-59; printed/PDF page pending
+- Occurrences: OLP-0221; computability/recursive-functions/trees; translation/content/computability/recursive-functions/trees.tex:59-59; printed/PDF page pending
 
 - Please double-check: Please double-check that the sequence fold starts empty and appends indices 0 through k-1, so the length call never reads past the sequence.
 
@@ -2350,7 +2460,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used e consistently as the program and machine-description index; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0232; computability/computability-theory/s-m-n; translation/content/computability/computability-theory/s-m-n.tex:31-41; printed/PDF page pending
+- Occurrences: OLP-0232; computability/computability-theory/s-m-n; translation/content/computability/computability-theory/s-m-n.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check that e remains the program or machine-description index throughout the s-m-n explanation.
 
@@ -2360,7 +2470,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated that the partial function is universal for all partial computable functions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0234; computability/computability-theory/no-universal-function; translation/content/computability/computability-theory/no-universal-function.tex:12-15; printed/PDF page pending
+- Occurrences: OLP-0234; computability/computability-theory/no-universal-function; translation/content/computability/computability-theory/no-universal-function.tex:15-15; printed/PDF page pending
 
 - Please double-check: Please double-check that the opening contrast says the partial function is universal, not total, for all partial computable functions.
 
@@ -2370,7 +2480,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: attributed the zero-value definedness condition to g rather than the assumed-total h; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0235; computability/computability-theory/halting-problem; translation/content/computability/computability-theory/halting-problem.tex:67-80; printed/PDF page pending
+- Occurrences: OLP-0235; computability/computability-theory/halting-problem; translation/content/computability/computability-theory/halting-problem.tex:80-80; printed/PDF page pending
 
 - Please double-check: Please double-check that the second halting proof attributes definedness to g and treats the assumed computable h as total.
 
@@ -2400,7 +2510,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used (z)_0 as the argument whose computation code is (z)_1; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0239; computability/computability-theory/equiv-ce-defs; translation/content/computability/computability-theory/equiv-ce-defs.tex:76-82; printed/PDF page pending
+- Occurrences: OLP-0239; computability/computability-theory/equiv-ce-defs; translation/content/computability/computability-theory/equiv-ce-defs.tex:82-82; printed/PDF page pending
 
 - Please double-check: Please double-check that the reverse range proof evaluates cfind_e at (z)_0, the input encoded by the displayed computation pair.
 
@@ -2420,7 +2530,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used d in the two T atoms and in the statement identifying the computation defined exactly on A; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0242; computability/computability-theory/complement-ce; translation/content/computability/computability-theory/complement-ce.tex:28-41; printed/PDF page pending
+- Occurrences: OLP-0242; computability/computability-theory/complement-ce; translation/content/computability/computability-theory/complement-ce.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check that the complement proof uses d, not e, in T(d,x,h(x)) because cfind_d has domain A.
 
@@ -2430,7 +2540,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the already defined d,e pair and associated d with A; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0242; computability/computability-theory/complement-ce; translation/content/computability/computability-theory/complement-ce.tex:44-50; printed/PDF page pending
+- Occurrences: OLP-0242; computability/computability-theory/complement-ce; translation/content/computability/computability-theory/complement-ce.tex:50-50; printed/PDF page pending
 
 - Please double-check: Please double-check that the informal parallel-search explanation consistently uses the already assigned indices d and e rather than introducing e and f.
 
@@ -2440,7 +2550,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the accidental repeated word; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0243; computability/computability-theory/reducibility; translation/content/computability/computability-theory/reducibility.tex:30-37; printed/PDF page pending
+- Occurrences: OLP-0243; computability/computability-theory/reducibility; translation/content/computability/computability-theory/reducibility.tex:37-37; printed/PDF page pending
 
 - Please double-check: Please double-check that removing the duplicated word “notion” leaves the intended reducibility claim unchanged.
 
@@ -2450,7 +2560,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the intended is-unsolvable claim; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0243; computability/computability-theory/reducibility; translation/content/computability/computability-theory/reducibility.tex:34-38; printed/PDF page pending
+- Occurrences: OLP-0243; computability/computability-theory/reducibility; translation/content/computability/computability-theory/reducibility.tex:38-38; printed/PDF page pending
 
 - Please double-check: Please double-check that “in unsolvable” is treated as the local typo “is unsolvable,” matching the cited halting result.
 
@@ -2460,7 +2570,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: kept program index e before input x in the W_e characterization; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0243; computability/computability-theory/reducibility; translation/content/computability/computability-theory/reducibility.tex:39-49; printed/PDF page pending
+- Occurrences: OLP-0243; computability/computability-theory/reducibility; translation/content/computability/computability-theory/reducibility.tex:49-49; printed/PDF page pending
 
 - Please double-check: Please double-check that the W_e characterization of K_0 uses the ordered pair <e,x>, in the same order as its defining computation.
 
@@ -2470,7 +2580,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the intended says-that introduction; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0244; computability/computability-theory/prop-reduce; translation/content/computability/computability-theory/prop-reduce.tex:12-19; printed/PDF page pending
+- Occurrences: OLP-0244; computability/computability-theory/prop-reduce; translation/content/computability/computability-theory/prop-reduce.tex:19-19; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired sentence says the first proposition establishes transitivity of many-one reducibility.
 
@@ -2480,7 +2590,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: typed f as Nat-to-Nat while naming A and B as the reduced sets; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0244; computability/computability-theory/prop-reduce; translation/content/computability/computability-theory/prop-reduce.tex:73-76; printed/PDF page pending
+- Occurrences: OLP-0244; computability/computability-theory/prop-reduce; translation/content/computability/computability-theory/prop-reduce.tex:76-76; printed/PDF page pending
 
 - Please double-check: Please double-check that a many-one reduction is typed f: N to N, not merely f: A to B, so the characteristic-function composition is well formed.
 
@@ -2500,7 +2610,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the intended procedural sequence; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0247; computability/computability-theory/total; translation/content/computability/computability-theory/total.tex:34-40; printed/PDF page pending
+- Occurrences: OLP-0247; computability/computability-theory/total; translation/content/computability/computability-theory/total.tex:40-40; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired procedural sentence first simulates cfind_x(x) and returns zero exactly if that computation halts.
 
@@ -2510,7 +2620,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made the conditional scope explicitly require both values to be defined; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0248; computability/computability-theory/rice-theorem; translation/content/computability/computability-theory/rice-theorem.tex:106-116; printed/PDF page pending
+- Occurrences: OLP-0248; computability/computability-theory/rice-theorem; translation/content/computability/computability-theory/rice-theorem.tex:116-116; printed/PDF page pending
 
 - Please double-check: Please double-check that the fourth Rice-theorem example asserts strict increase only when both displayed function values are defined.
 
@@ -2530,7 +2640,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named q_0 explicitly in the inconsistent sentence; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0255; turing-machines/machines-computations/representing-tms; translation/content/turing-machines/machines-computations/representing-tms.tex:83-89; printed/PDF page pending
+- Occurrences: OLP-0255; turing-machines/machines-computations/representing-tms; translation/content/turing-machines/machines-computations/representing-tms.tex:88-88; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURMAC-001 is mathematically precise and idiomatic.
 
@@ -2540,7 +2650,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used D and stated its three allowed values; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0256; turing-machines/machines-computations/turing-machines; translation/content/turing-machines/machines-computations/turing-machines.tex:39-45; printed/PDF page pending
+- Occurrences: OLP-0256; turing-machines/machines-computations/turing-machines; translation/content/turing-machines/machines-computations/turing-machines.tex:45-45; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURMAC-002 is mathematically precise and idiomatic.
 
@@ -2550,7 +2660,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated that input begins immediately to the right of the left-end marker; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0257; turing-machines/machines-computations/configuration; translation/content/turing-machines/machines-computations/configuration.tex:55-58; printed/PDF page pending
+- Occurrences: OLP-0257; turing-machines/machines-computations/configuration; translation/content/turing-machines/machines-computations/configuration.tex:58-58; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURMAC-003 is mathematically precise and idiomatic.
 
@@ -2570,7 +2680,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retargeted the q_0 stroke loop to q_0; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0258; turing-machines/machines-computations/unary-numbers; translation/content/turing-machines/machines-computations/unary-numbers.tex:53-62; printed/PDF page pending
+- Occurrences: OLP-0258; turing-machines/machines-computations/unary-numbers; translation/content/turing-machines/machines-computations/unary-numbers.tex:62-62; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURMAC-005 is mathematically precise and idiomatic.
 
@@ -2580,7 +2690,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retargeted the copied q_0 stroke loop to q_0; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0260; turing-machines/machines-computations/disciplined-machines; translation/content/turing-machines/machines-computations/disciplined-machines.tex:63-74; printed/PDF page pending
+- Occurrences: OLP-0260; turing-machines/machines-computations/disciplined-machines; translation/content/turing-machines/machines-computations/disciplined-machines.tex:74-74; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURMAC-006 is mathematically precise and idiomatic.
 
@@ -2590,7 +2700,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted the first case to defined component transitions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0261; turing-machines/machines-computations/combining-machines; translation/content/turing-machines/machines-computations/combining-machines.tex:35-43; printed/PDF page pending
+- Occurrences: OLP-0261; turing-machines/machines-computations/combining-machines; translation/content/turing-machines/machines-computations/combining-machines.tex:43-43; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURMAC-007 is mathematically precise and idiomatic.
 
@@ -2610,7 +2720,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the intended cannot-be-effectively-decided claim; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0265; turing-machines/undecidability/introduction; translation/content/turing-machines/undecidability/introduction.tex:43-51; printed/PDF page pending
+- Occurrences: OLP-0265; turing-machines/undecidability/introduction; translation/content/turing-machines/undecidability/introduction.tex:49-49; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-001 is mathematically precise and idiomatic.
 
@@ -2620,7 +2730,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: referred simply to machine M; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0265; turing-machines/undecidability/introduction; translation/content/turing-machines/undecidability/introduction.tex:69-78; printed/PDF page pending
+- Occurrences: OLP-0265; turing-machines/undecidability/introduction; translation/content/turing-machines/undecidability/introduction.tex:74-74; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-002 is mathematically precise and idiomatic.
 
@@ -2630,7 +2740,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: asked why every Turing-computable function is computed by a standard machine; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0266; turing-machines/undecidability/enumerating-tms; translation/content/turing-machines/undecidability/enumerating-tms.tex:138-145; printed/PDF page pending
+- Occurrences: OLP-0266; turing-machines/undecidability/enumerating-tms; translation/content/turing-machines/undecidability/enumerating-tms.tex:143-143; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-003 is mathematically precise and idiomatic.
 
@@ -2640,7 +2750,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: completed the first-element premise and retained the erasure-and-halt conclusion; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0267; turing-machines/undecidability/universal-tm; translation/content/turing-machines/undecidability/universal-tm.tex:42-50; printed/PDF page pending
+- Occurrences: OLP-0267; turing-machines/undecidability/universal-tm; translation/content/turing-machines/undecidability/universal-tm.tex:48-48; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-004 is mathematically precise and idiomatic.
 
@@ -2650,7 +2760,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated h's values and reserved halting language for a computing machine; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0269; turing-machines/undecidability/decision-problem; translation/content/turing-machines/undecidability/decision-problem.tex:27-34; printed/PDF page pending
+- Occurrences: OLP-0269; turing-machines/undecidability/decision-problem; translation/content/turing-machines/undecidability/decision-problem.tex:32-32; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-005 is mathematically precise and idiomatic.
 
@@ -2670,7 +2780,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored !T(M,w); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:31-43; printed/PDF page pending
+- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-007 is mathematically precise and idiomatic.
 
@@ -2680,7 +2790,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named machine M rather than sentence metavariable T; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:45-58; printed/PDF page pending
+- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:56-56; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-008 is mathematically precise and idiomatic.
 
@@ -2690,7 +2800,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used chosen q,sigma as the premise, distinct bound q',sigma' in the disjunction and restored Obj; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:80-100; printed/PDF page pending
+- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:98-98; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-009 is mathematically precise and idiomatic.
 
@@ -2720,7 +2830,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made the unchanged conjunction explicitly range over i not equal to m; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:162-176; printed/PDF page pending
+- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:168-168; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-012 is mathematically precise and idiomatic.
 
@@ -2730,7 +2840,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used A(x',y), q/q' and excluded the old written-square conjunct; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:207-245; printed/PDF page pending
+- Occurrences: OLP-0271; turing-machines/undecidability/verification; translation/content/turing-machines/undecidability/verification.tex:235-235; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-013 is mathematically precise and idiomatic.
 
@@ -2750,7 +2860,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored q_0 and M'' in the one-state M'' exercise; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0273; turing-machines/undecidability/trakhtenbrot; translation/content/turing-machines/undecidability/trakhtenbrot.tex:66-85; printed/PDF page pending
+- Occurrences: OLP-0273; turing-machines/undecidability/trakhtenbrot; translation/content/turing-machines/undecidability/trakhtenbrot.tex:84-84; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-015 is mathematically precise and idiomatic.
 
@@ -2760,7 +2870,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added B(y') to the nonzero branch and used A(x',y); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0273; turing-machines/undecidability/trakhtenbrot; translation/content/turing-machines/undecidability/trakhtenbrot.tex:112-135; printed/PDF page pending
+- Occurrences: OLP-0273; turing-machines/undecidability/trakhtenbrot; translation/content/turing-machines/undecidability/trakhtenbrot.tex:134-134; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTETURUND-016 is mathematically precise and idiomatic.
 
@@ -2790,7 +2900,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the intended plural logical assumptions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:47-52; printed/PDF page pending
+- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:51-51; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-001 is mathematically precise and idiomatic.
 
@@ -2800,7 +2910,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the intended plural mathematical objects; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:89-94; printed/PDF page pending
+- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:93-93; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-002 is mathematically precise and idiomatic.
 
@@ -2810,7 +2920,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used a complete past-tense contribution claim; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:98-103; printed/PDF page pending
+- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:102-102; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-003 is mathematically precise and idiomatic.
 
@@ -2820,7 +2930,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the controlling consistency, effective-axiomatization and strength hypotheses and limited the consistency consequence to non-provability; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:167-173; printed/PDF page pending
+- Occurrences: OLP-0276; incompleteness/introduction/historical-background; translation/content/incompleteness/introduction/historical-background.tex:174-174; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-004 is mathematically precise and idiomatic.
 
@@ -2830,7 +2940,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated directly that the eight sentences are the axioms; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:113-119; printed/PDF page pending
+- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:118-118; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-005 is mathematically precise and idiomatic.
 
@@ -2840,7 +2950,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored y_1 through y_n in the base, successor and conclusion occurrences of A; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:121-131; printed/PDF page pending
+- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:131-131; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-006 is mathematically precise and idiomatic.
 
@@ -2850,7 +2960,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the plural possessive sense; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:254-262; printed/PDF page pending
+- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:261-261; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-007 is mathematically precise and idiomatic.
 
@@ -2860,7 +2970,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the controlling in-Gamma phrase in the introductory sentence; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:275-285; printed/PDF page pending
+- Occurrences: OLP-0277; incompleteness/introduction/definitions; translation/content/incompleteness/introduction/definitions.tex:285-285; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-008 is mathematically precise and idiomatic.
 
@@ -2870,7 +2980,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: stated that the proof was generalized to depend only on the isolated features; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0278; incompleteness/introduction/overview; translation/content/incompleteness/introduction/overview.tex:25-30; printed/PDF page pending
+- Occurrences: OLP-0278; incompleteness/introduction/overview; translation/content/incompleteness/introduction/overview.tex:30-30; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-009 is mathematically precise and idiomatic.
 
@@ -2880,7 +2990,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: preserved the raw OpenLogic token identity and rendered the correct infinitive sense; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0278; incompleteness/introduction/overview; translation/content/incompleteness/introduction/overview.tex:72-82; printed/PDF page pending
+- Occurrences: OLP-0278; incompleteness/introduction/overview; translation/content/incompleteness/introduction/overview.tex:83-83; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-010 is mathematically precise and idiomatic.
 
@@ -2890,7 +3000,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the intended singular agreement; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0279; incompleteness/introduction/undecidability; translation/content/incompleteness/introduction/undecidability.tex:13-18; printed/PDF page pending
+- Occurrences: OLP-0279; incompleteness/introduction/undecidability; translation/content/incompleteness/introduction/undecidability.tex:18-18; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-011 is mathematically precise and idiomatic.
 
@@ -2900,7 +3010,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the subscript n in both diagonal formula occurrences; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0279; incompleteness/introduction/undecidability; translation/content/incompleteness/introduction/undecidability.tex:38-45; printed/PDF page pending
+- Occurrences: OLP-0279; incompleteness/introduction/undecidability; translation/content/incompleteness/introduction/undecidability.tex:45-45; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-012 is mathematically precise and idiomatic.
 
@@ -2920,7 +3030,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the intended satisfy sense; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0279; incompleteness/introduction/undecidability; translation/content/incompleteness/introduction/undecidability.tex:146-152; printed/PDF page pending
+- Occurrences: OLP-0279; incompleteness/introduction/undecidability; translation/content/incompleteness/introduction/undecidability.tex:157-157; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINCINT-014 is mathematically precise and idiomatic.
 
@@ -2930,7 +3040,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered one arithmetized substitution function with singular agreement; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0281; incompleteness/arithmetization-syntax/introduction; translation/content/incompleteness/arithmetization-syntax/introduction.tex:60-67; printed/PDF page pending
+- Occurrences: OLP-0281; incompleteness/arithmetization-syntax/introduction; translation/content/incompleteness/arithmetization-syntax/introduction.tex:67-67; printed/PDF page pending
 
 - Please double-check: Please double-check that the arithmetized substitution construction is singular throughout and maps the three input codes k, l and m to the output code n.
 
@@ -2940,7 +3050,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: quantified j together with n and z in formation clause (3); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0283; incompleteness/arithmetization-syntax/coding-terms; translation/content/incompleteness/arithmetization-syntax/coding-terms.tex:63-74; printed/PDF page pending
+- Occurrences: OLP-0283; incompleteness/arithmetization-syntax/coding-terms; translation/content/incompleteness/arithmetization-syntax/coding-terms.tex:59-74; printed/PDF page pending; OLP-0283; incompleteness/arithmetization-syntax/coding-terms; translation/content/incompleteness/arithmetization-syntax/coding-terms.tex:76-80; printed/PDF page pending
 
 - Please double-check: Please double-check that the term-formation clause explicitly quantifies the function-symbol index j together with n and z.
 
@@ -2950,7 +3060,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the false sequence-code-below-x claim with the bounded formation-sequence argument from the term proof; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0284; incompleteness/arithmetization-syntax/coding-formulas; translation/content/incompleteness/arithmetization-syntax/coding-formulas.tex:47-55; printed/PDF page pending
+- Occurrences: OLP-0284; incompleteness/arithmetization-syntax/coding-formulas; translation/content/incompleteness/arithmetization-syntax/coding-formulas.tex:57-57; printed/PDF page pending
 
 - Please double-check: Please double-check that the formula-formation proof uses the valid bounded sequence-code argument from the term proof rather than claiming that the whole sequence code is below its final formula code.
 
@@ -2960,7 +3070,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the unmatched right parenthesis from the expanded initial-sequent code; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:86-91; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:93-93; printed/PDF page pending
 
 - Please double-check: Please double-check that both repaired LK Gödel codes have balanced parentheses and agree with the displayed conclusion and the definition of p_0.
 
@@ -2970,7 +3080,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used EndSequent for the projection definition and all later calls; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:94-102; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:104-104; printed/PDF page pending
 
 - Please double-check: Please double-check that EndSequent is the single projection name used in its definition and every subsequent rule and proof predicate.
 
@@ -2980,7 +3090,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: called the defined InitSeq predicate in Correct(p); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:201-209; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:122-135; printed/PDF page pending; OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:137-141; printed/PDF page pending; OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:185-219; printed/PDF page pending
 
 - Please double-check: Please double-check that the final LK correctness formula calls the defined InitSeq predicate rather than an undefined InitialSeq predicate.
 
@@ -2990,7 +3100,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: referred to p rather than undefined d in the explanation; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:210-213; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:218-218; printed/PDF page pending
 
 - Please double-check: Please double-check that the explanation of Correct refers to the end-sequent of p, matching the displayed formula and proposition.
 
@@ -3000,7 +3110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used p consistently in the proposition, proof sentence and subtree formula; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:235-245; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:236-240; printed/PDF page pending; OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:242-252; printed/PDF page pending
 
 - Please double-check: Please double-check that the primitive-recursiveness proof calls Deriv(p), consistently with its quantified subtree formula and proposition.
 
@@ -3010,7 +3120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: equated the sole right-side formula code with y rather than the derivation code x; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:264-273; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:279-279; printed/PDF page pending
 
 - Please double-check: Please double-check that the sole right-side formula code is equated with y, the Gödel number of A, rather than x, the derivation code.
 
@@ -3020,7 +3130,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: scoped the sentence test over the complete disjunction of rule and assumption cases; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0287; incompleteness/arithmetization-syntax/proofs-in-nd; translation/content/incompleteness/arithmetization-syntax/proofs-in-nd.tex:217-225; printed/PDF page pending
+- Occurrences: OLP-0287; incompleteness/arithmetization-syntax/proofs-in-nd; translation/content/incompleteness/arithmetization-syntax/proofs-in-nd.tex:225-225; printed/PDF page pending
 
 - Please double-check: Please double-check that Sent(EndFmla(d)) is conjoined with the complete disjunction of every natural-deduction correctness case.
 
@@ -3030,7 +3140,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: indexed immediate subderivation codes at j+1 after the arity field; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0287; incompleteness/arithmetization-syntax/proofs-in-nd; translation/content/incompleteness/arithmetization-syntax/proofs-in-nd.tex:287-297; printed/PDF page pending
+- Occurrences: OLP-0287; incompleteness/arithmetization-syntax/proofs-in-nd; translation/content/incompleteness/arithmetization-syntax/proofs-in-nd.tex:297-297; printed/PDF page pending
 
 - Please double-check: Please double-check that Subderiv searches tuple positions j+1 for j below the recorded arity, thereby covering exactly positions 1 through (d-prime)_0.
 
@@ -3040,7 +3150,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: quantified j below i and described the constant code c as bounded by line j; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0288; incompleteness/arithmetization-syntax/proofs-in-ax; translation/content/incompleteness/arithmetization-syntax/proofs-in-ax.tex:115-139; printed/PDF page pending
+- Occurrences: OLP-0288; incompleteness/arithmetization-syntax/proofs-in-ax; translation/content/incompleteness/arithmetization-syntax/proofs-in-ax.tex:141-141; printed/PDF page pending
 
 - Please double-check: Please double-check that the QR_1 test existentially binds a preceding-line index j<i and that the bounded symbol is c, the constant appearing on that line.
 
@@ -3050,7 +3160,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: called hCond(s,y,n) in the recursive clause rather than undefined three-argument Cond; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0288; incompleteness/arithmetization-syntax/proofs-in-ax; translation/content/incompleteness/arithmetization-syntax/proofs-in-ax.tex:205-215; printed/PDF page pending
+- Occurrences: OLP-0288; incompleteness/arithmetization-syntax/proofs-in-ax; translation/content/incompleteness/arithmetization-syntax/proofs-in-ax.tex:219-219; printed/PDF page pending
 
 - Please double-check: Please double-check that the recursive hCond clause calls hCond(s,y,n), while Cond remains only the two-argument wrapper introduced afterwards.
 
@@ -3060,7 +3170,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: closed the Correct predicate call in the bounded-universal matrix; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:244-249; printed/PDF page pending
+- Occurrences: OLP-0286; incompleteness/arithmetization-syntax/proofs-in-lk; translation/content/incompleteness/arithmetization-syntax/proofs-in-lk.tex:250-250; printed/PDF page pending
 
 - Please double-check: Please double-check that the unary Correct call in the LK Deriv definition is closed before the bounded-universal body is closed.
 
@@ -3070,7 +3180,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used A_f consistently in the lemma; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0291; incompleteness/representability-in-q/representable-comp; translation/content/incompleteness/representability-in-q/representable-comp.tex:16-23; printed/PDF page pending
+- Occurrences: OLP-0291; incompleteness/representability-in-q/representable-comp; translation/content/incompleteness/representability-in-q/representable-comp.tex:23-23; printed/PDF page pending
 
 - Please double-check: Please double-check that the representing formula is named A_f consistently in the lemma.
 
@@ -3080,7 +3190,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the Th(Q) proves prefix before the universal formula; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0291; incompleteness/representability-in-q/representable-comp; translation/content/incompleteness/representability-in-q/representable-comp.tex:40-48; printed/PDF page pending
+- Occurrences: OLP-0291; incompleteness/representability-in-q/representable-comp; translation/content/incompleteness/representability-in-q/representable-comp.tex:48-48; printed/PDF page pending
 
 - Please double-check: Please double-check that the restored Th(Q)-proves prefix makes the use of representability clause (b) explicit.
 
@@ -3090,7 +3200,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used h(vector x,y) from the defining equations; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0293; incompleteness/representability-in-q/prim-rec; translation/content/incompleteness/representability-in-q/prim-rec.tex:12-20; printed/PDF page pending
+- Occurrences: OLP-0293; incompleteness/representability-in-q/prim-rec; translation/content/incompleteness/representability-in-q/prim-rec.tex:20-20; printed/PDF page pending
 
 - Please double-check: Please double-check that the primitive-recursion prose uses h(vector x,y), matching the displayed defining equations.
 
@@ -3100,7 +3210,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the defined Char{=} and A_{Char{=}} notation throughout; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0294; incompleteness/representability-in-q/basic-representable; translation/content/incompleteness/representability-in-q/basic-representable.tex:112-137; printed/PDF page pending
+- Occurrences: OLP-0294; incompleteness/representability-in-q/basic-representable; translation/content/incompleteness/representability-in-q/basic-representable.tex:53-68; printed/PDF page pending; OLP-0294; incompleteness/representability-in-q/basic-representable; translation/content/incompleteness/representability-in-q/basic-representable.tex:107-115; printed/PDF page pending; OLP-0294; incompleteness/representability-in-q/basic-representable; translation/content/incompleteness/representability-in-q/basic-representable.tex:117-126; printed/PDF page pending; OLP-0294; incompleteness/representability-in-q/basic-representable; translation/content/incompleteness/representability-in-q/basic-representable.tex:128-138; printed/PDF page pending
 
 - Please double-check: Please double-check that the equality characteristic-function notation is consistently Char{=} and A_{Char{=}}.
 
@@ -3110,7 +3220,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: placed all g_i and A_f conjuncts inside the balanced existential scope; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0295; incompleteness/representability-in-q/composition-representable; translation/content/incompleteness/representability-in-q/composition-representable.tex:74-91; printed/PDF page pending
+- Occurrences: OLP-0295; incompleteness/representability-in-q/composition-representable; translation/content/incompleteness/representability-in-q/composition-representable.tex:91-91; printed/PDF page pending
 
 - Please double-check: Please double-check that every g_i conjunct and the A_f conjunct lie inside the balanced existential scope.
 
@@ -3120,7 +3230,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the first duplicated prop:rep2 reference with prop:rep1; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0295; incompleteness/representability-in-q/composition-representable; translation/content/incompleteness/representability-in-q/composition-representable.tex:96-102; printed/PDF page pending
+- Occurrences: OLP-0295; incompleteness/representability-in-q/composition-representable; translation/content/incompleteness/representability-in-q/composition-representable.tex:102-102; printed/PDF page pending
 
 - Please double-check: Please double-check that the two composition exercises now refer to prop:rep1 and prop:rep2 respectively.
 
@@ -3130,7 +3240,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the successor-of-hypothesis equation and both Q5 rewrites while retaining step5 and step6; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0296; incompleteness/representability-in-q/minimization-representable; translation/content/incompleteness/representability-in-q/minimization-representable.tex:49-62; printed/PDF page pending
+- Occurrences: OLP-0296; incompleteness/representability-in-q/minimization-representable; translation/content/incompleteness/representability-in-q/minimization-representable.tex:62-62; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired induction step uses the successor of the induction hypothesis and the two required Q5 rewrites.
 
@@ -3140,7 +3250,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: equated t_2 with numeral m; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:109-116; printed/PDF page pending
+- Occurrences: OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:106-108; printed/PDF page pending; OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:110-116; printed/PDF page pending
 
 - Please double-check: Please double-check that the second closed term is equated with numeral m rather than numeral n.
 
@@ -3150,7 +3260,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: cited Q2 for both successor-versus-zero contradictions; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:130-143; printed/PDF page pending
+- Occurrences: OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:143-143; printed/PDF page pending
 
 - Please double-check: Please double-check that both successor-versus-zero contradictions cite Q2 rather than Q3.
 
@@ -3160,7 +3270,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: called the zero-member universal expansion an empty conjunction; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:153-164; printed/PDF page pending
+- Occurrences: OLP-0300; incompleteness/representability-in-q/sigma1-completeness; translation/content/incompleteness/representability-in-q/sigma1-completeness.tex:164-164; printed/PDF page pending
 
 - Please double-check: Please double-check that the zero-member bounded-universal expansion is described as an empty conjunction.
 
@@ -3170,7 +3280,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the intended computable-axiomatizability requirement while retaining the source token identity; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0308; incompleteness/theories-computability/first-incompleteness; translation/content/incompleteness/theories-computability/first-incompleteness.tex:19-23; printed/PDF page pending
+- Occurrences: OLP-0308; incompleteness/theories-computability/first-incompleteness; translation/content/incompleteness/theories-computability/first-incompleteness.tex:22-22; printed/PDF page pending
 
 - Please double-check: Please double-check that the first-incompleteness proof retains computable axiomatizability rather than weakening the premise to mere axiomatization.
 
@@ -3180,7 +3290,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the numeral-substituted hash expression with the Goedel code of the one-variable representing formula; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0309; incompleteness/theories-computability/inseparability; translation/content/incompleteness/theories-computability/inseparability.tex:46; printed/PDF page pending
+- Occurrences: OLP-0309; incompleteness/theories-computability/inseparability; translation/content/incompleteness/theories-computability/inseparability.tex:46-46; printed/PDF page pending
 
 - Please double-check: Please double-check that the universal-relation argument uses the Goedel code of the one-variable formula D_S(u).
 
@@ -3190,7 +3300,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the theorem's consistency qualification in the ZFC corollary; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0311; incompleteness/theories-computability/interpretability; translation/content/incompleteness/theories-computability/interpretability.tex:34-36; printed/PDF page pending
+- Occurrences: OLP-0311; incompleteness/theories-computability/interpretability; translation/content/incompleteness/theories-computability/interpretability.tex:19-25; printed/PDF page pending; OLP-0311; incompleteness/theories-computability/interpretability; translation/content/incompleteness/theories-computability/interpretability.tex:34-36; printed/PDF page pending
 
 - Please double-check: Please double-check that the first ZFC corollary excludes consistent decidable extensions, since an inconsistent extension is decidable.
 
@@ -3200,7 +3310,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the external relation symbol with the object-language representing formula in the definition of OProv; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0318; incompleteness/incompleteness-provability/provability-conditions; translation/content/incompleteness/incompleteness-provability/provability-conditions.tex:31-34; printed/PDF page pending
+- Occurrences: OLP-0318; incompleteness/incompleteness-provability/provability-conditions; translation/content/incompleteness/incompleteness-provability/provability-conditions.tex:34-34; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINP-001 is mathematically precise and idiomatic.
 
@@ -3210,7 +3320,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the object-language OProv formula used by the fixed-point equivalence; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0319; incompleteness/incompleteness-provability/second-incompleteness-thm; translation/content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:42; printed/PDF page pending
+- Occurrences: OLP-0319; incompleteness/incompleteness-provability/second-incompleteness-thm; translation/content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:43-43; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINP-002 is mathematically precise and idiomatic.
 
@@ -3220,7 +3330,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the marked formula metavariable in the Goedel numeral used by the P2 substitution; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0319; incompleteness/incompleteness-provability/second-incompleteness-thm; translation/content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:93; printed/PDF page pending
+- Occurrences: OLP-0319; incompleteness/incompleteness-provability/second-incompleteness-thm; translation/content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:94-94; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINP-003 is mathematically precise and idiomatic.
 
@@ -3230,7 +3340,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: parameterized the consistency predicate by the same theory object used in the theorem and its provability predicate; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0319; incompleteness/incompleteness-provability/second-incompleteness-thm; translation/content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:102; printed/PDF page pending
+- Occurrences: OLP-0319; incompleteness/incompleteness-provability/second-incompleteness-thm; translation/content/incompleteness/incompleteness-provability/second-incompleteness-thm.tex:103-103; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINP-004 is mathematically precise and idiomatic.
 
@@ -3240,7 +3350,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the missing L-7 bridge from provability of D to provability of A in the final justification; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0320; incompleteness/incompleteness-provability/lob-thm; translation/content/incompleteness/incompleteness-provability/lob-thm.tex:118-120; printed/PDF page pending
+- Occurrences: OLP-0320; incompleteness/incompleteness-provability/lob-thm; translation/content/incompleteness/incompleteness-provability/lob-thm.tex:120-120; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTEINP-005 is mathematically precise and idiomatic.
 
@@ -3250,7 +3360,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the predicate-symbol-to-relation and relation-variable-to-relation cases omitted by the prose summary; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:37-43; printed/PDF page pending
+- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:43-43; printed/PDF page pending
 
 - Please double-check: Please double-check that the prose summary explicitly includes predicate-symbol-to-relation and relation-variable-to-relation assignments.
 
@@ -3260,7 +3370,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: described f as a k-ary partial function from N^k to N; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0348; lambda-calculus/introduction/lambda-definability; translation/content/lambda-calculus/introduction/lambda-definability.tex:29-40; printed/PDF page pending
+- Occurrences: OLP-0348; lambda-calculus/introduction/lambda-definability; translation/content/lambda-calculus/introduction/lambda-definability.tex:39-39; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-001 is mathematically precise and idiomatic.
 
@@ -3270,7 +3380,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the comma after F with application spacing; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0348; lambda-calculus/introduction/lambda-definability; translation/content/lambda-calculus/introduction/lambda-definability.tex:35-40; printed/PDF page pending
+- Occurrences: OLP-0348; lambda-calculus/introduction/lambda-definability; translation/content/lambda-calculus/introduction/lambda-definability.tex:40-40; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-002 is mathematically precise and idiomatic.
 
@@ -3280,7 +3390,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: named the sought result term F rather than reusing H; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:12-22; printed/PDF page pending
+- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:21-21; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-003 is mathematically precise and idiomatic.
 
@@ -3290,7 +3400,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored x as the first argument of h; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:17-22; printed/PDF page pending
+- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:22-22; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-004 is mathematically precise and idiomatic.
 
@@ -3300,7 +3410,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced v(u,z-vector) by v(z-vector); adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:34-43; printed/PDF page pending
+- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:42-42; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-005 is mathematically precise and idiomatic.
 
@@ -3310,7 +3420,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the established successor term Succ in T; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:102-111; printed/PDF page pending
+- Occurrences: OLP-0353; lambda-calculus/introduction/primitive-recursion; translation/content/lambda-calculus/introduction/primitive-recursion.tex:103-103; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-006 is mathematically precise and idiomatic.
 
@@ -3320,7 +3430,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: invoked the stated lambda-definability assumption rather than an unavailable primitive-recursiveness premise; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:33-42; printed/PDF page pending
+- Occurrences: OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-007 is mathematically precise and idiomatic.
 
@@ -3330,7 +3440,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced all four uses of undefined S by the established successor term Succ; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:36-66; printed/PDF page pending
+- Occurrences: OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:33-49; printed/PDF page pending; OLP-0355; lambda-calculus/introduction/minimization; translation/content/lambda-calculus/introduction/minimization.tex:51-63; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMCOMP-008 is mathematically precise and idiomatic.
 
@@ -3340,7 +3450,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: kept M for the structure and renamed the relation value to R throughout the relation-variable substitution clause; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:69-93; printed/PDF page pending
+- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:93-93; printed/PDF page pending
 
 - Please double-check: Please double-check that R consistently denotes the relation value while M remains the fixed structure in the substitution definition.
 
@@ -3350,7 +3460,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: kept M for the fixed structure and renamed the quantified relation to R in both relation-quantifier clauses; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:96-126; printed/PDF page pending
+- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:96-107; printed/PDF page pending; OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:109-112; printed/PDF page pending; OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:114-118; printed/PDF page pending; OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:120-127; printed/PDF page pending
 
 - Please double-check: Please double-check that R consistently denotes the quantified relation in both second-order relation-quantifier satisfaction clauses.
 
@@ -3360,7 +3470,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: kept M for the structure and used the example's existing N for its proper subset; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:187-197; printed/PDF page pending
+- Occurrences: OLP-0326; second-order-logic/syntax-and-semantics/satisfaction; translation/content/second-order-logic/syntax-and-semantics/satisfaction.tex:197-197; printed/PDF page pending
 
 - Please double-check: Please double-check that N, already used for the example subset, consistently replaces the source collision with the structure symbol M.
 
@@ -3370,7 +3480,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: kept M for the structure and renamed the arbitrary subset to S throughout the forward argument; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0329; second-order-logic/syntax-and-semantics/inf-count; translation/content/second-order-logic/syntax-and-semantics/inf-count.tex:98-110; printed/PDF page pending
+- Occurrences: OLP-0329; second-order-logic/syntax-and-semantics/inf-count; translation/content/second-order-logic/syntax-and-semantics/inf-count.tex:110-110; printed/PDF page pending
 
 - Please double-check: Please double-check that S denotes the arbitrary subset throughout the forward Count proof while M remains the structure.
 
@@ -3380,7 +3490,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: kept M for the structure and renamed the orbit subset to S throughout the reverse argument; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0329; second-order-logic/syntax-and-semantics/inf-count; translation/content/second-order-logic/syntax-and-semantics/inf-count.tex:112-133; printed/PDF page pending
+- Occurrences: OLP-0329; second-order-logic/syntax-and-semantics/inf-count; translation/content/second-order-logic/syntax-and-semantics/inf-count.tex:133-133; printed/PDF page pending
 
 - Please double-check: Please double-check that S denotes the orbit subset throughout the reverse Count proof while M remains the structure.
 
@@ -3390,7 +3500,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the universally quantified w in both argument positions of the successor-recursion equation; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0332; second-order-logic/metatheory/second-order-arithmetic; translation/content/second-order-logic/metatheory/second-order-arithmetic.tex:116-127; printed/PDF page pending
+- Occurrences: OLP-0332; second-order-logic/metatheory/second-order-arithmetic; translation/content/second-order-logic/metatheory/second-order-arithmetic.tex:125-125; printed/PDF page pending
 
 - Please double-check: Please double-check that w, the universally quantified variable, occurs in both argument positions of the addition recursion equation.
 
@@ -3400,7 +3510,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: closed the satisfaction macro's formula argument after the complete conditional; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0333; second-order-logic/metatheory/undecidability-and-axiomatizability; translation/content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex:30-37; printed/PDF page pending
+- Occurrences: OLP-0333; second-order-logic/metatheory/undecidability-and-axiomatizability; translation/content/second-order-logic/metatheory/undecidability-and-axiomatizability.tex:36-36; printed/PDF page pending
 
 - Please double-check: Please double-check that the repaired satisfaction expression closes its formula argument after the complete conditional P implies A.
 
@@ -3410,7 +3520,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the duplicated undecidability label with the unique descriptive non-compactness label; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0334; second-order-logic/metatheory/compactness; translation/content/second-order-logic/metatheory/compactness.tex:33-37; printed/PDF page pending
+- Occurrences: OLP-0334; second-order-logic/metatheory/compactness; translation/content/second-order-logic/metatheory/compactness.tex:36-36; printed/PDF page pending
 
 - Please double-check: Please double-check that the non-compactness theorem has the unique label thm:sol-not-compact rather than the preceding undecidability label.
 
@@ -3420,7 +3530,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: bounded the cardinality indices occurring in the finite subset Gamma_0 rather than making the false claim that the full Gamma omits all larger indices; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0334; second-order-logic/metatheory/compactness; translation/content/second-order-logic/metatheory/compactness.tex:55-64; printed/PDF page pending
+- Occurrences: OLP-0334; second-order-logic/metatheory/compactness; translation/content/second-order-logic/metatheory/compactness.tex:63-63; printed/PDF page pending
 
 - Please double-check: Please double-check that the finite-satisfiability proof bounds the indices occurring in Gamma_0 rather than claiming the full Gamma omits larger bounds.
 
@@ -3430,7 +3540,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made u an injective non-surjective self-map of X by adding range containment and restricting injectivity to X; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0339; second-order-logic/sol-and-set-theory/cardinalities; translation/content/second-order-logic/sol-and-set-theory/cardinalities.tex:20-32; printed/PDF page pending
+- Occurrences: OLP-0339; second-order-logic/sol-and-set-theory/cardinalities; translation/content/second-order-logic/sol-and-set-theory/cardinalities.tex:31-31; printed/PDF page pending
 
 - Please double-check: Please double-check that Inf(X) now describes an injective non-surjective self-map of X, with range containment and injectivity both restricted to X.
 
@@ -3440,7 +3550,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the enumerable empty case, restricted induction sets Y to subsets of X, and balanced the formula; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0339; second-order-logic/sol-and-set-theory/cardinalities; translation/content/second-order-logic/sol-and-set-theory/cardinalities.tex:34-46; printed/PDF page pending
+- Occurrences: OLP-0339; second-order-logic/sol-and-set-theory/cardinalities; translation/content/second-order-logic/sol-and-set-theory/cardinalities.tex:45-45; printed/PDF page pending
 
 - Please double-check: Please double-check that Count(X) includes the empty set, restricts induction sets Y to subsets of X, and has balanced delimiters.
 
@@ -3450,7 +3560,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: closed the Y(x)-conditional before the second universal quantifier's closing bracket; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0340; second-order-logic/sol-and-set-theory/power-of-continuum; translation/content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:62-76; printed/PDF page pending
+- Occurrences: OLP-0340; second-order-logic/sol-and-set-theory/power-of-continuum; translation/content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:75-75; printed/PDF page pending
 
 - Please double-check: Please double-check that the Y(x)-conditional in Pow(Y,R,X) closes before the second universal quantifier closes.
 
@@ -3460,7 +3570,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: identified s(X), rather than the bound variable s(Z), as the set whose subsets are coded; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0340; second-order-logic/sol-and-set-theory/power-of-continuum; translation/content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:125-135; printed/PDF page pending
+- Occurrences: OLP-0340; second-order-logic/sol-and-set-theory/power-of-continuum; translation/content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:134-134; printed/PDF page pending
 
 - Please double-check: Please double-check that the Cont(Y) proof refers to subsets of the controlling base set s(X), not the bound variable s(Z).
 
@@ -3470,7 +3580,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added the universal range-in-Y clause so u is a bijection from the whole domain onto Y; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0340; second-order-logic/sol-and-set-theory/power-of-continuum; translation/content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:137-145; printed/PDF page pending
+- Occurrences: OLP-0340; second-order-logic/sol-and-set-theory/power-of-continuum; translation/content/second-order-logic/sol-and-set-theory/power-of-continuum.tex:144-144; printed/PDF page pending
 
 - Please double-check: Please double-check that the domain-to-Y witness has all values in Y, making it a bijection from the whole domain onto Y.
 
@@ -3480,7 +3590,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted injectivity to arguments in X so the three clauses express a bijection from X onto Y without imposing a condition on the complements; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0338; second-order-logic/sol-and-set-theory/comparing-sets; translation/content/second-order-logic/sol-and-set-theory/comparing-sets.tex:49-64; printed/PDF page pending
+- Occurrences: OLP-0338; second-order-logic/sol-and-set-theory/comparing-sets; translation/content/second-order-logic/sol-and-set-theory/comparing-sets.tex:49-51; printed/PDF page pending; OLP-0338; second-order-logic/sol-and-set-theory/comparing-sets; translation/content/second-order-logic/sol-and-set-theory/comparing-sets.tex:53-64; printed/PDF page pending
 
 - Please double-check: Please double-check that the equinumerosity formula restricts injectivity to arguments in X, so it imposes no condition on the complements of X and Y.
 
@@ -3490,7 +3600,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restricted the small-subset condition to proper subsets and required X itself to be infinite as well as not of size aleph-zero; adjacent sourcecorrection discloses the repair
 
-- Occurrences: OLP-0339; second-order-logic/sol-and-set-theory/cardinalities; translation/content/second-order-logic/sol-and-set-theory/cardinalities.tex:55-68; printed/PDF page pending
+- Occurrences: OLP-0339; second-order-logic/sol-and-set-theory/cardinalities; translation/content/second-order-logic/sol-and-set-theory/cardinalities.tex:67-67; printed/PDF page pending
 
 - Please double-check: Please double-check that Aleph_1(X) quantifies over proper subsets and also requires X itself to be infinite and not of size aleph-zero.
 
@@ -3500,7 +3610,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the orphaned first-line beta-reduction arrow and restored N as the body receiving the final nested substitutions; adjacent sourcecorrection discloses the coupled repair
 
-- Occurrences: OLP-0347; lambda-calculus/introduction/currying; translation/content/lambda-calculus/introduction/currying.tex:53-70; printed/PDF page pending
+- Occurrences: OLP-0347; lambda-calculus/introduction/currying; translation/content/lambda-calculus/introduction/currying.tex:67-67; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMINT-001 is mathematically precise and idiomatic.
 
@@ -3510,7 +3620,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: translated the intended designate sense; adjacent sourcecorrection discloses the source spelling error
 
-- Occurrences: OLP-0357; lambda-calculus/syntax/terms; translation/content/lambda-calculus/syntax/terms.tex:12-16; printed/PDF page pending
+- Occurrences: OLP-0357; lambda-calculus/syntax/terms; translation/content/lambda-calculus/syntax/terms.tex:16-16; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSYN-001 is mathematically precise and idiomatic.
 
@@ -3520,7 +3630,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: translated the intended demonstrates sense and preserved the example term; adjacent sourcecorrection discloses the source spelling error
 
-- Occurrences: OLP-0357; lambda-calculus/syntax/terms; translation/content/lambda-calculus/syntax/terms.tex:35-38; printed/PDF page pending
+- Occurrences: OLP-0357; lambda-calculus/syntax/terms; translation/content/lambda-calculus/syntax/terms.tex:38-38; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSYN-002 is mathematically precise and idiomatic.
 
@@ -3530,7 +3640,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the occurrence of M as the scope of lambda x and disclosed the repair adjacent to the definition
 
-- Occurrences: OLP-0360; lambda-calculus/syntax/free-variables; translation/content/lambda-calculus/syntax/free-variables.tex:22-26; printed/PDF page pending
+- Occurrences: OLP-0360; lambda-calculus/syntax/free-variables; translation/content/lambda-calculus/syntax/free-variables.tex:25-25; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSYN-003 is mathematically precise and idiomatic.
 
@@ -3540,7 +3650,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: used the intended for-example sense; adjacent sourcecorrection discloses the wording error
 
-- Occurrences: OLP-0359; lambda-calculus/syntax/abbreviated-syntax; translation/content/lambda-calculus/syntax/abbreviated-syntax.tex:23-25; printed/PDF page pending
+- Occurrences: OLP-0359; lambda-calculus/syntax/abbreviated-syntax; translation/content/lambda-calculus/syntax/abbreviated-syntax.tex:25-25; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSYN-004 is mathematically precise and idiomatic.
 
@@ -3550,7 +3660,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: preserved partial rule and separated intended informal result from formally undefined example beside the text
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:38-47; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:21-37; printed/PDF page pending; OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:39-47; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-001 is mathematically precise and idiomatic.
 
@@ -3560,7 +3670,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rendered the argument-discarding action with idiomatic Telugu verb agreement beside the text
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:54-60; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:60-60; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-002 is mathematically precise and idiomatic.
 
@@ -3570,7 +3680,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced undefined Q with P and stated the deduction from the theorem premise
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:82-88; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:88-88; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-003 is mathematically precise and idiomatic.
 
@@ -3580,7 +3690,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: removed the stray parenthesis from x in FV(M) with adjacent disclosure
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:107-111; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:111-111; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-004 is mathematically precise and idiomatic.
 
@@ -3590,7 +3700,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored substitution for x throughout the application case with adjacent disclosure
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:118-124; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:124-124; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-005 is mathematically precise and idiomatic.
 
@@ -3600,7 +3710,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored x in FV(lambda y.P) and x in FV(P) with adjacent disclosure
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:125-131; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:131-131; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-006 is mathematically precise and idiomatic.
 
@@ -3610,7 +3720,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: recomputed the inductive set equation and binding-variable deletion with adjacent disclosure
 
-- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:132-144; printed/PDF page pending
+- Occurrences: OLP-0361; lambda-calculus/syntax/substitution; translation/content/lambda-calculus/syntax/substitution.tex:144-144; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMSUB-007 is mathematically precise and idiomatic.
 
@@ -3620,7 +3730,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: added x unequal y to initial definition with adjacent disclosure
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:26; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:26-26; printed/PDF page pending
 
 - Please double-check: Please double-check: మొదటి పేరు మార్పు నిర్వచనంలో x, y భిన్నం అనే షరతు తరువాతి రెండు నిర్వచనాలతో ఏకరూపతను తెస్తుందా?
 
@@ -3630,7 +3740,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: preserved duplicate pair and disclosed it without inventing a replacement
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:113; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:113-113; printed/PDF page pending
 
 - Please double-check: Please double-check: పునరుక్త అభ్యాస జతను ఊహతో మార్చకుండా ఉంచినట్టు స్పష్టమా?
 
@@ -3640,7 +3750,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored FV notation and inserted the missing set step and side condition
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:149; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:149-149; printed/PDF page pending
 
 - Please double-check: Please double-check: స్వేచ్ఛా-చరాల నిరూపణలో సరిచేసిన FV సంకేతాలు, రెండవ సందర్భపు మధ్య దశ సరైనవా?
 
@@ -3650,7 +3760,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored x as the variable absent after substitution, with adjacent explanation
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:179; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:179-179; printed/PDF page pending
 
 - Please double-check: Please double-check: తిరుగు పేరు మార్పుకు అవసరమైనది ప్రతిస్థాపన తరువాత x స్వేచ్ఛగా లేకపోవడమేనని స్పష్టమా?
 
@@ -3660,7 +3770,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: explicitly flagged unproved nested-substitution definedness and supplied a counterexample to the source argument; theorem proof remains open
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:262; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:262-262; printed/PDF page pending
 
 - Please double-check: Please double-check: రెండో ప్రతిస్థాపన నిర్వచితమన్న మూల వాదనలో ఖాళీని ఇచ్చిన ఉదాహరణ సరిగ్గా చూపుతుందా? దానికి పూర్తి నిర్మాణాత్మక నిరూపణ ఏమిటి?
 
@@ -3670,7 +3780,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: preserved source display for inspection and explicitly flagged unjustified equalities and incomplete uniqueness scope; theorem proof remains open
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:276; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:276-276; printed/PDF page pending
 
 - Please double-check: Please double-check: మూల గణనలో సమానత్వానికి బదులుగా ఏ ఆల్ఫా-తుల్యత దశలు కావాలి? సాధారణ M-double-primeను ఎలా కవర్ చేస్తారు?
 
@@ -3680,7 +3790,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored R-double-prime alpha R and definedness of the second pair, while disclosing the upstream proof gap
 
-- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:291; printed/PDF page pending
+- Occurrences: OLP-0362; lambda-calculus/syntax/alpha; translation/content/lambda-calculus/syntax/alpha.tex:291-291; printed/PDF page pending
 
 - Please double-check: Please double-check: ఉపసిద్ధాంతంలో రెండవ జతకు ఆల్ఫా-తుల్యత, నిర్వచితత్వం పరికల్పనలు రెండూ పునరుద్ధరించబడ్డాయా?
 
@@ -3690,7 +3800,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: rephrased garbled English binder prose and distinguished the two zero and one indices inside the whole term, with adjacent disclosure
 
-- Occurrences: OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:31; printed/PDF page pending
+- Occurrences: OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:31-31; printed/PDF page pending
 
 - Please double-check: Please double-check: మొత్తం పదంలోని రెండు సంఖ్యా సూచికలు 0, 1ల ప్రయోగమేనని, ఒక్క 01 సూచిక కాదని స్పష్టమా?
 
@@ -3700,7 +3810,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: specified the first occurrence in a shadowing context, with adjacent disclosure
 
-- Occurrences: OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:56; printed/PDF page pending
+- Occurrences: OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:42-56; printed/PDF page pending; OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:58-61; printed/PDF page pending
 
 - Please double-check: Please double-check: ఒకే చరం సందర్భ జాబితాలో పలుసార్లు ఉంటే దగ్గరి బంధకానికి చెందిన తొలి ఘటన స్థానం తీసుకోవడం సరిగ్గా వివరించబడిందా?
 
@@ -3710,7 +3820,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: specified the partial domain of the inverse map G for out-of-range indices, with adjacent disclosure
 
-- Occurrences: OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:79; printed/PDF page pending
+- Occurrences: OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:33-40; printed/PDF page pending; OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:65-73; printed/PDF page pending; OLP-0363; lambda-calculus/syntax/de-bruijn; translation/content/lambda-calculus/syntax/de-bruijn.tex:75-80; printed/PDF page pending
 
 - Please double-check: Please double-check: జాబితా పరిధి మించిన సూచికలపై G తిరుగు పటం నిర్వచితం కాదని, మూల సమీకరణం మారలేదని స్పష్టమా?
 
@@ -3720,7 +3830,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: made the quotient-class result type explicit in Telugu prose while preserving the source formula and adding an adjacent disclosure
 
-- Occurrences: OLP-0364; lambda-calculus/syntax/term-revisited; translation/content/lambda-calculus/syntax/term-revisited.tex:55; printed/PDF page pending
+- Occurrences: OLP-0364; lambda-calculus/syntax/term-revisited; translation/content/lambda-calculus/syntax/term-revisited.tex:56-56; printed/PDF page pending
 
 - Please double-check: Please double-check: వర్గంపై ప్రతిస్థాపన ఫలితం ముడి పదం కాదు, ఆ పదాన్ని కలిగి ఉన్న ఆల్ఫా-తుల్యతా వర్గమని తెలుగు గద్యం స్పష్టంచేస్తుందా?
 
@@ -3730,7 +3840,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained the upstream corollary reference and disclosed its unresolved inherited theorem-proof gaps rather than asserting independent well-definedness
 
-- Occurrences: OLP-0364; lambda-calculus/syntax/term-revisited; translation/content/lambda-calculus/syntax/term-revisited.tex:60; printed/PDF page pending
+- Occurrences: OLP-0364; lambda-calculus/syntax/term-revisited; translation/content/lambda-calculus/syntax/term-revisited.tex:61-61; printed/PDF page pending
 
 - Please double-check: Please double-check: పూర్వ ఉపసిద్ధాంతంపై ఆధార సూచనను నిలిపి, OLTELAMALP-005–006 మూల నిరూపణ ఖాళీలు ఇంకా తెరిచే ఉన్నాయని స్పష్టంగా ప్రకటించామా?
 
@@ -3740,7 +3850,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: repaired the section file ID chapter component from int to syn to match its importing syntax chapter, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0365; lambda-calculus/syntax/beta; translation/content/lambda-calculus/syntax/beta.tex:11; printed/PDF page pending
+- Occurrences: OLP-0365; lambda-calculus/syntax/beta; translation/content/lambda-calculus/syntax/beta.tex:11-11; printed/PDF page pending
 
 - Please double-check: Please double-check: వాక్యనిర్మాణ అధ్యాయ డ్రైవరు దిగుమతి చేసే బీటా విభాగపు ఫైలు గుర్తింపులో intకు బదులు syn అవసరమని మూల పథం, డ్రైవరు, పక్క విభాగాల ఆధారాలు చూపుతున్నాయా?
 
@@ -3750,7 +3860,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: declared and restored the already-stated free-variable condition beside the eta-equivalence rule without changing the formula
 
-- Occurrences: OLP-0366; lambda-calculus/syntax/eta; translation/content/lambda-calculus/syntax/eta.tex:48; printed/PDF page pending
+- Occurrences: OLP-0366; lambda-calculus/syntax/eta; translation/content/lambda-calculus/syntax/eta.tex:19-26; printed/PDF page pending; OLP-0366; lambda-calculus/syntax/eta; translation/content/lambda-calculus/syntax/eta.tex:40-49; printed/PDF page pending
 
 - Please double-check: Please double-check: ఏటా-తుల్యతా సమీకరణంలో f ఏ పదమైనా సూచించవచ్చని, కానీ x ఆ పదంలో స్వేచ్ఛగా ఉండకూడదనే షరతు పూర్వ సంకోచన నిర్వచనానికీ తరువాతి నిరూపణకీ సరిపోతుందా?
 
@@ -3760,7 +3870,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: normalized two proof occurrences to the defined ext macro, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0366; lambda-calculus/syntax/eta; translation/content/lambda-calculus/syntax/eta.tex:79; printed/PDF page pending
+- Occurrences: OLP-0366; lambda-calculus/syntax/eta; translation/content/lambda-calculus/syntax/eta.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: నిరూపణలో ext మాక్రోను ఒకే విధంగా వాడటం నిర్వచన, సిద్ధాంత సంకేతాలతో సరిపోతుందా; సంబంధం యొక్క భావాన్ని మార్చలేదా?
 
@@ -3770,7 +3880,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: qualified the explanatory uniqueness claim as conditional on a final value existing, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0368; lambda-calculus/church-rosser/definitions-and-properties; translation/content/lambda-calculus/church-rosser/definitions-and-properties.tex:29; printed/PDF page pending
+- Occurrences: OLP-0368; lambda-calculus/church-rosser/definitions-and-properties; translation/content/lambda-calculus/church-rosser/definitions-and-properties.tex:29-29; printed/PDF page pending
 
 - Please double-check: Please double-check: రెండు తగ్గింపు మార్గాలు తిరిగి కలవడమనే లక్షణం తుది విలువ ఉనికిని కాదు, ఏదైనా ఉంటే దాని అనన్యతను మాత్రమే ఇస్తుందని మొదటి వివరణ స్పష్టంచేస్తుందా?
 
@@ -3780,7 +3890,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: corrected the two undefined terminal endpoint names to P_m and Q_n, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0368; lambda-calculus/church-rosser/definitions-and-properties; translation/content/lambda-calculus/church-rosser/definitions-and-properties.tex:91; printed/PDF page pending
+- Occurrences: OLP-0368; lambda-calculus/church-rosser/definitions-and-properties; translation/content/lambda-calculus/church-rosser/definitions-and-properties.tex:61-70; printed/PDF page pending; OLP-0368; lambda-calculus/church-rosser/definitions-and-properties; translation/content/lambda-calculus/church-rosser/definitions-and-properties.tex:72-85; printed/PDF page pending; OLP-0368; lambda-calculus/church-rosser/definitions-and-properties; translation/content/lambda-calculus/church-rosser/definitions-and-properties.tex:87-92; printed/PDF page pending
 
 - Please double-check: Please double-check: జాలక సరిహద్దు నిర్వచనాల నుంచి N_{m,0}=P_m, N_{0,n}=Q_n అని వస్తుందని, మూల P/Q పేర్లను అంతకుమించి ఏదీ మార్చకుండా సరిచేశామా?
 
@@ -3790,7 +3900,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the parallel premise of abstraction-congruence, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:23; printed/PDF page pending
+- Occurrences: OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:23-23; printed/PDF page pending
 
 - Please double-check: Please double-check: అమూర్తీకరణ నియమపు పూర్వాపేక్ష సమాంతర తగ్గింపే అని, స్వప్రతిఫలకత్వం మరియు తరువాతి ఆగమన వాదనలతో సరిపోతుందని స్పష్టమా?
 
@@ -3800,7 +3910,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored R-prime in the right-hand expanded substitution, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:97; printed/PDF page pending
+- Occurrences: OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:80-83; printed/PDF page pending; OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:85-112; printed/PDF page pending
 
 - Please double-check: Please double-check: ప్రతిస్థాపన ఉపసిద్ధాంతపు రెండవ సందర్భంలో కుడివైపు R-prime పునరుద్ధరణ ఉపసిద్ధాంత లక్ష్యంతో సరిపోతుందా?
 
@@ -3808,9 +3918,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
-- Chosen wording/treatment: retained the displayed source formulas but disclosed missing freshness, definedness and substitution-interchange justification; no complete proof claimed
+- Chosen wording/treatment: Correct the prior notice: fresh representatives are already covered by the explicit global convention in OLP-0364. Retain the separately identified local substitution-commutation omission and historical alpha-substitution proof limitation.
 
-- Occurrences: OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:110; printed/PDF page pending
+- Occurrences: OLP-0369; lambda-calculus/church-rosser/parallel-beta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-reduction.tex:110-110; printed/PDF page pending
 
 - Please double-check: Please double-check: నాలుగవ సందర్భానికి అవసరమైన తాజా ప్రతినిధులు, ప్రతిస్థాపనల నిర్వచితత్వం, మార్పిడి నియమం మూలంలో నిరూపించలేదనే పరిమితి తగినంత స్పష్టమా?
 
@@ -3820,7 +3930,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained the printed root-redex calculation but disclosed omitted compatible context cases; no complete proof claimed
 
-- Occurrences: OLP-0370; lambda-calculus/church-rosser/beta-reduction; translation/content/lambda-calculus/church-rosser/beta-reduction.tex:24; printed/PDF page pending
+- Occurrences: OLP-0370; lambda-calculus/church-rosser/beta-reduction; translation/content/lambda-calculus/church-rosser/beta-reduction.tex:24-24; printed/PDF page pending
 
 - Please double-check: Please double-check: అనుకూల బీటా సంకోచనంలోని అమూర్తీకరణ/ప్రయోగ సందర్భాలకు మూలస్థాన గణన సరిపోదనే నిరూపణ పరిమితి స్పష్టమా?
 
@@ -3830,7 +3940,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced the extraneous M-prime in the case-four witness list with N-prime, with adjacent Telugu disclosure
 
-- Occurrences: OLP-0370; lambda-calculus/church-rosser/beta-reduction; translation/content/lambda-calculus/church-rosser/beta-reduction.tex:55; printed/PDF page pending
+- Occurrences: OLP-0370; lambda-calculus/church-rosser/beta-reduction; translation/content/lambda-calculus/church-rosser/beta-reduction.tex:55-55; printed/PDF page pending
 
 - Please double-check: Please double-check: నాలుగవ సందర్భపు సాక్షి-పద జాబితాలో N-prime పునరుద్ధరణ అదే సందర్భపు పూర్వాపేక్ష, తరువాతి తగ్గింపుతో సరిపోతుందా?
 
@@ -3840,7 +3950,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained the three cited dependencies in the final Church--Rosser proof but disclosed inherited proof gaps; no independent certification claimed
 
-- Occurrences: OLP-0370; lambda-calculus/church-rosser/beta-reduction; translation/content/lambda-calculus/church-rosser/beta-reduction.tex:96; printed/PDF page pending
+- Occurrences: OLP-0370; lambda-calculus/church-rosser/beta-reduction; translation/content/lambda-calculus/church-rosser/beta-reduction.tex:96-96; printed/PDF page pending
 
 - Please double-check: Please double-check: తుది చర్చ్--రోసర్ వాదన ముందరి రెండు ఇంకా అసంపూర్ణ నిరూపణలపై ఆధారపడుతుందనే జాగ్రత్త పాఠకుడికి కనిపిస్తుందా?
 
@@ -3850,7 +3960,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: replaced ordinary beta premise in abstraction rule with parallel beta-eta premise and disclosed the source formula
 
-- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:23; printed/PDF page pending
+- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:23-23; printed/PDF page pending
 
 - Please double-check: Please double-check: అమూర్తీకరణ నియమంలో సమాంతర బీటా-ఏటా పూర్వాపేక్ష పునరుద్ధరణ స్వప్రతిఫలకత్వం, ఆగమన వాదనలకు సరిపోతుందా?
 
@@ -3860,7 +3970,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained all five printed complete-development equations and disclosed eta-clause overlap and non-uniqueness
 
-- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:58; printed/PDF page pending
+- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:58-58; printed/PDF page pending
 
 - Please double-check: Please double-check: సంపూర్ణ వికాసం రెండవ, అయిదవ సమీకరణాల ఏటా అతివ్యాప్తి, ప్రాధాన్య నియమం లేనితనం స్పష్టమా?
 
@@ -3868,9 +3978,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
-- Chosen wording/treatment: retained printed eta-substitution case but disclosed missing freshness, definedness and earlier proof dependency
+- Chosen wording/treatment: Correct the prior notice: fresh representatives are already covered by the explicit global convention in OLP-0364. Retain the separately identified local substitution-commutation omission and historical alpha-substitution proof limitation.
 
-- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:81; printed/PDF page pending
+- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:81-81; printed/PDF page pending
 
 - Please double-check: Please double-check: ఏటా-ప్రతిస్థాపన సందర్భానికి తాజా చరం, నిర్వచిత ప్రతిస్థాపనలు కావాలనే పరిమితి తగినంత స్పష్టమా?
 
@@ -3878,9 +3988,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
-- Chosen wording/treatment: retained induction shape but disclosed dependence on ambiguous complete development and earlier proof gap
+- Chosen wording/treatment: Identify the omitted eta-to-non-abstraction case as well as the overlapping complete-development clauses; preserve the source argument without claiming a complete replacement proof.
 
-- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:101; printed/PDF page pending
+- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:101-101; printed/PDF page pending
 
 - Please double-check: Please double-check: సంపూర్ణ-వికాస ఉపసిద్ధాంతం నిర్వచన అస్పష్టత, పూర్వ నిరూపణ ఖాళీపై ఆధారపడుతుందనే హెచ్చరిక సరిపోతుందా?
 
@@ -3890,7 +4000,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained Church--Rosser theorem and citation but disclosed inherited unresolved lemma
 
-- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:110; printed/PDF page pending
+- Occurrences: OLP-0371; lambda-calculus/church-rosser/parallel-beta-eta-reduction; translation/content/lambda-calculus/church-rosser/parallel-beta-eta-reduction.tex:110-110; printed/PDF page pending
 
 - Please double-check: Please double-check: సమాంతర చర్చ్--రోసర్ సిద్ధాంతం పూరించని ఉపసిద్ధాంతంపై ఆధారపడుతుందనే పరిమితి పాఠకుడికి కనిపిస్తుందా?
 
@@ -3900,7 +4010,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained printed one-step lemma and disclosed undefined mathematical one-step relation
 
-- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:17; printed/PDF page pending
+- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:17-17; printed/PDF page pending
 
 - Please double-check: Please double-check: beredone టెక్స్ మాక్రో మాత్రమే ఉండి ఒక-దశ గణిత సంబంధం నిర్వచించబడలేదనే తేడా స్పష్టమా?
 
@@ -3910,7 +4020,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: corrected eta branch from beta to eta contraction while disclosing missing rule justification and prior context-case gap
 
-- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:27; printed/PDF page pending
+- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:27-27; printed/PDF page pending
 
 - Please double-check: Please double-check: ఏటా సందర్భంలో eredone పునరుద్ధరణ, సమాంతర ఏటా నియమం అవసరం, పూర్వ అనుకూల-సందర్భ ఖాళీ స్పష్టమా?
 
@@ -3920,7 +4030,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained printed final eta case and disclosed omitted four cases and undefined one-step notation
 
-- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:45; printed/PDF page pending
+- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:45-45; printed/PDF page pending
 
 - Please double-check: Please double-check: అయిదవ సందర్భమే ముద్రించబడిందనీ, తొలి నాలుగు సందర్భాలు, ఒక-దశ సంకేతం నిర్వచనం లేవనీ స్పష్టమా?
 
@@ -3930,7 +4040,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: retained three exact theorem citations and disclosed inherited definition and proof limitations
 
-- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:63; printed/PDF page pending
+- Occurrences: OLP-0372; lambda-calculus/church-rosser/beta-eta-reduction; translation/content/lambda-calculus/church-rosser/beta-eta-reduction.tex:63-63; printed/PDF page pending
 
 - Please double-check: Please double-check: తుది సిద్ధాంతం ఆధారపడే పూర్వ నిర్వచన, నిరూపణ పరిమితులు పూర్తి ధ్రువీకరణగా పొరబడకుండా ఉన్నాయా?
 
@@ -3940,7 +4050,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: restored the introduced constant-function subscript in c_k(n)=k and disclosed the source prose typo
 
-- Occurrences: OLP-0374; lambda-calculus/lambda-definability/introduction; translation/content/lambda-calculus/lambda-definability/introduction.tex:83; printed/PDF page pending
+- Occurrences: OLP-0374; lambda-calculus/lambda-definability/introduction; translation/content/lambda-calculus/lambda-definability/introduction.tex:83-83; printed/PDF page pending
 
 - Please double-check: Please double-check: స్థిర ప్రమేయం c_k పరిచయానికి అనుగుణంగా c_k(n)=k ఉపసూచిక పునరుద్ధరణ సరైనదా?
 
@@ -3950,7 +4060,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed the numeral-to-two-arguments successor-proof arrow from one-step to many-step beta reduction and disclosed why
 
-- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:37; printed/PDF page pending
+- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:37-37; printed/PDF page pending
 
 - Please double-check: Please double-check: చర్చ్ సంఖ్యాంకాన్ని f, xలకు ప్రయోగించడానికి రెండు బీటా సంకోచనాలు కావడంతో బహుదశ బాణం సరైనదా?
 
@@ -3960,7 +4070,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed four addition-derivation arrows from one-step to many-step beta reduction, retaining every intermediate term
 
-- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:93; printed/PDF page pending
+- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:93-93; printed/PDF page pending
 
 - Please double-check: Please double-check: సంకలన గణనలో నాలుగు బాణాలన్నిటికీ కనీసం రెండు దశలు కావాలని, మధ్య పదాలను మార్చకుండా చూపామా?
 
@@ -3970,7 +4080,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: changed Add a to Add b in the alternative multiplication term so the second input is used, with adjacent disclosure
 
-- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:133; printed/PDF page pending
+- Occurrences: OLP-0375; lambda-calculus/lambda-definability/arithmetical-functions; translation/content/lambda-calculus/lambda-definability/arithmetical-functions.tex:133-133; printed/PDF page pending
 
 - Please double-check: Please double-check: ప్రత్యామ్నాయ గుణకార పదంలో Add b పునరుద్ధరణ రెండవ ఆర్గ్యుమెంటును వాడి n mను ఇస్తుందా?
 
@@ -3980,7 +4090,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రకటించిన సంబంధపు స్థానాన్ని మాత్రమే Nat^n నుంచి Nat^kకు మార్చి, రెండు k-ఆర్గ్యుమెంట్ల సూత్రాలు, నిజత్వ షరతును నిలిపి పక్కనే సవరణను ప్రకటించాం
 
-- Occurrences: OLP-0377; lambda-calculus/lambda-definability/truth-values; translation/content/lambda-calculus/lambda-definability/truth-values.tex:37; printed/PDF page pending
+- Occurrences: OLP-0377; lambda-calculus/lambda-definability/truth-values; translation/content/lambda-calculus/lambda-definability/truth-values.tex:37-37; printed/PDF page pending
 
 - Please double-check: Please double-check: సంబంధపు రెండు ప్రయోగాల్లో k ఆర్గ్యుమెంట్లు ఉండగా ప్రకటించిన ఘాతం మాత్రమే Nat^kగా మార్చి, ఆ స్థాన సవరణను స్పష్టంగా చెప్పామా?
 
@@ -3990,7 +4100,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: లెమ్మాలో మాత్రమే $G_{k-1}$, $h$గా సరిచేసి, తరువాతి నిర్మాణం, అభ్యాసాన్ని యథాతథంగా ఉంచాలి; పక్కనే మూల సవరణను ప్రకటించాలి.
 
-- Occurrences: OLP-0378; lambda-calculus/lambda-definability/primitive-recursive-functions; translation/content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:39; printed/PDF page pending
+- Occurrences: OLP-0378; lambda-calculus/lambda-definability/primitive-recursive-functions; translation/content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:39-39; printed/PDF page pending
 
 - Please double-check: Please double-check: సంయుక్త లెమ్మాలో k ప్రతినిధి పదాలకు G_0 నుంచి G_{k-1} వరకు మాత్రమే పేర్లు ఇచ్చి, H పదం h ప్రమేయాన్ని సూచిస్తుందని స్పష్టంగా చెప్పామా?
 
@@ -4000,7 +4110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సమీకరణంలో బయట $h$ను $g$గా మాత్రమే మార్చి, ప్రతి దశలో సూచిక/విలువపై $g$ ఆధారిత నవీకరణ $y$ సార్లు జరుగుతుందని గద్యంలో స్పష్టం చేసి, పక్కనే సవరణను ప్రకటించాలి.
 
-- Occurrences: OLP-0378; lambda-calculus/lambda-definability/primitive-recursive-functions; translation/content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:77; printed/PDF page pending
+- Occurrences: OLP-0378; lambda-calculus/lambda-definability/primitive-recursive-functions; translation/content/lambda-calculus/lambda-definability/primitive-recursive-functions.tex:77-77; printed/PDF page pending
 
 - Please double-check: Please double-check: ఆదిమ పునరావృత్తి దశలో బయట gను వాడి, Gతో నిర్మించిన స్థితి-నవీకరణ, ఆగమన నిర్ధారణకు దాని స్థానసంఖ్య సరిపోతుందా?
 
@@ -4010,7 +4120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఇక్కడి ఉదాహరణలో కూడా $b$, $\num{0}$ను వాడి, ముందరి సవరణతో అనుసంధానాన్ని పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:28; printed/PDF page pending
+- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check: ముందరి ప్రత్యామ్నాయ గుణకార సవరణకు అనుగుణంగా Addకు b ఇవ్వడం, చర్చ్ శూన్యాన్ని వాడటం ఇక్కడి ఉదాహరణకు సరిపోతుందా?
 
@@ -4020,7 +4130,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: బయటి లాంబ్డా బంధాన్ని రెండు పంక్తుల గణిత అమరికంతా వర్తించే $\lambd[n].$ రూపంలో చూపి, గుణకార శాఖను తిరిగి అదే శరీరంలో ఉంచాలి; లోపలి స్వీయ సూచనను ఉంచి పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:44; printed/PDF page pending
+- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:44-44; printed/PDF page pending
 
 - Please double-check: Please double-check: స్వీయ-ప్రతిస్థాపన తర్వాత గుణకార శాఖ బయటి లాంబ్డా శరీరంలోనే ఉండగా లోపలి Fac స్వీయ సూచన మిగిలిందా?
 
@@ -4030,7 +4140,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంఖ్యాంకాలపై ఒకే ప్రమేయాన్ని సూచించడాన్ని, పదాల $\beta$-తుల్యత అనే అదనపు షరతును వేరుచెప్పాలి; స్థిరబిందువు గురించి ముందస్తు అతివ్యాప్తి చేయకుండా పక్కనే వివరణ ఇవ్వాలి.
 
-- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:62; printed/PDF page pending
+- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:62-62; printed/PDF page pending
 
 - Please double-check: Please double-check: ఒకే సంఖ్యాప్రమేయాన్ని సూచించడాన్ని పదాల బీటా-తుల్యతతో కలపకుండా స్థిరబిందు సమీకరణాన్ని ప్రత్యేకంగా చెప్పామా?
 
@@ -4040,7 +4150,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: $Yg$లో రెడెక్స్ ఉందని మాత్రమే మార్చి, కింది తగ్గింపు క్రమాన్ని నిలిపి పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:99; printed/PDF page pending
+- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:99-99; printed/PDF page pending
 
 - Please double-check: Please double-check: Yg=(UU)gలో లోపలి UU మాత్రమే రెడెక్స్ అని, మొత్తం పదంలో అది ఉందని వాక్యం స్పష్టంగా చెబుతుందా?
 
@@ -4050,7 +4160,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఆ రెండు పోలికలలో మాత్రమే $Y_Cg$, $g(Y_Cg)$ను పునరుద్ధరించి పక్కనే సవరణను ప్రకటించాలి.
 
-- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:178; printed/PDF page pending
+- Occurrences: OLP-0379; lambda-calculus/lambda-definability/fixpoints; translation/content/lambda-calculus/lambda-definability/fixpoints.tex:178-178; printed/PDF page pending
 
 - Please double-check: Please double-check: చర్చ్ సంయోజకం బీటా-తుల్యతను మాత్రమే ఇస్తుందనే పోలికలో Y_Cను వాడి, ట్యూరింగ్ Y ముందుకు తగ్గుతుందనే సిద్ధాంతాన్ని నిలిపామా?
 
@@ -4060,7 +4170,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతినిధి పదం $H$ను నిలిపి, నిరూపణ గద్యాన్నీ చివరి ఫలితాన్నీ $g$తో సరిపోల్చి పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0380; lambda-calculus/lambda-definability/minimization; translation/content/lambda-calculus/lambda-definability/minimization.tex:43; printed/PDF page pending
+- Occurrences: OLP-0380; lambda-calculus/lambda-definability/minimization; translation/content/lambda-calculus/lambda-definability/minimization.tex:43-43; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMLDFMIN-001 is mathematically precise and idiomatic.
 
@@ -4070,7 +4180,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: శూన్యం కాని శాఖను $(g\,f\,\vec x(\fn{Succ}\,y))$గా చేసి కుండలీకరణాన్ని మూయాలి; సూత్ర సవరణను పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0380; lambda-calculus/lambda-definability/minimization; translation/content/lambda-calculus/lambda-definability/minimization.tex:44; printed/PDF page pending
+- Occurrences: OLP-0380; lambda-calculus/lambda-definability/minimization; translation/content/lambda-calculus/lambda-definability/minimization.tex:44-44; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMLDFMIN-002 is mathematically precise and idiomatic.
 
@@ -4080,7 +4190,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: $\fn{Search}$ పునరావృత్త దశను తీసుకునే పదమని, స్వీయ-సూచన $Y\,\fn{Search}$లో ఏర్పడుతుందని వేరు చేసి పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0380; lambda-calculus/lambda-definability/minimization; translation/content/lambda-calculus/lambda-definability/minimization.tex:48; printed/PDF page pending
+- Occurrences: OLP-0380; lambda-calculus/lambda-definability/minimization; translation/content/lambda-calculus/lambda-definability/minimization.tex:48-48; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMLDFMIN-003 is mathematically precise and idiomatic.
 
@@ -4090,7 +4200,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: $\olfileid{lam}{ldf}{ldr}$గా సరిచేసి, రక్షిత గుర్తింపు మార్పును పక్కనే ప్రకటించాలి.
 
-- Occurrences: OLP-0382; lambda-calculus/lambda-definability/lambda-definable-recursive; translation/content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex:10; printed/PDF page pending
+- Occurrences: OLP-0382; lambda-calculus/lambda-definability/lambda-definable-recursive; translation/content/lambda-calculus/lambda-definability/lambda-definable-recursive.tex:10-10; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMLDFLDR-001 is mathematically precise and idiomatic.
 
@@ -4100,7 +4210,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: లోపలి defTrue పరీక్షకు ఖాళీ అసత్య శాఖను జోడించి, తరువాత బయటి పరీక్షను ముగించాం; పక్కనే తెలుగు మూల సవరణ వివరణ ఉంది; సంకేతాల జాబితా మారలేదు.
 
-- Occurrences: OLP-0386; many-valued-logic/syntax-and-semantics/connectives; translation/content/many-valued-logic/syntax-and-semantics/connectives.tex:40; printed/PDF page pending
+- Occurrences: OLP-0386; many-valued-logic/syntax-and-semantics/connectives; translation/content/many-valued-logic/syntax-and-semantics/connectives.tex:40-43; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the final defTrue tag test close its empty false arm before the outer defined-symbol block closes, without changing the displayed connective list?
 
@@ -4110,7 +4220,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతిజ్ఞావాక్య చరాల నుంచి నాలుగు పేర్కొన్న సంయోజకాలతో మాత్రమే ఏర్పడిన సాధారణ భాగానికి ప్రతిపాదన, అనుబంధ ఫలితాన్ని పరిమితం చేసి, అసత్య స్థిరాంక ప్రతిదృష్టాంతాన్ని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0391; many-valued-logic/syntax-and-semantics/sublogics; translation/content/many-valued-logic/syntax-and-semantics/sublogics.tex:24-52; printed/PDF page pending; OLP-0391; many-valued-logic/syntax-and-semantics/sublogics; translation/content/many-valued-logic/syntax-and-semantics/sublogics.tex:83-92; printed/PDF page pending
+- Occurrences: OLP-0391; many-valued-logic/syntax-and-semantics/sublogics; translation/content/many-valued-logic/syntax-and-semantics/sublogics.tex:44-52; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the proposition and corollary now apply only to the variable-generated fragment using the four controlled connectives, with the uncontrolled lfalse counterexample disclosed?
 
@@ -4120,7 +4230,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూలంలోని విలువకేటాయింపు–Entails ప్రయోగాలను సంతృప్తి, అసంతృప్తి pSat రూపాలతో మార్చి, ముగింపు Γ non-entails Bను నిలిపి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0391; many-valued-logic/syntax-and-semantics/sublogics; translation/content/many-valued-logic/syntax-and-semantics/sublogics.tex:109; printed/PDF page pending
+- Occurrences: OLP-0391; many-valued-logic/syntax-and-semantics/sublogics; translation/content/many-valued-logic/syntax-and-semantics/sublogics.tex:109-115; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the final countervaluation satisfy Gamma and fail to satisfy B using the previously defined satisfaction relation, without putting a valuation on the left of formula-set entailment?
 
@@ -4130,7 +4240,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంయోగ ప్రదర్శనలో రెండవ భాగాన్ని తిరగవేసి, తరువాతి సత్య పట్టికకు సరిపోల్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:59; printed/PDF page pending
+- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:59-62; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the second conjunction term now reverse the False and Undef inputs, as the adjacent truth table requires?
 
@@ -4140,7 +4250,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రామాణిక భాషలోని అసత్య స్థిరాంకాన్ని జాబితాలో చేర్చి, దానికి అసత్య విలువను సంపాదకీయంగా కేటాయించి, మూల పట్టికలు దాన్ని నిర్బంధించవని వెల్లడించాం.
 
-- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:131; printed/PDF page pending
+- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:131-136; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the standard L_0 matrix explicitly interpret its falsity constant as False, while disclosing that the four printed tables alone do not force this editorial completion?
 
@@ -4150,7 +4260,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సాధనలోని మొదటి సూత్రం చివరి జతలేని ముగింపు కుండలీకరణను మాత్రమే తీసేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:208; printed/PDF page pending
+- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:208-210; printed/PDF page pending
 
 - Please double-check: Please double-check: Was only the unmatched last parenthesis removed from the first non-tautology exercise formula?
 
@@ -4160,7 +4270,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: చివరి మోడల్ ప్రతిదృష్టాంత విలువను పట్టికల ప్రకారం అసత్యంగా మార్చి, మూడు దశల లెక్కను పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:282; printed/PDF page pending
+- Occurrences: OLP-0394; many-valued-logic/three-valued-logics/lukasiewicz; translation/content/many-valued-logic/three-valued-logics/lukasiewicz.tex:282-287; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the modal counterexample evaluate to False for p=Undef by the printed conjunction, Diamond and negation tables, with its non-tautology conclusion preserved?
 
@@ -4170,7 +4280,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: బలమైన క్లీని మాత్రికను చరాలు, నాలుగు పట్టిక సంయోజకాల ఉపభాషకు పరిమితం చేసి, అసత్య స్థిరాంకం లేదని నిర్వచనం పక్కన ప్రకటించాం.
 
-- Occurrences: OLP-0395; many-valued-logic/three-valued-logics/kleene; translation/content/many-valued-logic/three-valued-logics/kleene.tex:97; printed/PDF page pending
+- Occurrences: OLP-0395; many-valued-logic/three-valued-logics/kleene; translation/content/many-valued-logic/three-valued-logics/kleene.tex:97-103; printed/PDF page pending
 
 - Please double-check: Please double-check: Is strong Kleene logic explicitly restricted to the variable-generated four-connective language, so the no-tautology theorem does not silently include a falsity constant?
 
@@ -4180,7 +4290,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: బలహీనమైన క్లీని మాత్రికకూ అదే ఉపభాష పరిమితిని పేర్కొని, అసత్య స్థిరాంకాన్ని చేర్చలేదని నిర్వచనం పక్కన ప్రకటించాం.
 
-- Occurrences: OLP-0395; many-valued-logic/three-valued-logics/kleene; translation/content/many-valued-logic/three-valued-logics/kleene.tex:151; printed/PDF page pending
+- Occurrences: OLP-0395; many-valued-logic/three-valued-logics/kleene; translation/content/many-valued-logic/three-valued-logics/kleene.tex:151-156; printed/PDF page pending
 
 - Please double-check: Please double-check: Is weak Kleene logic given the same explicit language restriction, with all four printed truth tables unchanged?
 
@@ -4190,7 +4300,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వైరుధ్యాభాస తర్క భాషను నాలుగు సంయోజకాల చర-ఆధారిత ఉపభాషగా స్పష్టం చేసి అసత్య స్థిరాంకం లేదని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:34; printed/PDF page pending
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:34-39; printed/PDF page pending
 
 - Please double-check: Please double-check: Does LP inherit only the strong-Kleene four-connective language, without silently assigning a truth value to the missing falsity constant?
 
@@ -4200,7 +4310,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: హాల్డెన్ భాషను నాలుగు సంయోజకాల ఉపభాషకు అదనపు ఏకస్థానిక సంయోజకం చేర్చినదిగా స్పష్టం చేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:66; printed/PDF page pending
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:66-71; printed/PDF page pending
 
 - Please double-check: Please double-check: Does Hallden extend the weak-Kleene four-connective fragment by plus while leaving the absent falsity constant unassigned?
 
@@ -4210,7 +4320,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సర్వసత్యాల సమానత్వాన్ని రెండు తర్కాల ఉమ్మడి నాలుగు సంయోజకాల భాషకే పరిమితం చేసి ప్రతిపాదన పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:81; printed/PDF page pending
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:81-86; printed/PDF page pending
 
 - Please double-check: Please double-check: Is equality of LP and classical tautologies stated for their common four-connective language, as the proof requires?
 
@@ -4220,7 +4330,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: చరానికి రెండు కేటాయింపుల్లో వేర్వేరు విలువలు రావచ్చని చూపి, కావలసిన అసత్య సత్య సంరక్షణలను మాత్రమే నిరూపించి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:137; printed/PDF page pending
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:137-143; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the induction base avoid equating v and v-prime on Undef and prove only preservation of definite False and True values?
 
@@ -4230,7 +4340,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంయోగ నిరూపణలో అసత్య, సత్య సందర్భాల రెండవ భాగాన్ని మొదటి భాగపు పునరావృతం నుంచి సరైన రెండవ భాగానికి మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:183; printed/PDF page pending
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:183-188; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the false and true conjunction cases use B and C respectively, matching the strong Kleene table and their inductive conclusions?
 
@@ -4240,7 +4350,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సర్వసత్యాల సమానత్వ వాదాన్ని సాధారణ నాలుగు సంయోజకాల భాషకే పరిమితం చేసి అదనపు సంచాలక భేదాన్ని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:226; printed/PDF page pending
+- Occurrences: OLP-0397; many-valued-logic/three-valued-logics/multiple-designation; translation/content/many-valued-logic/three-valued-logics/multiple-designation.tex:226-232; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the shared-tautology claim scoped to the common four-connective language rather than treating Hallden plus-formulas as classical formulas?
 
@@ -4250,7 +4360,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: కరణీయ అంతర సమితిలో హారం సున్నా కావచ్చనే లోపాన్ని హారం సున్నాకన్నా పెద్దదనే షరతుతో సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0399; many-valued-logic/infinite-valued-logics/introduction; translation/content/many-valued-logic/infinite-valued-logics/introduction.tex:27; printed/PDF page pending
+- Occurrences: OLP-0399; many-valued-logic/infinite-valued-logics/introduction; translation/content/many-valued-logic/infinite-valued-logics/introduction.tex:27-31; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the rational truth-value comprehension exclude a zero denominator while retaining every rational in the unit interval?
 
@@ -4260,7 +4370,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: లవాన్ని విలువల సంఖ్యకన్నా చిన్నదిగా చేసి, కనీసం రెండు విలువల సందర్భమని గద్యంలో స్పష్టం చేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0399; many-valued-logic/infinite-valued-logics/introduction; translation/content/many-valued-logic/infinite-valued-logics/introduction.tex:32; printed/PDF page pending
+- Occurrences: OLP-0399; many-valued-logic/infinite-valued-logics/introduction; translation/content/many-valued-logic/infinite-valued-logics/introduction.tex:32-38; printed/PDF page pending
 
 - Please double-check: Please double-check: Does V_m now have exactly m evenly spaced values from zero through one for each m at least two, matching the printed V_5 example?
 
@@ -4270,7 +4380,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రామాణిక భాషలోని అసత్య స్థిరాంకాన్ని జాబితాలో చేర్చి సున్నా విలువను సంపాదకీయంగా ఇచ్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0400; many-valued-logic/infinite-valued-logics/lukasiewicz; translation/content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex:45; printed/PDF page pending
+- Occurrences: OLP-0400; many-valued-logic/infinite-valued-logics/lukasiewicz; translation/content/many-valued-logic/infinite-valued-logics/lukasiewicz.tex:45-54; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the falsity constant valued zero explicitly and disclosed as an editorial completion needed for the standard-language comparison?
 
@@ -4280,7 +4390,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: గణిత స్థితిలోని నిషేధపు రెండు ఫలితాల చుట్టూ ఉన్న అదనపు డాలర్ గుర్తులను మాత్రమే తొలగించి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0401; many-valued-logic/infinite-valued-logics/goedel; translation/content/many-valued-logic/infinite-valued-logics/goedel.tex:47; printed/PDF page pending
+- Occurrences: OLP-0401; many-valued-logic/infinite-valued-logics/goedel; translation/content/many-valued-logic/infinite-valued-logics/goedel.tex:47-51; printed/PDF page pending
 
 - Please double-check: Please double-check: Were only the two nested dollar delimiters removed from Gödel negation cases, with numeric outputs and conditions unchanged?
 
@@ -4290,7 +4400,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సీక్వెంట్ ఎడమ చివరి సూచికను దానికి సరిపడే సంయోగం ప్రకారం mగా సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0403; many-valued-logic/sequent-calculus/introduction; translation/content/many-valued-logic/sequent-calculus/introduction.tex:27; printed/PDF page pending
+- Occurrences: OLP-0403; many-valued-logic/sequent-calculus/introduction; translation/content/many-valued-logic/sequent-calculus/introduction.tex:27-31; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the left sequent list now end at A_m, matching its conjunction, while the right list still ends at B_n?
 
@@ -4300,7 +4410,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రారంభ సీక్వెంట్ మూల్యాంకనంలో తప్పిపోయిన v ఆర్గ్యుమెంట్‌ను చేర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0403; many-valued-logic/sequent-calculus/introduction; translation/content/many-valued-logic/sequent-calculus/introduction.tex:40; printed/PDF page pending
+- Occurrences: OLP-0403; many-valued-logic/sequent-calculus/introduction; translation/content/many-valued-logic/sequent-calculus/introduction.tex:40-43; printed/PDF page pending
 
 - Please double-check: Please double-check: Was the missing valuation argument v restored only to the second initial-sequent evaluation, leaving its truth condition intact?
 
@@ -4310,7 +4420,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతి స్థానాన్ని సూచించేందుకు Gamma_1 స్థానంలో Gamma_i రాసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0404; many-valued-logic/sequent-calculus/rules-and-proofs; translation/content/many-valued-logic/sequent-calculus/rules-and-proofs.tex:24; printed/PDF page pending
+- Occurrences: OLP-0404; many-valued-logic/sequent-calculus/rules-and-proofs; translation/content/many-valued-logic/sequent-calculus/rules-and-proofs.tex:24-27; printed/PDF page pending
 
 - Please double-check: Please double-check: Does each Gamma_i correctly quantify over all n sides, consistent with the displayed sequent and later position-i rules?
 
@@ -4320,7 +4430,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: defIfలో prvOr ప్రత్యామ్నాయపు చివరి జతలేని ముగింపు కుండలీకరణను మాత్రమే తొలగించి, మిగతా సంచాలకాలు, ఉపసూత్రాలు, మరో శాఖను యథాతథంగా ఉంచాం; అదే స్థానంలో ప్రకటించాం.
 
-- Occurrences: OLP-0410; normal-modal-logic/syntax-and-semantics/language-modal-logic; translation/content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:120; printed/PDF page pending
+- Occurrences: OLP-0410; normal-modal-logic/syntax-and-semantics/language-modal-logic; translation/content/normal-modal-logic/syntax-and-semantics/language-modal-logic.tex:120-124; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the lone unmatched closing parenthesis removed only from the prvOr branch of defIf, with both subformulas, the other branch, and the adjacent Telugu disclosure preserved?
 
@@ -4330,7 +4440,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ద్విసోపాధిక సందర్భపు prvIf గుర్తును పక్కనున్న liff సూత్రం, మూల భాషా నిర్వచనం ప్రకారం prvIffగా సరిచేసి అదే స్థానంలో ప్రకటించాం; గణిత సూత్రం మారలేదు.
 
-- Occurrences: OLP-0411; normal-modal-logic/syntax-and-semantics/substitution; translation/content/normal-modal-logic/syntax-and-semantics/substitution.tex:74; printed/PDF page pending
+- Occurrences: OLP-0411; normal-modal-logic/syntax-and-semantics/substitution; translation/content/normal-modal-logic/syntax-and-semantics/substitution.tex:74-77; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the biconditional substitution case use the prvIff tag while retaining the exact liff recurrence and disclosing the source tag slip?
 
@@ -4340,7 +4450,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: బాక్స్ ఆగమన సందర్భాన్ని మూల భాషలోని prvBox షరతుతో కట్టి పక్కనే ప్రకటించాం; ప్రతిస్థాపన సూత్రం మారలేదు.
 
-- Occurrences: OLP-0411; normal-modal-logic/syntax-and-semantics/substitution; translation/content/normal-modal-logic/syntax-and-semantics/substitution.tex:82; printed/PDF page pending
+- Occurrences: OLP-0411; normal-modal-logic/syntax-and-semantics/substitution; translation/content/normal-modal-logic/syntax-and-semantics/substitution.tex:82-87; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the box substitution case use prvBox consistently with the basic-language definition, with no change to the recursive formula?
 
@@ -4350,7 +4460,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ద్వైత నిరూపణ మొదటి అసంతృప్తి సంకేతానికి మూలంలో తప్పిన [w]ను, అదే వాదంలోని మిగతా స్థానాలకు అనుగుణంగా చేర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0413; normal-modal-logic/syntax-and-semantics/truth-at-w; translation/content/normal-modal-logic/syntax-and-semantics/truth-at-w.tex:146; printed/PDF page pending
+- Occurrences: OLP-0413; normal-modal-logic/syntax-and-semantics/truth-at-w; translation/content/normal-modal-logic/syntax-and-semantics/truth-at-w.tex:146-150; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the world argument [w] restored only to the first missing non-satisfaction atom in the second box-diamond duality proof?
 
@@ -4360,7 +4470,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిషేధ సందర్భపు prvFalse గుర్తును స్థిర భాషా నిర్వచనం ప్రకారం prvNotగా సరిచేసి పక్కనే ప్రకటించాం; నిరూపణ సూత్రం మారలేదు.
 
-- Occurrences: OLP-0416; normal-modal-logic/syntax-and-semantics/tautological-instances; translation/content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:80; printed/PDF page pending
+- Occurrences: OLP-0416; normal-modal-logic/syntax-and-semantics/tautological-instances; translation/content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:92-94; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTAU-001 is mathematically precise and idiomatic.
 
@@ -4370,7 +4480,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిషేధ సందర్భపు చివరి దశకు లోక-సంతృప్తి నిర్వచనాన్ని ఉదహరించి పక్కనే ప్రకటించాం; సమానత మారలేదు.
 
-- Occurrences: OLP-0416; normal-modal-logic/syntax-and-semantics/tautological-instances; translation/content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:89; printed/PDF page pending
+- Occurrences: OLP-0416; normal-modal-logic/syntax-and-semantics/tautological-instances; translation/content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:95-98; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTAU-002 is mathematically precise and idiomatic.
 
@@ -4380,7 +4490,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ద్విసోపాధిక సందర్భపు మొదటి lifను liffగా మార్చి పక్కనే ప్రకటించాం; రెండు సత్య-అసత్య శాఖలు, చివరి సూత్రంతో సరిపోతుంది.
 
-- Occurrences: OLP-0416; normal-modal-logic/syntax-and-semantics/tautological-instances; translation/content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:148; printed/PDF page pending
+- Occurrences: OLP-0416; normal-modal-logic/syntax-and-semantics/tautological-instances; translation/content/normal-modal-logic/syntax-and-semantics/tautological-instances.tex:167-171; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTAU-003 is mathematically precise and idiomatic.
 
@@ -4390,7 +4500,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మోడల్ V' కేటాయింపును ప్రతిస్థాపిత చరాలకు మూలంలాగే, మిగిలిన చరాలకు అసలు Vతో నిర్వచించి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0417; normal-modal-logic/syntax-and-semantics/schemas; translation/content/normal-modal-logic/syntax-and-semantics/schemas.tex:118; printed/PDF page pending
+- Occurrences: OLP-0417; normal-modal-logic/syntax-and-semantics/schemas; translation/content/normal-modal-logic/syntax-and-semantics/schemas.tex:120-123; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLSCH-001 is mathematically precise and idiomatic.
 
@@ -4400,7 +4510,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూలంలోని సమితి బ్రేసులను నమూనా నిర్వచనానికి తగిన క్రమిత త్రయంగా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0418; normal-modal-logic/syntax-and-semantics/entailment; translation/content/normal-modal-logic/syntax-and-semantics/entailment.tex:85; printed/PDF page pending
+- Occurrences: OLP-0418; normal-modal-logic/syntax-and-semantics/entailment; translation/content/normal-modal-logic/syntax-and-semantics/entailment.tex:86-89; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the one-world countermodel an ordered W-prime/R-prime/V-prime triple rather than an unordered set, with the exact source repair disclosed?
 
@@ -4410,7 +4520,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూలంలో pకే కేటాయించిన V'ను ఇతర చరాలకూ ఖాళీ సత్య సమితిగా పూర్తిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0418; normal-modal-logic/syntax-and-semantics/entailment; translation/content/normal-modal-logic/syntax-and-semantics/entailment.tex:89; printed/PDF page pending
+- Occurrences: OLP-0418; normal-modal-logic/syntax-and-semantics/entailment; translation/content/normal-modal-logic/syntax-and-semantics/entailment.tex:92-94; printed/PDF page pending
 
 - Please double-check: Please double-check: Is V-prime total on every propositional variable while preserving the stated p-only counterexample truth values and disclosing the completion?
 
@@ -4420,7 +4530,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఒక-లోక ప్రతిదృష్టాంతం !A=p సందర్భానికే ఆధారమని లక్ష్యంలో పేర్కొని, పక్కనే మూల సాధారణీకరణ పరిమితిని ప్రకటించాం.
 
-- Occurrences: OLP-0420; normal-modal-logic/frame-definability/introduction; translation/content/normal-modal-logic/frame-definability/introduction.tex:35; printed/PDF page pending
+- Occurrences: OLP-0420; normal-modal-logic/frame-definability/introduction; translation/content/normal-modal-logic/frame-definability/introduction.tex:38-42; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the fixed-valuation non-reflexive example explicitly restricted to A=p, without treating it as frame-validity for arbitrary A?
 
@@ -4430,7 +4540,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఒక-లోక ఉదాహరణలో ప్రాప్యత సంబంధం ఖాళీ అని గద్యంలో స్పష్టం చేసి, పక్కనే మూల లోటును ప్రకటించాం.
 
-- Occurrences: OLP-0421; normal-modal-logic/frame-definability/properties-accessibility; translation/content/normal-modal-logic/frame-definability/properties-accessibility.tex:103; printed/PDF page pending
+- Occurrences: OLP-0421; normal-modal-logic/frame-definability/properties-accessibility; translation/content/normal-modal-logic/frame-definability/properties-accessibility.tex:103-107; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the one-world countermodel explicitly take an empty accessibility relation before asserting non-reflexivity and vacuous Box p?
 
@@ -4440,7 +4550,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రెండు-లోకాల ఉదాహరణలో పరస్పర జతలు మాత్రమే Rలో ఉన్నాయని స్పష్టం చేసి, పక్కనే అస్వావర్తన నిర్ధారణ లోటును ప్రకటించాం.
 
-- Occurrences: OLP-0421; normal-modal-logic/frame-definability/properties-accessibility; translation/content/normal-modal-logic/frame-definability/properties-accessibility.tex:123; printed/PDF page pending
+- Occurrences: OLP-0421; normal-modal-logic/frame-definability/properties-accessibility; translation/content/normal-modal-logic/frame-definability/properties-accessibility.tex:123-127; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the two-world example explicitly exclude self-loops before calling the relation irreflexive, while preserving both cross-edges and equal atomic valuations?
 
@@ -4450,7 +4560,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: D నిరూపణలో ప్రాప్య లోకాలేని w వద్ద బాక్స్ సత్యాన్ని [w]తో చూపి పక్కనే మూల లోక సూచీ లోటును ప్రకటించాం.
 
-- Occurrences: OLP-0423; normal-modal-logic/frame-definability/definability; translation/content/normal-modal-logic/frame-definability/definability.tex:50; printed/PDF page pending
+- Occurrences: OLP-0423; normal-modal-logic/frame-definability/definability; translation/content/normal-modal-logic/frame-definability/definability.tex:50-54; printed/PDF page pending
 
 - Please double-check: Please double-check: Is Box A asserted only at the chosen world w with no successors, with the added [w] disclosed and the D contradiction kept at that same world?
 
@@ -4460,7 +4570,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: A_1ను సత్యమైన శూన్య సంయోగంగా, A_n లేని పరిమిత ఉపసమితికి ఒక మూలక నమూనా సరిపోతుందని పక్కనే స్పష్టం చేశాం; ముద్రించిన శృంఖల యథాతథం.
 
-- Occurrences: OLP-0424; normal-modal-logic/frame-definability/first-order-definability; translation/content/normal-modal-logic/frame-definability/first-order-definability.tex:69; printed/PDF page pending
+- Occurrences: OLP-0424; normal-modal-logic/frame-definability/first-order-definability; translation/content/normal-modal-logic/frame-definability/first-order-definability.tex:70-74; printed/PDF page pending
 
 - Please double-check: Please double-check: Is A_1 explicitly read as the true empty conjunction, and is the finite subset with no A_n covered by a one-element model, without altering the printed n≥2 chain?
 
@@ -4470,7 +4580,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రామాణిక అనువాద నిర్వచనపు prvTrue శాఖలో indcase వాదనను సత్య స్థిరాంకంగా సరిచేసి, అదే యాక్టివ్ శాఖలో ప్రకటిత గమనిక ఉంచాం; సత్య సమీకరణం, స్థిర మూలం మారలేదు.
 
-- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:34; printed/PDF page pending
+- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:43-46; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFRDST-001 is mathematically precise and idiomatic.
 
@@ -4480,17 +4590,37 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతిపాదన అతి చిన్న మోడల్ తర్కం గురించే ఉంది; నిరూపణలో అన్ని మోడల్ తర్కాల ప్రతిచ్ఛేదాన్ని తీసుకుని, తరువాతి నిర్వచనానికి నార్మల్ వర్గం వాదనను వేరుగా పేర్కొని ప్రకటిత గమనిక ఉంచాం.
 
-- Occurrences: OLP-0429; normal-modal-logic/axioms-systems/normal-logics; translation/content/normal-modal-logic/axioms-systems/normal-logics.tex:126; printed/PDF page pending
+- Occurrences: OLP-0429; normal-modal-logic/axioms-systems/normal-logics; translation/content/normal-modal-logic/axioms-systems/normal-logics.tex:126-131; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLAXSNOR-001 is mathematically precise and idiomatic.
 
-## REV-OLTENMLAXSPRF-001 — OLTENMLAXSPRF-001
+## REV-OLTENMLAXSPRK-001 — OLTENMLAXSPRK-001
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: వ్యుత్పాదించబడిన K స్వీకృత సూత్రాన్నే మోడల్ తర్క సమితి సభ్యునిగా రాసి, అదే అంశంలో ప్రకటిత గమనిక ఉంచాం; స్థిర మూలం మారలేదు.
+- Chosen wording/treatment: Insert the missing outer parenthesis in line 6 and remove extra closing parentheses in lines 8/9, preserving the theorem and all inference references.
 
-- Occurrences: OLP-0430; normal-modal-logic/axioms-systems/logics-proofs; translation/content/normal-modal-logic/axioms-systems/logics-proofs.tex:105; printed/PDF page pending
+- Occurrences: OLP-0431; normal-modal-logic/axioms-systems/proofs-in-K; translation/content/normal-modal-logic/axioms-systems/proofs-in-K.tex:83-87; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLAXSPRK-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLAXSDER-003 — OLTENMLAXSDER-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Remove the extra closing parenthesis in the shortened RK step; preserve the premise, rule and final theorem.
+
+- Occurrences: OLP-0432; normal-modal-logic/axioms-systems/derived-rules; translation/content/normal-modal-logic/axioms-systems/derived-rules.tex:78-81; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLAXSDER-003 is mathematically precise and idiomatic.
+
+## REV-OLTENMLAXSPRF-001 — OLTENMLAXSPRF-001
+
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
+
+- Chosen wording/treatment: Retain consistent axiom-label typesetting but explicitly withdraw the former mathematical membership-error claim: K and Ax{K} are equivalent abbreviations for the displayed axiom.
+
+- Occurrences: OLP-0430; normal-modal-logic/axioms-systems/logics-proofs; translation/content/normal-modal-logic/axioms-systems/logics-proofs.tex:105-109; printed/PDF page pending
 
 - Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLAXSPRF-001 is mathematically precise and idiomatic.
 
@@ -4500,7 +4630,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: తీర్మానంలో సూత్ర మెటాచరం !Bను పునరుద్ధరించి, పక్కనే ప్రకటిత గమనిక ఉంచాం; స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0432; normal-modal-logic/axioms-systems/derived-rules; translation/content/normal-modal-logic/axioms-systems/derived-rules.tex:82; printed/PDF page pending
+- Occurrences: OLP-0432; normal-modal-logic/axioms-systems/derived-rules; translation/content/normal-modal-logic/axioms-systems/derived-rules.tex:87-90; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the rewriting conclusion use the formula metavariable !B, matching its hypothesis and exercise, with the one source atom delta disclosed?
 
@@ -4510,7 +4640,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పాత !A స్థానంలో కొత్త !B అనే దిశను తెలుగులో స్పష్టం చేసి, మొదటి సందర్భంలో ప్రకటిత గమనిక ఉంచాం; స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0432; normal-modal-logic/axioms-systems/derived-rules; translation/content/normal-modal-logic/axioms-systems/derived-rules.tex:105; printed/PDF page pending
+- Occurrences: OLP-0432; normal-modal-logic/axioms-systems/derived-rules; translation/content/normal-modal-logic/axioms-systems/derived-rules.tex:109-113; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu replacement label say that new !B replaces old !A in C(!A) to C(!B), consistently with the later p-for-double-negation example?
 
@@ -4520,7 +4650,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: చివరి PL దశను ప్రతిపాదనలోని A,B కలయిక క్రమంతో సరిపడేలా రాసి, అదే నిరూపణలో ప్రకటిత గమనిక ఉంచాం; స్థిర మూలం మారలేదు.
 
-- Occurrences: OLP-0433; normal-modal-logic/axioms-systems/more-proofs-in-K; translation/content/normal-modal-logic/axioms-systems/more-proofs-in-K.tex:86; printed/PDF page pending
+- Occurrences: OLP-0433; normal-modal-logic/axioms-systems/more-proofs-in-K; translation/content/normal-modal-logic/axioms-systems/more-proofs-in-K.tex:88-92; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the final PL step yield the proposition’s Diamond A or Diamond B order directly from line 6, with the single source atom delta and disclosure recorded?
 
@@ -4530,7 +4660,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఆగమన దశలో పూర్వ ఆధార దశలోని అన్ని ప్రాథమిక నిదర్శనాలనూ చేర్చి, K/ఐచ్ఛిక Dual మినహాయింపు మూలంలో ఉందని పక్కనే ప్రకటించాం; స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0436; normal-modal-logic/axioms-systems/soundness; translation/content/normal-modal-logic/axioms-systems/soundness.tex:51; printed/PDF page pending
+- Occurrences: OLP-0436; normal-modal-logic/axioms-systems/soundness; translation/content/normal-modal-logic/axioms-systems/soundness.tex:56-60; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the induction step cover K and the guarded Dual as possible final-line axioms even in a proof sequence longer than one line, with the source omission disclosed?
 
@@ -4540,27 +4670,27 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నమూనాల నిర్దిష్ట వర్గంలో ప్రతి లోకానికి సత్యమైన C నుంచి Box C అనుసరిస్తుందని స్పష్టంగా చూపి, మూల ఉదాహరణ యొక్క ప్రపంచ-చెల్లుబాటు పరిమితిని ప్రకటించాం; స్థిర మూలం మారలేదు.
 
-- Occurrences: OLP-0436; normal-modal-logic/axioms-systems/soundness; translation/content/normal-modal-logic/axioms-systems/soundness.tex:68; printed/PDF page pending
+- Occurrences: OLP-0436; normal-modal-logic/axioms-systems/soundness; translation/content/normal-modal-logic/axioms-systems/soundness.tex:73-76; printed/PDF page pending
 
 - Please double-check: Please double-check: Is necessitation justified for validity at every world in each model of the stated intersection class, rather than inferred solely from the cited global-validity proposition?
 
 ## REV-OLTENMLAXSDIS-001 — OLTENMLAXSDIS-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: KT వ్యుత్పాదించే వస్తువు వ్యవస్థ D కాదు, D స్వీకృత సూత్రమని Ax{D}తో స్పష్టం చేసి పక్కనే ప్రకటించాం; స్థిర ఆంగ్ల మూలం మారలేదు.
+- Chosen wording/treatment: Retain consistent axiom-label style but withdraw the mathematical wrong-object/error claim: Log and Ax only style the conventional axiom abbreviations.
 
-- Occurrences: OLP-0437; normal-modal-logic/axioms-systems/systems-distinct; translation/content/normal-modal-logic/axioms-systems/systems-distinct.tex:29; printed/PDF page pending
+- Occurrences: OLP-0437; normal-modal-logic/axioms-systems/systems-distinct; translation/content/normal-modal-logic/axioms-systems/systems-distinct.tex:29-33; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the KD-in-KT proof derive the D axiom formula, not a system named D, consistently with the cited KT proves Ax D result?
 
 ## REV-OLTENMLAXSDIS-002 — OLTENMLAXSDIS-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: KTB వ్యుత్పాదించని వస్తువులుగా వ్యవస్థ-సూచికల బదులు Ax{4}, Ax{5} స్వీకృత సూత్రాలను రాసి పక్కనే ప్రకటించాం; స్థిర మూలం మారలేదు.
+- Chosen wording/treatment: Retain consistent axiom-label style but withdraw the mathematical wrong-object/error claim: Log and Ax only style the conventional axiom abbreviations.
 
-- Occurrences: OLP-0437; normal-modal-logic/axioms-systems/systems-distinct; translation/content/normal-modal-logic/axioms-systems/systems-distinct.tex:71; printed/PDF page pending
+- Occurrences: OLP-0437; normal-modal-logic/axioms-systems/systems-distinct; translation/content/normal-modal-logic/axioms-systems/systems-distinct.tex:73-78; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the two KTB nonprovability claims concern axiom formulas 4 and 5, as the countermodel proof requires, rather than system labels?
 
@@ -4570,7 +4700,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వ్యవస్థ-సాపేక్ష వైరుధ్యం నుంచి నమూనా-అసంతృప్తి ఆ వ్యవస్థ నిర్దుష్టత వర్తించే నమూనాల వర్గంలోనే అనుసరిస్తుందని తెలుగు గద్యంలో ప్రకటించాం; స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0440; normal-modal-logic/axioms-systems/consistency; translation/content/normal-modal-logic/axioms-systems/consistency.tex:19; printed/PDF page pending
+- Occurrences: OLP-0440; normal-modal-logic/axioms-systems/consistency; translation/content/normal-modal-logic/axioms-systems/consistency.tex:19-22; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the non-satisfiability of a Sigma-inconsistent set restricted to a model class where Sigma is sound, rather than asserted for arbitrary models?
 
@@ -4580,7 +4710,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: విస్తరించిన సమితుల నుంచి bottom వ్యుత్పాద్యతకు తక్షణ ఆధారం అవైరుధ్య నిర్వచనం అని తెలిపి, (b) సూచనను సందర్భంగా నిలిపి, భేదాన్ని పక్కనే ప్రకటించాం; గణిత సూత్రాలు మారలేదు.
 
-- Occurrences: OLP-0440; normal-modal-logic/axioms-systems/consistency; translation/content/normal-modal-logic/axioms-systems/consistency.tex:63; printed/PDF page pending
+- Occurrences: OLP-0440; normal-modal-logic/axioms-systems/consistency; translation/content/normal-modal-logic/axioms-systems/consistency.tex:63-66; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the two Gamma-plus-assumption derives-bottom lines follow directly from the Sigma-consistency definition and union shorthand, with item (b) cited only as context?
 
@@ -4590,7 +4720,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిషేధ-మూలకత్వం రెండవ దిశలో A స్థానంలో not-Aను రాసి పక్కనే ప్రకటించాం; సిద్ధాంత వాక్యం, స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:93; printed/PDF page pending
+- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:93-96; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the reverse negation case conclude not-A in Gamma from A not in Gamma, instead of the source contradictory A in Gamma?
 
@@ -4600,7 +4730,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వ్యాయామం కాని వికల్ప శాఖలో తప్పిన తిరుగు దిశను సర్వసత్య వికల్ప ప్రవేశం, నిగమన సంవృతతతో గద్యంగా చేర్చి ప్రకటించాం; వ్యాయామ శాఖ తెరిచే ఉంది.
 
-- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:117; printed/PDF page pending
+- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:117-120; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the non-exercise disjunction proof also establish membership from either disjunct by tautology and deductive closure, while leaving the exercise branch open?
 
@@ -4610,7 +4740,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: తుల్యత తిరుగు నిరూపణ పరికల్పనలో implication స్థానంలో biconditionalను పెట్టి ప్రకటించాం; స్థిర మూలం మారలేదు.
 
-- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:142; printed/PDF page pending
+- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:142-145; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the biconditional converse start from A iff B not in Gamma, which alone licenses the next negated-biconditional membership step?
 
@@ -4620,7 +4750,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: తుల్యత తిరుగు శాఖలో రెండూ లేని సందర్భం అసాధ్యమని సంపూర్ణత, ప్రతిజ్ఞావాక్య సర్వసత్యం, సంవృతతతో చూపి ప్రకటించాం; వ్యాయామ శాఖ తెరిచే ఉంది.
 
-- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:156; printed/PDF page pending
+- Occurrences: OLP-0443; normal-modal-logic/completeness/complete-consistent-sets; translation/content/normal-modal-logic/completeness/complete-consistent-sets.tex:156-160; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the neither-belongs case excluded using completeness and closure before the biconditional converse conclusion, without silently filling the exercise branch?
 
@@ -4630,7 +4760,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: దశ nలో పొడవు సరిగ్గా n అనే స్థిర మూల ఉదాహరణను గరిష్ఠంగా nగా సవరించి, ప్రతి దశ పరిమితతను, మొత్తం జాబితా సమగ్రతను పక్కనే ప్రకటించాం; స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0444; normal-modal-logic/completeness/lindenbaums-lemma; translation/content/normal-modal-logic/completeness/lindenbaums-lemma.tex:35; printed/PDF page pending
+- Occurrences: OLP-0444; normal-modal-logic/completeness/lindenbaums-lemma; translation/content/normal-modal-logic/completeness/lindenbaums-lemma.tex:35-39; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the at-most-n schedule list every finite formula while keeping each stage finite, including short formulas using higher-indexed variables?
 
@@ -4640,7 +4770,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరిమిత సాక్షుల జాబితా B_1 నుంచి B_k దాకా ఉన్నందున రెండు అంతర్నిహితార్థ శ్రేణుల చివరి B_nను B_kగా మార్చి పక్కనే ప్రకటించాం; స్థిర ఆంగ్ల మూలం మారలేదు.
 
-- Occurrences: OLP-0445; normal-modal-logic/completeness/modalities-ccs; translation/content/normal-modal-logic/completeness/modalities-ccs.tex:109; printed/PDF page pending
+- Occurrences: OLP-0445; normal-modal-logic/completeness/modalities-ccs; translation/content/normal-modal-logic/completeness/modalities-ccs.tex:119-122; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both Box-lifting implication chains end at the same B_k as the finite witness list, without changing the normal-system RK step?
 
@@ -4650,7 +4780,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రెండవ Box ఉపసిద్ధాంతం మధ్యంతర వ్యుత్పాద్యతకు సూచించిన మొదటి ఉపసిద్ధాంతంలోని Sigma పరామితిని స్పష్టంగా చేర్చి పక్కనే ప్రకటించాం; స్థిర మూలం మారలేదు.
 
-- Occurrences: OLP-0445; normal-modal-logic/completeness/modalities-ccs; translation/content/normal-modal-logic/completeness/modalities-ccs.tex:126; printed/PDF page pending
+- Occurrences: OLP-0445; normal-modal-logic/completeness/modalities-ccs; translation/content/normal-modal-logic/completeness/modalities-ccs.tex:136-139; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the intermediate Box-lifted entailment retain the Sigma parameter required by the cited lemma and subsequent monotonicity step?
 
@@ -4660,7 +4790,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Diamond ముందుదిశలో Box-ప్రాప్యత నుంచి Diamond-ప్రతిబింబ సమ్మిళితత్వానికి మారే చోట మూలంలోని Diamond ప్రతిపాదన బదులు వాటి తుల్యత ఉపసిద్ధాంతాన్ని సూచించి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0447; normal-modal-logic/completeness/truth-lemma; translation/content/normal-modal-logic/completeness/truth-lemma.tex:143; printed/PDF page pending
+- Occurrences: OLP-0447; normal-modal-logic/completeness/truth-lemma; translation/content/normal-modal-logic/completeness/truth-lemma.tex:144-148; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Box-guarded Diamond-forward case use the Box/Diamond accessibility equivalence lemma, not the membership proposition, while preserving the same witness?
 
@@ -4670,7 +4800,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Diamond వెనుకదిశలో ప్రాప్య లోకంలో B మూలకత్వం నుంచి ముందుగా ఆగమన పరికల్పనతో B సత్యాన్ని పొంది, తరువాత మోడల్ సత్య నిర్వచనం వాడి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0447; normal-modal-logic/completeness/truth-lemma; translation/content/normal-modal-logic/completeness/truth-lemma.tex:164; printed/PDF page pending
+- Occurrences: OLP-0447; normal-modal-logic/completeness/truth-lemma; translation/content/normal-modal-logic/completeness/truth-lemma.tex:165-169; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Diamond-reverse case apply the induction hypothesis to B at the accessible world before invoking the Diamond truth clause?
 
@@ -4680,7 +4810,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వ్యాయామ ట్యాగ్ జాబితాలో proband స్థానంలో శాఖ వాస్తవంగా పరీక్షించే probAndను పెట్టి పక్కనే ప్రకటించాం; శాఖ నిరూపణ మారలేదు.
 
-- Occurrences: OLP-0447; normal-modal-logic/completeness/truth-lemma; translation/content/normal-modal-logic/completeness/truth-lemma.tex:177; printed/PDF page pending
+- Occurrences: OLP-0447; normal-modal-logic/completeness/truth-lemma; translation/content/normal-modal-logic/completeness/truth-lemma.tex:178-181; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the exercise tag list use the exact probAnd key tested by the conjunction branch, with no loss of the worked or exercise text?
 
@@ -4690,7 +4820,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: బలహీన సాంద్రత నిరూపణలో చివరి గణిత వరుస తరువాత ప్రారంభ సాక్షి సూత్రాల సంయోగ నిషేధం అదే అవిరుద్ధ సమితిలో ఉండటం విరోధమని ఒక వాక్యంతో స్పష్టంచేసి పక్కనే ప్రకటించాం; స్థిర మూలం మారలేదు.
 
-- Occurrences: OLP-0449; normal-modal-logic/completeness/frame-completeness; translation/content/normal-modal-logic/completeness/frame-completeness.tex:245; printed/PDF page pending
+- Occurrences: OLP-0449; normal-modal-logic/completeness/frame-completeness; translation/content/normal-modal-logic/completeness/frame-completeness.tex:255-259; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the added final sentence make only the source-implied contradiction between the B-witness conjunction and its negation in Delta-2 explicit, without changing the weak-density claim?
 
@@ -4700,7 +4830,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అనంత నమూనా విభాగాల్లో ప్రతి సమానత్వ తరగతీ అనంతమే కావాలన్న మూల వాక్యాన్ని సవరించాం: తరగతి పరిమితమైనదైనా అనంతమైనదైనా కావచ్చు; తరగతుల సంఖ్య పరిమితమై ఉండడమే అవసరం. సవరణ పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:87; printed/PDF page pending
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:99-103; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Telugu correction distinguish finitely many quotient classes from the possibly finite or infinite cardinality of an individual class?
 
@@ -4710,7 +4840,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: తరువాతి సార్వత్రిక బాక్స్ ఆగమన దశకు విరుద్ధమైన మూలంలోని ప్రవేశ్యతలేని/అస్తిత్వాత్మక ఉదాహరణను సార్వత్రిక ప్రవేశ్యత ఉన్న ఉదాహరణగా మార్చి ప్రతి లోకంలో B నిజం అనే సరైన బాక్స్ నిబంధనను పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:107; printed/PDF page pending
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:119-124; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the universal-accessibility toy case give the universal truth clause for Box B, consistent with the later Box induction, without implying the same clause for arbitrary frames?
 
@@ -4720,7 +4850,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అన్ని చరాలపై ఏకీభవించాలన్న మూల తాత్కాలిక సమానత్వాన్ని Aలో కనిపించే పరిమిత చరాలకే పరిమితం చేశాం; సాధారణ దశలో A ఉపసూత్రాలన్నిటిపై ఏకీభావాన్ని యథాతథం ఉంచి సవరణను పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:119; printed/PDF page pending
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:132-137; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the first equivalence restricted to variables occurring in A, and is the later general equivalence correctly strengthened to all subformulas of A?
 
@@ -4730,7 +4860,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరమాణు ఆధార దశలో మూలం విడిచిన p వాదాన్ని V^*(p) సభ్యత్వానికి తిరిగి చేర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:131; printed/PDF page pending
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:144-147; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the p argument restored only to the defective first V-star membership assertion, leaving the already correct second assertion unchanged?
 
@@ -4740,7 +4870,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వ్యాయామంలో విలువ సమితులు లోకాల సమితి Wకు ఉపసమితులు కాని అవకాశాన్ని తొలగించేందుకు V(p), V(q) రెండింటికీ Wతో ఛేదనం చేర్చి పక్కనే ప్రకటించాం; మూలంలోని {1} మినహాయింపును, చిత్రంలోని సత్యమూల్యాలను మార్చలేదు.
 
-- Occurrences: OLP-0454; normal-modal-logic/filtrations/examples-of-filtrations; translation/content/normal-modal-logic/filtrations/examples-of-filtrations.tex:221; printed/PDF page pending
+- Occurrences: OLP-0454; normal-modal-logic/filtrations/examples-of-filtrations; translation/content/normal-modal-logic/filtrations/examples-of-filtrations.tex:226-232; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both binary-tree valuation sets explicitly intersect W, keeping the diagram labels and the source exclusion of the string 1 without claiming that exclusion alone fixes the codomain?
 
@@ -4750,7 +4880,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూలం Natలో 0ను కలిగి ఉండగా W=PosIntలో 0 లేకపోవడంతో, మొదటి ఉదాహరణలో V(p)కు Wతో ఛేదనం చేర్చి విలువ నిర్ణయాన్ని లోకాలకే పరిమితం చేశాం; చిత్రం, సరి/బేసి లోకాల సత్యమూల్యాలు మారవు. సవరణ పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0454; normal-modal-logic/filtrations/examples-of-filtrations; translation/content/normal-modal-logic/filtrations/examples-of-filtrations.tex:129; printed/PDF page pending
+- Occurrences: OLP-0454; normal-modal-logic/filtrations/examples-of-filtrations; translation/content/normal-modal-logic/filtrations/examples-of-filtrations.tex:134-139; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the first example restrict the even-natural valuation to positive world set W, given that this edition includes zero in Nat, without changing any depicted positive-world truth value?
 
@@ -4760,7 +4890,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: K పరిమిత నమూనా నిరూపణలో వడపోత సత్య లోకాన్ని మూలంలోని w నుంచి నిజమైన వర్గ లోకం [w]గా సరిచేసి పక్కనే ప్రకటించాం; ముందరి thm:filtrations వాక్యంతో సరిపడే ఒక వాద సవరణ మాత్రమే.
 
-- Occurrences: OLP-0456; normal-modal-logic/filtrations/S5-fmp; translation/content/normal-modal-logic/filtrations/S5-fmp.tex:34; printed/PDF page pending
+- Occurrences: OLP-0456; normal-modal-logic/filtrations/S5-fmp; translation/content/normal-modal-logic/filtrations/S5-fmp.tex:34-38; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the K proof put the filtered truth of A at quotient world [w], rather than original world w, exactly as the preceding truth-preservation theorem requires?
 
@@ -4770,7 +4900,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సమాంతర ప్రతినమూనా శోధనను ఏ పరిమిత నమూనాలకైనా కాక S5కు తగిన పరిమిత సార్వత్రిక నమూనాలకే పరిమితం చేసి పక్కనే ప్రకటించాం; నిరూపణల లెక్కింపును, రెండు శాఖల ముగింపు వాదనను నిలిపాం.
 
-- Occurrences: OLP-0457; normal-modal-logic/filtrations/S5-decidable; translation/content/normal-modal-logic/filtrations/S5-decidable.tex:36; printed/PDF page pending
+- Occurrences: OLP-0457; normal-modal-logic/filtrations/S5-decidable; translation/content/normal-modal-logic/filtrations/S5-decidable.tex:43-49; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the countermodel branch enumerate only finite universal models appropriate to S5, rather than arbitrary finite models, while preserving the independent proof-enumeration branch?
 
@@ -4780,7 +4910,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సీరియల్, యూక్లిడియన్ అని ప్రకటించిన మొదటి చిత్రంలో w2కు తప్పనిసరి స్వబాణం, R1 వల్ల వడపోత చిత్రంలో [w2]కు సంక్రమించే స్వబాణం చేర్చి రెండు చిత్రాల తరువాత పక్కనే ప్రకటించాం; సత్య గుర్తులు మారలేదు.
 
-- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:99; printed/PDF page pending
+- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:99-105; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both diagrams show the w2 and [w2] self-loops required for the claimed original serial/Euclidean relation and the filtration R1 inheritance, without altering p or Box p truth labels?
 
@@ -4790,7 +4920,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మోడల్ సంయోజకాల పరంగా సంవృతమైన ఖాళీ సమితి పరిమితమే కనుక అనంతత్వ వాదనను శూన్యం కాని సమితులకు పరిమితం చేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:117; printed/PDF page pending
+- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:117-121; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the infinite modal-closure claim explicitly exclude the empty set while preserving the warning that the construction gives no immediate finite-model bound?
 
@@ -4800,7 +4930,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూల సిద్ధాంతం, నిరూపణ అంశాల క్రమం అసమానంగా ఉండగా నిరూపణ అంశాలను సిద్ధాంతంలోని సౌష్ఠవం, సంక్రామకత్వం, యూక్లిడియన్ క్రమానికి అమర్చాం; పనిచేసిన సంక్రామక నిరూపణ, రెండు వ్యాయామాలు యథాతథం. సవరణ పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:139; printed/PDF page pending
+- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:139-144; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the proof cases now follow the theorem order symmetry, transitivity, Euclideanness, with only transitivity worked and the other two still exercises?
 
@@ -4810,7 +4940,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వడపోత నమూనాలో చేర్చాల్సిన రెండో బాణజత చివరలను మూల w2,w5 నుంచి వర్గ లోకాలు [w2],[w5]గా మార్చి పక్కనే ప్రకటించాం; అసలు లోకాల వద్ద Box p/p సత్య పరీక్షను యథాతథం ఉంచాం.
 
-- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:28; printed/PDF page pending
+- Occurrences: OLP-0459; normal-modal-logic/filtrations/euclidean-filtrations; translation/content/normal-modal-logic/filtrations/euclidean-filtrations.tex:28-33; printed/PDF page pending
 
 - Please double-check: Please double-check: Are the newly forced quotient arrows described between [w2] and [w5], while the Box p at w2 and not-p at w5 checks remain at original worlds?
 
@@ -4820,7 +4950,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఇతర లోకాలన్నింటిలో అసత్యమని మూల వాక్యాన్ని చదవకుండా, ఇదే sigma లోకంలోనే నియమ నిష్కర్ష అని చెప్పి ఇతర లోకాల సత్యాన్ని నిర్ణయించదని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0462; normal-modal-logic/tableaux/rules-for-K; translation/content/normal-modal-logic/tableaux/rules-for-K.tex:22; printed/PDF page pending
+- Occurrences: OLP-0462; normal-modal-logic/tableaux/rules-for-K; translation/content/normal-modal-logic/tableaux/rules-for-K.tex:22-25; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the conjunction rule draw A and B only at the same prefix without claiming they are false in all other worlds?
 
@@ -4830,7 +4960,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Box-only ప్రతినిరూపణ చిత్రంలో F Box A నుంచి F Aకి వెళ్లే వరుసపై T Box నియమ చీటీని F Boxగా సరిచేసి పక్కనే ప్రకటించాం; కొత్త పూర్వసూచిక ఆంక్ష ఉల్లంఘనను చూపే మిగతా చిత్రం మారలేదు.
 
-- Occurrences: OLP-0462; normal-modal-logic/tableaux/rules-for-K; translation/content/normal-modal-logic/tableaux/rules-for-K.tex:240; printed/PDF page pending
+- Occurrences: OLP-0462; normal-modal-logic/tableaux/rules-for-K; translation/content/normal-modal-logic/tableaux/rules-for-K.tex:240-245; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Box-only countertableau label the first F Box expansion F Box while still leaving the later forbidden reuse of 1.1 visible?
 
@@ -4840,7 +4970,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వ్యతిరేకావర్తన ప్రతినమూనాలో A సత్య చిహ్నాన్ని అసత్య చిహ్నంగా మార్చి పక్కనే ప్రకటించాం; B_i, లోకం w యథాతథం.
 
-- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:35; printed/PDF page pending
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:35-37; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the contrapositive countermodel make A false at w while all B_i are true there?
 
@@ -4850,7 +4980,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: F disjunction పరికల్పనకు తప్పిపోయిన [sigma] పూర్వసూచికను తిరిగి చేర్చి పక్కనే ప్రకటించాం; అది ఇంకా వ్యాయామమే.
 
-- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:166; printed/PDF page pending
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:180-183; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the false-disjunction rule premise have the missing [sigma] prefix restored and remain an exercise?
 
@@ -4860,7 +4990,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: F Box B నియమ నిష్కర్షలో Aను Bగా, ఇదే మోడల్ వాదనలో generic Struct/Sat చిహ్నాలను mModel/mSatగా సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:202; printed/PDF page pending
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:216-221; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the F Box B case conclude F B at the new prefix and use modal model/satisfaction notation consistently?
 
@@ -4870,7 +5000,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: T Diamond B నియమ నిష్కర్షలో Aను Bగా, ఇదే మోడల్ వాదనలో generic Struct/Sat చిహ్నాలను mModel/mSatగా సరిచేసి పక్కనే ప్రకటించాం; షరతు ట్యాగ్ నిలిపాం.
 
-- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:237; printed/PDF page pending
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:253-258; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the T Diamond B case conclude T B at the new prefix and use modal model/satisfaction notation consistently while retaining its tags?
 
@@ -4880,7 +5010,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రెండు పూర్వాధారాల నిగమనాలు అన్న మూల వర్ణనను ఒక్క పూర్వాధారం నుంచి రెండు శాఖలుగా విడిగే నిగమనాలుగా సరిచేసి ప్రకటించాం; రెండు వ్యాయామాలు నిలిపాం.
 
-- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:278; printed/PDF page pending
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:296-299; printed/PDF page pending
 
 - Please double-check: Please double-check: Are the three later rule cases correctly described as one-premise, two-branch inferences rather than two-premise rules?
 
@@ -4890,7 +5020,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వైరుధ్య నిరూపణ చివర పరికల్పన Gamma Proves A పునరుక్తికి బదులు సిద్ధాంత నిష్కర్ష Gamma Entails Aను చేర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:329; printed/PDF page pending
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:348-351; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the contradiction proof conclude Gamma entails A, matching the corollary, rather than repeat Gamma proves A?
 
@@ -4900,7 +5030,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: S5లో 5 స్వీకృతం అని మూలం ప్రకటించిన ఉదాహరణకు వేరే సూత్రం ఇచ్చింది. స్థిర 5 నిర్వచనం Diamond A implies Box Diamond Aకు సరిపడేలా సూత్రం, T Diamond సాక్షి 1.2, F Diamond సంవృత వరుసలను మార్చి పక్కనే ప్రకటించాం; మిగిలిన పట్టిక, వ్యాయామాలు నిలిపాం.
 
-- Occurrences: OLP-0465; normal-modal-logic/tableaux/more-rules; translation/content/normal-modal-logic/tableaux/more-rules.tex:165; printed/PDF page pending
+- Occurrences: OLP-0465; normal-modal-logic/tableaux/more-rules; translation/content/normal-modal-logic/tableaux/more-rules.tex:165-172; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the S5 tableau actually close for the edition-defined axiom 5 Diamond A -> Box Diamond A, using distinct fresh prefixes 1.1 and 1.2 and the Euclidean 4r Diamond step?
 
@@ -4910,7 +5040,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: 4r Box నిరూపణలో మూలంలోని f(sigma).n లోక సూచికను పూర్వసూచిక అర్థనిర్దేశానికి సరిపోయే f(sigma.n)గా మార్చి పక్కనే ప్రకటించాం; యూక్లిడియన్ బాణాలు మారలేదు.
 
-- Occurrences: OLP-0466; normal-modal-logic/tableaux/more-soundness; translation/content/normal-modal-logic/tableaux/more-soundness.tex:214; printed/PDF page pending
+- Occurrences: OLP-0466; normal-modal-logic/tableaux/more-soundness; translation/content/normal-modal-logic/tableaux/more-soundness.tex:218-222; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the 4r Box proof evaluate its premise at f(sigma.n), not the ill-formed f(sigma).n, while keeping the Euclidean edge argument?
 
@@ -4920,7 +5050,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: 4r Diamond నిష్కర్షను T Box B నుంచి నియమ పట్టికతో సరిపోయే F Diamond Bగా, లోక సూచికను f(sigma).n నుంచి f(sigma.n)గా సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0466; normal-modal-logic/tableaux/more-soundness; translation/content/normal-modal-logic/tableaux/more-soundness.tex:227; printed/PDF page pending
+- Occurrences: OLP-0466; normal-modal-logic/tableaux/more-soundness; translation/content/normal-modal-logic/tableaux/more-soundness.tex:231-237; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the 4r Diamond proof conclude F Diamond B at sigma and evaluate its premise at f(sigma.n), consistently with the rule table and final line?
 
@@ -4930,7 +5060,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంపూర్ణ శాఖ ఉదాహరణల్లో మిస్సయిన పూర్వసూచిక, విడియోజన సత్య సంకేతం, Box/Diamond లోపలి B సూత్రం, నియమ నిష్కర్షలను పూర్వ నియమ పట్టిక ప్రకారం మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:67; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:67-73; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the complete-branch examples now match the preceding signed and prefixed K tableau rules in every propositional and modal conclusion?
 
@@ -4938,9 +5068,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: సంపూర్ణ శాఖల ప్రతిపాదన చివర మూలంలోని ప్రతి శాఖ సంవృతం అన్న తప్పును సంపూర్ణం అని మార్చి, పునరావృత ప్రక్రియ ముగింపు వాదన మూలంలో విడిగా లేదని పక్కనే ప్రకటించాం.
+- Chosen wording/treatment: State closed or complete branches, and add the finite K subformula/modal-depth termination argument; historical source audit retained.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:98; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:98-103; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the proposition end with every branch complete rather than closed, while disclosing the unstated termination justification?
 
@@ -4948,9 +5078,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: పరిమిత Gamma ప్రతిపాదన సాధారణ Gamma సిద్ధాంతానికి సరిపోదన్న అసంపూర్ణ నిరూపణ పరిధిని పక్కనే ప్రకటించాం; సాధారణ సిద్ధాంత/ఉపసిద్ధాంత ప్రకటనలను మార్చలేదు, కొత్త నిరూపణను కల్పించలేదు.
+- Chosen wording/treatment: Explicitly restrict this supplied completeness theorem and entailment corollary to finite Gamma; strong completeness for arbitrary premises is not newly proved here.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:120; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:132-140; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the finite-Gamma scope of the displayed proof distinguished from the unqualified theorem and corollaries, without claiming to fill the general-case gap?
 
@@ -4960,7 +5090,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అసత్య సంయోజన ఆగమనంలో రెండో ప్రత్యామ్నాయం B బదులు C అసత్యం అని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:190; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:211-214; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the false-conjunction induction use negative satisfaction of C in its second alternative?
 
@@ -4970,7 +5100,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అసత్య విడియోజన ఆగమనంలో రెండో సంయోజ్యం B బదులు C అసత్యం అని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:212; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:233-236; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the false-disjunction induction use negative satisfaction of C in its second conjunct?
 
@@ -4980,7 +5110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అసత్య షరతు ఆగమనంలో నిష్కర్ష భాగం B బదులు C అసత్యం అని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:234; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:255-258; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the false-conditional induction use negative satisfaction of consequent C in its second conjunct?
 
@@ -4990,7 +5120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: లోకాలు పూర్వసూచికలే అయిన నమూనాకు తాదాత్మ్య పూర్వసూచిక అర్థనిర్దేశం fను స్పష్టం చేసి చివరి Gamma సంతృప్తి ప్రకటనలో [f] చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:141; printed/PDF page pending
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:162-166; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the identity prefix interpretation f explicit and used in the final Gamma satisfaction statement?
 
@@ -5000,17 +5130,17 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతినమూనా పరిచయంలో మూలం వదిలిన !A సూత్ర పూర్వచిహ్నాన్ని పునరుద్ధరించి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:39; printed/PDF page pending
+- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:39-42; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the opening non-entailment assertion have the same !A formula as the rest of the decision-procedure explanation?
 
 ## REV-OLTENMLTABCM-002 — OLTENMLTABCM-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: Box టాబ్లోలో p, q సాక్షుల పంక్తి సంఖ్యలను వరుసగా 12, 11గా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: Restore source branch-row line numbers 11 and 10, and withdraw the earlier preorder-based off-by-one defect claim.
 
-- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:175; printed/PDF page pending
+- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:181-186; printed/PDF page pending
 
 - Please double-check: Please double-check: Are the Box model witness line references 12 for T p at 1.2 and 11 for T q at 1.1 in the final tableau?
 
@@ -5020,7 +5150,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Diamond టాబ్లో 3వ పంక్తి, ఉపయోగించిన పూర్వసూచిక నియమం రెండింటినీ F Diamondగా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:236; printed/PDF page pending
+- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:244-247; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Diamond example apply F Diamond to its F Diamond line 3 at both already-used successor prefixes?
 
@@ -5030,7 +5160,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మధ్య Diamond చెట్టు మూలంలో తారుమారైన షరతు సూత్రాన్ని మొదటి, చివరి చెట్లతో సరిపడే రూపంలో పునరుద్ధరించి ప్రకటించాం.
 
-- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:269; printed/PDF page pending
+- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:277-281; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the middle Diamond tableau root test the same implication as the first and third trees, consistent with its F conditional children?
 
@@ -5040,7 +5170,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Diamond నమూనాలో q సత్య సాక్షి పూర్వసూచికను 1.1 నుంచి 1.2గా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:326; printed/PDF page pending
+- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:334-337; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Diamond model assign q to 1.2 and cite the T q[1.2] witness on line 7?
 
@@ -5050,7 +5180,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ద్వంద్వత్వ వ్యుత్పత్తిలో ఎడమ నిరాకరణను పరిచయం చేసే రెండు అడుగుల తప్పు కుడి నిరాకరణ చీటీలను LK పట్టిక ప్రకారం ఎడమ నిరాకరణగా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0473; normal-modal-logic/sequent-calculus/proofs-in-K; translation/content/normal-modal-logic/sequent-calculus/proofs-in-K.tex:111; printed/PDF page pending
+- Occurrences: OLP-0473; normal-modal-logic/sequent-calculus/proofs-in-K; translation/content/normal-modal-logic/sequent-calculus/proofs-in-K.tex:111-115; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both corrected Dual-tree labels introduce negation on the antecedent, matching the frozen LK left-negation rule?
 
@@ -5060,17 +5190,17 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: కాలిక తర్క అధ్యాయ డ్రైవరులో భాగం ముగింపు హుక్‌ను అధ్యాయ ముగింపు హుక్‌గా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0476; applied-modal-logic/temporal-logic/temporal-logic; translation/content/applied-modal-logic/temporal-logic/temporal-logic.tex:20; printed/PDF page pending
+- Occurrences: OLP-0476; applied-modal-logic/temporal-logic/temporal-logic; translation/content/applied-modal-logic/temporal-logic/temporal-logic.tex:20-23; printed/PDF page pending
 
 - Please double-check: Please double-check: Does this olchapter driver now invoke the chapter-end hook rather than the part-end hook, matching the separate macro roles and chapter-driver pattern?
 
 ## REV-OLTEAMLTLSEM-001 — OLTEAMLTLSEM-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: కాలిక సూత్ర నిర్మాణ నియమంలో మూలపు ఖాళీ Fను ముందే పరిచయమైన Ftemp కారక మాక్రోగా మార్చి పక్కనే ప్రకటించాం.
+- Chosen wording/treatment: Retain consistent future-operator macro typography, but withdraw the mathematical formation-error claim: bare F and Ftemp denote the same operator by context.
 
-- Occurrences: OLP-0478; applied-modal-logic/temporal-logic/temporal-logic-semantics; translation/content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex:63; printed/PDF page pending
+- Occurrences: OLP-0478; applied-modal-logic/temporal-logic/temporal-logic-semantics; translation/content/applied-modal-logic/temporal-logic/temporal-logic-semantics.tex:63-69; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the temporal formation clause use the Ftemp macro already introduced in the operator list and used in the future truth clause?
 
@@ -5080,7 +5210,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: జ్ఞానసంబంధ తర్క అధ్యాయ డ్రైవరులో భాగం ముగింపు హుక్‌ను అధ్యాయ ముగింపు హుక్‌గా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0482; applied-modal-logic/epistemic-logic/epistemic-logic; translation/content/applied-modal-logic/epistemic-logic/epistemic-logic.tex:24; printed/PDF page pending
+- Occurrences: OLP-0482; applied-modal-logic/epistemic-logic/epistemic-logic; translation/content/applied-modal-logic/epistemic-logic/epistemic-logic.tex:24-24; printed/PDF page pending
 
 - Please double-check: Please double-check: Does this epistemic olchapter driver now invoke the chapter-end hook rather than the part-end hook, matching the separate macro roles and chapter-driver pattern?
 
@@ -5090,27 +5220,67 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ద్విసమానుకరణ ముందుకు/వెనక్కి నిబంధనల్లో నిర్వచించని A కర్త సమితిని ముందుగా నిర్వచించిన Gగా రెండు చోట్ల మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0488; applied-modal-logic/epistemic-logic/bisimulations; translation/content/applied-modal-logic/epistemic-logic/bisimulations.tex:50; printed/PDF page pending
+- Occurrences: OLP-0488; applied-modal-logic/epistemic-logic/bisimulations; translation/content/applied-modal-logic/epistemic-logic/bisimulations.tex:50-50; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both forth and back clauses quantify agents over the language-defined set G, rather than the otherwise undefined A, without changing the bisimulation conditions?
 
 ## REV-OLTEAMLELPALSEM-001 — OLTEAMLELPALSEM-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: ప్రకటన శూన్యసత్యం పేరాలో మూలంలోని [!A]Bకు ముందరి నిర్మాణ నిబంధన ప్రకారం [!A]!B సూత్ర సంకేతం పెట్టి పక్కనే ప్రకటించాం.
+- Chosen wording/treatment: Retain consistent formula-metavariable typography, but withdraw the mathematical formation-error claim: the context already identifies B as a formula.
 
-- Occurrences: OLP-0490; applied-modal-logic/epistemic-logic/public-announcement-logic-semantics; translation/content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex:75; printed/PDF page pending
+- Occurrences: OLP-0490; applied-modal-logic/epistemic-logic/public-announcement-logic-semantics; translation/content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex:76-76; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the vacuity paragraph now use the same marked operand !B as the announcement formation and truth clauses, without changing its conditional semantics?
 
-## REV-OLTEINTBHK-001 — OLTEINTBHK-001
+## REV-OLTEAMLELBIS-002 — OLTEAMLELBIS-002
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: కర్రీయింగ్ ఉదాహరణలో ఒక్కచోట C ఫలిత-నిర్మాణాన్ని ముందు, తరువాత సూత్రాలకు అనుగుణంగా !Cగా మార్చి పక్కనే ప్రకటించాం.
+- Chosen wording/treatment: State the atomic-agreement assumption on dotted pairs without changing the valid forth/back edge structure.
 
-- Occurrences: OLP-0495; intuitionistic-logic/introduction/bhk-interpretation; translation/content/intuitionistic-logic/introduction/bhk-interpretation.tex:117; printed/PDF page pending
+- Occurrences: OLP-0488; applied-modal-logic/epistemic-logic/bisimulations; translation/content/applied-modal-logic/epistemic-logic/bisimulations.tex:116-116; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLELBIS-002 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLELPALLAN-001 — OLTEAMLELPALLAN-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Add the biconditional to the initial symbol list, matching the existing formation and truth clauses.
+
+- Occurrences: OLP-0489; applied-modal-logic/epistemic-logic/public-announcement-logic-lang; translation/content/applied-modal-logic/epistemic-logic/public-announcement-logic-lang.tex:38-38; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLELPALLAN-001 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLELPALSEM-002 — OLTEAMLELPALSEM-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Explicitly retain vacuous truth for false announcements and evaluate a consequent in the restriction only when the starting world survives.
+
+- Occurrences: OLP-0490; applied-modal-logic/epistemic-logic/public-announcement-logic-semantics; translation/content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex:61-61; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLELPALSEM-002 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLELPALSEM-003 — OLTEAMLELPALSEM-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Correct the retained-world calculation and evaluate the intermediate knowledge claim in the actual Moore restriction; preserve the valid unsuccessful-announcement conclusion.
+
+- Occurrences: OLP-0490; applied-modal-logic/epistemic-logic/public-announcement-logic-semantics; translation/content/applied-modal-logic/epistemic-logic/public-announcement-logic-semantics.tex:145-145; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLELPALSEM-003 is mathematically precise and idiomatic.
+
+## REV-OLTEINTBHK-001 — OLTEINTBHK-001
+
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
+
+- Chosen wording/treatment: Retain consistent formula-metavariable typography, but withdraw the construction type-error claim: the context already identifies C as the output formula.
+
+- Occurrences: OLP-0495; intuitionistic-logic/introduction/bhk-interpretation; translation/content/intuitionistic-logic/introduction/bhk-interpretation.tex:118-118; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the currying example consistently produce constructions of the target meta-formula !C, including the one corrected codomain mention?
 
@@ -5120,7 +5290,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మొదటి వియోజన శాఖ h_1లో దాని ఇన్‌పుట్ M_1ను ట్యాగ్ 1తో జత చేసి, మూలంలోని M_2 లోపాన్ని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0495; intuitionistic-logic/introduction/bhk-interpretation; translation/content/intuitionistic-logic/introduction/bhk-interpretation.tex:172; printed/PDF page pending
+- Occurrences: OLP-0495; intuitionistic-logic/introduction/bhk-interpretation; translation/content/intuitionistic-logic/introduction/bhk-interpretation.tex:174-174; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the first tagged disjunction injection h_1 pair tag 1 with its own input M_1, while h_2 still pairs tag 2 with M_2?
 
@@ -5130,7 +5300,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంయోగ విఘటన BHK వివరణలో జత రెండో నిర్మాణం A_2 కాబట్టి మూలంలోని A_1∧A_1ను A_1∧A_2గా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0496; intuitionistic-logic/introduction/natural-deduction; translation/content/intuitionistic-logic/introduction/natural-deduction.tex:73; printed/PDF page pending
+- Occurrences: OLP-0496; intuitionistic-logic/introduction/natural-deduction; translation/content/intuitionistic-logic/introduction/natural-deduction.tex:73-73; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the conjunction-elimination explanation now use A_1 and A_2, matching the pair N_1,N_2 and preceding introduction explanation, without changing any rule tree?
 
@@ -5140,9 +5310,69 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: స్థానిక అనుగమన అంశ నిరూపణలో నమూనా అంతటా సత్యం అనే అదనపు పరికల్పనను తొలగించి, w వద్ద Γ సత్యం నుంచే నిర్వచనాన్ని వర్తింపజేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0501; intuitionistic-logic/semantics/semantic-notions; translation/content/intuitionistic-logic/semantics/semantic-notions.tex:42; printed/PDF page pending
+- Occurrences: OLP-0501; intuitionistic-logic/semantics/semantic-notions; translation/content/intuitionistic-logic/semantics/semantic-notions.tex:42-42; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the first proposition proof use the local hypothesis at w rather than an unjustified model-wide hypothesis, while preserving the second item and restriction argument?
+
+## REV-OLTEINTCR-001 — OLTEINTCR-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Supplement the existing witness with coprime-integer and prime-factorization arguments; retain the witness and power calculation.
+
+- Occurrences: OLP-0493; intuitionistic-logic/introduction/constructive-reasoning; translation/content/intuitionistic-logic/introduction/constructive-reasoning.tex:84-84; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTCR-001 is mathematically precise and idiomatic.
+
+## REV-OLTEINTBHK-003 — OLTEINTBHK-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Make the constructive operation on any possible antecedent construction explicit, retaining BHK as an informal meaning explanation.
+
+- Occurrences: OLP-0495; intuitionistic-logic/introduction/bhk-interpretation; translation/content/intuitionistic-logic/introduction/bhk-interpretation.tex:44-44; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTBHK-003 is mathematically precise and idiomatic.
+
+## REV-OLTEINTBHK-004 — OLTEINTBHK-004
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Distinguish absence of a known proof or refutation from logical nonderivability and formal undecidability.
+
+- Occurrences: OLP-0495; intuitionistic-logic/introduction/bhk-interpretation; translation/content/intuitionistic-logic/introduction/bhk-interpretation.tex:153-153; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTBHK-004 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTOP-001 — OLTEINTTOP-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Use weak inclusion in two conditions; explicitly allow that the frozen notation may already intend weak inclusion.
+
+- Occurrences: OLP-0502; intuitionistic-logic/semantics/topological-semantics; translation/content/intuitionistic-logic/semantics/topological-semantics.tex:127-127; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTOP-001 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTOP-002 — OLTEINTTOP-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: State all topological models, including all spaces and open-set valuations, rather than inclusion in one fixed model.
+
+- Occurrences: OLP-0502; intuitionistic-logic/semantics/topological-semantics; translation/content/intuitionistic-logic/semantics/topological-semantics.tex:115-115; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTOP-002 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTOP-003 — OLTEINTTOP-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Distinguish the topology from its underlying set and the equipped space without forbidding empty spaces.
+
+- Occurrences: OLP-0502; intuitionistic-logic/semantics/topological-semantics; translation/content/intuitionistic-logic/semantics/topological-semantics.tex:43-43; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTOP-003 is mathematically precise and idiomatic.
 
 ## REV-OLTEINTSAX-001 — OLTEINTSAX-001
 
@@ -5150,7 +5380,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పూర్వాపేక్ష-సభ్యత్వ కేసులో స్థానిక సత్య సంకేతపు అదనపు Gamma వాదన తొలగించి, నిర్వచిత A_n వద్ద w రూపానికి మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0504; intuitionistic-logic/soundness-completeness/soundness-axd; translation/content/intuitionistic-logic/soundness-completeness/soundness-axd.tex:50; printed/PDF page pending
+- Occurrences: OLP-0504; intuitionistic-logic/soundness-completeness/soundness-axd; translation/content/intuitionistic-logic/soundness-completeness/soundness-axd.tex:50-50; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the premise-membership case now use the defined local truth expression for A_n at w, without the source extra Gamma argument, while retaining the three-case induction?
 
@@ -5160,7 +5390,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంయోగ పరిచయ కేసు లక్ష్యాన్ని పూర్వాపేక్షలు B,C మరియు చివరి సత్య షరతు ప్రకారం B∧Cగా ప్రకటించి సరిచేశాం.
 
-- Occurrences: OLP-0505; intuitionistic-logic/soundness-completeness/soundness-nd; translation/content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:52; printed/PDF page pending
+- Occurrences: OLP-0505; intuitionistic-logic/soundness-completeness/soundness-nd; translation/content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:52-52; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the conjunction-introduction case state B and C as its goal, matching both premises and its concluding satisfaction clause?
 
@@ -5170,7 +5400,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వియోజన విసర్జన మొదటి కేసులో లోక-వాదన wను గణిత సత్య సంకేతంలోకి చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0505; intuitionistic-logic/soundness-completeness/soundness-nd; translation/content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:121; printed/PDF page pending
+- Occurrences: OLP-0505; intuitionistic-logic/soundness-completeness/soundness-nd; translation/content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:121-121; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the first disjunction-elimination case place [w] inside the local satisfaction expression?
 
@@ -5180,7 +5410,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రెండు అనుగమన వ్యక్తీకరణల్లో B,C ఒక్కో మూలక సమితి బ్రేసులను పూర్వ వ్యుత్పత్తులకు అనుగుణంగా చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0505; intuitionistic-logic/soundness-completeness/soundness-nd; translation/content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:124; printed/PDF page pending
+- Occurrences: OLP-0505; intuitionistic-logic/soundness-completeness/soundness-nd; translation/content/intuitionistic-logic/soundness-completeness/soundness-nd.tex:124-124; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both disjunction-elimination entailments use singleton formula sets in their assumption unions, as the premises and induction hypotheses do?
 
@@ -5190,7 +5420,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరిమిత మద్దతు ఖాళీ అయితే సూచికల గరిష్ఠం నిర్వచితం కాకపోవడాన్ని మొదటి దశను ఎంచుకొని పక్కనే ప్రకటించి సరిచేశాం.
 
-- Occurrences: OLP-0506; intuitionistic-logic/soundness-completeness/lindenbaum; translation/content/intuitionistic-logic/soundness-completeness/lindenbaum.tex:147; printed/PDF page pending
+- Occurrences: OLP-0506; intuitionistic-logic/soundness-completeness/lindenbaum; translation/content/intuitionistic-logic/soundness-completeness/lindenbaum.tex:148-148; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the finite-support step handle an empty supporting subset by choosing the initial stage, while retaining the contradiction with nonderivability?
 
@@ -5200,7 +5430,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మొత్తం అర్హ వియోజనాల సంఖ్య తగ్గుతుందనే అప్రమాణ వాదనకు బదులు స్థిర సూచికకు ముందున్న పరిమిత సూచికల ఒక్కసారి ఎంపిక కారణాన్ని వాడి ప్రకటించాం.
 
-- Occurrences: OLP-0506; intuitionistic-logic/soundness-completeness/lindenbaum; translation/content/intuitionistic-logic/soundness-completeness/lindenbaum.tex:189; printed/PDF page pending
+- Occurrences: OLP-0506; intuitionistic-logic/soundness-completeness/lindenbaum; translation/content/intuitionistic-logic/soundness-completeness/lindenbaum.tex:190-190; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the enumeration argument use the finite prefix before a fixed index instead of claiming the total number of eligible disjunctions decreases?
 
@@ -5210,7 +5440,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: R-విస్తరణల్లో V ఏకదిశ పెరుగుదల నిరూపణలో స్థిర మూల క్రమం బదులు జోడించిన పరిమిత భాగపు పొడవుపై ఆగమన పద్ధతిని పేర్కొని ప్రకటించాం.
 
-- Occurrences: OLP-0507; intuitionistic-logic/soundness-completeness/canonical-model; translation/content/intuitionistic-logic/soundness-completeness/canonical-model.tex:91; printed/PDF page pending
+- Occurrences: OLP-0507; intuitionistic-logic/soundness-completeness/canonical-model; translation/content/intuitionistic-logic/soundness-completeness/canonical-model.tex:92-92; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the valuation-monotonicity argument keep the starting sequence fixed and induct on the length of its appended finite segment?
 
@@ -5220,9 +5450,39 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూల అణు-చర సత్య సమితి quotient సోపాధిక సత్యాన్ని నిలపదని వ్యతిరేక ఉదాహరణతో పరిశీలించి, పరిమిత ఉపసూత్రాల సమితి Sపై సత్య రకాలను తీసుకుని ఆ పరిమితికే ఆగమన వాదనను మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0510; intuitionistic-logic/soundness-completeness/decidability; translation/content/intuitionistic-logic/soundness-completeness/decidability.tex:54; printed/PDF page pending
+- Occurrences: OLP-0510; intuitionistic-logic/soundness-completeness/decidability; translation/content/intuitionistic-logic/soundness-completeness/decidability.tex:54-54; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the finite quotient use truth of the target formula’s finite subformulas, not atomic valuations alone, and restrict the truth-preservation exercise to that finite set?
+
+## REV-OLTEINTLIN-003 — OLTEINTLIN-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: State the unchanged extension argument for every nonnegative stage, including the first transition.
+
+- Occurrences: OLP-0506; intuitionistic-logic/soundness-completeness/lindenbaum; translation/content/intuitionistic-logic/soundness-completeness/lindenbaum.tex:113-113; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTLIN-003 is mathematically precise and idiomatic.
+
+## REV-OLTEINTCAN-002 — OLTEINTCAN-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Start the formula-pair enumeration at zero, matching the natural-number addresses and every recursive successor.
+
+- Occurrences: OLP-0507; intuitionistic-logic/soundness-completeness/canonical-model; translation/content/intuitionistic-logic/soundness-completeness/canonical-model.tex:36-36; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTCAN-002 is mathematically precise and idiomatic.
+
+## REV-OLTEINTDEC-002 — OLTEINTDEC-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Explain the computable subformula-type bound and exhaustive finite partial-order/upward-valuation decision procedure without rejecting the valid decidability conclusion.
+
+- Occurrences: OLP-0510; intuitionistic-logic/soundness-completeness/decidability; translation/content/intuitionistic-logic/soundness-completeness/decidability.tex:69-69; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTDEC-002 is mathematically precise and idiomatic.
 
 ## REV-OLTEINTTABRULE-001 — OLTEINTTABRULE-001
 
@@ -5230,7 +5490,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సోపాధిక సత్య నియమ గద్యంలోని శాఖల చిహ్నాలను మూల పట్టిక ప్రకారం అసత్య పూర్వపక్షం లేదా సత్య ఉత్తరపక్షంగా, రెండు గద్య నియమ సంకేతాల వాదనల క్రమాన్ని పట్టికతో సరిపోల్చి ప్రకటించాం.
 
-- Occurrences: OLP-0513; intuitionistic-logic/tableaux/rules; translation/content/intuitionistic-logic/tableaux/rules.tex:119; printed/PDF page pending
+- Occurrences: OLP-0513; intuitionistic-logic/tableaux/rules; translation/content/intuitionistic-logic/tableaux/rules.tex:122-122; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the true-conditional prose now match the displayed false-antecedent/true-consequent branches and do both prose rule labels use the diagram’s argument order?
 
@@ -5240,7 +5500,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అసత్య సంయోగ విసర్జన రెండు శాఖల కారణ సూచికలను సంబంధం లేని నాలుగో పంక్తి బదులు పూర్వాపేక్ష ఉన్న ఏడో పంక్తికి మార్చి ఉదాహరణ పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0514; intuitionistic-logic/tableaux/proofs; translation/content/intuitionistic-logic/tableaux/proofs.tex:44; printed/PDF page pending
+- Occurrences: OLP-0514; intuitionistic-logic/tableaux/proofs; translation/content/intuitionistic-logic/tableaux/proofs.tex:44-44; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the two false-conjunction branches cite the seventh tableau line containing their premise, rather than the fourth false-conditional line?
 
@@ -5250,7 +5510,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతినమూనా వాక్యంలోని ముగింపు సత్య సంకేతాన్ని అసత్య సంకేతానికి మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:28; printed/PDF page pending
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the countermodel make every premise true and the conclusion false at the same world?
 
@@ -5260,7 +5520,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రాప్య లోకానికి అర్థనిర్దేశం చేర్చి, ఏకదిశత ద్వారా వచ్చే విస్తరించిన లోకపు సత్యాన్నే వ్రాసి ప్రకటించాం.
 
-- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:121; printed/PDF page pending
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:128-128; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the closure proof interpret the descendant prefix and apply monotonicity at that descendant?
 
@@ -5270,7 +5530,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: తాజా పూర్వసూచిక వద్ద శాఖకు చేరే రెండు చిహ్నిత సూత్రాలను నియమానుసారం రెండు సమితి వ్యక్తీకరణల్లోనూ సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:249; printed/PDF page pending
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:262-262; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both false-conditional branch sets contain the true antecedent and false consequent at the fresh prefix?
 
@@ -5280,7 +5540,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఉపపత్తి నిరూపణ చివరి వాక్యంలో తిరిగి వచ్చిన పూర్వాపేక్ష బదులు అర్థపరమైన పర్యవసానాన్ని ముగింపుగా వ్రాసి ప్రకటించాం.
 
-- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:343; printed/PDF page pending
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:358-358; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the corollary conclude semantic entailment rather than repeat the derivability premise?
 
@@ -5290,7 +5550,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అసత్య సోపాధిక నిరాకరణ అపర్యవసానం భౌతికానికి కాదు కఠిన సోపాధికానికి చెందాలని ప్రదర్శనలో సంయోజకాన్ని మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:59; printed/PDF page pending
+- Occurrences: OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:65-65; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the fifth non-entailment compare the negation of a strict conditional, rather than the negation of a material conditional that actually entails the displayed consequent?
 
@@ -5300,7 +5560,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అసత్య పూర్వపక్షం గల చిన్న గోళంలో సాక్షి ఉండదని గుర్తించి, షరతు వారసత్వాన్ని పూర్వపక్ష-సత్య గోళాలకే పరిమితం చేసి, అత్యంత లోపలి గోళం ఉంటే అనే పరిమితిని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0524; counterfactuals/minimal-change-semantics/sphere-models; translation/content/counterfactuals/minimal-change-semantics/sphere-models.tex:166; printed/PDF page pending
+- Occurrences: OLP-0524; counterfactuals/minimal-change-semantics/sphere-models; translation/content/counterfactuals/minimal-change-semantics/sphere-models.tex:168-168; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the non-vacuous satisfaction condition passed only to smaller spheres that still contain an antecedent-true world, and is an innermost such sphere asserted only when it exists?
 
@@ -5310,7 +5570,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పూర్వపక్ష చర్యను ‘మండించడం’ అని చెప్పిన మూడు మూల గద్య స్థానాలను ఉదాహరణకు సరిపోయే ‘గీయడం’గా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0526; counterfactuals/minimal-change-semantics/antecedent-strengthening; translation/content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex:46; printed/PDF page pending
+- Occurrences: OLP-0526; counterfactuals/minimal-change-semantics/antecedent-strengthening; translation/content/counterfactuals/minimal-change-semantics/antecedent-strengthening.tex:46-46; printed/PDF page pending
 
 - Please double-check: Please double-check: Do all three corrected prose phrases make striking, not lighting, the match the antecedent action, matching the quoted inference and three-world model?
 
@@ -5320,7 +5580,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూడు లోకాల ప్రతినమూనాలో $q \lif r$కు మూల సంకేతంలోని అసత్య గీతను తొలగించి, ఇచ్చిన సత్యమూల్య నియామకానికి సరిపోయే సత్య సంకేతాన్ని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0527; counterfactuals/minimal-change-semantics/transitivity; translation/content/counterfactuals/minimal-change-semantics/transitivity.tex:104; printed/PDF page pending
+- Occurrences: OLP-0527; counterfactuals/minimal-change-semantics/transitivity; translation/content/counterfactuals/minimal-change-semantics/transitivity.tex:104-104; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the stated valuation make q→r true throughout the q-admitting sphere, and does the target satisfaction macro now carry the positive sign?
 
@@ -5330,7 +5590,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: గోళ నమూనా నిర్వచనానికి అనుగుణంగా మూడు గోళాల జాబితాను ప్రపంచ-ప్రతి ప్రమేయం $O$ బదులు సంబంధిత లోకపు $O_w$ విలువగా వ్రాసి ప్రకటించాం.
 
-- Occurrences: OLP-0528; counterfactuals/minimal-change-semantics/contraposition; translation/content/counterfactuals/minimal-change-semantics/contraposition.tex:51; printed/PDF page pending
+- Occurrences: OLP-0528; counterfactuals/minimal-change-semantics/contraposition; translation/content/counterfactuals/minimal-change-semantics/contraposition.tex:51-51; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the listed sphere family explicitly the local system O_w, given that O is defined as a function on worlds, without claiming unprovided values at other worlds?
 
@@ -5340,7 +5600,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రసెల్ సమితి $x \notin x$ నిర్వచనానికి విరుద్ధమైన మూల ద్వి-నిరాకరణ తొలగించి, స్వీయ మూలకం కాని సమితులనే పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0533; set-theory/story/predicativity; translation/content/set-theory/story/predicativity.tex:16; printed/PDF page pending
+- Occurrences: OLP-0533; set-theory/story/predicativity; translation/content/set-theory/story/predicativity.tex:16-16; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the prose expansion of the Russell-set predicate describe sets that are not self-membered, matching x∉x rather than its double negation?
 
@@ -5350,7 +5610,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: స్వవర్గావలంబిత నిర్వచనాల తిరస్కరణకు అనుగుణంగా దుష్టవలయ సూత్రాన్ని అంగీకరించే అనుసంధానంగా మార్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0533; set-theory/story/predicativity; translation/content/set-theory/story/predicativity.tex:71; printed/PDF page pending
+- Occurrences: OLP-0533; set-theory/story/predicativity; translation/content/set-theory/story/predicativity.tex:71-71; printed/PDF page pending
 
 - Please double-check: Please double-check: Does following the cited authors mean accepting the vicious-circle principle and therefore introducing predicative comprehension?
 
@@ -5360,29 +5620,29 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సమరూపత లక్ష్య ఖండం విలువల పరిధి B_b2 అని చెప్పి, మూలంలోని నిర్వచన సమితి అనే తప్పును పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0551; set-theory/ordinals/iso; translation/content/set-theory/ordinals/iso.tex:251; printed/PDF page pending
+- Occurrences: OLP-0551; set-theory/ordinals/iso; translation/content/set-theory/ordinals/iso.tex:251-251; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the isomorphism f : A_{a_2} -> B_{b_2} have B_{b_2} as its range rather than its domain, making b_1 < b_2 follow from b_1 = f(a_1)?
 
 ## REV-OLTESTORDBASIC-001 — OLTESTORDBASIC-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: మూలంలోని సూత్రాన్ని మూలకంగా అన్న అస్పష్టతను సరిచేసి, సూత్రాన్ని సంతృప్తిపరిచే మూలకాలలో అత్యల్పమైనదాన్ని ఎంచుకుని ముందరి క్రమసంఖ్యలపై సూత్రం అసత్యమని ప్రకటించాం.
+- Chosen wording/treatment: మూలంలోని ``$\phi$ అయిన అత్యల్ప మూలకం'' అనే సంక్షిప్త వాక్యాన్ని సందర్భానుసారం $\phi$ను సంతృప్తిపరిచే మూలకాలలో అత్యల్పమని చదవవచ్చు. అది సూత్రాన్నే సమితి మూలకంగా పరిగణించే గణిత దోషం కాదు. అనువాదంలో ఆ సందర్భార్థాన్ని స్పష్టంగా ఉంచాం; పూర్వ సమీక్షలో నిర్ధారిత మూల దోషమని చేసిన వర్గీకరణను ఉపసంహరించాం.
 
-- Occurrences: OLP-0553; set-theory/ordinals/basic; translation/content/set-theory/ordinals/basic.tex:106; printed/PDF page pending
+- Occurrences: OLP-0553; set-theory/ordinals/basic; translation/content/set-theory/ordinals/basic.tex:106-106; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the corrected least-witness proof choose the membership-least member satisfying phi within the witness ordinal, ensuring no earlier ordinal satisfies phi?
+- Please double-check: Please double-check: Does the Telugu qualification preserve the valid contextual reading of the least phi-satisfying witness and clearly withdraw the historical formula-as-element defect claim?
 
 ## REV-OLTESTORDTYPE-001 — OLTESTORDTYPE-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: సమరూపత ప్రమేయపు లక్ష్య సమితి క్రమయుగ్మ నిర్మాణం కాక B అని ప్రకటించి సూత్రాన్ని సరిచేశాం.
+- Chosen wording/treatment: మూలంలోని బాణం సమరూపత లక్ష్యమైన క్రమ నిర్మాణాన్ని సూచించే సంకేతలిపిగా చెల్లుతుంది; క్రమయుగ్మాన్నే ప్రమేయపు విలువల సమితిగా తీసుకోవాలనే వాదన కాదు. అనువాదంలో అంతర్లీన సమితి $B$ను స్పష్టంగా చూపే సమానార్థక సంకేతాన్ని ఉంచాం. పూర్వ సమీక్షలో నిర్ధారిత లక్ష్య సమితి దోషమని చేసిన వర్గీకరణను ఉపసంహరించాం; తరువాతి సమానార్థక శ్రేణిలో నిర్వచితం కాని విలువ గురించి ఉన్న వేరు గమనిక దీనివల్ల మారదు.
 
-- Occurrences: OLP-0556; set-theory/ordinals/ordtype; translation/content/set-theory/ordinals/ordtype.tex:137; printed/PDF page pending
+- Occurrences: OLP-0556; set-theory/ordinals/ordtype; translation/content/set-theory/ordinals/ordtype.tex:137-137; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the order-isomorphism underlying function map the ordinal beta into the set B, rather than into the ordered-pair structure <B, lessdot>?
+- Please double-check: Please double-check: Does the Telugu qualification distinguish a valid arrow naming the target ordered structure from the equivalent explicit carrier notation, without calling the former a codomain error?
 
 ## REV-OLTESTORDTYPE-002 — OLTESTORDTYPE-002
 
@@ -5390,7 +5650,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిర్వచితం కాని f(alpha)ను వాడిన మూల ద్విసోపాధిక శ్రేణికి బదులు, ఏదో ఒక B ఆరంభ ఖండంతో సమరూపత రూపంలోని రెండు దిశల సమానార్థకాన్ని ఇచ్చి ప్రకటించాం.
 
-- Occurrences: OLP-0556; set-theory/ordinals/ordtype; translation/content/set-theory/ordinals/ordtype.tex:143; printed/PDF page pending
+- Occurrences: OLP-0556; set-theory/ordinals/ordtype; translation/content/set-theory/ordinals/ordtype.tex:143-143; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the existential initial-segment equivalence avoid f(alpha) when alpha is outside beta and establish both directions using restriction and ordinal uniqueness?
 
@@ -5400,7 +5660,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సహాయక xi పదంలో శూన్య ప్రమేయానికి విలువ ఇవ్వడానికి మొదటి శాఖలో శూన్య నిర్వచన సమితి సందర్భం చేర్చి సవరణను ప్రకటించాం.
 
-- Occurrences: OLP-0560; set-theory/spine/recursion; translation/content/set-theory/spine/recursion.tex:212; printed/PDF page pending
+- Occurrences: OLP-0560; set-theory/spine/recursion; translation/content/set-theory/spine/recursion.tex:212-212; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the auxiliary xi term assign A to the empty function, which has ordinal domain zero, so the subsequent recursion base case is defined?
 
@@ -5410,7 +5670,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిర్వచించని చిన్న b స్థానంలో ముందే ఎంచుకున్న B సమితి సభ్యులపై సుప్రీమాన్ని తీసుకున్నాం.
 
-- Occurrences: OLP-0562; set-theory/spine/foundation; translation/content/set-theory/spine/foundation.tex:66; printed/PDF page pending
+- Occurrences: OLP-0562; set-theory/spine/foundation; translation/content/set-theory/spine/foundation.tex:66-66; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the supremum in the transitive-set lemma range over the selected set B, rather than the unintroduced lowercase b?
 
@@ -5420,7 +5680,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఊహించిన సభ్యత్వానికే విరుద్ధమైన మూల ముగింపును, అవసరమైన స్థాయి అసమానత్వంతో మార్చి సవరణను ప్రకటించాం.
 
-- Occurrences: OLP-0564; set-theory/spine/rank; translation/content/set-theory/spine/rank.tex:31; printed/PDF page pending
+- Occurrences: OLP-0564; set-theory/spine/rank; translation/content/set-theory/spine/rank.tex:31-31; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the converse stage/rank proof exclude rank(x)=alpha, instead of contradicting its premise that x is in V_alpha?
 
@@ -5430,7 +5690,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సహాయక దశ షరతు చివరి అదనపు ముగింపు కుండలీకరణాన్ని తీసి ప్రకటించాం.
 
-- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:27; printed/PDF page pending
+- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:27-27; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the auxiliary witness-stage implication a balanced formula after removing the source’s extra closing parenthesis?
 
@@ -5440,7 +5700,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: m సూచికపై సమ్మేళనంలో S_n బదులు S_mను పెట్టి ప్రకటించాం.
 
-- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:36; printed/PDF page pending
+- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:36-36; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the omega-indexed union defining S range over S_m, matching its bound index and the following witness argument?
 
@@ -5450,7 +5710,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతిస్థాపన సిద్ధాంతపు సమితి-నిర్మాణ ఆస్తిలో మిగిలిన ముగింపు కుండలీకరణాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:106; printed/PDF page pending
+- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:106-106; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the existential predicate in the Replacement theorem’s set-builder expression properly closed, matching the proof’s final equality?
 
@@ -5460,27 +5720,27 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సంక్రమణ వాక్యాన్ని Nకే పరిమితం చేసిన మూల పైసూచికను బయటి M నమూనాకు మార్చి సవరణను ప్రకటించాం.
 
-- Occurrences: OLP-0573; set-theory/replacement/finiteaxiomatizability; translation/content/set-theory/replacement/finiteaxiomatizability.tex:34; printed/PDF page pending
+- Occurrences: OLP-0573; set-theory/replacement/finiteaxiomatizability; translation/content/set-theory/replacement/finiteaxiomatizability.tex:34-34; printed/PDF page pending
 
 - Please double-check: Please double-check: Is N-is-transitive relativized to the surrounding transitive model M, making the next ambient transitivity step valid?
 
 ## REV-OLTESTORDADD-001 — OLTESTORDADD-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: గుర్తులు జతచేసిన రెండు భాగాల మధ్య రెండోసారి విచ్ఛిన్న సమ్మేళనం కాక సాధారణ సమ్మేళనం పెట్టి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. గుర్తులు జతచేసిన రెండు భాగాల మధ్య రెండోసారి విచ్ఛిన్న సమ్మేళనం కాక సాధారణ సమ్మేళనం పెట్టి ప్రకటించాం.
 
-- Occurrences: OLP-0576; set-theory/ord-arithmetic/addition; translation/content/set-theory/ord-arithmetic/addition.tex:60; printed/PDF page pending
+- Occurrences: OLP-0576; set-theory/ord-arithmetic/addition; translation/content/set-theory/ord-arithmetic/addition.tex:61-61; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the successor-isomorphism codomain use ordinary union of the already tagged alpha and singleton components, as required by the disjoint-sum definition?
 
 ## REV-OLTESTORDADD-002 — OLTESTORDADD-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: శూన్య గుణిత సమితిని మూలంలోని శూన్యం కాని ఏకకం కాక తొలగించి లెక్కను సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. శూన్య గుణిత సమితిని మూలంలోని శూన్యం కాని ఏకకం కాక తొలగించి లెక్కను సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0576; set-theory/ord-arithmetic/addition; translation/content/set-theory/ord-arithmetic/addition.tex:87; printed/PDF page pending
+- Occurrences: OLP-0576; set-theory/ord-arithmetic/addition; translation/content/set-theory/ord-arithmetic/addition.tex:88-88; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the zero-addition calculation eliminate the empty product 0 times {1}, rather than replacing it with the nonempty singleton {0}?
 
@@ -5490,7 +5750,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: గుణిత సమితి స్థాయి రెండవ అభ్యాస సమీకరణంలో మిస్సైన సంబంధ సంకేతంగా ఎగువ హద్దు సమానత్వాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0577; set-theory/ord-arithmetic/using-addition; translation/content/set-theory/ord-arithmetic/using-addition.tex:50; printed/PDF page pending
+- Occurrences: OLP-0577; set-theory/ord-arithmetic/using-addition; translation/content/set-theory/ord-arithmetic/using-addition.tex:50-50; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the second product-rank exercise explicitly request equality at the lemma’s upper bound, filling its missing relation sign?
 
@@ -5500,7 +5760,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: సీమా పునరావృత్త సమీకరణానికి శూన్యం కాని ఎడమ గుణకం షరతు చేర్చి, శూన్య సందర్భం వేరు అని ప్రకటించాం.
 
-- Occurrences: OLP-0578; set-theory/ord-arithmetic/multiplication; translation/content/set-theory/ord-arithmetic/multiplication.tex:39; printed/PDF page pending
+- Occurrences: OLP-0578; set-theory/ord-arithmetic/multiplication; translation/content/set-theory/ord-arithmetic/multiplication.tex:39-39; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the strict-supremum limit clause restricted to nonzero left factors, with zero left multiplication handled separately?
 
@@ -5510,19 +5770,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరిమిత మద్దతు ప్రమేయపు నిర్వచన సమితి, మద్దతు, వ్యత్యాస సూచికను ఘాతంతో, విలువల సమితిని ఆధారంతో సరిపోల్చి ప్రకటించాం.
 
-- Occurrences: OLP-0579; set-theory/ord-arithmetic/exponentiation; translation/content/set-theory/ord-arithmetic/exponentiation.tex:15; printed/PDF page pending
+- Occurrences: OLP-0579; set-theory/ord-arithmetic/exponentiation; translation/content/set-theory/ord-arithmetic/exponentiation.tex:15-15; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the finite-support functions map exponent beta to base alpha, with support and last-difference indices drawn from beta, so their order type matches alpha^beta?
-
-## REV-OLTESTORDEXPO-002 — OLTESTORDEXPO-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: నిర్మాణాత్మక-పునరావృత్త సమానత్వ అభ్యాసాన్ని ధనాత్మక ఆధారానికి పరిమితం చేసి శూన్య ఆధార లోపాన్ని ప్రకటించాం.
-
-- Occurrences: OLP-0579; set-theory/ord-arithmetic/exponentiation; translation/content/set-theory/ord-arithmetic/exponentiation.tex:36; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the synthetic/recursive equivalence exercise restricted to positive base, with the zero-base mismatch disclosed rather than hidden?
 
 ## REV-OLTESTCARDCLASS-001 — OLTESTCARDCLASS-001
 
@@ -5530,7 +5780,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: కార్డినాలిటీ ωలో లేకపోవడాన్ని సమితి పరిమితం కాదని వివరించి, సహజ సంఖ్య కాని పరిమిత సమితుల ప్రతివాదాన్ని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0584; set-theory/cardinals/classing; translation/content/set-theory/cardinals/classing.tex:32; printed/PDF page pending
+- Occurrences: OLP-0584; set-theory/cardinals/classing; translation/content/set-theory/cardinals/classing.tex:32-32; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the gloss of card(A) notin omega say that A is not finite, rather than incorrectly saying that A is not a natural number?
 
@@ -5540,7 +5790,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రామాణిక క్రమపు ఖండ పరిమాణ వాదనలో పరిమిత గరిష్ఠ నిర్దేశాంకం సందర్భాన్ని పక్కనే చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0588; set-theory/card-arithmetic/simp; translation/content/set-theory/card-arithmetic/simp.tex:69; printed/PDF page pending
+- Occurrences: OLP-0588; set-theory/card-arithmetic/simp; translation/content/set-theory/card-arithmetic/simp.tex:69-69; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the segment-size argument explicitly handle the omitted finite maximum-coordinate case before concluding the bound for every pair?
 
@@ -5550,7 +5800,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: విచ్ఛిన్న సమ్మేళనంపై ప్రమేయాన్ని రెండు పరిమితి ప్రమేయాల క్రమయుగ్మానికి పంపి, లక్ష్య కార్టీషియన్ గుణితంతో సరిపోల్చాం.
 
-- Occurrences: OLP-0589; set-theory/card-arithmetic/expotough; translation/content/set-theory/card-arithmetic/expotough.tex:23; printed/PDF page pending
+- Occurrences: OLP-0589; set-theory/card-arithmetic/expotough; translation/content/set-theory/card-arithmetic/expotough.tex:23-23; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the disjoint-sum restriction map produce an ordered pair of functions, as required by the Cartesian-product codomain?
 
@@ -5560,7 +5810,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిర్మిత ప్రమేయానికి నిజమైన కార్టీషియన్ నిర్వచన సమితి ఇచ్చి, ఆ తరువాత కార్డినల్ గుణితానికి సమసంఖ్యకత్వాన్ని వర్తింపజేశాం.
 
-- Occurrences: OLP-0589; set-theory/card-arithmetic/expotough; translation/content/set-theory/card-arithmetic/expotough.tex:30; printed/PDF page pending
+- Occurrences: OLP-0589; set-theory/card-arithmetic/expotough; translation/content/set-theory/card-arithmetic/expotough.tex:30-30; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the direct curried-function bijection stated over the Cartesian product domain, with cardinal-product equality applied only afterward?
 
@@ -5570,7 +5820,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అనంత ఆధార కార్డినల్ ఘాత వాదనను శూన్యం కాని పరిమిత ఘాతాలకు పరిమితం చేసి శూన్య మినహాయింపును ప్రకటించాం.
 
-- Occurrences: OLP-0589; set-theory/card-arithmetic/expotough; translation/content/set-theory/card-arithmetic/expotough.tex:58; printed/PDF page pending
+- Occurrences: OLP-0589; set-theory/card-arithmetic/expotough; translation/content/set-theory/card-arithmetic/expotough.tex:58-58; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the infinite-base finite-exponent proposition restricted to nonzero exponents, excluding the false exponent-zero case?
 
@@ -5580,7 +5830,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పునరావృత్తి స్థిర కార్డినల్ సంఖ్య నిర్వచనాన్ని కాదు, ఆలెఫ్/బెత్ శ్రేణుల నిర్వచనాన్ని పూర్తిచేస్తుందని చెప్పాం.
 
-- Occurrences: OLP-0590; set-theory/card-arithmetic/ch; translation/content/set-theory/card-arithmetic/ch.tex:26; printed/PDF page pending
+- Occurrences: OLP-0590; set-theory/card-arithmetic/ch; translation/content/set-theory/card-arithmetic/ch.tex:26-26; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the transfinite recursion paragraph identify the aleph and beth sequences, rather than a fixed cardinal, as recursively defined?
 
@@ -5588,9 +5838,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఒమేగా ఆధార సందర్భం, అనంత పూర్వ కార్డినల్ పరిమితి, సూచిక ఏకైకత్వ కారణం చేర్చి లోపాన్ని ప్రకటించాం.
+- Chosen wording/treatment: ఒమేగా ఆధార సందర్భం, అనంత పూర్వ కార్డినల్ పరిమితి చేర్చి లోపాన్ని ప్రకటించాం. సాధారణ ఏకైకత్వానికి అదనపు వివరణ అమలులో లేదు.
 
-- Occurrences: OLP-0590; set-theory/card-arithmetic/ch; translation/content/set-theory/card-arithmetic/ch.tex:55; printed/PDF page pending
+- Occurrences: OLP-0590; set-theory/card-arithmetic/ch; translation/content/set-theory/card-arithmetic/ch.tex:55-55; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the aleph-index proof handle the omega base, restrict indexed predecessors to infinite cardinals, and explain uniqueness?
 
@@ -5600,7 +5850,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: GCH ఘాత సరిహద్దును అనంత ఆధారం, శూన్యం కాని చిన్న ఘాతానికి పరిమితం చేసి శూన్య మినహాయింపును ప్రకటించాం.
 
-- Occurrences: OLP-0590; set-theory/card-arithmetic/ch; translation/content/set-theory/card-arithmetic/ch.tex:67; printed/PDF page pending
+- Occurrences: OLP-0590; set-theory/card-arithmetic/ch; translation/content/set-theory/card-arithmetic/ch.tex:67-67; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the GCH exponent bound qualified to infinite base and nonzero smaller exponent, excluding the zero-exponent counterexample?
 
@@ -5610,7 +5860,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: టౌ ప్రారంభాన్ని కార్డినల్ ఉత్తరవర్తిగా మార్చి ప్రతి సమితి కార్డినాలిటీ కంటే కఠినంగా పెద్ద బెత్-స్థిర బిందువు నిర్మించాం.
 
-- Occurrences: OLP-0591; set-theory/card-arithmetic/fix; translation/content/set-theory/card-arithmetic/fix.tex:106; printed/PDF page pending
+- Occurrences: OLP-0591; set-theory/card-arithmetic/fix; translation/content/set-theory/card-arithmetic/fix.tex:106-106; printed/PDF page pending
 
 - Please double-check: Please double-check: Does tau begin above the input cardinal, so the claimed strict inequality still holds when the input cardinal is already a beth fixed point?
 
@@ -5620,7 +5870,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: W ప్రారంభాన్ని శూన్యం నుంచి టౌ(0)కు మార్చి అన్ని సూచికల్లో బెత్-స్థిర బిందు లక్ష్యాన్ని, వెడల్పు-ఎత్తు వాదనను నిలిపాం.
 
-- Occurrences: OLP-0591; set-theory/card-arithmetic/fix; translation/content/set-theory/card-arithmetic/fix.tex:107; printed/PDF page pending
+- Occurrences: OLP-0591; set-theory/card-arithmetic/fix; translation/content/set-theory/card-arithmetic/fix.tex:107-107; printed/PDF page pending
 
 - Please double-check: Please double-check: Does W begin at a beth fixed point and preserve fixed-point status through successor and limit stages, so the all-index width-height claim holds?
 
@@ -5630,37 +5880,37 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: హార్టోగ్స్ లెమ్మా సంక్రమణ వాదనలో సుక్రమిత ఉపసమితి మూల సమితికే చెందుతుందని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:27; printed/PDF page pending
+- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:27-27; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the transitivity proof take the well-ordered domain B as a subset of A, rather than of its relation R?
 
 ## REV-OLTESTCHOICEHART-002 — OLTESTCHOICEHART-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: ఇంజెక్షన్ చిత్రంపై సంబంధాన్ని నిర్వచన సమితిలోని రెండు సూచికల క్రమాన్ని చిత్రించేలా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: మూల సమితి సంకేతంలోని సూచికలు స్థానికంగా బద్ధమైన చరరాశులు; పూర్తి క్రమసంఖ్యనే ప్రమేయ వాదనగా వాడిన దోషమని పూర్వ సమీక్షలో చెప్పడం సరికాదు. అనువాదంలో వేరే సూచికలతో అదే సంబంధాన్ని చూపాం; పూర్వ దోష వర్గీకరణను ఉపసంహరించాం.
 
-- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:36; printed/PDF page pending
+- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:36-36; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the transported well-order defined using two actual indices in the domain of f, rather than f(alpha) at an excluded endpoint?
 
 ## REV-OLTESTCHOICEHART-003 — OLTESTCHOICEHART-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: సమరూపతల ప్రమేయ లక్ష్యాలను క్రమిత నిర్మాణాల బదులు వాటి అంతర్లీన సమితులుగా చూపి ప్రకటించాం.
+- Chosen wording/treatment: మూల బాణాలు సమరూపతల లక్ష్య క్రమ నిర్మాణాలను సూచిస్తాయి; అవి చెల్లే సంకేతలిపి. అనువాదంలో అంతర్లీన సమితులను స్పష్టంగా చూపే సమానార్థక సంకేతాన్ని ఉంచాం; మూల లక్ష్య సమితులు తప్పన్న పూర్వ వర్గీకరణను ఉపసంహరించాం.
 
-- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:52; printed/PDF page pending
+- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:52-52; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the order-isomorphism functions have A and B as their underlying codomain sets, while preserving the order-isomorphism property?
 
 ## REV-OLTESTCHOICEHART-004 — OLTESTCHOICEHART-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: తప్పుగా గూడుకట్టిన సమసంఖ్యకత్వ సూత్రాన్ని సమ్మేళనం/గుణితం గురించి రెండు వేరు సక్రమ పోలికలుగా ఇచ్చి ప్రకటించాం.
+- Chosen wording/treatment: మూలంలోని గూడుకట్టిన TeX సంకేతం విప్పితే మూడు సమితుల మధ్య సాధారణ సమసంఖ్యకత్వ శ్రేణి వస్తుంది; అది తప్పు సూత్రం కాదు. అనువాదంలోని రెండు పోలికలు అదే అర్థాన్ని ఇస్తాయి. పూర్వ దోష వర్గీకరణను ఉపసంహరించాం.
 
-- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:60; printed/PDF page pending
+- Occurrences: OLP-0595; set-theory/choice/hartogs; translation/content/set-theory/choice/hartogs.tex:60-60; printed/PDF page pending
 
 - Please double-check: Please double-check: Are the disjoint-sum and Cartesian-product comparisons with the larger set stated separately rather than as a nested cardinal-comparison argument?
 
@@ -5670,7 +5920,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఖాళీ సమితికి సుక్రమం విడిగా ఇచ్చి, ఎంపిక పునరావృత్తికి ఖాళీ కాని సమితినే తీసుకున్నాం.
 
-- Occurrences: OLP-0596; set-theory/choice/wellorderingproblem; translation/content/set-theory/choice/wellorderingproblem.tex:34; printed/PDF page pending
+- Occurrences: OLP-0596; set-theory/choice/wellorderingproblem; translation/content/set-theory/choice/wellorderingproblem.tex:34-34; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the empty set handled separately before evaluating f(A), which is undefined for the empty set under the given choice-function domain?
 
@@ -5678,21 +5928,11 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఆపు-గుర్తును ఆపే దశ నుంచి ముందుకు మాత్రమే ఉంచి, గత ఎంపికలను పరిరక్షించే మొదటి భాగాన్నే ప్రమేయంగా వాడాం.
+- Chosen wording/treatment: మూలం ఆపే గుర్తును పూర్వ దశలకూ పెట్టి ముందరి ఎంపికలను చెరిపేస్తుంది. గుర్తును ఆపే దశ నుంచి ముందుకు మాత్రమే ఉంచాం. ఆపు-గుర్తు చిత్రంలో చేరిన తరువాత కూడా పునరావృత్తి ఆగేలా, ఆపు షరతును సమానత్వం బదులు ఉపసమితిత్వంగా మార్చాం; ముందరి ఎంపికల భాగమే అవసరమైన ప్రమేయం.
 
-- Occurrences: OLP-0596; set-theory/choice/wellorderingproblem; translation/content/set-theory/choice/wellorderingproblem.tex:45; printed/PDF page pending
+- Occurrences: OLP-0596; set-theory/choice/wellorderingproblem; translation/content/set-theory/choice/wellorderingproblem.tex:45-45; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the stop marker begin at or after the first completed stage, leaving the pre-stop choice enumeration intact for the injectivity and bijection argument?
-
-## REV-OLTESTCHOICECOUNT-001 — OLTESTCHOICECOUNT-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: పరిమిత కుటుంబాన్ని పునరావృత్తి లేని సభ్యుల జాబితాగా తీసుకుని చూపిన సంబంధం ప్రమేయం అయ్యే షరతును స్పష్టం చేశాం.
-
-- Occurrences: OLP-0597; set-theory/choice/countablechoice; translation/content/set-theory/choice/countablechoice.tex:18; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the finite family listed without repetition before the chosen ordered pairs are called a function?
 
 ## REV-OLTESTCHOICECOUNT-002 — OLTESTCHOICECOUNT-002
 
@@ -5700,7 +5940,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పూర్వ సమితుల సమ్మేళనంలో తప్పు స్థిర A_nను మారే A_iగా సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0597; set-theory/choice/countablechoice; translation/content/set-theory/choice/countablechoice.tex:54; printed/PDF page pending
+- Occurrences: OLP-0597; set-theory/choice/countablechoice; translation/content/set-theory/choice/countablechoice.tex:53-53; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the cardinal bound use the union of prior varying A_i, rather than a repeated A_n under a dummy index?
 
@@ -5710,7 +5950,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: అంతరం నుంచి వాస్తవ సంఖ్యలకు టాంజెంట్ ప్రతిచిత్రణలో మూలంలోని అదనపు మూసివేత కుండలీకరణాన్ని తొలగించి ప్రకటించాం.
 
-- Occurrences: OLP-0599; set-theory/choice/banach; translation/content/set-theory/choice/banach.tex:26; printed/PDF page pending
+- Occurrences: OLP-0599; set-theory/choice/banach; translation/content/set-theory/choice/banach.tex:26-26; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the interval-to-real tangent example have balanced parentheses after removing the extra closing parenthesis in the source?
 
@@ -5720,7 +5960,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరిమేయ రేడియన్ విలువల స్థానంలో పూర్తి చుట్టుకు పరిమేయ గుణితాలు అని నిర్వచనం, ఉపసమూహ నిరూపణ రెండింటిలో సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:17; printed/PDF page pending
+- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:17-17; printed/PDF page pending
 
 - Please double-check: Please double-check: Are the chosen rotation angles rational multiples of a full turn, giving a group under composition, rather than rational radian values?
 
@@ -5730,7 +5970,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: శూన్య భ్రమణం ప్రతిలోమాన్ని విడిగా చూపి, మిగిలిన భ్రమణాలకే మూల ప్రతిలోమ కోణ సూత్రం వర్తింపజేశాం.
 
-- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:28; printed/PDF page pending
+- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the inverse construction treat the zero rotation separately from the formula whose value would be the excluded full-turn endpoint?
 
@@ -5740,7 +5980,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిర్వచించని R_1ను నిర్వచించిన మొదటి భ్రమణ ఉపసమితి గుర్తుతో మార్చి ప్రకటించాం.
 
-- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:102; printed/PDF page pending
+- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:102-102; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the partition proof index its first part over the defined rotation subset rather than undefined R_1?
 
@@ -5750,7 +5990,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: కనీసం రెండు జనకాలు గల స్వేచ్ఛా సమూహానికి వాదనను పరిమితం చేసి, గోళ భ్రమణ స్థిరబిందువుల పరిష్కారం ఈ రూపరేఖలో లేని నిరూపణ ఖాళీ అని స్పష్టంచేశాం; పూర్తి నిరూపణను ఊహించలేదు.
 
-- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:109; printed/PDF page pending
+- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:109-109; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the paradoxical free-group claim restricted to rank at least two, and is the missing fixed-point treatment on the sphere clearly disclosed rather than presented as proved?
 
@@ -5760,7 +6000,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: కొలత నిరూపణలో రెండు భ్రమణ సూచికలను బిందు ప్రతినిధుల సమితి నుంచి భ్రమణ సమూహానికి మార్చి ప్రకటించాం.
 
-- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:138; printed/PDF page pending
+- Occurrences: OLP-0600; set-theory/choice/vitali; translation/content/set-theory/choice/vitali.tex:138-138; printed/PDF page pending
 
 - Please double-check: Please double-check: Do both measure-proof rotation quantifiers range over the rotation group rather than over the set of representative points?
 
@@ -5770,7 +6010,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ఖాళీ కాని సమితి సమానార్థకత ముగింపులో మూలంలోని వస్తువు x స్థానంలో నిరూపిస్తున్న సమితి Aను ఉంచి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0606; methods/proofs/inference-patterns; translation/content/methods/proofs/inference-patterns.tex:136; printed/PDF page pending
+- Occurrences: OLP-0606; methods/proofs/inference-patterns; translation/content/methods/proofs/inference-patterns.tex:136-136; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the nonemptiness equivalence concern the set A rather than the arbitrary member x, while leaving the final deliberately invalid proof clearly invalid?
 
@@ -5780,19 +6020,9 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రెండవ ఉపసమితి వ్యక్తీకరణలో మూలం వదిలిన బయట మూసివేత కుండలీకరణాన్ని చేర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0608; methods/proofs/example-2; translation/content/methods/proofs/example-2.tex:34; printed/PDF page pending
+- Occurrences: OLP-0608; methods/proofs/example-2; translation/content/methods/proofs/example-2.tex:34-34; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the second inclusion expression balanced after closing the outer union parenthesis, without changing the intended two-inclusion equivalence?
-
-## REV-OLTEMTHPRFCON-001 — OLTEMTHPRFCON-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: సానుకూల pను ¬¬p నుంచి పొందే పరోక్ష నిరూపణకు సాంప్రదాయిక తర్క పరిధిని చేర్చి పక్కనే ప్రకటించాం; ప్రతికూల వాదన నిరూపణకు అనవసర పరిమితి పెట్టలేదు.
-
-- Occurrences: OLP-0609; methods/proofs/proof-by-contradiction; translation/content/methods/proofs/proof-by-contradiction.tex:45; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the Telugu text explicitly restrict deriving positive p from not-not-p to classical logic, without restricting the valid proof of a negated conclusion?
 
 ## REV-OLTEMTHPRFCON-002 — OLTEMTHPRFCON-002
 
@@ -5800,7 +6030,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: నిర్వచించని Cను లక్ష్య సమితి A∪Bతో మార్చి, సాక్షి దేనిలో లేదో సరైన గుర్తుతో ప్రకటించాం.
 
-- Occurrences: OLP-0609; methods/proofs/proof-by-contradiction; translation/content/methods/proofs/proof-by-contradiction.tex:67; printed/PDF page pending
+- Occurrences: OLP-0609; methods/proofs/proof-by-contradiction; translation/content/methods/proofs/proof-by-contradiction.tex:66-66; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the negated-subset counterexample use nonmembership in A union B rather than an undefined C?
 
@@ -5810,7 +6040,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: శోషణ సమానత్వానికి (b)లో పునరావృత ముందరి దిశ బదులు నిజమైన వెనుక ఉపసమితి దిశను చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0610; methods/proofs/reading-proofs; translation/content/methods/proofs/reading-proofs.tex:52; printed/PDF page pending
+- Occurrences: OLP-0610; methods/proofs/reading-proofs; translation/content/methods/proofs/reading-proofs.tex:52-52; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the expanded absorption proof list the reverse inclusion as obligation (b), matching the later proof rather than repeating obligation (a)?
 
@@ -5820,47 +6050,27 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: చివరి సమ్మేళన సభ్యత్వ వ్యక్తీకరణలో అదనపు మూసివేత కుండలీకరణాన్ని తొలగించి ప్రకటించాం.
 
-- Occurrences: OLP-0610; methods/proofs/reading-proofs; translation/content/methods/proofs/reading-proofs.tex:53; printed/PDF page pending
+- Occurrences: OLP-0610; methods/proofs/reading-proofs; translation/content/methods/proofs/reading-proofs.tex:53-53; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the final union-membership expression balanced after removing the extra closing parenthesis?
 
 ## REV-OLTEMTHINDN-001 — OLTEMTHINDN-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: సాధారణ అనువర్తి దశలో k సూచికకు ఒకటి ప్రతిస్థాపించి, మూల n సూచిక పొరపాటును ప్రకటించాం.
+- Chosen wording/treatment: మూల వివరణలో ఈ దశ సూచికకు మరో పేరు వాడినా, ఒకటి నుంచి రెండుకు చేసే అనువర్తి నిగమనం అదే. తెలుగు వాక్యంలో సూచిక పేరును ఒకేలా ఉంచాం; దీనిని గణిత దోషంగా పూర్వ సమీక్షలో వర్గీకరించడం ఉపసంహరించాం.
 
-- Occurrences: OLP-0615; methods/induction/induction-on-N; translation/content/methods/induction/induction-on-N.tex:20; printed/PDF page pending
+- Occurrences: OLP-0615; methods/induction/induction-on-N; translation/content/methods/induction/induction-on-N.tex:20-20; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the successor-step explanation substitute one for the quantified step variable k rather than for n?
 
-## REV-OLTEMTHINDN-002 — OLTEMTHINDN-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: ఒక పాచిక ఆధారానికి ముందుగా శూన్య పాచికల ఒకే సున్నా మొత్తం సందర్భాన్ని విడిగా నిరూపణలో చేర్చి ప్రకటించాం.
-
-- Occurrences: OLP-0615; methods/induction/induction-on-N; translation/content/methods/induction/induction-on-N.tex:35; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the dice theorem now cover zero dice separately while retaining the one-die base and positive successor argument?
-
-## REV-OLTEMTHINDSTR-001 — OLTEMTHINDSTR-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: పూర్వసంఖ్య రూపాన్ని శూన్యం మినహా ధన సహజ సంఖ్యలకే వర్తిస్తుందని ప్రకటించాం.
-
-- Occurrences: OLP-0616; methods/induction/strong-induction; translation/content/methods/induction/strong-induction.tex:14; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the predecessor-index rephrasing restricted to positive natural numbers, since zero has no predecessor?
-
 ## REV-OLTEMTHINDSTR-002 — OLTEMTHINDSTR-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_equivalence_confidence_moderate_qualification_wording
 
-- Chosen wording/treatment: ఖాళీ పరిధిపై సాధారణ బలమైన ఆగమన పూర్వపక్షంలో P(l) సూచికనే వాడి, మూల P(0) రూపం కూడా ఖాళీగా సత్యమే అయినా ఇక్కడి పూర్వపక్షం కాదని ప్రకటించాం.
+- Chosen wording/treatment: ఇక్కడ పరిమాణీకరణ పరిధి ఖాళీగా ఉంది. అందువల్ల మూలంలోని స్థిర శూన్య సందర్భ వాక్యమూ సత్యమే; దాన్ని గణిత దోషంగా పూర్వ సమీక్షలో వర్గీకరించడం ఉపసంహరించాం. తెలుగు వాక్యంలో అదే సత్యార్థం గల సాధారణ పూర్వపక్ష సూచికను ఉంచాం.
 
-- Occurrences: OLP-0616; methods/induction/strong-induction; translation/content/methods/induction/strong-induction.tex:20; printed/PDF page pending
+- Occurrences: OLP-0616; methods/induction/strong-induction; translation/content/methods/induction/strong-induction.tex:19-19; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the empty-domain base instantiate the actual P(l) strong-induction premise, while correctly noting the source P(0) sentence is also vacuously true?
 
@@ -5870,7 +6080,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: స్థిర బిందువు వ్యుత్పన్నం కాక భేద భాగహారం మారుతుందని స్పష్టం చేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0635; history/set-theory/limits; translation/content/history/set-theory/limits.tex:16; printed/PDF page pending
+- Occurrences: OLP-0635; history/set-theory/limits; translation/content/history/set-theory/limits.tex:16-16; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the passage identify the beta-dependent difference quotient, not the fixed derivative value, as approaching the gradient?
 
@@ -5880,7 +6090,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరిమితి నిర్వచనంలో కేంద్ర బిందువును తొలగించే కచ్చిత ధన దూరం షరతు చేర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0635; history/set-theory/limits; translation/content/history/set-theory/limits.tex:30; printed/PDF page pending
+- Occurrences: OLP-0635; history/set-theory/limits; translation/content/history/set-theory/limits.tex:30-30; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the epsilon-delta implication exclude x=c while retaining the source quantifier order and strict epsilon bound?
 
@@ -5890,7 +6100,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పరమ విలువ చిత్రపు అడ్డ అక్షానికి నాలుగు సరైన x/లేబుల్ జతలు అమర్చి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0635; history/set-theory/limits; translation/content/history/set-theory/limits.tex:46; printed/PDF page pending
+- Occurrences: OLP-0635; history/set-theory/limits; translation/content/history/set-theory/limits.tex:46-46; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the absolute-value graph label exactly the four intended x-axis ticks without an unpaired or duplicated entry?
 
@@ -5900,7 +6110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: పియానో పటం సున్నితమైనది కాదని, రేఖఖండం నుంచి చతురస్రానికి అవిచ్ఛిన్న పటమని చెప్పి సమీపంలో ప్రకటించాం.
 
-- Occurrences: OLP-0636; history/set-theory/pathologies; translation/content/history/set-theory/pathologies.tex:21; printed/PDF page pending
+- Occurrences: OLP-0636; history/set-theory/pathologies; translation/content/history/set-theory/pathologies.tex:21-21; printed/PDF page pending
 
 - Please double-check: Please double-check: Is Peano’s map described as a continuous surjection from a line segment onto a square, without claiming a smooth curve can fill positive planar area?
 
@@ -5910,7 +6120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: ప్రతి ద్వియాంశ సంఖ్యకు ఒకే రూపం, 1కు 0.111... రూపం ఎంచుకొని అంతఃక్షేపణ వాదనను సరిచేశాం.
 
-- Occurrences: OLP-0638; history/set-theory/cantor-plane; translation/content/history/set-theory/cantor-plane.tex:28; printed/PDF page pending
+- Occurrences: OLP-0638; history/set-theory/cantor-plane; translation/content/history/set-theory/cantor-plane.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the binary-expansion convention define a total interleaving map on the closed square and justify injectivity, including at 1?
 
@@ -5920,47 +6130,47 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: మూల ఉదాహరణ మొత్తం-సమితి పటంలో బింబంలోనే ఉందని చెప్పి, నిజమైన బింబం-బయటి విలువను పక్కనే ఇచ్చాం; విస్తరణలను ద్వియాంశమని సరిచేశాం.
 
-- Occurrences: OLP-0638; history/set-theory/cantor-plane; translation/content/history/set-theory/cantor-plane.tex:38; printed/PDF page pending
+- Occurrences: OLP-0638; history/set-theory/cantor-plane; translation/content/history/set-theory/cantor-plane.tex:38-38; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the source’s 0.1010... witness rejected under that convention and replaced by a genuinely omitted value while preserving the historical argument?
 
 ## REV-OLTEHISSETHILB-001 — OLTEHISSETHILB-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
 - Chosen wording/treatment: పరిమితి నిర్వచనంలో ప్రవేశ సమితిని రేఖఖండంగా సరిచేసి, పరిమితి ఉనికి ఇంకా నిరూపితం కాలేదని ప్రకటించాం.
 
-- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:78; printed/PDF page pending
+- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the parameter x in the unit line rather than the square, with convergence still acknowledged as unproved by the sketch?
 
 ## REV-OLTEHISSETHILB-002 — OLTEHISSETHILB-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
 - Chosen wording/treatment: ఉజ్జాయింపు చిత్రాల గడి-దూర అంచనా నుంచి పరిమితి చిత్రం స్థలాన్ని నింపుతుందని అన్యాయంగా తేల్చిన దశను నిరూపణ ఖాళీగా ప్రకటించాం.
 
-- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:88; printed/PDF page pending
+- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:89-89; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the target clearly distinguish the dense approximating images from a proved surjective pointwise limit?
 
 ## REV-OLTEHISSETHILB-003 — OLTEHISSETHILB-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
 - Chosen wording/treatment: లక్ష్యబిందు చుట్టూ ఏదో ప్రవేశ విరామం కనుగొనడమే అవిచ్ఛిన్నత నిర్వచనం కాదని పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:97; printed/PDF page pending
+- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:98-98; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the source’s target-neighborhood condition identified as different from continuity at each input parameter?
 
 ## REV-OLTEHISSETHILB-004 — OLTEHISSETHILB-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: high / source_proof_gap_disclosed_not_repaired
 
 - Chosen wording/treatment: చివరి గడి-విరామ వాదన అవిచ్ఛిన్నతను నిరూపించదని, నిర్దిష్ట పరామితీకరణ/అభిసరణ ఇంకా అవసరమని ప్రకటించాం.
 
-- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:102; printed/PDF page pending
+- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:103-103; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the final grid argument remain labeled an incomplete continuity proof pending specified parametrizations and convergence?
 
@@ -5968,69 +6178,69 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: రెండో అంశపు పూర్వాపేక్ష/ముగింపు మూల నిరూపణలో తిరగబడిందని ప్రకటించాం.
+- Chosen wording/treatment: మూల నిరూపణ $\Gamma_0\cup\{\lnot !A\}\Proves\lfalse$ను తీసుకొని $!A$ను పొందుతుంది; అది ఈ అంశానికి కావలసిన దిశ కాదు. ఇక్కడ పూర్వాపేక్షను $\Gamma_0\cup\{!A\}\Proves\lfalse$గా తీసుకొని, నిగమన సిద్ధాంతం, స్వీకృతం, MP ద్వారా $\lnot !A$ను పొందేలా నాలుగు పంక్తులను సవరించాం.
 
-- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:78; printed/PDF page pending
+- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:78-78; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the second listed proposition distinguished from the opposite implication actually derived in its source proof?
+- Please double-check: Please double-check: Does the repaired four-line derivation assume A and conclude not A, proving the stated implication rather than its opposite?
 
 ## REV-OLTEFOLAXDPRV-002 — OLTEFOLAXDPRV-002
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: సంయోజన వియోజన ప్రదర్శనలో Aకి బదులు A లేదా B అని తప్పుగా ఉన్న మూడో వరుసను ప్రకటించాం.
+- Chosen wording/treatment: మూల ప్రదర్శనలో రెండో వరుస $!A\land !B$ నుంచి $!A$కు దారితీస్తుంది, కానీ మూడో వరుస పొరపాటున $!A\lor !B$ అని ఉంది. MPకు సరిపడేలా మూడో వరుస ముగింపును $!A$గా సవరించాం.
 
-- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:121; printed/PDF page pending
+- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:121-121; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the conjunction-elimination display’s incorrect disjunction conclusion disclosed without changing its protected formula?
+- Please double-check: Please double-check: Does conjunction projection now conclude A in its actual MP row, with the departure disclosed beside it?
 
 ## REV-OLTEFOLAXDPRV-003 — OLTEFOLAXDPRV-003
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: MP అంశపు చివరి వాక్యంలోని నిర్వచించని Gamma_1 ఆధార సమితిని ప్రకటించాం.
+- Chosen wording/treatment: ఈ MP అంశపు చివరి వాక్యంలో మూలం నిర్వచించని $\Gamma_1$ను వాడింది. రెండు పరికల్పనలకూ ఇప్పటికే ఎంచుకున్న ఒకే పరిమిత ఆధార సమితి $\Gamma_0$నే వాడి, $\Gamma_0\subseteq\Gamma$గా ఆ వాక్యాన్ని సవరించాం.
 
-- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:136; printed/PDF page pending
+- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:136-136; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the undefined Gamma_1 in the modus-ponens conclusion explained as a finite-support slip?
+- Please double-check: Please double-check: Does the final MP subset assertion use the common finite Gamma_0 already selected, without an undefined Gamma_1?
 
 ## REV-OLTEFOLAXDPRV-004 — OLTEFOLAXDPRV-004
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: బలహీన సామాన్యీకరణ స్వీకృత సందర్భం ప్రతి A_i కోసం కావాలని, మూలం A అన్నదని ప్రకటించాం.
+- Chosen wording/treatment: స్వీకృతాల అంశంలో మూలం “$!A$ స్వీకృతమైతే” అంటుంది; నిరూపణ క్రమంలోని ప్రతి పంక్తి కోసం అవసరమైనది “$!A_i$ స్వీకృతమైతే”. ఆ సూచికను సవరించాం.
 
-- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:182; printed/PDF page pending
+- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:182-182; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the weak-generalization axiom case understood as referring to each A_i rather than only final A?
+- Please double-check: Please double-check: Does the weak-generalization axiom case now test the current A_i rather than only final A?
 
 ## REV-OLTEFOLAXDPRV-005 — OLTEFOLAXDPRV-005
 
 - Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: లెమ్మా నిరూపణ తొలి వాక్యంలో cకు బదులు x ఉన్న ప్రతిస్థాపన రూప లోపాన్ని ప్రకటించాం.
+- Chosen wording/treatment: లెమ్మా లక్ష్యం $\Subst{!A}{y}{c}$ కాగా, నిరూపణ తొలి వాక్యంలో మూలం పొరపాటున $\Subst{!A}{y}{x}$ అని రాసింది. మిగిలిన నిరూపణకు, లెమ్మాకు సరిపడేలా తొలి వాక్యంలోనూ $\Subst{!A}{y}{c}$నే వాడాం.
 
-- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:195; printed/PDF page pending
+- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:195-195; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the free-for lemma’s opening substitution mismatch with its stated target formula disclosed?
+- Please double-check: Please double-check: Does the free-for lemma proof now start with A[y/c], matching its stated target and subsequent argument?
 
 ## REV-OLTELAMSYNCONV-001 — OLTELAMSYNCONV-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_fragment_boundary_confidence_moderate_disclosure_wording
 
-- Chosen wording/treatment: మూలం వాగ్దానం చేసిన alpha మార్పు నియమం, మిగిలిన మార్పుల వివరణ లేకుండానే ముగుస్తుందని ప్రకటించాం.
+- Chosen wording/treatment: మూల వ్యాఖ్యను దాని ఉద్దేశిత భావం, నేపథ్యం, ఆధార పరిమితులతో స్పష్టం చేశాం; దాన్ని మరింత బలమైన నిరూపిత వాదనగా చూపడం లేదు. మూల తునక నియమాల వాగ్దానం తరువాతే ముగుస్తుందని ప్రకటించాం; లేని నియమాలను కల్పించలేదు. ఇది తునక పరిధిపై వివరణ మాత్రమే, గణిత నిరూపణ మరమ్మతు కాదు.
 
-- Occurrences: OLP-0651; lambda-calculus/syntax/conversion; translation/content/lambda-calculus/syntax/conversion.tex:15; printed/PDF page pending
+- Occurrences: OLP-0651; lambda-calculus/syntax/conversion; translation/content/lambda-calculus/syntax/conversion.tex:15-15; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the source fragment’s promised but absent formal alpha-conversion rule disclosed without inventing the missing material?
+- Please double-check: Please double-check that the Telugu note accurately identifies the abrupt end of this source fragment and does not imply that the promised conversion rules were supplied.
 
 ## REV-OLTEMODBASENSA-001 — OLTEMODBASENSA-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: అంకగణిత భాషకు L_N/L అని మారిన మూల సంకేత అసంగతిని ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. అన్వయాల పంక్తిలోని అంకగణిత భాష పేరును L నుంచి ముందే నిర్వచించిన L_Nకు సరిచేశాం; పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:40; printed/PDF page pending
+- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:40-40; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the source’s L_N/L notation switch identified without silently redefining the arithmetic language?
 
@@ -6040,7 +6250,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: వేర్వేరు బ్లాక్‌ల మధ్య అవసరమైన x*<y ముగింపును ఇచ్చి మూలంలోని బలహీన పునరుక్తిని ప్రకటించాం.
 
-- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:76; printed/PDF page pending
+- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:77-77; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the separated-block argument conclude x*<y rather than merely repeat x<y?
 
@@ -6050,7 +6260,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: బ్లాక్‌ల క్రమానికి x,y వేర్వేరు బ్లాక్‌లలో ఉండాలనే షరతును జోడించి ప్రకటించాం.
 
-- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:78; printed/PDF page pending
+- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: Is distinct-block membership required before comparing blocks strictly?
 
@@ -6060,1039 +6270,839 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: రెండుతో భాగించు వాక్యంలో అంతర్గత ప్రతి xను ఏదో xగా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:86; printed/PDF page pending
+- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:87-87; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the parity sentence say for every y there exists an x, matching division by two and the subsequent proof?
 
 ## REV-OLTEPTCUTINVL-001 — OLTEPTCUTINVL-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: సాధనలో చూపిన కట్ సంక్షేపణం విలోమయోగ్యత కాకుండా అత్యధిక-కట్ సంక్షేపణ లెమ్మాకు చెందినదని ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. సాధనలోని క్రియాశీల సూచనను అత్యధిక కట్ సంక్షేపణ లెమ్మాకు సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:189; printed/PDF page pending
+- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:189-189; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the conjunction exercise identified as maximal-rank cut reduction rather than invertibility?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTINVL-002 — OLTEPTCUTINVL-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: చివరి సాధారణీకరణలో మూలం అత్యధిక-కట్ సంక్షేపణ ఫలితాన్ని పూర్వపు కట్ అనుమతిత్వ లెమ్మాకు ఆపాదించిన అసంగతిని ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. చివరి సాధారణీకరణలోని సూచనను ప్రస్తుత అత్యధిక కట్ సంక్షేపణ లెమ్మాకు సరిచేసి పక్కనే ప్రకటించాం.
 
-- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:198; printed/PDF page pending
+- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:198-198; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the final maximal-rank reduction attributed to the local maximal-cut lemma rather than the earlier cut-admissibility lemma?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTINVL-003 — OLTEPTCUTINVL-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: అణు ప్రధాన స్వీకృత సందర్భంలో Delta స్వపునరుక్తికి బదులు తదుపరి సీక్వెంట్‌కు సరిపడే Delta-primeను పెట్టి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. అణు ప్రధాన స్వీకృత సందర్భంలో Delta స్వపునరుక్తికి బదులు తదుపరి సీక్వెంట్‌కు సరిపడే Delta-primeను పెట్టి ప్రకటించాం.
 
-- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:79; printed/PDF page pending
+- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the atomic principal-axiom case use Delta-prime in its succedent decomposition, matching the next sequent?
 
 ## REV-OLTEPTCUTTOP-001 — OLTEPTCUTTOP-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: రెండవ స్వీకృత సందర్భంలో ద్విగుణిత ఉత్తరాంగాన్ని ఇచ్చేది ఎడమ నిరూపణ pi_1 అని సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. రెండవ స్వీకృత సందర్భంలో ద్విగుణిత ఉత్తరాంగాన్ని ఇచ్చేది ఎడమ నిరూపణ pi_1 అని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:60; printed/PDF page pending
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:60-60; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the alternative axiom case name the left premise proof pi_1 for the doubled succedent?
-
-## REV-OLTEPTCUTTOP-002 — OLTEPTCUTTOP-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: నిర్వచించని cutr స్థానంలో ముందే నిర్వచించిన cutrankను పెట్టి ప్రకటించాం.
-
-- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:315; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the disjunction case use the defined cutrank macro instead of the undefined cutr?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTTOP-003 — OLTEPTCUTTOP-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: దిగువ కట్ ముగింపు పూర్వాంగం నుంచి కట్ సూత్రం Bను తొలగించి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. దిగువ కట్ ముగింపు నుంచి Bను తొలగించిన పూర్వ మరమ్మతును నిలిపాం; అదే వృక్షంలోని పై కట్‌కు అవసరమైన ఎడమ బలహీనీకరణ కొత్త 006లో ఉంది. ప్రస్తుత పూర్తి వృక్ష వ్యత్యాసాన్ని ఒక్కసారే నమోదు చేశాం.
 
-- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:465; printed/PDF page pending
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:465-465; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the lower cut in the final implication tree remove B from its conclusion?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTTOP-004 — OLTEPTCUTTOP-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: D సందర్భంలోని రెండు నిరూపణ వృక్షాల్లో అదనపు సంయోజన ప్రతులు రాకుండా Delta-prime సందర్భాన్ని సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. D సందర్భంలోని రెండు నిరూపణ వృక్షాల్లో అదనపు సంయోజన ప్రతులు రాకుండా Delta-prime సందర్భాన్ని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:240; printed/PDF page pending
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:240-240; printed/PDF page pending
 
-- Please double-check: Please double-check: Do both Case D trees use Delta-prime where an explicit B-and-C copy is appended?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTITP-001 — OLTEPTCUTITP-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: బెత్ నిరూపణలో నిర్వచించని L_1/L_2 సమానత బదులు మహేరా లెమ్మా ఇచ్చే ఉపసమితి పరిమితిని ప్రకటించాం.
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. బెత్ నిరూపణలో నిర్వచించని L_1/L_2 సమానత బదులు మహేరా లెమ్మా ఇచ్చే ఉపసమితి పరిమితిని ప్రకటించాం.
 
-- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:406; printed/PDF page pending
+- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:406-406; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the Beth proof use Maehara’s language inclusion rather than an undefined equality of L_1 and L_2?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTITP-002 — OLTEPTCUTITP-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: బెత్ ముగింపులో !R బదులు విధేయ సంకేతం Rను పెట్టి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. బెత్ ముగింపులో !R బదులు విధేయ సంకేతం Rను పెట్టి ప్రకటించాం.
 
-- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:412; printed/PDF page pending
+- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:412-412; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the Beth conclusion name predicate R, not the source typo !R?
 
 ## REV-OLTEPTCUTITP-003 — OLTEPTCUTITP-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: సంపూర్ణ సిద్ధాంతానికి పూర్తి ఉమ్మడి భాష అవసరమని చేర్చి మూలపు బలహీన ఉపసమితి షరతును ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. ఉమ్మడి భాషలోని ప్రతి వాక్యాన్ని నిర్ణయించే సంపూర్ణతను స్పష్టంగా షరతుగా పెట్టాం; వాడిన సంకేతాల సమితుల సమానత అనే అనవసర పరిమితిని తొలగించి మూలపు ఉపసమితి సంబంధాన్ని నిలిపాం.
 
-- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:417; printed/PDF page pending
+- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:417-417; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the complete common theory assumed in the whole shared language, as the next argument requires?
-
-## REV-OLTEPTCUTITP-004 — OLTEPTCUTITP-004
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: విస్తరణ నుంచి ఆధార సిద్ధాంతానికి తిరుగు అనుగమనం బదులు సంపూర్ణత ప్రత్యామ్నాయాలతో సరైన వైరుధ్య క్రమాన్ని ఇచ్చి ప్రకటించాం.
-
-- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:423; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the joint-consistency argument use completeness and consistency instead of reversing entailment from an extension to its base?
-
-## REV-OLTEPTCUTITP-005 — OLTEPTCUTITP-005
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: ప్రమేయ సంకేతాలు లేనప్పటికీ చరరాశి పదం సాధ్యమని, భాషా చిహ్న సమస్య మాత్రం స్థిరసంకేతానికి మాత్రమేనని ప్రకటించాం.
-
-- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:292; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the variable-term case separated from the constant-symbol case without function symbols?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTITP-006 — OLTEPTCUTITP-006
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: అంబియెంట్ భాష L-primeను నిర్వచించి, వాడిన సంకేతాల L(Gamma-prime)తో నిరాధార సమానత తొలగించి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. అంబియెంట్ భాష L-primeను నిర్వచించి, వాడిన సంకేతాల L(Gamma-prime)తో నిరాధార సమానత తొలగించి ప్రకటించాం.
 
-- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:390; printed/PDF page pending
+- Occurrences: OLP-0658; proof-theory/cut-elimination/interpolation; translation/content/proof-theory/cut-elimination/interpolation.tex:390-390; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the primed ambient language distinguished from the symbols actually occurring in the primed theory?
 
 ## REV-OLTEPTCUTINT-001 — OLTEPTCUTINT-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: సందర్భం పంచుకునే కట్ చిత్ర లేబుల్‌ను CutCSగా సరిచేసి మూలపు Cut లేబుల్ అసంగతిని ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. సందర్భాన్ని పంచుకునే చిత్రానికి CutCS లేబుల్‌ను నిలిపి, సాధారణ Cut చిత్రాన్ని మార్చలేదు.
 
-- Occurrences: OLP-0659; proof-theory/cut-elimination/introduction; translation/content/proof-theory/cut-elimination/introduction.tex:43; printed/PDF page pending
+- Occurrences: OLP-0659; proof-theory/cut-elimination/introduction; translation/content/proof-theory/cut-elimination/introduction.tex:43-43; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the context-sharing cut diagram labeled CutCS rather than Cut?
 
 ## REV-OLTEPTCUTAUX-001 — OLTEPTCUTAUX-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: మూడో కట్ వృక్షంలో B!ను !Bగా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. మూడో వృక్షంలో B!ను !Bగా సరిచేయడం నిలిపాం; అదే వృక్ష ముగింపు సరిగా ఉన్నదని విడిగా తనిఖీ చేశాం.
 
-- Occurrences: OLP-0660; proof-theory/cut-elimination/intuitionistic; translation/content/proof-theory/cut-elimination/intuitionistic.tex:49; printed/PDF page pending
+- Occurrences: OLP-0660; proof-theory/cut-elimination/intuitionistic; translation/content/proof-theory/cut-elimination/intuitionistic.tex:49-49; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the reversed B! in the auxiliary implication cut tree corrected to !B?
 
-## REV-OLTEPTCUTAUX-002 — OLTEPTCUTAUX-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: నిర్వచించని cutr స్థానంలో అధ్యాయపు cutrankను పెట్టి ప్రకటించాం.
-
-- Occurrences: OLP-0660; proof-theory/cut-elimination/intuitionistic; translation/content/proof-theory/cut-elimination/intuitionistic.tex:65; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the undefined cutr rank macro replaced by cutrank and disclosed?
-
 ## REV-OLTEPTCUTAUX-003 — OLTEPTCUTAUX-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: చివరి వృక్షాల్లో కట్ ముగింపు, సందర్భ ప్రతుల అసంగతిని మూలరూపంలో నిలిపి స్పష్టంగా ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. మూడో వృక్షం ఇచ్చే గద్య సీక్వెంట్‌ను దాని ముగింపుతో సరిపోల్చి, చివరి సాధారణ Cut ముగింపును సందర్భాల నిజమైన మొత్తంగా సరిచేశాం; సంకోచనం లక్ష్య ముగింపును ఇస్తుంది.
 
-- Occurrences: OLP-0660; proof-theory/cut-elimination/intuitionistic; translation/content/proof-theory/cut-elimination/intuitionistic.tex:66; printed/PDF page pending
+- Occurrences: OLP-0660; proof-theory/cut-elimination/intuitionistic; translation/content/proof-theory/cut-elimination/intuitionistic.tex:63-63; printed/PDF page pending
 
-- Please double-check: Please double-check: Are the unresolved final Cut-tree context inconsistencies disclosed without claiming a verified derivation?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTMID-001 — OLTEPTCUTMID-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: చిత్రంలో ఉన్న pi_1 స్థానంలో లేని pi_1-prime సూచనను సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. నిర్వచించిన pi1 సూచనను నిలిపి, తెలుగు గమనికలోని ద్విగుణిత బ్యాక్‌స్లాష్‌లను మాత్రమే సరిచేశాం.
 
-- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:51; printed/PDF page pending
+- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:52-52; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the Herbrand extraction refer to the displayed pi_1 rather than an undefined pi_1-prime?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTMID-002 — OLTEPTCUTMID-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: క్రమం సున్నా, పరిమాణీకరణిక నిగమనాలు శూన్యం అయ్యే ఆధార సందర్భాన్ని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. పరిమాణీకరణిక నిగమనాలేవీ లేని ఆధార సందర్భాన్ని నిలిపి, తుది సీక్వెంట్‌నే మధ్యసీక్వెంట్‌గా తీసుకున్నాం.
 
-- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:60; printed/PDF page pending
+- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:61-61; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the zero-order proof handle the possibility of no quantifier inferences?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTCUTMID-003 — OLTEPTCUTMID-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: వృక్షంలో Gamma-prime ముందున్న అదనపు ఆశ్చర్యార్థ చిహ్నాన్ని తొలగించి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. సందర్భం Gamma-prime ముందు తప్పు సూత్ర చిహ్నాన్ని తొలగించడం నిలిపాం.
 
-- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:114; printed/PDF page pending
+- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:116-116; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the stray marker before Gamma-prime removed from the existential permutation tree?
 
 ## REV-OLTEPTNATGRA-001 — OLTEPTNATGRA-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: నిరూపణ వృక్షంలో B→C స్థానంలో B→A నిగమనాన్ని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. నిరూపణ వృక్షంలో B→C స్థానంలో B→A నిగమనాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:28; printed/PDF page pending
+- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the implication-introduction tree conclude B-to-A rather than B-to-C?
 
 ## REV-OLTEPTNATGRA-002 — OLTEPTNATGRA-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: సీక్వెంట్ నిరూపణ కోసం N1c/N1i స్థానంలో N2c/N2i పేర్లు చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. సీక్వెంట్ నిరూపణ కోసం N1c/N1i స్థానంలో N2c/N2i పేర్లు చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:44; printed/PDF page pending
+- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:45-45; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the sequent derivation correctly identified as N2c/N2i rather than N1c/N1i?
 
 ## REV-OLTEPTNATGRA-003 — OLTEPTNATGRA-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: నిర్వచించని delta స్థానంలో delta_1పై ఆగమనాన్ని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. నిర్వచించని delta స్థానంలో delta_1పై ఆగమనాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:53; printed/PDF page pending
+- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:55-55; printed/PDF page pending
 
-- Please double-check: Please double-check: Is induction on the height of delta_1 rather than an undefined delta?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATGRA-004 — OLTEPTNATGRA-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ప్రతిస్థాపిత తెరిచి ఉన్న ఉపపత్తులు ఫలితంలో మిగలవని స్పష్టంచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. ప్రతిస్థాపిత తెరిచి ఉన్న ఉపపత్తులు ఫలితంలో మిగలవని స్పష్టంచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:37; printed/PDF page pending
+- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:37-37; printed/PDF page pending
 
-- Please double-check: Please double-check: Are replaced open assumptions excluded from the grafted derivation’s remaining open assumptions?
-
-## REV-OLTEPTNATINT-001 — OLTEPTNATINT-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: యాష్కోవ్‌స్కీ పెట్టెలో Aను మొదటి వరుసగా, Bను చివరి వరుసగా సరిచేసి ప్రకటించాం.
-
-- Occurrences: OLP-0663; proof-theory/natural-deduction/introduction; translation/content/proof-theory/natural-deduction/introduction.tex:18; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the Jaśkowski box begin with assumption A and end with consequent B?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATINT-002 — OLTEPTNATINT-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: Γ+A entails B నుంచి Γ entails A→B అనే సరైన నిగమనాన్ని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. Γ+A entails B నుంచి Γ entails A→B అనే సరైన నిగమనాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0663; proof-theory/natural-deduction/introduction; translation/content/proof-theory/natural-deduction/introduction.tex:45; printed/PDF page pending
+- Occurrences: OLP-0663; proof-theory/natural-deduction/introduction; translation/content/proof-theory/natural-deduction/introduction.tex:45-45; printed/PDF page pending
 
-- Please double-check: Please double-check: Does implication introduction conclude Gamma entails A-to-B?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATQUA-001 — OLTEPTNATQUA-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: అస్తిత్వ తొలగింపు శాఖలో ప్రతిస్థాపిత ఫలితాలు, రెండు పూర్వపక్షాల వృక్షం చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. అస్తిత్వ తొలగింపు శాఖలో ప్రతిస్థాపిత ఫలితాలు, రెండు పూర్వపక్షాల వృక్షం చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0665; proof-theory/natural-deduction/quantifiers; translation/content/proof-theory/natural-deduction/quantifiers.tex:95; printed/PDF page pending
+- Occurrences: OLP-0665; proof-theory/natural-deduction/quantifiers; translation/content/proof-theory/natural-deduction/quantifiers.tex:95-95; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the existential-elimination substitution case show both substituted premises and its correct two-branch inference?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATQUA-002 — OLTEPTNATQUA-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: అత్యుపరి అశుభ్రమైన నిగమనాన్ని ఎంచుకుని దాని ఉపనిరూపణ క్రమబద్ధతను సరైన కారణంతో తెలిపి ప్రకటించాం.
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. అత్యుపరి అశుభ్రమైన నిగమనాన్ని ఎంచుకుని దాని ఉపనిరూపణ క్రమబద్ధతను సరైన కారణంతో తెలిపి ప్రకటించాం.
 
-- Occurrences: OLP-0665; proof-theory/natural-deduction/quantifiers; translation/content/proof-theory/natural-deduction/quantifiers.tex:122; printed/PDF page pending
+- Occurrences: OLP-0665; proof-theory/natural-deduction/quantifiers; translation/content/proof-theory/natural-deduction/quantifiers.tex:122-122; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the regularization induction choose a highest dirty inference whose upper subproof is regular?
-
-## REV-OLTEPTNATN1-001 — OLTEPTNATN1-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: అస్తిత్వ తొలగింపులో ఐగెన్ స్థిరాంకం పూర్వపక్షంలో తప్పనిసరిగా ఉన్నందున షరతును ఫలితం, తెరిచి మిగిలే ఉపపత్తులపై సరిచేసి ప్రకటించాం.
-
-- Occurrences: OLP-0666; proof-theory/natural-deduction/rules-N1; translation/content/proof-theory/natural-deduction/rules-N1.tex:131; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the existential eigenconstant restriction avoid forbidding its required occurrence in the minor premise?
-
-## REV-OLTEPTNATN2-001 — OLTEPTNATN2-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: పట్టికతో సరిపోయేలా forall/exists మాక్రోలను lforall/lexistsగా సరిచేసి ప్రకటించాం.
-
-- Occurrences: OLP-0667; proof-theory/natural-deduction/rules-N2; translation/content/proof-theory/natural-deduction/rules-N2.tex:106; printed/PDF page pending
-
-- Please double-check: Please double-check: Do the caption’s quantifier rule macros match the N2 table and its later wording?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATRPR-001 — OLTEPTNATRPR-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: N1 నిరూపణలను ఉపపత్తుల నుంచి నిర్మించిన సూత్ర వృక్షాలుగా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. N1 నిరూపణలను ఉపపత్తుల నుంచి నిర్మించిన సూత్ర వృక్షాలుగా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:85; printed/PDF page pending
+- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:86-86; printed/PDF page pending
 
-- Please double-check: Please double-check: Are N1 derivations consistently characterized as formula trees built from assumptions?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATRPR-002 — OLTEPTNATRPR-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: మూడో పూర్వపక్షపు A2 పునరావృతాన్ని A3గా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. మూడో పూర్వపక్షపు A2 పునరావృతాన్ని A3గా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:126; printed/PDF page pending
+- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:127-127; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the third premise of the generic three-premise tree end in A_3?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATRPR-003 — OLTEPTNATRPR-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: tab:N1కు N2 పేర్ల బదులు N1c/N1i పేర్లు చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. tab:N1కు N2 పేర్ల బదులు N1c/N1i పేర్లు చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:130; printed/PDF page pending
+- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:131-131; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the reference to tab:N1 correctly name N1c/N1i rules?
-
-## REV-OLTEPTNATRPR-004 — OLTEPTNATRPR-004
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: ఉదాహరణలో విసర్జన గుర్తును రెండో సంయుక్త భాగం నుంచి మొత్తం సంయుక్త ఉపపత్తిపైకి మార్చి ప్రకటించాం.
-
-- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:166; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the discharge label attached to the whole conjunction assumption in every example diagram?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATRPR-005 — OLTEPTNATRPR-005
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: తక్షణ ఉపనిరూపణ δ1ను, δ1=0 మరియు δ2=δ3=1 ఎత్తులను సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. ఒకే సూత్రం కూడా నిరూపణేనని మూల రూపాన్ని నిలిపి, తప్పు ఎత్తు లెక్కను మాత్రమే సరిచేశాం: δ1 ఎత్తు0, δ2/δ3 ఎత్తు1.
 
-- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:167; printed/PDF page pending
+- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:168-168; printed/PDF page pending
 
-- Please double-check: Please double-check: Are the immediate subproof and example heights stated consistently with the derivations?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATSEQ-001 — OLTEPTNATSEQ-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: సూత్ర-వృక్ష సహజ నిగమనానికి G1 పేర్ల బదులు N1c/N1i పేర్లు చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. సూత్ర-వృక్ష సహజ నిగమనానికి G1 పేర్ల బదులు N1c/N1i పేర్లు చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0669; proof-theory/natural-deduction/sequents; translation/content/proof-theory/natural-deduction/sequents.tex:15; printed/PDF page pending
+- Occurrences: OLP-0669; proof-theory/natural-deduction/sequents; translation/content/proof-theory/natural-deduction/sequents.tex:15-15; printed/PDF page pending
 
-- Please double-check: Please double-check: Are the opening natural-deduction formula-tree systems named N1c/N1i rather than G1c/G1i?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATSEQ-002 — OLTEPTNATSEQ-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: N2 వృక్షంలో x:B స్థానంలో x:!B సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. N2 వృక్షంలో x:B స్థానంలో x:!B సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0669; proof-theory/natural-deduction/sequents; translation/content/proof-theory/natural-deduction/sequents.tex:56; printed/PDF page pending
+- Occurrences: OLP-0669; proof-theory/natural-deduction/sequents; translation/content/proof-theory/natural-deduction/sequents.tex:56-56; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the missing formula marker restored in the N2 implication-introduction tree?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATSEQ-003 — OLTEPTNATSEQ-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఆగమన N1 ఉపనిరూపణను δ1-primeగా గుర్తించి, తుది నిరూపణతో కలపకుండా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. ఆగమన N1 ఉపనిరూపణను δ1-primeగా గుర్తించి, తుది నిరూపణతో కలపకుండా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0669; proof-theory/natural-deduction/sequents; translation/content/proof-theory/natural-deduction/sequents.tex:114; printed/PDF page pending
+- Occurrences: OLP-0669; proof-theory/natural-deduction/sequents; translation/content/proof-theory/natural-deduction/sequents.tex:114-114; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the reverse translation identify the N1 inductive subproof as delta_1-prime in prose and diagrams?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-001 — OLTEPTNATG2I-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: G2ci స్థానంలో G2i వ్యవస్థ పేరు సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. G2ci స్థానంలో G2i వ్యవస్థ పేరు సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:22; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:23-23; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the proof use G2i as the source calculus, consistent with the proposition?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-002 — OLTEPTNATG2I-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఆగమన లక్ష్య వ్యవస్థ N2c కాక N2i అని సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఆగమన లక్ష్య వ్యవస్థ N2c కాక N2i అని సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:28; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:29-29; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the induction hypothesis produce N2i rather than N2c derivations?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-003 — OLTEPTNATG2I-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఎడమ బలహీనీకరణ వృక్షంలోని కుడి-బలహీనీకరణ గుర్తును సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఎడమ బలహీనీకరణ వృక్షంలోని కుడి-బలహీనీకరణ గుర్తును సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:52; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:53-53; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the left-weakening inference correctly labelled on the diagram?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-004 — OLTEPTNATG2I-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: గుర్తు ప్రతిస్థాపనను G2i π1 కాక N2i δ1లో చేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. గుర్తు ప్రతిస్థాపనను G2i π1 కాక N2i δ1లో చేసి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:64; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:65-65; printed/PDF page pending
 
-- Please double-check: Please double-check: Are labelled formulas renamed in the induced N2i derivation rather than the G2i source proof?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-005 — OLTEPTNATG2I-005
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఆగమన నిరూపణ δ1పై ప్రవేశ నియమం వర్తింపజేసి δ పొందే దిశను సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఆగమన నిరూపణ δ1పై ప్రవేశ నియమం వర్తింపజేసి δ పొందే దిశను సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:76; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:77-77; printed/PDF page pending
 
-- Please double-check: Please double-check: Is implication introduction applied to the inductive derivation to obtain the final derivation?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-006 — OLTEPTNATG2I-006
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఎడమ అన్వయంలో δ1 గుర్తుల పునర్నామకరణం, δ3 వృక్షానికి Γ1-prime సందర్భం చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. ఎడమ అన్వయంలో δ1 గుర్తుల పునర్నామకరణం, δ3 వృక్షానికి Γ1-prime సందర్భం చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:102; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:103-103; printed/PDF page pending
 
-- Please double-check: Please double-check: Does implication-left relabel the induced derivation and retain its context in the auxiliary tree?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATG2I-007 — OLTEPTNATG2I-007
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: రెండో సంయోగ పూర్వపక్షాన్ని Bగా, N2i δ2లో గుర్తుల పునర్నామకరణంగా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. రెండో సంయోగ పూర్వపక్షాన్ని Bగా, N2i δ2లో గుర్తుల పునర్నామకరణంగా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:118; printed/PDF page pending
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:119-119; printed/PDF page pending
 
-- Please double-check: Please double-check: Does conjunction-right use B for its second premise and relabel the induced N2i derivation?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATN2I-001 — OLTEPTNATN2I-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: N2i నుంచి లక్ష్య వ్యవస్థను G2iగా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. N2i నుంచి లక్ష్య వ్యవస్థను G2iగా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:16; printed/PDF page pending
+- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:16-16; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the proposition target G2i rather than repeat N2i?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATN2I-002 — OLTEPTNATN2I-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: అసత్య ఫలితానికి రెండో ఆగమన నిరూపణ Bను ఇస్తుందని, ఖాళీ ఫలితానికి ఎడమ అన్వయం, కట్ అవసరమని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. రెండో పూర్వపక్షం అసత్యమైనప్పుడు ఆగమన ఖాళీ ఫలితభాగాన్ని ఎడమ బలహీనీకరణతో ఉపయోగించాం; ఇతర సందర్భంలో అసత్య స్వీకృతం, అన్వయ ఎడమ నియమం, కట్ నిర్మాణాన్ని నిలిపాం. మునుపటి నిరపవాద వాదనను పరిమితం చేశాం.
 
-- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:78; printed/PDF page pending
+- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:80-80; printed/PDF page pending
 
-- Please double-check: Please double-check: Does implication elimination with a false conclusion derive an empty succedent from the actual second-premise result?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATN2I-003 — OLTEPTNATN2I-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: G2c వృక్ష పూర్వపక్షం నుంచి N2 యొక్క x గుర్తును తొలగించి ప్రకటించాం.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. G2c వృక్ష పూర్వపక్షం నుంచి N2 యొక్క x గుర్తును తొలగించి ప్రకటించాం.
 
-- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:101; printed/PDF page pending
+- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:103-103; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the N2 label removed from the G2c proof-tree premise?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNATN2I-004 — OLTEPTNATN2I-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: FalseCl అసత్య ఫలిత ప్రత్యేక సందర్భంలో ఖాళీ ఫలితభాగానికి చివరి కట్ చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. FalseCl అసత్య ఫలిత ప్రత్యేక సందర్భంలో ఖాళీ ఫలితభాగానికి చివరి కట్ చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:103; printed/PDF page pending
+- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:105-105; printed/PDF page pending
 
-- Please double-check: Please double-check: Does classical absurdity with a false conclusion reach the required empty succedent?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORINT-001 — OLTEPTNORINT-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: δ1ను A శాఖకు, δ2ను A నుంచి B ఉపనిరూపణకు మాత్రమే ఉంచి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. δ1ను A శాఖకు, δ2ను A నుంచి B ఉపనిరూపణకు మాత్రమే ఉంచి ప్రకటించాం.
 
-- Occurrences: OLP-0672; proof-theory/normalization/introduction; translation/content/proof-theory/normalization/introduction.tex:28; printed/PDF page pending
+- Occurrences: OLP-0672; proof-theory/normalization/introduction; translation/content/proof-theory/normalization/introduction.tex:28-28; printed/PDF page pending
 
-- Please double-check: Please double-check: Are delta_1 and delta_2 consistently assigned to the A proof and the B-from-A subproof?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORPER-001 — OLTEPTNORPER-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: పక్కనున్న నిరూపణ వృక్షానికి అనుగుణంగా కట్ సూత్రంలో సంయోగాన్ని వాడి అసంగతిని ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. పక్కనున్న నిరూపణ వృక్షానికి అనుగుణంగా కట్ సూత్రంలో సంయోగాన్ని వాడి అసంగతిని ప్రకటించాం.
 
-- Occurrences: OLP-0675; proof-theory/normalization/permutations; translation/content/proof-theory/normalization/permutations.tex:33; printed/PDF page pending
+- Occurrences: OLP-0675; proof-theory/normalization/permutations; translation/content/proof-theory/normalization/permutations.tex:33-33; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the first cut formula agree with the displayed conjunction-elimination derivation?
 
-## REV-OLTEPTNORPER-002 — OLTEPTNORPER-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: అభ్యాసంలోని రెండవ నియమాన్ని N1i సందర్భానికి అనుగుణంగా అస్తిత్వ తొలగింపుగా వాడి ప్రకటించాం.
-
-- Occurrences: OLP-0675; proof-theory/normalization/permutations; translation/content/proof-theory/normalization/permutations.tex:319; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the second exercise consistently phrased with the N1i existential-elimination rule?
-
-## REV-OLTEPTNORPER-003 — OLTEPTNORPER-003
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: స్వతంత్ర చరరాశి వివరణలో నియమ చిహ్నాన్ని ప్రదర్శిత వృక్షానికి అనుగుణంగా అస్తిత్వ తొలగింపుగా వాడి ప్రకటించాం.
-
-- Occurrences: OLP-0675; proof-theory/normalization/permutations; translation/content/proof-theory/normalization/permutations.tex:368; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the eigenvariable explanation use the same existential-elimination rule as its displayed derivation?
-
 ## REV-OLTEPTNORRED-001 — OLTEPTNORRED-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఈ పరివర్తనలో లేని నాలుగవ ఉపనిరూపణ గుర్తును జాబితా నుంచి తీసి అసంగతిని ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఈ పరివర్తనలో లేని నాలుగవ ఉపనిరూపణ గుర్తును జాబితా నుంచి తీసి అసంగతిని ప్రకటించాం.
 
-- Occurrences: OLP-0676; proof-theory/normalization/reductions; translation/content/proof-theory/normalization/reductions.tex:41; printed/PDF page pending
+- Occurrences: OLP-0676; proof-theory/normalization/reductions; translation/content/proof-theory/normalization/reductions.tex:42-42; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the unexplained fourth subproof removed only from the unchanged-cut list while the actual derivation remains intact?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORSEG-001 — OLTEPTNORSEG-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఖండ నిర్వచనం ప్రకారం ఉప పూర్వపక్షం తరువాత నిష్కర్ష వస్తుందని ప్రకటితంగా సరిచేశాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఖండ నిర్వచనం ప్రకారం ఉప పూర్వపక్షం తరువాత నిష్కర్ష వస్తుందని ప్రకటితంగా సరిచేశాం.
 
-- Occurrences: OLP-0677; proof-theory/normalization/segments; translation/content/proof-theory/normalization/segments.tex:54; printed/PDF page pending
+- Occurrences: OLP-0677; proof-theory/normalization/segments; translation/content/proof-theory/normalization/segments.tex:54-54; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the conclusion follow the minor premise in the segment explanation, consistent with the formal definition?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORSEG-002 — OLTEPTNORSEG-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: మూడవ షరతులో తదుపరి సూత్ర ఘటనకు తప్పిన గుర్తును చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. మూడవ షరతులో తదుపరి సూత్ర ఘటనకు తప్పిన గుర్తును చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0677; proof-theory/normalization/segments; translation/content/proof-theory/normalization/segments.tex:64; printed/PDF page pending
+- Occurrences: OLP-0677; proof-theory/normalization/segments; translation/content/proof-theory/normalization/segments.tex:64-64; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the next formula occurrence marked with the same exclamation notation as the rest of the sequence?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORSEG-003 — OLTEPTNORSEG-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఒక-ఘటన కట్ సంక్షిప్త వివరణలో అధికారిక నిర్వచనంలోని అసత్య నియమ ప్రత్యామ్నాయాన్ని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఒక-ఘటన కట్ సంక్షిప్త వివరణలో అధికారిక నిర్వచనంలోని అసత్య నియమ ప్రత్యామ్నాయాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0677; proof-theory/normalization/segments; translation/content/proof-theory/normalization/segments.tex:74; printed/PDF page pending
+- Occurrences: OLP-0677; proof-theory/normalization/segments; translation/content/proof-theory/normalization/segments.tex:74-74; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the one-occurrence cut summary include the falsum-elimination alternative from the formal definition?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORTR-001 — OLTEPTNORTR-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: కట్-రహిత అనువాద మూల వ్యవస్థను పక్కనున్న G2i→N2i ప్రతిపాదనకు అనుగుణంగా సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. కట్-రహిత అనువాద మూల వ్యవస్థను పక్కనున్న G2i→N2i ప్రతిపాదనకు అనుగుణంగా సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:14; printed/PDF page pending
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:14-14; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the cut-free source system consistently named G2i?
 
-## REV-OLTEPTNORTR-002 — OLTEPTNORTR-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: మొదటి ఉపఫలిత లక్ష్యాన్ని N2iగా సరిచేసి ప్రకటించాం.
-
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:20; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the first corollary consistently targeted at N2i?
-
 ## REV-OLTEPTNORTR-003 — OLTEPTNORTR-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: ప్రారంభ నిరూపణ సాధారణమైనప్పుడు కట్ నివారణ సాధ్యమనే తప్పిన షరతును చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. ప్రారంభ నిరూపణ సాధారణమైనప్పుడు కట్ నివారణ సాధ్యమనే తప్పిన షరతును చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:32; printed/PDF page pending
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:32-32; printed/PDF page pending
 
-- Please double-check: Please double-check: Is normality stated as the condition for avoiding cuts in the reverse translation?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORTR-004 — OLTEPTNORTR-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: మార్చి పొందిన నిరూపణ గుర్తును ముందు నిర్వచించిన గుర్తుతో సమన్వయం చేసి ప్రకటించాం.
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. మార్చి పొందిన నిరూపణ గుర్తును ముందు నిర్వచించిన గుర్తుతో సమన్వయం చేసి ప్రకటించాం.
 
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:81; printed/PDF page pending
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:85-85; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the transformed conjunction-case proof use the declared delta_1 label?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTNORTR-005 — OLTEPTNORTR-005
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: G2i సందర్భంలో గుర్తులు తొలగిన సూత్రం, ప్రైమ్ సందర్భాన్ని వృక్షానికి అనుగుణంగా వాడి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. G2i సందర్భంలో గుర్తులు తొలగిన సూత్రం, ప్రైమ్ సందర్భాన్ని వృక్షానికి అనుగుణంగా వాడి ప్రకటించాం.
 
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:103; printed/PDF page pending
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:106-106; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the conjunction-case G2i induction result remove labels and use the primed context?
 
 ## REV-OLTEPTNORTR-006 — OLTEPTNORTR-006
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: ఆగమన ఫలితాల రెండు సందర్భ గుర్తులను ఎడమ-ఇంప్లికేషన్ వృక్షంతో సమన్వయం చేసి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. ఆగమన ఫలితాల రెండు సందర్భ గుర్తులను ఎడమ-ఇంప్లికేషన్ వృక్షంతో సమన్వయం చేసి ప్రకటించాం.
 
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:206; printed/PDF page pending
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:206-206; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the implication-case G2i results use Gamma_1 prime and Gamma_2 prime respectively?
 
-## REV-OLTEPTNORTR-007 — OLTEPTNORTR-007
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: మొదటి బలహీనీకరణకు అవసరమైన అసత్య సమానత్వ షరతును పూర్తి చేసి ప్రకటించాం.
-
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:207; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the falsum condition for the first right weakening complete?
-
 ## REV-OLTEPTNORTR-008 — OLTEPTNORTR-008
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: N1i ఉపసూత్ర లక్షణ పరిధిలో తెరిచి ఉన్న ఊహలను కూడా చేర్చి, N2i చివరి సీక్వెంట్ వాటిని కలిగి ఉంటుందని ప్రకటించాం.
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. N1i ఉపసూత్ర లక్షణ పరిధిలో తెరిచి ఉన్న ఊహలను కూడా చేర్చి, N2i చివరి సీక్వెంట్ వాటిని కలిగి ఉంటుందని ప్రకటించాం.
 
-- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:215; printed/PDF page pending
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:215-215; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the N1i subformula scope include open assumptions, as the N2i end-sequent does?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPSCPL-001 — OLTEPTPSCPL-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: కుడి సందర్భ సూత్రాల పరిమాణ వాక్యంలో తప్పిన సూత్ర అక్షరాన్ని చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. కుడి సందర్భ సూత్రాల పరిమాణ వాక్యంలో తప్పిన సూత్ర అక్షరాన్ని చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:14; printed/PDF page pending
+- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:14-14; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the missing formula letter restored in the countermodel condition for the succedent?
 
 ## REV-OLTEPTPSCPL-002 — OLTEPTPSCPL-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: స్థిరాంక సమితికి అనుబంధ సీక్వెంట్‌లో నిర్వచించిన లాంబ్డా సందర్భ గుర్తును వాడి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. స్థిరాంక సమితికి అనుబంధ సీక్వెంట్‌లో నిర్వచించిన లాంబ్డా సందర్భ గుర్తును వాడి ప్రకటించాం.
 
-- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:21; printed/PDF page pending
+- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:21-21; printed/PDF page pending
 
 - Please double-check: Please double-check: Does the failure-branch constant set refer to the defined Lambda_n succedent?
 
 ## REV-OLTEPTPSCPL-003 — OLTEPTPSCPL-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: ప్రమేయం, విధేయం స్థానాల సంఖ్యతో పదాల జాబితాలు, కార్టీషియన్ ఘాతం సమన్వయం చేసి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. ప్రమేయం, విధేయం స్థానాల సంఖ్యతో పదాల జాబితాలు, కార్టీషియన్ ఘాతం సమన్వయం చేసి ప్రకటించాం.
 
-- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:40; printed/PDF page pending
+- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:40-40; printed/PDF page pending
 
 - Please double-check: Please double-check: Do all m-place term-model lists and domain powers use the same arity m?
 
 ## REV-OLTEPTPSSAL-001 — OLTEPTPSSAL-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: కొత్త సూచికలు పాత గరిష్ఠ సూచికను మించేవిగా k నిర్వచనాన్ని ప్రకటితంగా సరిచేశాం.
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. కొత్త సూచికలు పాత గరిష్ఠ సూచికను మించేవిగా k నిర్వచనాన్ని ప్రకటితంగా సరిచేశాం.
 
-- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:32; printed/PDF page pending
+- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:33-33; printed/PDF page pending
 
-- Please double-check: Please double-check: Does fresh index allocation keep every new index strictly above the previous maximum?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPSSAL-002 — OLTEPTPSSAL-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: కుడి అస్తిత్వ నియమ వృక్షంలో నియమ పేరు సరిచేసి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. కుడి అస్తిత్వ నియమ వృక్షంలో నియమ పేరు సరిచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:73; printed/PDF page pending
+- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:74-74; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the right-existential reduction tree labelled with the right rule?
 
-## REV-OLTEPTPSSAL-003 — OLTEPTPSSAL-003
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: గద్యంలో తగ్గించే అస్తిత్వ సూత్ర ఘటనకు తప్పిన సూచికను చేర్చి ప్రకటించాం.
-
-- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:74; printed/PDF page pending
-
-- Please double-check: Please double-check: Does the prose retain the selected existential occurrence index?
-
 ## REV-OLTEPTPSSAL-004 — OLTEPTPSSAL-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: పదాలు అయిపోయినప్పుడు కేటాయించిన ఖాళీ కాని సమితిలోని స్థిరాంకాన్నే మళ్లీ వాడి స్థిరాంక సమితి షరతును నిలిపాం; సవరణ ప్రకటించాం.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. పదాలు అయిపోయినప్పుడు కేటాయించిన ఖాళీ కాని సమితిలోని స్థిరాంకాన్నే మళ్లీ వాడి స్థిరాంక సమితి షరతును నిలిపాం; సవరణ ప్రకటించాం.
 
-- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:75; printed/PDF page pending
+- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:76-76; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the exhausted-term fallback stay within the nonempty assigned constant set?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPSTAB-001 — OLTEPTPSTAB-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: కుడి సందర్భంలోని చివరి సూత్రానికి అసత్య చిహ్నం పెట్టి ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. కుడి సందర్భంలోని చివరి సూత్రానికి అసత్య చిహ్నం పెట్టి ప్రకటించాం.
 
-- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:17; printed/PDF page pending
+- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:17-17; printed/PDF page pending
 
 - Please double-check: Please double-check: Are both initial succedent formulas signed false?
 
 ## REV-OLTEPTPSTAB-002 — OLTEPTPSTAB-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: సత్యంగా చిహ్నిత అసత్య సూత్రాన్ని శాఖ మూసుకునే కేసుగా, అనువాదంలో అసత్య ఆక్సియమ్ కేసుగా చేర్చి ప్రకటించాం.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. సత్యంగా చిహ్నిత అసత్య సూత్రాన్ని శాఖ మూసుకునే కేసుగా, అనువాదంలో అసత్య ఆక్సియమ్ కేసుగా చేర్చి ప్రకటించాం.
 
-- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:87; printed/PDF page pending
+- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:87-87; printed/PDF page pending
 
-- Please double-check: Please double-check: Does true falsum close a branch and translate to the falsum axiom?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPSTAB-003 — OLTEPTPSTAB-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: తనిఖీ గుర్తు పెట్టని పునర్వినియోగ పరిమాణ సూత్రాల ఘటనలు పూర్తిగా చేరిన శాఖను, కొత్త ఘటన లేకపోతే నోడ్ చేర్చని దశను స్పష్టంచేసి ప్రకటించాం.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. తనిఖీ గుర్తు పెట్టని పునర్వినియోగ పరిమాణ సూత్రాల ఘటనలు పూర్తిగా చేరిన శాఖను, కొత్త ఘటన లేకపోతే నోడ్ చేర్చని దశను స్పష్టంచేసి ప్రకటించాం.
 
-- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:99; printed/PDF page pending
+- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:100-100; printed/PDF page pending
 
-- Please double-check: Please double-check: Is finite open-branch saturation distinguished from checking off reusable quantifiers?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPTYINT-001 — OLTEPTPTYINT-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: ప్రదర్శిత పద నిర్మాణాన్ని పక్కనున్న నిర్వచనానికి అనుగుణంగా ప్రయోగ పదంగా పేర్కొని మూల పదభేదాన్ని ప్రకటించాం.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. ప్రదర్శిత పద నిర్మాణాన్ని పక్కనున్న నిర్వచనానికి అనుగుణంగా ప్రయోగ పదంగా పేర్కొని మూల పదభేదాన్ని ప్రకటించాం.
 
-- Occurrences: OLP-0686; proof-theory/propositions-as-types/introduction; translation/content/proof-theory/propositions-as-types/introduction.tex:67; printed/PDF page pending
+- Occurrences: OLP-0686; proof-theory/propositions-as-types/introduction; translation/content/proof-theory/propositions-as-types/introduction.tex:67-67; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the displayed M1 M2 typing rule clearly described as application rather than function composition?
 
 ## REV-OLTEPTPTYNOR-001 — OLTEPTPTYNOR-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use the explicitly declared summand types.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use the explicitly declared summand types.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:37; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Use the explicitly declared summand types.
 
-## REV-OLTEPTPTYNOR-002 — OLTEPTPTYNOR-002
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: Adjoin zero to the set whose maximum is taken.
-
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:38; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosed treatment precise: Adjoin zero to the set whose maximum is taken.
-
 ## REV-OLTEPTPTYNOR-003 — OLTEPTPTYNOR-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use x in the major-term position.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use x in the major-term position.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:74; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:77-77; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Use x in the major-term position.
 
 ## REV-OLTEPTPTYNOR-004 — OLTEPTPTYNOR-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Remove only the stray parenthesis.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Remove only the stray parenthesis.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:75; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:78-78; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Remove only the stray parenthesis.
 
 ## REV-OLTEPTPTYNOR-005 — OLTEPTPTYNOR-005
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Describe the rank as the length of the substituted variable type.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Describe the rank as the length of the substituted variable type.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:76; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Describe the rank as the length of the substituted variable type.
 
 ## REV-OLTEPTPTYNOR-006 — OLTEPTPTYNOR-006
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: Include both proper source subterms; the stated strict rank assumption covers them.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. Include both proper source subterms; the stated strict rank assumption covers them.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:99; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:102-102; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the disclosed treatment precise: Include both proper source subterms; the stated strict rank assumption covers them.
-
-## REV-OLTEPTPTYNOR-007 — OLTEPTPTYNOR-007
-
-- Priority/confidence: high / source_proof_gap_disclosed_not_repaired
-
-- Chosen wording/treatment: Retain the source argument for inspection and explicitly disclose the gap; do not certify normalization or the separately asserted strong normalization.
-
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:121; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosed treatment precise: Retain the source argument for inspection and explicitly disclose the gap; do not certify normalization or the separately asserted strong normalization.
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPTYNOR-008 — OLTEPTPTYNOR-008
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use O1' as the common result.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use O1' as the common result.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:142; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:154-154; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Use O1' as the common result.
 
-## REV-OLTEPTPTYNOR-009 — OLTEPTPTYNOR-009
-
-- Priority/confidence: high / source_proof_gap_disclosed_not_repaired
-
-- Chosen wording/treatment: Keep the source example and explicitly disclose that a complete weak Church–Rosser proof has not been supplied.
-
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:143; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosed treatment precise: Keep the source example and explicitly disclose that a complete weak Church–Rosser proof has not been supplied.
-
 ## REV-OLTEPTPTYNOR-010 — OLTEPTPTYNOR-010
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Apply strong normalization to the one-step relation in the prose, Newman statement and proof; retain multistep confluence.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Apply strong normalization to the one-step relation in the prose, Newman statement and proof; retain multistep confluence.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:130; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:142-142; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Apply strong normalization to the one-step relation in the prose, Newman statement and proof; retain multistep confluence.
 
 ## REV-OLTEPTPTYNOR-011 — OLTEPTPTYNOR-011
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Write the initial one-step arrows.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Write the initial one-step arrows.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:156; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:167-167; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosed treatment precise: Write the initial one-step arrows.
 
 ## REV-OLTEPTPTYNOR-012 — OLTEPTPTYNOR-012
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: Reduce the common descendant to N* under the stated termination assumption, then compare normal forms.
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. Reduce the common descendant to N* under the stated termination assumption, then compare normal forms.
 
-- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:160; printed/PDF page pending
+- Occurrences: OLP-0687; proof-theory/propositions-as-types/normalization; translation/content/proof-theory/propositions-as-types/normalization.tex:171-171; printed/PDF page pending
 
-- Please double-check: Please double-check: Is the disclosed treatment precise: Reduce the common descendant to N* under the stated termination assumption, then compare normal forms.
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTPTYTER-001 — OLTEPTPTYTER-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use the declared second premise M in the constructor.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use the declared second premise M in the constructor.
 
-- Occurrences: OLP-0688; proof-theory/propositions-as-types/proof-terms; translation/content/proof-theory/propositions-as-types/proof-terms.tex:35; printed/PDF page pending
+- Occurrences: OLP-0688; proof-theory/propositions-as-types/proof-terms; translation/content/proof-theory/propositions-as-types/proof-terms.tex:35-35; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the declared second premise M in the constructor.
 
 ## REV-OLTEPTPTYTER-002 — OLTEPTPTYTER-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Supply the existing premise term N as its argument.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Supply the existing premise term N as its argument.
 
-- Occurrences: OLP-0688; proof-theory/propositions-as-types/proof-terms; translation/content/proof-theory/propositions-as-types/proof-terms.tex:49; printed/PDF page pending
+- Occurrences: OLP-0688; proof-theory/propositions-as-types/proof-terms; translation/content/proof-theory/propositions-as-types/proof-terms.tex:49-49; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Supply the existing premise term N as its argument.
 
 ## REV-OLTEPTPTYTER-003 — OLTEPTPTYTER-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use the declared proof term N.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use the declared proof term N.
 
-- Occurrences: OLP-0688; proof-theory/propositions-as-types/proof-terms; translation/content/proof-theory/propositions-as-types/proof-terms.tex:69; printed/PDF page pending
+- Occurrences: OLP-0688; proof-theory/propositions-as-types/proof-terms; translation/content/proof-theory/propositions-as-types/proof-terms.tex:69-69; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the declared proof term N.
 
 ## REV-OLTEPTPTYRED-001 — OLTEPTPTYRED-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use separate arguments N1 and N2.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use separate arguments N1 and N2.
 
-- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:41; printed/PDF page pending
+- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:41-41; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use separate arguments N1 and N2.
 
 ## REV-OLTEPTPTYRED-002 — OLTEPTPTYRED-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use the optional type annotation plus index and term.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use the optional type annotation plus index and term.
 
-- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:44; printed/PDF page pending
+- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:44-44; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the optional type annotation plus index and term.
 
 ## REV-OLTEPTPTYRED-003 — OLTEPTPTYRED-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use A_(3-i), preserving the branch selection and substitution. This gather expression was inspected directly; the existing parser reports no delta for it.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use A_(3-i), preserving the branch selection and substitution. This gather expression was inspected directly; the existing parser reports no delta for it.
 
-- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:78; printed/PDF page pending
+- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:78-78; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use A_(3-i), preserving the branch selection and substitution. This gather expression was inspected directly; the existing parser reports no delta for it.
 
 ## REV-OLTEPTPTYRED-004 — OLTEPTPTYRED-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Write the third term M3.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Write the third term M3.
 
-- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:160; printed/PDF page pending
+- Occurrences: OLP-0691; proof-theory/propositions-as-types/reduction; translation/content/proof-theory/propositions-as-types/reduction.tex:160-160; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Write the third term M3.
 
-## REV-OLTEPTPTYTN3-001 — OLTEPTPTYTN3-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: Give the tN3 table its own tab:tN3ip label and align the types-section reference.
-
-- Occurrences: OLP-0693; proof-theory/propositions-as-types/rules-tN3; translation/content/proof-theory/propositions-as-types/rules-tN3.tex:71; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosure precise: Give the tN3 table its own tab:tN3ip label and align the types-section reference.
-
-## REV-OLTEPTPTYSND-001 — OLTEPTPTYSND-001
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: Align the second conjunct with B in both opening expressions.
-
-- Occurrences: OLP-0694; proof-theory/propositions-as-types/sequent-natural-deduction; translation/content/proof-theory/propositions-as-types/sequent-natural-deduction.tex:30; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosure precise: Align the second conjunct with B in both opening expressions.
-
 ## REV-OLTEPTPTYSND-002 — OLTEPTPTYSND-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Keep the declared B assumption in each affected context, derive falsity twice, and discharge B only at the end.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Keep the declared B assumption in each affected context, derive falsity twice, and discharge B only at the end.
 
-- Occurrences: OLP-0694; proof-theory/propositions-as-types/sequent-natural-deduction; translation/content/proof-theory/propositions-as-types/sequent-natural-deduction.tex:111; printed/PDF page pending
+- Occurrences: OLP-0694; proof-theory/propositions-as-types/sequent-natural-deduction; translation/content/proof-theory/propositions-as-types/sequent-natural-deduction.tex:111-111; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Keep the declared B assumption in each affected context, derive falsity twice, and discharge B only at the end.
 
 ## REV-OLTEPTPTYTYP-001 — OLTEPTPTYTYP-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use the declared term N.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use the declared term N.
 
-- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:38; printed/PDF page pending
+- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:38-38; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the declared term N.
 
 ## REV-OLTEPTPTYTYP-002 — OLTEPTPTYTYP-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Use x,y in the case constructor to match the branch contexts.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Use x,y in the case constructor to match the branch contexts.
 
-- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:39; printed/PDF page pending
+- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:39-39; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use x,y in the case constructor to match the branch contexts.
 
 ## REV-OLTEPTPTYTYP-003 — OLTEPTPTYTYP-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: State uniqueness conditional on existence of a type, and qualify the introductory reconstruction claim for correct proof terms.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. State uniqueness conditional on existence of a type, and qualify the introductory reconstruction claim for correct proof terms.
 
-- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:44; printed/PDF page pending
+- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:44-44; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: State uniqueness conditional on existence of a type, and qualify the introductory reconstruction claim for correct proof terms.
-
-## REV-OLTEPTPTYTYP-004 — OLTEPTPTYTYP-004
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: Refer to the distinct tab:tN3ip label repaired in the actual typing table.
-
-- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:51; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosure precise: Refer to the distinct tab:tN3ip label repaired in the actual typing table.
-
-## REV-OLTEPTPTYTYP-005 — OLTEPTPTYTYP-005
-
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
-
-- Chosen wording/treatment: Clarify that contexts are single-valued assignments and alpha-rename binders to fresh names before extending them, while still allowing extra unused variables.
-
-- Occurrences: OLP-0697; proof-theory/propositions-as-types/types; translation/content/proof-theory/propositions-as-types/types.tex:18; printed/PDF page pending
-
-- Please double-check: Please double-check: Is the disclosure precise: Clarify that contexts are single-valued assignments and alpha-rename binders to fresh names before extending them, while still allowing extra unused variables.
 
 ## REV-OLTEPTSEQIRL-001 — OLTEPTSEQIRL-001
 
@@ -7100,7 +7110,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use true on the right or false on the left.
 
-- Occurrences: OLP-0699; proof-theory/sequent-calculus/interpretation-rules; translation/content/proof-theory/sequent-calculus/interpretation-rules.tex:47; printed/PDF page pending
+- Occurrences: OLP-0699; proof-theory/sequent-calculus/interpretation-rules; translation/content/proof-theory/sequent-calculus/interpretation-rules.tex:47-47; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use true on the right or false on the left.
 
@@ -7110,7 +7120,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the left XOR rule label.
 
-- Occurrences: OLP-0699; proof-theory/sequent-calculus/interpretation-rules; translation/content/proof-theory/sequent-calculus/interpretation-rules.tex:37; printed/PDF page pending
+- Occurrences: OLP-0699; proof-theory/sequent-calculus/interpretation-rules; translation/content/proof-theory/sequent-calculus/interpretation-rules.tex:37-37; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the left XOR rule label.
 
@@ -7120,7 +7130,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Restrict the necessity argument to distinct atomic placeholders and the last logical inference, setting aside redundant structural endings; keep the displayed construction unchanged.
 
-- Occurrences: OLP-0699; proof-theory/sequent-calculus/interpretation-rules; translation/content/proof-theory/sequent-calculus/interpretation-rules.tex:73; printed/PDF page pending
+- Occurrences: OLP-0699; proof-theory/sequent-calculus/interpretation-rules; translation/content/proof-theory/sequent-calculus/interpretation-rules.tex:73-73; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Restrict the necessity argument to distinct atomic placeholders and the last logical inference, setting aside redundant structural endings; keep the displayed construction unchanged.
 
@@ -7130,7 +7140,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the actual antecedent (C and D) implies E as Gamma.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:65; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:65-65; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the actual antecedent (C and D) implies E as Gamma.
 
@@ -7140,7 +7150,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the left-implication label.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:66; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:66-66; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the left-implication label.
 
@@ -7150,7 +7160,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Add the display command inside its existing display.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:106; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:106-106; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Add the display command inside its existing display.
 
@@ -7160,7 +7170,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Keep E in the succedent of that weakening inference.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:107; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:107-107; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Keep E in the succedent of that weakening inference.
 
@@ -7170,7 +7180,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Name G3c in the not-yet-established claim.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:118; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:118-118; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Name G3c in the not-yet-established claim.
 
@@ -7180,7 +7190,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the inner formula B in both quantified forms to agree with the recurrence.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:129; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:129-129; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the inner formula B in both quantified forms to agree with the recurrence.
 
@@ -7190,7 +7200,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Retain the common duplicated antecedent through right conjunction, then contract only on the left and retain the conjunction succedent; remove trailing commas.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:187; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:187-187; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Retain the common duplicated antecedent through right conjunction, then contract only on the left and retain the conjunction succedent; remove trailing commas.
 
@@ -7200,7 +7210,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: State the needed premise-proof restriction instead of the irrelevant empty-context formula.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:222; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:222-222; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: State the needed premise-proof restriction instead of the irrelevant empty-context formula.
 
@@ -7210,7 +7220,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use !D.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:268; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:268-268; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use !D.
 
@@ -7220,7 +7230,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use B,Gamma for the second antecedent context.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:269; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:269-269; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use B,Gamma for the second antecedent context.
 
@@ -7230,7 +7240,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Explicitly restrict that depth observation to logical rules.
 
-- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:138; printed/PDF page pending
+- Occurrences: OLP-0702; proof-theory/sequent-calculus/proof-examples; translation/content/proof-theory/sequent-calculus/proof-examples.tex:138-138; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Explicitly restrict that depth observation to logical rules.
 
@@ -7240,7 +7250,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the universal-left labels in those two diagrams.
 
-- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:78; printed/PDF page pending
+- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:78-78; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the universal-left labels in those two diagrams.
 
@@ -7250,7 +7260,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Choose a highest dirty inference, justify regularity by cleanliness of upper inferences, and state a decrease of at least one.
 
-- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:107; printed/PDF page pending
+- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:107-107; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Choose a highest dirty inference, justify regularity by cleanliness of upper inferences, and state a decrease of at least one.
 
@@ -7260,7 +7270,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Separate the unchanged eigenvariable set and the inserted-term freshness statements without changing the mathematical content.
 
-- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:79; printed/PDF page pending
+- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Separate the unchanged eigenvariable set and the inserted-term freshness statements without changing the mathematical content.
 
@@ -7270,49 +7280,49 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Clarify capture-avoiding substitution with alpha-renaming of bound variables when needed.
 
-- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:28; printed/PDF page pending
+- Occurrences: OLP-0703; proof-theory/sequent-calculus/quantifiers; translation/content/proof-theory/sequent-calculus/quantifiers.tex:28-28; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Clarify capture-avoiding substitution with alpha-renaming of bound variables when needed.
 
 ## REV-OLTEPTSEQADM-001 — OLTEPTSEQADM-001
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Insert the multiset comma before Gamma.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Insert the multiset comma before Gamma.
 
-- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:51; printed/PDF page pending
+- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:51-51; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Insert the multiset comma before Gamma.
 
 ## REV-OLTEPTSEQADM-002 — OLTEPTSEQADM-002
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Put A iff B in the antecedent of that rule conclusion.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Put A iff B in the antecedent of that rule conclusion.
 
-- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:99; printed/PDF page pending
+- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:99-99; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Put A iff B in the antecedent of that rule conclusion.
 
 ## REV-OLTEPTSEQADM-003 — OLTEPTSEQADM-003
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
 
-- Chosen wording/treatment: Render the logical object as the end-sequent and disclose the source wording while preserving the protected token.
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Render the logical object as the end-sequent and disclose the source wording while preserving the protected token.
 
-- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:111; printed/PDF page pending
+- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:111-111; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Render the logical object as the end-sequent and disclose the source wording while preserving the protected token.
 
 ## REV-OLTEPTSEQADM-004 — OLTEPTSEQADM-004
 
-- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
 
-- Chosen wording/treatment: Include falsity-left axioms in the weakening induction base; adding a right formula preserves that axiom family.
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. Qualify the atomic-identity case instead of exclusively characterizing all axioms. Retain the single bottom-left weakening sentence, original induction and one conjunction example.
 
-- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:176; printed/PDF page pending
+- Occurrences: OLP-0698; proof-theory/sequent-calculus/admissible-derivable; translation/content/proof-theory/sequent-calculus/admissible-derivable.tex:176-176; printed/PDF page pending
 
-- Please double-check: Please double-check: Does the weakening induction explicitly preserve the falsity-left axiom family as well as atomic identity axioms?
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
 
 ## REV-OLTEPTSEQINV-001 — OLTEPTSEQINV-001
 
@@ -7320,7 +7330,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Keep n as premise count and use a separate height bound h.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:26; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:26-26; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Keep n as premise count and use a separate height bound h.
 
@@ -7330,7 +7340,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Replace those two narrative conjunction occurrences by separate A,B antecedent entries.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:113; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:113-113; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Replace those two narrative conjunction occurrences by separate A,B antecedent entries.
 
@@ -7340,7 +7350,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Rename internal eigenvariables away from the inserted constant before substitution, here and in the later universal contraction example.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:134; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:134-134; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Rename internal eigenvariables away from the inserted constant before substitution, here and in the later universal contraction example.
 
@@ -7350,7 +7360,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Retain every freshness condition of the lemma while applying the induction.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:164; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:164-164; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Retain every freshness condition of the lemma while applying the induction.
 
@@ -7360,7 +7370,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the universal-right label.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:266; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:266-266; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the universal-right label.
 
@@ -7370,7 +7380,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Restore B(t) in both places.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:289; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:289-289; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Restore B(t) in both places.
 
@@ -7380,7 +7390,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Include the falsity-left family: conjunction decomposition preserves its contextual falsity, and contraction never removes the last falsity occurrence.
 
-- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:69; printed/PDF page pending
+- Occurrences: OLP-0701; proof-theory/sequent-calculus/invertibility; translation/content/proof-theory/sequent-calculus/invertibility.tex:69-69; printed/PDF page pending
 
 - Please double-check: Please double-check: Do the inversion and contraction bases explicitly retain the falsity-left axiom family, including a remaining falsity occurrence after contraction?
 
@@ -7390,7 +7400,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Give the G1i table its own tab:G1i label.
 
-- Occurrences: OLP-0705; proof-theory/sequent-calculus/rules-G1i; translation/content/proof-theory/sequent-calculus/rules-G1i.tex:110; printed/PDF page pending
+- Occurrences: OLP-0705; proof-theory/sequent-calculus/rules-G1i; translation/content/proof-theory/sequent-calculus/rules-G1i.tex:110-110; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Give the G1i table its own tab:G1i label.
 
@@ -7400,7 +7410,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Name the actual displayed falsity base axiom while retaining removal of right weakening.
 
-- Occurrences: OLP-0705; proof-theory/sequent-calculus/rules-G1i; translation/content/proof-theory/sequent-calculus/rules-G1i.tex:111; printed/PDF page pending
+- Occurrences: OLP-0705; proof-theory/sequent-calculus/rules-G1i; translation/content/proof-theory/sequent-calculus/rules-G1i.tex:111-111; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Name the actual displayed falsity base axiom while retaining removal of right weakening.
 
@@ -7410,7 +7420,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Insert the context separator.
 
-- Occurrences: OLP-0707; proof-theory/sequent-calculus/rules-G3c; translation/content/proof-theory/sequent-calculus/rules-G3c.tex:80; printed/PDF page pending
+- Occurrences: OLP-0707; proof-theory/sequent-calculus/rules-G3c; translation/content/proof-theory/sequent-calculus/rules-G3c.tex:80-80; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Insert the context separator.
 
@@ -7420,7 +7430,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Use the indexed right-disjunction schema with one premise summand Ai and conclusion A1 or A2, for i=1,2.
 
-- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:80; printed/PDF page pending
+- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:80-80; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Use the indexed right-disjunction schema with one premise summand Ai and conclusion A1 or A2, for i=1,2.
 
@@ -7430,7 +7440,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Insert the multiset separator.
 
-- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:81; printed/PDF page pending
+- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:81-81; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Insert the multiset separator.
 
@@ -7440,7 +7450,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Align this G1m/G1i side reference with the preceding G1i table: remove right weakening and the actual falsity base axiom.
 
-- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:82; printed/PDF page pending
+- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:82-82; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Align this G1m/G1i side reference with the preceding G1i table: remove right weakening and the actual falsity base axiom.
 
@@ -7450,7 +7460,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Give this table the distinct tab:G3i label.
 
-- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:83; printed/PDF page pending
+- Occurrences: OLP-0708; proof-theory/sequent-calculus/rules-G3i; translation/content/proof-theory/sequent-calculus/rules-G3i.tex:83-83; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Give this table the distinct tab:G3i label.
 
@@ -7460,7 +7470,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Give the sequence-based table its own tab:LK label.
 
-- Occurrences: OLP-0709; proof-theory/sequent-calculus/rules-LK; translation/content/proof-theory/sequent-calculus/rules-LK.tex:124; printed/PDF page pending
+- Occurrences: OLP-0709; proof-theory/sequent-calculus/rules-LK; translation/content/proof-theory/sequent-calculus/rules-LK.tex:124-124; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Give the sequence-based table its own tab:LK label.
 
@@ -7470,7 +7480,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Insert the context separator.
 
-- Occurrences: OLP-0710; proof-theory/sequent-calculus/rules-mG3i; translation/content/proof-theory/sequent-calculus/rules-mG3i.tex:81; printed/PDF page pending
+- Occurrences: OLP-0710; proof-theory/sequent-calculus/rules-mG3i; translation/content/proof-theory/sequent-calculus/rules-mG3i.tex:81-81; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Insert the context separator.
 
@@ -7480,7 +7490,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Retain the names as an attributed source remark and disclose the unresolved definition/reference; do not invent or certify a minimal-system definition.
 
-- Occurrences: OLP-0710; proof-theory/sequent-calculus/rules-mG3i; translation/content/proof-theory/sequent-calculus/rules-mG3i.tex:82; printed/PDF page pending
+- Occurrences: OLP-0710; proof-theory/sequent-calculus/rules-mG3i; translation/content/proof-theory/sequent-calculus/rules-mG3i.tex:82-82; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Retain the names as an attributed source remark and disclose the unresolved definition/reference; do not invent or certify a minimal-system definition.
 
@@ -7490,7 +7500,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Give this table its own tab:mG3i label.
 
-- Occurrences: OLP-0710; proof-theory/sequent-calculus/rules-mG3i; translation/content/proof-theory/sequent-calculus/rules-mG3i.tex:83; printed/PDF page pending
+- Occurrences: OLP-0710; proof-theory/sequent-calculus/rules-mG3i; translation/content/proof-theory/sequent-calculus/rules-mG3i.tex:83-83; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Give this table its own tab:mG3i label.
 
@@ -7500,7 +7510,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Describe height as the maximum number of inference steps/tree edges on an end-to-initial path, preserving the recursive definition and documenting the clarification.
 
-- Occurrences: OLP-0711; proof-theory/sequent-calculus/rules-proofs; translation/content/proof-theory/sequent-calculus/rules-proofs.tex:79; printed/PDF page pending
+- Occurrences: OLP-0711; proof-theory/sequent-calculus/rules-proofs; translation/content/proof-theory/sequent-calculus/rules-proofs.tex:79-79; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Describe height as the maximum number of inference steps/tree edges on an end-to-initial path, preserving the recursive definition and documenting the clarification.
 
@@ -7510,7 +7520,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Replace the second succedent D by E and disclose that only antecedent order changes.
 
-- Occurrences: OLP-0711; proof-theory/sequent-calculus/rules-proofs; translation/content/proof-theory/sequent-calculus/rules-proofs.tex:92; printed/PDF page pending
+- Occurrences: OLP-0711; proof-theory/sequent-calculus/rules-proofs; translation/content/proof-theory/sequent-calculus/rules-proofs.tex:92-92; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Replace the second succedent D by E and disclose that only antecedent order changes.
 
@@ -7520,7 +7530,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Attribute arbitrary identity axioms to G1c and preserve the G3c provability citation, with a reader-visible disclosure.
 
-- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:22; printed/PDF page pending
+- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:22-22; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Attribute arbitrary identity axioms to G1c and preserve the G3c provability citation, with a reader-visible disclosure.
 
@@ -7530,7 +7540,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Remove the misdirected citation; explicitly weaken the missing conjunct/disjunct then apply the G3c rule, using the already cited G3c weakening admissibility.
 
-- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:24; printed/PDF page pending
+- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:24-24; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Remove the misdirected citation; explicitly weaken the missing conjunct/disjunct then apply the G3c rule, using the already cited G3c weakening admissibility.
 
@@ -7540,7 +7550,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Supply both bounded quantifier simulations: weaken in the principal before applying the G3c rule in the forward direction; apply G1c with the retained principal in context and contract the duplicate principal in the reverse direction (blocks 10 and 12).
 
-- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:24; printed/PDF page pending
+- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:24-24; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Supply both bounded quantifier simulations: weaken in the principal before applying the G3c rule in the forward direction; apply G1c with the retained principal in context and contract the duplicate principal in the reverse direction (blocks 10 and 12).
 
@@ -7550,7 +7560,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Delete the duplicated comma, preserving all formulas and rule labels.
 
-- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:68; printed/PDF page pending
+- Occurrences: OLP-0713; proof-theory/sequent-calculus/translations; translation/content/proof-theory/sequent-calculus/translations.tex:68-68; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Delete the duplicated comma, preserving all formulas and rule labels.
 
@@ -7560,7 +7570,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: State the assignment-dependent translation using free relation/function variables, and disclose that quantifying them would change the proposition.
 
-- Occurrences: OLP-0716; second-order-logic/syntax-and-semantics/language-of-sol; translation/content/second-order-logic/syntax-and-semantics/language-of-sol.tex:20; printed/PDF page pending
+- Occurrences: OLP-0716; second-order-logic/syntax-and-semantics/language-of-sol; translation/content/second-order-logic/syntax-and-semantics/language-of-sol.tex:20-20; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: State the assignment-dependent translation using free relation/function variables, and disclose that quantifying them would change the proposition.
 
@@ -7570,7 +7580,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Replace the erroneous leading 2k by k^2. Also localize the two reader-facing equation tags in the same display; disclose the combined display atom delta.
 
-- Occurrences: OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:59; printed/PDF page pending
+- Occurrences: OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:59-59; printed/PDF page pending
 
 - Please double-check: Please double-check: Is the disclosure precise: Replace the erroneous leading 2k by k^2. Also localize the two reader-facing equation tags in the same display; disclose the combined display atom delta.
 
@@ -7580,7 +7590,7 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 
 - Chosen wording/treatment: Move the closing math delimiter inside the third indcase argument without changing the formula; disclose the frozen-source repair in the target.
 
-- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:49; printed/PDF page pending
+- Occurrences: OLP-0426; normal-modal-logic/frame-definability/second-order-definability; translation/content/normal-modal-logic/frame-definability/second-order-definability.tex:57-57; printed/PDF page pending
 
 - Please double-check: Please double-check: Does moving the closing math delimiter inside the tagged biconditional case restore TeX grouping without changing the standard-translation identity?
 
@@ -7593,3 +7603,1093 @@ Final printed/PDF pages remain pending coherent-reader pagination; exact unit, s
 - Occurrences: OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:62-65; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:67-69; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:71-72; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:74-74; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:76-76; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:78-78; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:80-80; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:82-82; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:84-84; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:86-86; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:88-88; printed/PDF page pending; OLP-0718; sets-functions-relations/inductive-defs-proofs/introduction; translation/content/sets-functions-relations/inductive-defs-proofs/introduction.tex:90-90; printed/PDF page pending
 
 - Please double-check: Please double-check: Does replacing every mathematical !!^a artifact by !A consistently preserve the intended induction template and its pairing with !B?
+
+## REV-OLTESOL6LAMSYN-001 — OLTESOL6LAMSYN-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: రెండు ప్రయోగ విభజనలు భిన్నమైనప్పుడే ఒక ఎడమ ఉపపదం మరొకదానికి నిజ ఆద్యఖండమవుతుందని స్పష్టంచేశాం. ఒకే విభజనలో ఉపపదాల నిర్మాణ ఏకైకత్వం ఆగమన పరికల్పన నుంచి వస్తుంది; గణిత సూత్రాలు మారలేదు.
+
+- Occurrences: OLP-0358; lambda-calculus/syntax/unique-readability; translation/content/lambda-calculus/syntax/unique-readability.tex:80-80; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESOL6LAMSYN-001 is mathematically precise and idiomatic.
+
+## REV-OLTELAMTR-003 — OLTELAMTR-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: గణిత వ్యక్తీకరణలో మిగిలిన ఆంగ్ల etc.కు బదులుగా అదే జాబితా కొనసాగింపును సూచించే మూడు చుక్కల సంకేతాన్ని వాడాం. ప్రతినిధుల నిర్వచనం, ఇతర సూత్రాలు మారలేదు; ఖచ్చితమైన సంకేత మార్పును ప్రకటించాం.
+
+- Occurrences: OLP-0364; lambda-calculus/syntax/term-revisited; translation/content/lambda-calculus/syntax/term-revisited.tex:27-27; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTELAMTR-003 is mathematically precise and idiomatic.
+
+## REV-OLTENMLAXSSND-003 — OLTENMLAXSSND-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Specify truth at every world of every substitution instance, as required by the actual soundness theorem.
+
+- Occurrences: OLP-0436; normal-modal-logic/axioms-systems/soundness; translation/content/normal-modal-logic/axioms-systems/soundness.tex:22-25; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLAXSSND-003 is mathematically precise and idiomatic.
+
+## REV-OLTENMLCOMINT-001 — OLTENMLCOMINT-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Use positive derivability of not A, equivalent to A deriving false; omit the redundant Sigma premise.
+
+- Occurrences: OLP-0442; normal-modal-logic/completeness/introduction; translation/content/normal-modal-logic/completeness/introduction.tex:52-56; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLCOMINT-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLCOMMOD-003 — OLTENMLCOMMOD-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Use iff, including the necessary R-implies-all-Diamond-memberships direction.
+
+- Occurrences: OLP-0445; normal-modal-logic/completeness/modalities-ccs; translation/content/normal-modal-logic/completeness/modalities-ccs.tex:63-66; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLCOMMOD-003 is mathematically precise and idiomatic.
+
+## REV-OLTENMLCOMMOD-004 — OLTENMLCOMMOD-004
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Move the prose parenthesis outside the V-Sigma math span.
+
+- Occurrences: OLP-0445; normal-modal-logic/completeness/modalities-ccs; translation/content/normal-modal-logic/completeness/modalities-ccs.tex:21-24; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLCOMMOD-004 is mathematically precise and idiomatic.
+
+## REV-OLTENMLCOMCMD-001 — OLTENMLCOMCMD-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Require a consistent system when this canonical construction is called a genuine nonempty-world model.
+
+- Occurrences: OLP-0446; normal-modal-logic/completeness/canonical-models; translation/content/normal-modal-logic/completeness/canonical-models.tex:26-31; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLCOMCMD-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLCOMCMK-001 — OLTENMLCOMCMK-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Carry forward consistency for a genuine canonical model; K completeness remains unrestricted.
+
+- Occurrences: OLP-0448; normal-modal-logic/completeness/completeness-K; translation/content/normal-modal-logic/completeness/completeness-K.tex:13-27; printed/PDF page pending; OLP-0448; normal-modal-logic/completeness/completeness-K; translation/content/normal-modal-logic/completeness/completeness-K.tex:29-34; printed/PDF page pending; OLP-0448; normal-modal-logic/completeness/completeness-K; translation/content/normal-modal-logic/completeness/completeness-K.tex:36-39; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLCOMCMK-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLCOMFRA-002 — OLTENMLCOMFRA-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Pad with tautological witnesses before using nonempty conjunctions; preserve every displayed math atom.
+
+- Occurrences: OLP-0449; normal-modal-logic/completeness/frame-completeness; translation/content/normal-modal-logic/completeness/frame-completeness.tex:214-218; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLCOMFRA-002 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFILINT-005 — OLTENMLFILINT-005
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Require the finite-model bound to be effectively computable from the input formula.
+
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:84-87; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFILINT-005 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFILINT-006 — OLTENMLFILINT-006
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Supply original-to-quotient necessity preservation using all-world truth and the induction hypothesis.
+
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:168-171; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFILINT-006 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFILINT-007 — OLTENMLFILINT-007
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: State a known finite list of defining formulas for the finite-frame membership test.
+
+- Occurrences: OLP-0451; normal-modal-logic/filtrations/introduction; translation/content/normal-modal-logic/filtrations/introduction.tex:44-49; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFILINT-007 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFILEXF-003 — OLTENMLFILEXF-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Allow the minimal and maximal filtrations to coincide; assert existence, not universal multiplicity.
+
+- Occurrences: OLP-0454; normal-modal-logic/filtrations/examples-of-filtrations; translation/content/normal-modal-logic/filtrations/examples-of-filtrations.tex:23-28; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFILEXF-003 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFILDEC-002 — OLTENMLFILDEC-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Require effectively enumerable proofs and decidable membership in the finite model class.
+
+- Occurrences: OLP-0457; normal-modal-logic/filtrations/S5-decidable; translation/content/normal-modal-logic/filtrations/S5-decidable.tex:19-24; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFILDEC-002 is mathematically precise and idiomatic.
+
+## REV-OLTENMLFILACC-001 — OLTENMLFILACC-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Require a symmetric base model for C1-and-C2 original-edge preservation and allow equality with the maximal relation.
+
+- Occurrences: OLP-0458; normal-modal-logic/filtrations/more-filtrations; translation/content/normal-modal-logic/filtrations/more-filtrations.tex:38-42; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLFILACC-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLTABSOU-007 — OLTENMLTABSOU-007
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: State and preserve nonempty initial-segment closure, excluding old descendants of a fresh prefix.
+
+- Occurrences: OLP-0464; normal-modal-logic/tableaux/soundness; translation/content/normal-modal-logic/tableaux/soundness.tex:102-108; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTABSOU-007 is mathematically precise and idiomatic.
+
+## REV-OLTENMLTABCPL-008 — OLTENMLTABCPL-008
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Require closed or complete branches and give the finite K subformula/modal-depth termination argument.
+
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:112-115; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTABCPL-008 is mathematically precise and idiomatic.
+
+## REV-OLTENMLTABCPL-009 — OLTENMLTABCPL-009
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Handle the empty initial set separately by a one-world model.
+
+- Occurrences: OLP-0468; normal-modal-logic/tableaux/completeness; translation/content/normal-modal-logic/tableaux/completeness.tex:147-150; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTABCPL-009 is mathematically precise and idiomatic.
+
+## REV-OLTENMLTABCM-006 — OLTENMLTABCM-006
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Explicitly restrict the terminating search to finite premise sets.
+
+- Occurrences: OLP-0469; normal-modal-logic/tableaux/countermodels; translation/content/normal-modal-logic/tableaux/countermodels.tex:57-61; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLTABCM-006 is mathematically precise and idiomatic.
+
+## REV-OLTENMLSEQINT-001 — OLTENMLSEQINT-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Confine the cut-free failure to the displayed calculus, not all Gentzen-style S5 systems; disclose the distinction and link the published 2018 G3S5 paper.
+
+- Occurrences: OLP-0471; normal-modal-logic/sequent-calculus/introduction; translation/content/normal-modal-logic/sequent-calculus/introduction.tex:50-55; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLSEQINT-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLSEQMRU-001 — OLTENMLSEQMRU-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Use LeftR Exchange on the displayed antecedent permutation; retain the formulas and cut proof.
+
+- Occurrences: OLP-0474; normal-modal-logic/sequent-calculus/more-rules; translation/content/normal-modal-logic/sequent-calculus/more-rules.tex:368-370; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLSEQMRU-001 is mathematically precise and idiomatic.
+
+## REV-OLTENMLSEQMRU-002 — OLTENMLSEQMRU-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: List Box and/or Diamond according to the primitive-modality selection; both basic rules are required when both are primitive.
+
+- Occurrences: OLP-0474; normal-modal-logic/sequent-calculus/more-rules; translation/content/normal-modal-logic/sequent-calculus/more-rules.tex:228-231; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTENMLSEQMRU-002 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLTLHIS-001 — OLTEAMLTLHIS-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Qualify the printed state/history reading to histories without repeated states; disclose that repeated-state semantics requires occurrence indices and has not been supplied.
+
+- Occurrences: OLP-0481; applied-modal-logic/temporal-logic/possible-histories; translation/content/applied-modal-logic/temporal-logic/possible-histories.tex:48-57; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLTLHIS-001 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLTLHIS-002 — OLTEAMLTLHIS-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Preserve usual truth tables while evaluating all recursive subformulas at the same chosen history; only atomic valuations are independent of history.
+
+- Occurrences: OLP-0481; applied-modal-logic/temporal-logic/possible-histories; translation/content/applied-modal-logic/temporal-logic/possible-histories.tex:68-73; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLTLHIS-002 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLELLAN-001 — OLTEAMLELLAN-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Restrict the displayed finitary base-language conjunction abbreviation to finite subgroups; disclose the separate language and truth-clause extension required for infinite groups.
+
+- Occurrences: OLP-0484; applied-modal-logic/epistemic-logic/language-epistemic-logic; translation/content/applied-modal-logic/epistemic-logic/language-epistemic-logic.tex:77-86; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLELLAN-001 is mathematically precise and idiomatic.
+
+## REV-OLTEAMLELTRW-001 — OLTEAMLELTRW-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: Harmonize power indices with the cited R^1=R positive-power definition; explicitly preserve the same positive-length reachability closure.
+
+- Occurrences: OLP-0486; applied-modal-logic/epistemic-logic/truth-at-w; translation/content/applied-modal-logic/epistemic-logic/truth-at-w.tex:116-123; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEAMLELTRW-001 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTABINT-001 — OLTEINTTABINT-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: అంతఃప్రజ్ఞావాద అధ్యాయ సందర్భపు పేరుకు సరిచేశాం; మోడల్ టాబ్లోల గురించి గణిత వాదన తప్పని చెప్పడం లేదు.
+
+- Occurrences: OLP-0512; intuitionistic-logic/tableaux/introduction; translation/content/intuitionistic-logic/tableaux/introduction.tex:70-70; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTABINT-001 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTABRULE-002 — OLTEINTTABRULE-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ప్రారంభ-భాగ సంవృతతను నిలిపే ఒక-సంఖ్య ప్రారంభాన్ని అధికారిక పరిధిగా ప్రకటించాం; సాధారణ ప్రారంభం ఒకటి, నియమాలు అలాగే ఉన్నాయి.
+
+- Occurrences: OLP-0513; intuitionistic-logic/tableaux/rules; translation/content/intuitionistic-logic/tableaux/rules.tex:93-94; printed/PDF page pending; OLP-0513; intuitionistic-logic/tableaux/rules; translation/content/intuitionistic-logic/tableaux/rules.tex:96-112; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTABRULE-002 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTABSOU-005 — OLTEINTTABSOU-005
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ప్రారంభ భాగాల సంవృతత లేకపోతే మూల సంవృత షరతు, తాజా అర్థనిర్దేశ విస్తరణ తప్పవచ్చని రెండు వ్యతిరేక ఉదాహరణలతో నిర్ధారించి, ఉద్దేశించిన టాబ్లోలకు ఆ అవసరమైన షరతును ప్రకటించాం.
+
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:53-67; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:69-79; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:81-85; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:87-104; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:134-139; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:323-326; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:328-332; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:334-359; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTABSOU-005 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTABSOU-006 — OLTEINTTABSOU-006
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: శాఖపై ఉండే చిహ్నిత సూత్రపు పూర్వసూచికను చూపించాం; ఉద్దేశపూర్వక అభ్యాసానికి పరిష్కారం చేర్చలేదు.
+
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:188-251; printed/PDF page pending; OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:267-321; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTABSOU-006 is mathematically precise and idiomatic.
+
+## REV-OLTEINTTABSOU-007 — OLTEINTTABSOU-007
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: పూర్వసూచిక గల చిహ్నిత సూత్రాల అంతఃప్రజ్ఞావాద సంతృప్తికి గద్య సందర్భాన్ని సరిపోల్చాం.
+
+- Occurrences: OLP-0515; intuitionistic-logic/tableaux/soundness; translation/content/intuitionistic-logic/tableaux/soundness.tex:49-49; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEINTTABSOU-007 is mathematically precise and idiomatic.
+
+## REV-OLTECNTSTR-002 — OLTECNTSTR-002
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. ప్రధాన పర్యవసాన, అనివార్య సత్య వాదనలకు అభ్యాసాల్లోని S5 పరిధిని స్పష్టం చేశాం; సాధారణ కఠిన సోపాధిక నిర్వచనం మారలేదు.
+
+- Occurrences: OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:33-65; printed/PDF page pending; OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:67-77; printed/PDF page pending; OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:79-95; printed/PDF page pending; OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:97-126; printed/PDF page pending; OLP-0520; counterfactuals/introduction/strict-conditional; translation/content/counterfactuals/introduction/strict-conditional.tex:128-136; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTSTR-002 is mathematically precise and idiomatic.
+
+## REV-OLTECNTCF-001 — OLTECNTCF-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూల వ్యాఖ్యను దాని ఉద్దేశిత భావం, నేపథ్యం, ఆధార పరిమితులతో స్పష్టం చేశాం; దాన్ని మరింత బలమైన నిరూపిత వాదనగా చూపడం లేదు. కుట్రను ఉదాహరణలోని నేపథ్య పరికల్పనగా పరిమితం చేశాం; తార్కిక అవసరం లేదా నిర్ధారిత చారిత్రక వాస్తవమని చెప్పలేదు.
+
+- Occurrences: OLP-0521; counterfactuals/introduction/counterfactuals; translation/content/counterfactuals/introduction/counterfactuals.tex:37-61; printed/PDF page pending; OLP-0521; counterfactuals/introduction/counterfactuals; translation/content/counterfactuals/introduction/counterfactuals.tex:63-81; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTCF-001 is mathematically precise and idiomatic.
+
+## REV-OLTECNTCF-002 — OLTECNTCF-002
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. ఒక్క లోకాన్ని ఎంచుకునే విధానం, సమాన సమీపత్వం గల అనేక లోకాల విధానం వేరు చేశాం; సమీప లోకాలు ఉన్నప్పుడే సరళ వివరణ వర్తిస్తుంది.
+
+- Occurrences: OLP-0521; counterfactuals/introduction/counterfactuals; translation/content/counterfactuals/introduction/counterfactuals.tex:119-119; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTCF-002 is mathematically precise and idiomatic.
+
+## REV-OLTECNTMININT-001 — OLTECNTMININT-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. పూర్వపక్ష లోకాన్ని కలిగిన గోళాల్లో అత్యంత చిన్నదే చిత్రంలోని కనిష్ఠమని, సమీప లోకాల అస్తిత్వ పరిధినీ స్పష్టం చేశాం.
+
+- Occurrences: OLP-0523; counterfactuals/minimal-change-semantics/introduction; translation/content/counterfactuals/minimal-change-semantics/introduction.tex:13-46; printed/PDF page pending; OLP-0523; counterfactuals/minimal-change-semantics/introduction; translation/content/counterfactuals/minimal-change-semantics/introduction.tex:48-75; printed/PDF page pending; OLP-0523; counterfactuals/minimal-change-semantics/introduction; translation/content/counterfactuals/minimal-change-semantics/introduction.tex:77-111; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTMININT-001 is mathematically precise and idiomatic.
+
+## REV-OLTECNTSPH-002 — OLTECNTSPH-002
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. నిర్వచనంలోని షరతులు శూన్య సమితిని గోళంగా నిషేధించవు. కేంద్రితత్వం, అంతర్నిహితత్వం వల్ల ప్రతి శూన్యం కాని గోళం కేంద్ర లోకాన్ని కలిగి ఉంటుంది; కాబట్టి ఏకసభ్య గోళమే శూన్యం కాని గోళాల్లో అత్యంత చిన్నది. శూన్య గోళం పూర్వపక్ష సాక్షిని ఇవ్వదు, గోళాల సమ్మేళనాన్నీ మార్చదు; దాన్ని అనుమతించినా సోపాధిక సత్య షరతులు మారవు.
+
+- Occurrences: OLP-0524; counterfactuals/minimal-change-semantics/sphere-models; translation/content/counterfactuals/minimal-change-semantics/sphere-models.tex:24-52; printed/PDF page pending; OLP-0524; counterfactuals/minimal-change-semantics/sphere-models; translation/content/counterfactuals/minimal-change-semantics/sphere-models.tex:54-72; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTSPH-002 is mathematically precise and idiomatic.
+
+## REV-OLTECNTSPH-003 — OLTECNTSPH-003
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: అవసరమైన సహాయక వివరణ లేదా వాదనతో మూల ప్రదర్శనను పూరించాం; ఉద్దేశిత సూత్రాన్ని తప్పని లేదా మొత్తం పాఠ్యానికి ధ్రువీకరణ ఇచ్చామని చెప్పడం లేదు. అనంత అవరోహణ క్రమం ఉందన్న కారణం ఒక్కటే కనిష్ఠ పూర్వపక్ష గోళం లేదని చూపదు. ఖచ్చితమైన ఉదాహరణకు $W=\{w\}\cup\mathbb{Z}_{>0}$, $S_n=\{w\}\cup\{k\in\mathbb{Z}_{>0}:k\ge n\}$, $O_w=\{\{w\}\}\cup\{S_n:n\in\mathbb{Z}_{>0}\}$ తీసుకొని, పూర్వపక్షం ధన పూర్ణసంఖ్యల వద్ద మాత్రమే సత్యమని ఉంచండి. ప్రతి తోక గోళం పూర్వపక్షాన్ని కలిగి ఉంటుంది; వాటికి కనిష్ఠం లేదు; అన్నిటి ఛేదన కేంద్ర ఏకసభ్య గోళం, దానిలో పూర్వపక్షం అసత్యం. శూన్యం కాని ఉపకుటుంబాల సమ్మేళనాలు, ఛేదనలు ఈ వ్యవస్థలోనే ఉంటాయి. ఇతర లోకాల వద్ద ఏకసభ్య గోళ వ్యవస్థలు ఎంచుకొని పూర్తి నమూనా పొందవచ్చు. చివరి క్రమ వివరణకు ప్రతి పూర్వపక్ష గోళంలో క్రమంలోని ఏదో గోళం ఇమిడే షరతును స్పష్టం చేశాం.
+
+- Occurrences: OLP-0524; counterfactuals/minimal-change-semantics/sphere-models; translation/content/counterfactuals/minimal-change-semantics/sphere-models.tex:189-189; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTSPH-003 is mathematically precise and idiomatic.
+
+## REV-OLTECNTTF-001 — OLTECNTTF-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. ఇక్కడి రెండు అసత్య రూపాల వర్గీకరణ అత్యంత సమీప పూర్వపక్ష లోకాలు ఉన్న చిత్రాలకే వర్తిస్తుంది. అలాంటి కనిష్ఠం లేని అనంత గోళ వ్యవస్థలను ఈ చిత్రాలు వర్గీకరించవు; వాటికి పూర్వ విభాగపు సాధారణ సత్య నిర్వచనాన్ని వాడాలి.
+
+- Occurrences: OLP-0525; counterfactuals/minimal-change-semantics/true-false; translation/content/counterfactuals/minimal-change-semantics/true-false.tex:13-57; printed/PDF page pending; OLP-0525; counterfactuals/minimal-change-semantics/true-false; translation/content/counterfactuals/minimal-change-semantics/true-false.tex:59-104; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTTF-001 is mathematically precise and idiomatic.
+
+## REV-OLTECNTTF-002 — OLTECNTTF-002
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. కఠిన సోపాధికం సత్యమైతే అనివార్యంగా సత్యం, అసత్యమైతే అనివార్యంగా అసత్యం అన్న పోలిక పూర్వ విభాగంలోని \Log{S5} పరిధిది. దాన్ని ప్రతి మోడల్ నమూనాకు వర్తించే వాదనగా చూపడం లేదు. ఇక్కడి రెండు కేంద్రాల ప్రతివాస్తవ చిత్రాన్ని మార్చలేదు.
+
+- Occurrences: OLP-0525; counterfactuals/minimal-change-semantics/true-false; translation/content/counterfactuals/minimal-change-semantics/true-false.tex:120-120; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTTF-002 is mathematically precise and idiomatic.
+
+## REV-OLTECNTCPO-002 — OLTECNTCPO-002
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. మూలంలో నమూనా పేరు మొదట ఒక సూచికతో ఉంది; తరువాతి సంతృప్తి వాదనల్లో సూచిక లేని పేరు వాడారు. ఇక్కడ ఒకే నమూనా పేరును వాడాం; లోకాలు, గోళాలు, సత్యమూల్య నియామకాలు లేదా ప్రతిదృష్టాంతాన్ని మార్చలేదు.
+
+- Occurrences: OLP-0528; counterfactuals/minimal-change-semantics/contraposition; translation/content/counterfactuals/minimal-change-semantics/contraposition.tex:52-52; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECNTCPO-002 is mathematically precise and idiomatic.
+
+## REV-OLTESTCUM-001 — OLTESTCUM-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూల వ్యాఖ్యను దాని ఉద్దేశిత భావం, నేపథ్యం, ఆధార పరిమితులతో స్పష్టం చేశాం; దాన్ని మరింత బలమైన నిరూపిత వాదనగా చూపడం లేదు. ఇది సంచిత-దశలవారీ భావనకు అనుకూలమైన అనౌపచారిక ప్రేరణ మాత్రమే; నిర్దిష్ట స్వీకృత వ్యవస్థకు నియత అవైరుధ్య నిరూపణ కాదు. తరువాతి వాదన దశతో పరిమితమైన రసెల్ సమితి వైరుధ్యం ఇవ్వదని చూపుతుంది; రసెల్ వైరుధ్యాన్ని తప్పించడం ఒక్కటే అన్ని వైరుధ్యాలనూ తప్పించామని నిరూపించదు.
+
+- Occurrences: OLP-0534; set-theory/story/cumulative-approach; translation/content/set-theory/story/cumulative-approach.tex:104-111; printed/PDF page pending; OLP-0534; set-theory/story/cumulative-approach; translation/content/set-theory/story/cumulative-approach.tex:113-145; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTCUM-001 is mathematically precise and idiomatic.
+
+## REV-OLTESTBLV-001 — OLTESTBLV-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. చివరి ఎంపికకు రెండవ-క్రమ భావనల ధర్మసంగ్రహం అవసరం: $x \notin x$ అనే షరతుకు సరిపోయే భావన $F$ ఉందని అది ఇస్తుంది. సభ్యత్వ నిర్వచనంలో రెండవ-క్రమ పరిమాణకం ఉంది కాబట్టి ఈ సందర్భం స్వవర్గావలంబిత ధర్మసంగ్రహాన్ని వాడుతుంది. ఇక్కడ ఫ్రేగె వ్యవస్థలోని ఆ నేపథ్యంతోనే వైరుధ్యాన్ని పొందుతున్నాం; ధర్మసంగ్రహాన్ని పరిమితం చేసిన ప్రతి వ్యవస్థలో ప్రాథమిక నియమం V ఒక్కటే వైరుధ్యమని చెప్పడం లేదు.
+
+- Occurrences: OLP-0536; set-theory/story/grundgesetze; translation/content/set-theory/story/grundgesetze.tex:113-113; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTBLV-001 is mathematically precise and idiomatic.
+
+## REV-OLTESTZINF-001 — OLTESTZINF-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. ఇక్కడి ఒకటి-ఒకటి వాదనకు దశలవారీ భావనలో సభ్యత్వ వలయాలు లేకపోవడాన్ని వాడుతున్నాం. $s(x)=s(y)$, $x\ne y$ అయితే $x\in y$, $y\in x$ వస్తాయి; వాటి నిర్మాణ దశలు ఒకదానికన్నా మరొకటి ముందుగా ఉండాల్సి రావడం అసంభవం. తరువాత నిర్వచించే $\Zminus$లో పునాది స్వీకృతం లేదు; కేవలం అనంతత్వ స్వీకృతం నుంచి ప్రతి సాక్షి $I$పైనా ఈ ప్రత్యేక $s$ ఒకటి-ఒకటి అని భావించకూడదు. పునాది లేకున్నా సహజ సంఖ్యల కోసం కనిష్ఠ సంవృతం $\omega$ను తీసుకొని, దానిపైన వారస ప్రమేయం ఒకటి-ఒకటి అని వేరుగా స్థాపించవచ్చు. ఇది మూల దశలవారీ సమర్థన పరిధిని స్పష్టం చేస్తుంది; అనంతత్వ స్వీకృతాన్ని మార్చదు.
+
+- Occurrences: OLP-0543; set-theory/z/infinity-again; translation/content/set-theory/z/infinity-again.tex:95-95; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTZINF-001 is mathematically precise and idiomatic.
+
+## REV-OLTESTORDREP-001 — OLTESTORDREP-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. ఇక్కడ ప్రతి $x\in A$కు $f(x)$ను రాస్తున్నప్పుడు $A\subseteq\dom{f}$ అని అంతర్లీనంగా అనుకుంటున్నాం. సాధారణ సమితి $A$కు ప్రమేయ చిత్రాన్ని తీసుకుంటే, నిర్వచన సమితిలో ఉన్న మూలకాలకు మాత్రమే పరిమితం చేయాలి. ఈ పరిధి షరతును స్పష్టం చేయడం ప్రతిస్థాపన పథకాన్ని మార్చదు; సమితి ప్రమేయపు చిత్రం ఇప్పటికే వేరుచేయడం ద్వారా లభిస్తుందనే వాదనను నిలుపుతుంది.
+
+- Occurrences: OLP-0554; set-theory/ordinals/replacement; translation/content/set-theory/ordinals/replacement.tex:139-139; printed/PDF page pending
+
+- Please double-check: Please double-check: Does the domain clarification restrict f(x) to arguments in dom(f), without presenting the valid Replacement scheme as defective?
+
+## REV-OLTESTSPINZF-001 — OLTESTSPINZF-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. ఇక్కడ ఉనికిని నిరూపించడం, సూత్రాన్ని రాయగలగడం వేర్వేరు. ఒక సమితి ప్రమేయం ఇచ్చిన క్రమసంఖ్య వరకు దశల పునరావృత్తి నియమాలను పాటిస్తుందనే మొదటి-క్రమ సూత్రాన్ని రాయవచ్చు; ప్రతి సమితినీ ఉపసమితిగా కలిగిన అలాంటి దశ ఉందనే వాక్యాన్నీ రాయవచ్చు. ప్రతిస్థాపన లేని సిద్ధాంతం అన్ని దశల ఉనికిని నిరూపించకపోవడం వల్ల ఆ సూత్రానికి అర్థం లేకుండా పోదు. మూలంలోని బలమైన అర్థరాహిత్య వ్యాఖ్యను, దశల సంకేతాలను మొత్తం నిర్వచనంగా వాడడానికి కావలసిన ఉనికి ఆధారానికి పరిమితం చేశాం.
+
+- Occurrences: OLP-0563; set-theory/spine/zf; translation/content/set-theory/spine/zf.tex:21-21; printed/PDF page pending
+
+- Please double-check: Please double-check: Does the qualification distinguish an expressible candidate-stage formula from proving a total hierarchy definition, without asserting that weak Z proves all stages exist?
+
+## REV-OLTESTREPLLIM-001 — OLTESTREPLLIM-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. మూల పరిమాణ అసమానత్వానికి అదనపు ఊహను స్పష్టం చేశాం: బింబంపై సంగ్రస్త ప్రమేయం ఉన్నంత మాత్రాన బింబం నుండి నిర్వచన సమితిలోకి ఒకటి-ఒకటి ప్రమేయం ఉంటుందని $\ZF$ ఒక్కటితో నిర్ధారించలేం; ఎంపిక స్వీకృతం ఉంటే ఈ అసమానత్వం వస్తుంది.
+
+- Occurrences: OLP-0569; set-theory/replacement/limofsize; translation/content/set-theory/replacement/limofsize.tex:12-12; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTREPLLIM-001 is mathematically precise and idiomatic.
+
+## REV-OLTESTREPLABS-001 — OLTESTREPLABS-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. మూలంలోని దశలను నిర్వచించలేమనే వాదనను అన్ని క్రమసంఖ్యలకూ దశల ఉనికిని నిరూపించలేమనే పరిమితికి సవరించాం; దశను సూచించే సూత్రం రాయగలగడం, అది ప్రతిచోటా ఒక విలువను ఇస్తుందని నిరూపించడం వేర్వేరు.
+
+- Occurrences: OLP-0570; set-theory/replacement/absinf; translation/content/set-theory/replacement/absinf.tex:30-30; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTREPLABS-001 is mathematically precise and idiomatic.
+
+## REV-OLTESTREPLREFP-004 — OLTESTREPLREFP-004
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. మూలంలో ఇక్కడ ప్రతిస్థాపనకు బలహీన రూపం అని ఉంది; వెంటనే ఇచ్చే నిర్వచనం బలహీన ప్రతిబింబనం కనుక ఆ పేరును సరిచేశాం.
+
+- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:71-71; printed/PDF page pending; OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:73-76; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTREPLREFP-004 is mathematically precise and idiomatic.
+
+## REV-OLTESTREPLREFP-005 — OLTESTREPLREFP-005
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. మూలంలోని $V_\alpha$ను నిర్వచించలేమనే వాదనను అన్ని క్రమసంఖ్యలకూ దాని ఉనికిని నిరూపించలేమనే పరిమితికి సవరించాం; ఇది ముందరి అధ్యాయంలోని దశ-సూత్రం, మొత్తం దశల ఉనికి మధ్య భేదమే.
+
+- Occurrences: OLP-0572; set-theory/replacement/refproofs; translation/content/set-theory/replacement/refproofs.tex:71-71; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTREPLREFP-005 is mathematically precise and idiomatic.
+
+## REV-OLTESTREPLFINITE-002 — OLTESTREPLFINITE-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూలంలో సంక్రామకత ఒక్కటితో ప్రతి వేరుచేయు సందర్భం నమూనాలో నిజమని వాడారు; అది తప్పు. ఇక్కడ కనిష్ఠ నమూనాల నిర్వచనానికీ, కింది పథకానికీ సమర్థతను చేర్చాం. కింది అభ్యాసంలోనూ అదే ఊహను చేర్చాం; దాని నిరూపణను పాఠకునికే వదిలాం.
+
+- Occurrences: OLP-0573; set-theory/replacement/finiteaxiomatizability; translation/content/set-theory/replacement/finiteaxiomatizability.tex:40-44; printed/PDF page pending; OLP-0573; set-theory/replacement/finiteaxiomatizability; translation/content/set-theory/replacement/finiteaxiomatizability.tex:46-46; printed/PDF page pending; OLP-0573; set-theory/replacement/finiteaxiomatizability; translation/content/set-theory/replacement/finiteaxiomatizability.tex:48-58; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTREPLFINITE-002 is mathematically precise and idiomatic.
+
+## REV-OLTESTREPLFINITE-003 — OLTESTREPLFINITE-003
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూలంలోని నమూనా నిర్వచనానికి శూన్యం కాని నిర్వచన సమితి అనే అవసరమైన షరతు చేర్చాం. కనిష్ఠత కోసం పరీక్షించే నమూనాలకు, ప్రతిబింబించిన సాక్షికీ అదే షరతు వర్తిస్తుంది; శూన్య సమితికి పరిమితం చేసిన సూత్రం నిజమవడం మాత్రమే ప్రథమ-క్రమ నమూనాను ఇవ్వదు.
+
+- Occurrences: OLP-0573; set-theory/replacement/finiteaxiomatizability; translation/content/set-theory/replacement/finiteaxiomatizability.tex:20-20; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTREPLFINITE-003 is mathematically precise and idiomatic.
+
+## REV-OLTESTORDADD-003 — OLTESTORDADD-003
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. ఇక్కడ సంబంధంలోని యుగ్మం యొక్క రెండు భాగాలూ విచ్ఛిన్న సమ్మేళనంలోని మూలకాలు కావాలి; కాబట్టి మూలంలోని సంబంధ నిర్వచనంలో ఆ సమ్మేళనం బదులు దాని కార్టీషియన్ వర్గాన్ని పెట్టాం.
+
+- Occurrences: OLP-0576; set-theory/ord-arithmetic/addition; translation/content/set-theory/ord-arithmetic/addition.tex:37-37; printed/PDF page pending
+
+- Please double-check: Please double-check: Does the explicit reverse-lexicographic relation range over pairs of tagged elements in the Cartesian square, rather than over single tagged elements?
+
+## REV-OLTESTORDMULT-002 — OLTESTORDMULT-002
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. పూర్వ సవరణలో శూన్య ఎడమ గుణకాన్ని విడిగా తీసుకోవాలని మాత్రమే చెప్పాం; అవసరమైన సమీకరణాన్ని ఇప్పుడు స్పష్టంగా ఇచ్చాం. ఇది అదే లోపానికి సవరణను పూర్తి చేస్తుంది, వేరే మూల దోషం కాదు.
+
+- Occurrences: OLP-0578; set-theory/ord-arithmetic/multiplication; translation/content/set-theory/ord-arithmetic/multiplication.tex:47-47; printed/PDF page pending
+
+- Please double-check: Please double-check: Does the recursive specification state the value for every zero-left-factor product, completing the earlier guard rather than claiming a second source defect?
+
+## REV-OLTESTORDEXPO-003 — OLTESTORDEXPO-003
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: వాదన లేదా వివరణ వర్తించే పరిధిని స్పష్టం చేశాం; ఉద్దేశించిన పరిధిలో చెల్లే వాదనను తప్పని చెప్పడం లేదు. మూల సీమా శాఖలో శూన్య ఘాతపు విలువ ఒకటిని కూడా సమ్మేళనంలో చేర్చడం వల్ల శూన్య ఆధారానికి నిర్మాణాత్మక నిర్వచనంతో భేదం వస్తుంది. సీమా శాఖను ధనాత్మక పూర్వ ఘాతాలకే పరిమితం చేసి సరిచేశాం; ఇక నిర్మాణాత్మక సమానత్వ అభ్యాసంలో ధనాత్మక ఆధారం అనే పూర్వ పరిమితి అవసరం లేదు.
+
+- Occurrences: OLP-0579; set-theory/ord-arithmetic/exponentiation; translation/content/set-theory/ord-arithmetic/exponentiation.tex:22-29; printed/PDF page pending; OLP-0579; set-theory/ord-arithmetic/exponentiation; translation/content/set-theory/ord-arithmetic/exponentiation.tex:34-37; printed/PDF page pending
+
+- Please double-check: Please double-check: Does the positive-index limit union agree with the finite-support construction at zero base, restore the all-base exercise and preserve the superseded guard as historical evidence?
+
+## REV-OLTESTCHOICEJUST-001 — OLTESTCHOICEJUST-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూల నిర్వచనంలోని ఎంపిక సమితి సమ్మేళనం బయట మూలకాలను కలిగి ఉండవచ్చు; సమ్మేళనంతో దాని ఉమ్మడి భాగాన్నే ఎంపిక ప్రమేయపు వ్యాప్తిగా తీసుకుని తప్పు గుర్తింపును సరిచేశాం.
+
+- Occurrences: OLP-0598; set-theory/choice/justifications; translation/content/set-theory/choice/justifications.tex:29-29; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTESTCHOICEJUST-001 is mathematically precise and idiomatic.
+
+## REV-OLTEMTHINDSTI-001 — OLTEMTHINDSTI-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూల నిర్వచనం ఖాళీ చిహ్నశ్రేణినీ నిజ ప్రారంభ భాగంగా అనుమతిస్తుంది; అందులో తెరచే, మూసే బ్రాకెట్ల సంఖ్యలు రెండూ సున్నా కనుక తరువాతి అసమానత దానికి సత్యం కాదు. ప్రతిపాదనను, నిరూపణలోని సందర్భాలను ఖాళీ కాని నిజ ప్రారంభ భాగాలకే పరిమితం చేశాం; ప్రారంభ భాగం యొక్క సాధారణ నిర్వచనాన్ని మార్చలేదు.
+
+- Occurrences: OLP-0618; methods/induction/structural-induction; translation/content/methods/induction/structural-induction.tex:44-45; printed/PDF page pending; OLP-0618; methods/induction/structural-induction; translation/content/methods/induction/structural-induction.tex:47-51; printed/PDF page pending; OLP-0618; methods/induction/structural-induction; translation/content/methods/induction/structural-induction.tex:53-66; printed/PDF page pending; OLP-0618; methods/induction/structural-induction; translation/content/methods/induction/structural-induction.tex:68-68; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEMTHINDSTI-001 is mathematically precise and idiomatic.
+
+## REV-OLTEHISBIOCHU-001 — OLTEHISBIOCHU-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూలంలోని మరణ తేదీ ఆగస్టు 1ను ఆగస్టు 11గా సరిచేశాం; చారిత్రక జీవిత చరిత్ర, సమకాలీన సంస్మరణ ఈ తేదీని నిర్ధారిస్తాయి.
+
+- Occurrences: OLP-0623; history/biographies/alonzo-church; translation/content/history/biographies/alonzo-church.tex:21-21; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOGOD-001 — OLTEHISBIOGOD-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూలంలోని సంకలన శీర్షిక Collected Papersను ప్రచురణకర్త ఇచ్చిన Collected Worksగా సరిచేశాం; మూల గ్రంథసూచికలోనూ ఇదే శీర్షిక ఉంది.
+
+- Occurrences: OLP-0625; history/biographies/kurt-goedel; translation/content/history/biographies/kurt-goedel.tex:29-29; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOGOD-002 — OLTEHISBIOGOD-002
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: అప్రచురిత రచనలన్నీ సంకలనంలో ఉన్నాయనే మూల వాదనను సరిచేశాం: ప్రచురణకర్త ప్రకారం అవి ఎంపిక చేసిన రచనలు. ఉత్తరప్రత్యుత్తరాల ఎంపిక అనే మూల పరిమితిని అలాగే ఉంచాం.
+
+- Occurrences: OLP-0625; history/biographies/kurt-goedel; translation/content/history/biographies/kurt-goedel.tex:30-30; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOPET-001 — OLTEHISBIOPET-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: పీటర్ అకాడమీకి ఎన్నికైన తొలి మహిళ అనే మూల వాదన సరికాదు. అకాడమీ చారిత్రక నమోదు ప్రకారం ఆమెకంటే ముందు ఇతర మహిళలు సభ్యులయ్యారు; ఆమె 1973 సభ్యత్వాన్ని నమోదు చేశాం.
+
+- Occurrences: OLP-0627; history/biographies/rozsa-peter; translation/content/history/biographies/rozsa-peter.tex:23-23; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOROB-001 — OLTEHISBIOROB-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూలంలోని తొలి మహిళ అనే వాదన అకాడమీ మొత్తానికి కాదు, దాని గణిత విభాగానికే వర్తిస్తుంది. అకాడమీ ప్రచురించిన రాబిన్సన్ సంస్మరణ ఆధారంగా ఆ పరిమితిని పునరుద్ధరించాం.
+
+- Occurrences: OLP-0628; history/biographies/julia-robinson; translation/content/history/biographies/julia-robinson.tex:23-23; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIORUS-001 — OLTEHISBIORUS-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: రసెల్ జీవితాంతం శాంతివాదిగా ఉన్నారనే మూల వాదన సరికాదు: ఆయన తన పూర్వ శాంతివాద వాదనలను బహిరంగంగా ఉపసంహరించుకున్నట్లు రసెల్ ఆర్కైవ్ అధ్యయనం నమోదు చేస్తుంది. శాంతి ఉద్యమాల్లో ఆయన తరువాతి కృషిని ఉంచుతూ, ఆ అవధులేని వాదనను తొలగించాం.
+
+- Occurrences: OLP-0629; history/biographies/bertrand-russell; translation/content/history/biographies/bertrand-russell.tex:22-22; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOTUR-001 — OLTEHISBIOTUR-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: బాంబ్ యంత్రానికి సంబంధించిన మూలంలోని ఎలక్ట్రానిక్ అనే పదాన్ని విద్యుత్‌యాంత్రికగా సరిచేశాం. జాతీయ కంప్యూటింగ్ మ్యూజియం యంత్రపు సాంకేతిక స్వభావాన్ని ఇలా గుర్తిస్తుంది; కొలోసస్ ఎలక్ట్రానిక్ కంప్యూటర్ అనే వేరే వాదనను మార్చలేదు.
+
+- Occurrences: OLP-0631; history/biographies/alan-turing; translation/content/history/biographies/alan-turing.tex:20-20; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOTUR-002 — OLTEHISBIOTUR-002
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: మూలంలోని 1942 నిశ్చితార్థ సంవత్సరాన్ని 1941గా సరిచేశాం. జీసీహెచ్‌క్యూ చారిత్రక నమోదు ప్రకారం ఆ నిశ్చితార్థం 1941 వసంతకాలంలో జరిగింది.
+
+- Occurrences: OLP-0631; history/biographies/alan-turing; translation/content/history/biographies/alan-turing.tex:23-23; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOZER-001 — OLTEHISBIOZER-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఆచార్య పదవి 1910 వరకు అసలే రాలేదనే మూల వాదనకు పరిమితి చేర్చాం: 1905లో ఆయనకు ఆచార్య హోదా వచ్చింది; 1910లో జ్యూరిక్‌లో పొందింది పూర్తి ఆచార్య పదవి.
+
+- Occurrences: OLP-0632; history/biographies/ernst-zermelo; translation/content/history/biographies/ernst-zermelo.tex:17-19; printed/PDF page pending; OLP-0632; history/biographies/ernst-zermelo; translation/content/history/biographies/ernst-zermelo.tex:21-23; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOZER-002 — OLTEHISBIOZER-002
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఫ్రైబర్గ్ గౌరవ ఆచార్య నియామకానికి మూలం ఇచ్చిన 1921 సంవత్సరాన్ని 1926గా సరిచేశాం. 1921లో ఆయన అక్కడ నివసించడం మొదలైంది; గౌరవ ఆచార్య నియామకం మాత్రం 1926లో జరిగింది.
+
+- Occurrences: OLP-0632; history/biographies/ernst-zermelo; translation/content/history/biographies/ernst-zermelo.tex:22-22; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOZER-003 — OLTEHISBIOZER-003
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: 1935లో పదవి నుంచి తొలగించారనే మూల వాదనను సరిచేశాం. నాజీ విద్యార్థుల ఫిర్యాదుల తరువాత బోధన హక్కు రద్దును ముందే తప్పిస్తూ ఆయన బోధన నుంచి స్వయంగా తప్పుకున్నట్లు చారిత్రక పరిశోధన నమోదు చేస్తుంది; తరువాతి పేరాలోనూ ఇదే సంఘటనను సరిగా పేర్కొన్నాం.
+
+- Occurrences: OLP-0632; history/biographies/ernst-zermelo; translation/content/history/biographies/ernst-zermelo.tex:21-23; printed/PDF page pending; OLP-0632; history/biographies/ernst-zermelo; translation/content/history/biographies/ernst-zermelo.tex:25-26; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOCHU-002 — OLTEHISBIOCHU-002
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: పఠన సూచనల్లో నిర్ణయ సమస్యను చర్చ్ సిద్ధాంతప్రతిపాదనగా పిలిచిన మూల కుండలీకరణను తొలగించాం. ప్రభావక గణన గురించి సిద్ధాంతప్రతిపాదన, ప్రథమ శ్రేణి చెల్లుబాటు అనిర్ణయనీయత సిద్ధాంతం వేర్వేరు; ముందు పేరాలోని ఈ భేదాన్ని, వ్యాసాల సూచనలను మార్చలేదు.
+
+- Occurrences: OLP-0623; history/biographies/alonzo-church; translation/content/history/biographies/alonzo-church.tex:26-26; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOGEN-001 — OLTEHISBIOGEN-001
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: సోవియట్ దళాలు అరెస్టు చేశాయనే మూల వాదనను సరిచేశాం. గెంట్సెన్ సంకలిత వ్యాసాల్లోని జీవిత చరిత్ర ప్రకారం 1945 మే 5న కొత్త స్థానిక అధికారులు ఆయనను నిర్బంధించారు. మిగిలిన నిర్బంధ వివరాలన్నీ ఈ ఆధారంతో ధృవీకరించామని చెప్పడం లేదు.
+
+- Occurrences: OLP-0624; history/biographies/gerhard-gentzen; translation/content/history/biographies/gerhard-gentzen.tex:23-23; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOCHU-003 — OLTEHISBIOCHU-003
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: పరిశోధనా ఫెలోషిప్‌లో హార్వర్డ్‌లో గడిపిన కాలమూ ఉందని ఎండర్టన్ అసలు సంస్మరణ నిర్ధారిస్తుంది. రెండు సంవత్సరాలూ విదేశాల్లో గడిపినట్లు మూలం చెప్పడాన్ని సరిచేశాం.
+
+- Occurrences: OLP-0623; history/biographies/alonzo-church; translation/content/history/biographies/alonzo-church.tex:16-16; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISBIOZER-004 — OLTEHISBIOZER-004
+
+- Priority/confidence: medium / recorded_historical_factual_evidence_moderate_disclosure_wording
+
+- Chosen wording/treatment: తరువాతి కాలంలోనూ అనువర్తిత గణితంపై ఆయనకు చురుకైన ఆసక్తి కొనసాగిందని చారిత్రక పరిశోధన పేర్కొంటుంది. 1935 తరువాత గణితాన్ని పూర్తిగా వదిలేశారనే మూల వాదనను సరిచేశాం.
+
+- Occurrences: OLP-0632; history/biographies/ernst-zermelo; translation/content/history/biographies/ernst-zermelo.tex:26-26; printed/PDF page pending
+
+- Please double-check: Please double-check the historical assertion, the limits of its cited evidence, and the clarity of the Telugu disclosure; structural parity is not historical verification.
+
+## REV-OLTEHISSETHILB-005 — OLTEHISSETHILB-005
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. మూలం విచిత్ర నిర్మాణాల విభాగాన్ని అధ్యాయం అని పేర్కొంది; విభాగం అనే మాటగా సరిచేశాం. విభాగ సూచన గుర్తింపును మార్చలేదు.
+
+- Occurrences: OLP-0639; history/set-theory/hilbert-curve; translation/content/history/set-theory/hilbert-curve.tex:10-10; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEHISSETHILB-005 is mathematically precise and idiomatic.
+
+## REV-OLTEFOLAXDPRV-006 — OLTEFOLAXDPRV-006
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: సర్వ పరిమాణీకరణ అనువర్తన పంక్తిలో పరిమాణీకరణికం మొత్తం షరతు వాక్యాన్ని కాక పూర్వపక్షాన్ని మాత్రమే కప్పేలా కుండలీకరణాన్ని సవరించి పక్కనే ప్రకటించాం.
+
+- Occurrences: OLP-0643; first-order-logic/axiomatic-deduction/provability; translation/content/first-order-logic/axiomatic-deduction/provability.tex:205-205; printed/PDF page pending
+
+- Please double-check: Please double-check: Does the universal quantifier cover only the antecedent in the repaired instantiation implication, with freshness and free-for guards retained?
+
+## REV-OLTECREPRE-001 — OLTECREPRE-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: అన్ని గ్రాఫ్ సూత్రాలనూ సమతుల్య అస్తిత్వ పరిమాణకాల పరిధిలోని ఒకే సంధానంలో ఉంచాం.
+
+- Occurrences: OLP-0647; incompleteness/representability-in-q/c-representable; translation/content/incompleteness/representability-in-q/c-representable.tex:65-65; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECREPRE-001 is mathematically precise and idiomatic.
+
+## REV-OLTECREPRE-002 — OLTECREPRE-002
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ప్రతినిధీకరణ విలోమ వాదననూ ఉదాహరణలనూ అవైరుధ్య సిద్ధాంతాలకు పరిమితం చేశాం.
+
+- Occurrences: OLP-0647; incompleteness/representability-in-q/c-representable; translation/content/incompleteness/representability-in-q/c-representable.tex:128-128; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECREPRE-002 is mathematically precise and idiomatic.
+
+## REV-OLTECOMPRE-001 — OLTECOMPRE-001
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: విలోమ వాదనకు, బలమైన సిద్ధాంతాల పోలికకు అవైరుధ్య షరతు చేర్చి ఉదాహరణలను కూడా పరిమితం చేశాం.
+
+- Occurrences: OLP-0297; incompleteness/representability-in-q/comp-representable; translation/content/incompleteness/representability-in-q/comp-representable.tex:56-56; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTECOMPRE-001 is mathematically precise and idiomatic.
+
+## REV-OLTEMODBASENSA-005 — OLTEMODBASENSA-005
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: రెండు వైపులా అనంతమైన Z-శృంఖల వాదనను అప్రమాణ బ్లాక్‌లకు పరిమితం చేశాం.
+
+- Occurrences: OLP-0653; model-theory/basics/nonstandard-arithmetic; translation/content/model-theory/basics/nonstandard-arithmetic.tex:76-76; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEMODBASENSA-005 is mathematically precise and idiomatic.
+
+## REV-OLTEPTCUTINVL-004 — OLTEPTCUTINVL-004
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. విలోమ నిరూపణలో కట్‌ల సంఖ్య పెరగదనీ, మిగిలిన కట్‌ల స్థాయిలు మారవనీ సరిచేశాం; చివరి నిలుపుదల వాక్యాన్నీ దానికి అనుగుణంగా పరిమితం చేశాం.
+
+- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:18-20; printed/PDF page pending; OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:22-50; printed/PDF page pending; OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:173-189; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTCUTINVL-005 — OLTEPTCUTINVL-005
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. ఆగమన దశలో మొత్తం రెండో నిరూపణకు బదులు ఎంపిక చేసిన పూర్వాపేక్షకు సంబంధించిన తక్షణ ఉపనిరూపణను బలహీనీకరించి ఎత్తు తగ్గుదలను నిర్ధారించాం.
+
+- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:82-82; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTCUTINVL-006 — OLTEPTCUTINVL-006
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. అసత్య స్వీకృతం వచ్చే ఆధార సందర్భాన్ని, కట్ సూత్రమే అసత్యమైన ప్రత్యేక సందర్భాన్ని అవసరమైన మేరకు చేర్చాం.
+
+- Occurrences: OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:59-72; printed/PDF page pending; OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:74-83; printed/PDF page pending; OLP-0655; proof-theory/cut-elimination/ce-largest; translation/content/proof-theory/cut-elimination/ce-largest.tex:85-140; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTCUTTOP-005 — OLTEPTCUTTOP-005
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: అస్తిత్వ సూత్రం కట్ సూత్రం కానందున అది ముగింపు సందర్భంలో ఉండాలి; తొలగిపోయిన ప్రతిని పునరుద్ధరించాం.
+
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:163-163; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEPTCUTTOP-005 is mathematically precise and idiomatic.
+
+## REV-OLTEPTCUTTOP-006 — OLTEPTCUTTOP-006
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఆ రెండు సంక్షేపణ వృక్షాల్లో రెండో పూర్వాపేక్షకు అవసరమైన B సందర్భాన్ని ఎడమ బలహీనీకరణతో చేర్చాం.
+
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:332-409; printed/PDF page pending; OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:446-466; printed/PDF page pending; OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:468-468; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEPTCUTTOP-006 is mathematically precise and idiomatic.
+
+## REV-OLTEPTCUTTOP-007 — OLTEPTCUTTOP-007
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఒక్క పూర్వాపేక్ష గల ఎడమ సార్వత్రిక నియమపు సాధన సూచనను D నుంచి Cకు సరిచేశాం.
+
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:435-435; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTCUTTOP-008 — OLTEPTCUTTOP-008
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ధనాత్మక ఎత్తు సందర్భాల సూచనలో Eను చేర్చాం; ఆగమన పద్ధతిని మార్చలేదు.
+
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:49-49; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTCUTTOP-009 — OLTEPTCUTTOP-009
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: మొదటి A, B వాదనల పరిధిని గుర్తింపు స్వీకృతాలకు పరిమితం చేశాం; తరువాతి అసత్య సందర్భాన్ని నిలిపాం.
+
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:51-52; printed/PDF page pending; OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:54-54; printed/PDF page pending; OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:56-58; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEPTCUTTOP-009 is mathematically precise and idiomatic.
+
+## REV-OLTEPTCUTTOP-010 — OLTEPTCUTTOP-010
+
+- Priority/confidence: medium / high_mathematical_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: కట్ ఎత్తు పోలికను కట్ లేని ఉపనిరూపణకు కాకుండా దాన్ని పూర్వాపేక్షగా వాడే దిగువ కట్‌కు ఆపాదించాం.
+
+- Occurrences: OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:446-466; printed/PDF page pending; OLP-0656; proof-theory/cut-elimination/ce-topmost; translation/content/proof-theory/cut-elimination/ce-topmost.tex:468-468; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEPTCUTTOP-010 is mathematically precise and idiomatic.
+
+## REV-OLTEPTCUTMID-004 — OLTEPTCUTMID-004
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. ప్రీనెక్స్ నిర్వచనంలో చివరి సూత్రం పరిమాణీకరణిక రహితం కావాలనే అవసరమైన షరతును చేర్చి ప్రకటించాం.
+
+- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:16-16; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTCUTMID-005 — OLTEPTCUTMID-005
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. సర్వపరిమాణ సూత్రంతో రెండో ఉపనిరూపణను కుడివైపు బలహీనీకరించి, మార్చిన లేబుల్‌కు ప్రైమ్ చేర్చి ప్రకటించాం.
+
+- Occurrences: OLP-0661; proof-theory/cut-elimination/midsequent; translation/content/proof-theory/cut-elimination/midsequent.tex:97-97; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATGRA-005 — OLTEPTNATGRA-005
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. కొత్తగా అంటుకట్టిన తెరిచి ఉన్న ఉపపత్తులు పాత విసర్జన గుర్తులతో మూసివేయబడకుండా అవసరమైన గుర్తుల షరతు చేర్చాం.
+
+- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:38-38; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATGRA-006 — OLTEPTNATGRA-006
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. కొత్త సందర్భాన్ని చేర్చేటప్పుడు కిందనున్న సీక్వెంట్ సందర్భాల నుంచి ప్రతిస్థాపిత ఉపపత్తిని తొలగించే అవసరమైన దశను చేర్చాం.
+
+- Occurrences: OLP-0662; proof-theory/natural-deduction/grafting; translation/content/proof-theory/natural-deduction/grafting.tex:46-46; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATQUA-003 — OLTEPTNATQUA-003
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. అశుభ్రమైన నిగమనాల సంఖ్య సరిగ్గా n-1 అన్న వాదనను n కంటే తక్కువ అన్న అవసరమైన క్షయ వాదనగా సరిచేసి ప్రకటించాం.
+
+- Occurrences: OLP-0665; proof-theory/natural-deduction/quantifiers; translation/content/proof-theory/natural-deduction/quantifiers.tex:123-123; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATRPR-006 — OLTEPTNATRPR-006
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. విసర్జన జరగని మొదటి నిగమనంలో ఉపయోగించని x గుర్తును మాత్రమే తొలగించి, వదిలేశామనే మూల వాక్యంతో వృక్షాన్ని సరిపోల్చాం; రెండో y విసర్జన నిలిచింది.
+
+- Occurrences: OLP-0668; proof-theory/natural-deduction/rules-proofs; translation/content/proof-theory/natural-deduction/rules-proofs.tex:48-48; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATG2I-008 — OLTEPTNATG2I-008
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. ఖాళీ కాని ఫలితభాగపు సూత్రాన్ని అనువాద ఫలిత సూత్రం Cతో గుర్తించి, singleton పేరును సరిచేశాం.
+
+- Occurrences: OLP-0670; proof-theory/natural-deduction/translation-G2i; translation/content/proof-theory/natural-deduction/translation-G2i.tex:18-18; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATN2I-005 — OLTEPTNATN2I-005
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. రెండో పూర్వపక్షం అసత్యమైతే ఆగమన ఖాళీ ఫలితభాగాన్ని కుడి బలహీనీకరణతో చూపిన B ఫలితభాగంగా మార్చే దశను చేర్చాం.
+
+- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:61-61; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNATN2I-006 — OLTEPTNATN2I-006
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. విసర్జన జరగని అన్వయ ప్రవేశంలో అసత్య ఫలితానికి ముందుగా కుడి బలహీనీకరణ వర్తింపజేసే అవసరమైన దశను చేర్చాం.
+
+- Occurrences: OLP-0671; proof-theory/natural-deduction/translation-N2i; translation/content/proof-theory/natural-deduction/translation-N2i.tex:47-47; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORPER-004 — OLTEPTNORPER-004
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. గరిష్ఠ కట్ ఉన్న ఉపనిరూపణ ప్రతులు పెరిగితే పొడవు తగ్గదనే నిరపవాద వాదనను, తగ్గుదలకు హామీ లేదనే ఖచ్చితమైన పరిమితికి సరిచేశాం.
+
+- Occurrences: OLP-0675; proof-theory/normalization/permutations; translation/content/proof-theory/normalization/permutations.tex:371-371; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORRED-002 — OLTEPTNORRED-002
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. విసర్జన జరగని సందర్భంలో ఉపయోగించని పూర్వపక్షపు ఉపపత్తులు తొలగిపోవచ్చు కనుక, సమానత్వానికి బదులు ఉపసమితి హద్దును పేర్కొన్నాం.
+
+- Occurrences: OLP-0676; proof-theory/normalization/reductions; translation/content/proof-theory/normalization/reductions.tex:39-39; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORRED-003 — OLTEPTNORRED-003
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. వేర్వేరు వియోగ ఉపపత్తులకు ఒకే గుర్తు ఉండకూడదనే ఒప్పందం ప్రకారం రెండో శాఖ గుర్తును yగా సరిచేశాం.
+
+- Occurrences: OLP-0676; proof-theory/normalization/reductions; translation/content/proof-theory/normalization/reductions.tex:251-251; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEPTNORRED-003 is mathematically precise and idiomatic.
+
+## REV-OLTEPTNORRED-004 — OLTEPTNORRED-004
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. అదే ఉపపత్తిని సూచించే సూత్ర మాక్రో గుర్తును ఒక స్థానంలో పునరుద్ధరించాం.
+
+- Occurrences: OLP-0676; proof-theory/normalization/reductions; translation/content/proof-theory/normalization/reductions.tex:48-48; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTEPTNORRED-004 is mathematically precise and idiomatic.
+
+## REV-OLTEPTNORTR-009 — OLTEPTNORTR-009
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. అసత్య నిష్కర్షకు చివరి కుడివైపును ఖాళీగా ఉంచాం; ఇంప్లికేషన్ పూర్వాంగం కోసం మాత్రమే అవసరమైన కుడి బలహీనీకరణ నిలిచింది.
+
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:105-105; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORTR-010 — OLTEPTNORTR-010
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: తప్పు సూచనను ఉద్దేశించిన ఫలితం లేదా సందర్భానికి సరిచేశాం; సాధన పరిష్కారం చేర్చలేదు. శూన్య అనుమితుల ఖండ సూచనను పూర్వాంగ నిరూపణ నుంచి మిగిలిన ప్రధాన శాఖ ఖండానికి మార్చాం.
+
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:178-178; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORTR-011 — OLTEPTNORTR-011
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. ఇతర శాఖల్లో పునర్వాడిన తెరిచి ఉన్న గుర్తులను ముందుగా వేరు చేసి, అనువాదం తరువాత అదనపు సూత్ర ప్రతులను సంకోచించాలి.
+
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:58-58; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORTR-012 — OLTEPTNORTR-012
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. క్లాసికల్ ఫలితానికి ముందటి అనువాదం, కట్ తొలగింపు మార్గాన్ని వేరుగా తెలిపి, ప్రత్యక్ష శాఖ ఆగమనాన్ని N2iకు పరిమితం చేశాం.
+
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:41-41; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTNORTR-013 — OLTEPTNORTR-013
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. పరిమాణక ఉపసూత్రాల తగిన ప్రతిక్షేపణ రూపాలు, అవసరమైతే అసత్య సూత్రాన్ని అనుమతించేలా ఉపసూత్ర పరిధిని సరిచేశాం.
+
+- Occurrences: OLP-0678; proof-theory/normalization/translations; translation/content/proof-theory/normalization/translations.tex:216-216; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTPSCPL-004 — OLTEPTPSCPL-004
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. అణు సూచికలను మినహాయించి అణుకాని సూత్రాల సూచికలకే ఎంపిక, పెరుగుదల వాదనను వర్తింపజేశాం.
+
+- Occurrences: OLP-0679; proof-theory/proof-search/completeness; translation/content/proof-theory/proof-search/completeness.tex:69-69; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTPSSAL-005 — OLTEPTPSSAL-005
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: ఇచ్చిన నిరూపణ నిర్మాణం స్థాపించే హద్దును సరిచేశాం; వేరే సాధ్యమైన నిర్మాణాలన్నింటినీ ఖండించామని చెప్పడం లేదు. తగ్గింపు న్యాయాన్ని అణుకాని సూత్రాలకే పరిమితం చేసి, అణు సూత్రాల ఆక్సియమ్ తనిఖీ పాత్రను వేరుగా తెలిపాం.
+
+- Occurrences: OLP-0683; proof-theory/proof-search/search-algorithm; translation/content/proof-theory/proof-search/search-algorithm.tex:17-17; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTPSTAB-004 — OLTEPTPSTAB-004
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: చెల్లని నిరూపణ దశలోని ఉపనిరూపణ ఎంపికను సరిచేసి ఆగమనానికి అవసరమైన ఎత్తు తగ్గుదలను తనిఖీ చేశాం. అణు సూత్రాలను సాధారణ విస్తరణ ఎంపిక నుంచి తప్పించి, పునర్వినియోగ పరిమాణ సూత్రాలకు ప్రత్యేక దశను నిలిపాం.
+
+- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:92-92; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTEPTPSTAB-005 — OLTEPTPSTAB-005
+
+- Priority/confidence: medium / high_local_repair_moderate_disclosure_wording
+
+- Chosen wording/treatment: నియమాల్లో ఉన్న స్వీకృతానికి అవసరమైన, మూలం వదిలిన సందర్భాన్ని మాత్రమే చేర్చాం; ఐచ్ఛిక వివరణ లేదా సాధన పరిష్కారం కాదు. సాధారణ లేబుళ్లలో పాత చిహ్నిత సూత్రాలనూ నిలిపి, అనుమతించదగిన సంకోచం, సాధారణీకృత తాదాత్మ్య నిరూపణతో మార్పిడిని పూర్తి చేశాం.
+
+- Occurrences: OLP-0684; proof-theory/proof-search/tableaux; translation/content/proof-theory/proof-search/tableaux.tex:107-107; printed/PDF page pending
+
+- Please double-check: Please double-check the exact local repair against its recorded witness and source conventions; do not infer a complete proof or a false theorem from a defect in the offered construction.
+
+## REV-OLTE-TREES-CARRIER-001 — OLTE-TREES-CARRIER-001
+
+- Priority/confidence: medium / high_scoped_treatment_moderate_disclosure_wording
+
+- Chosen wording/treatment: సంకేతం లేదా పేరును స్పష్టంగా, ఒకే విధంగా వాడాం; సంబంధిత గణిత విషయాన్ని మార్చలేదు. Correct X to the bound carrier A in the original branch definition; retain the definition, surrounding proof and all cases. The adjacent Telugu note identifies the single-symbol departure.
+
+- Occurrences: OLP-0018; sets-functions-relations/relations/trees; translation/content/sets-functions-relations/relations/trees.tex:102-103; printed/PDF page pending
+
+- Please double-check: Please double-check: whether the Telugu disclosure for OLTE-TREES-CARRIER-001 is mathematically precise and idiomatic.

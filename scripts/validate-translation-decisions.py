@@ -9,6 +9,7 @@ import hashlib
 import html
 import importlib.metadata
 import json
+import os
 import re
 from pathlib import Path
 
@@ -72,6 +73,7 @@ def review_sections(view: str) -> list[tuple[str, str]]:
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--data-dir", default=None)
+    parser.add_argument("--review-dir", default=None)
     args = parser.parse_args()
 
     repo = Path(__file__).resolve().parent.parent
@@ -95,9 +97,70 @@ def main() -> None:
         (data_dir / "EXPERT_REVIEW_LOG.json").read_text(encoding="utf-8")
     )["records"]}
     term_records = jsonl(data_dir / "TERM_DECISIONS.jsonl")
-    correction_records = [item for item in jsonl(data_dir / "SOURCE_CORRECTIONS.jsonl")
-                          if item["status"].startswith("applied") or
-                          item["status"] == "source_proof_gap_disclosed_structural_qa_pass"]
+    disposition_path = repo / "evidence/SOURCE_TREATMENT_DISPOSITIONS.json"
+    dispositions = {r["finding_id"]: r for r in json.loads(
+        disposition_path.read_text(encoding="utf-8"))["records"]} if disposition_path.is_file() else {}
+    private_overlay = os.environ.get("OPENLOGIC_PRIVATE_DISPOSITIONS")
+    private_fixes = []
+    if private_overlay:
+        overlay_path = Path(private_overlay).resolve()
+        if overlay_path.is_relative_to(repo):
+            raise ValueError("Private dispositions must stay outside the repository")
+        overlay = json.loads(overlay_path.read_text(encoding="utf-8"))
+        reviews = {}
+        if len({r["finding_id"] for r in overlay["records"]}) != len(overlay["records"]):
+            raise ValueError("Duplicate private disposition")
+        for record in overlay["records"]:
+            review_path = record.get("manager_review_path", overlay.get("manager_review_path"))
+            review_hash = record.get("manager_review_sha256", overlay.get("manager_review_sha256"))
+            cache_key = (review_path, review_hash)
+            if cache_key not in reviews:
+                review_bytes = Path(review_path).read_bytes()
+                if digest(review_bytes) != review_hash:
+                    raise ValueError("Private manager review hash mismatch")
+                review = json.loads(review_bytes)
+                reviews[cache_key] = {f.get("id") or f.get("finding_id"): f
+                                      for f in review.get("findings", review.get("decisions", []))}
+            findings = reviews[cache_key]
+            finding = findings.get(record["finding_id"])
+            source = finding.get("source", {}) if finding else {}
+            witness_hash = (finding.get("source_sha256") or source.get("sha256")
+                            or finding.get("source_expected_sha256")) if finding else None
+            witness_path = (source.get("repository_path") or source.get("path")
+                            or finding.get("source_path") or finding.get("source_relative_path", "")) if finding else ""
+            witness_path = witness_path.replace("\\", "/").removeprefix("upstream/")
+            if (not finding or witness_hash != record["source_sha256"]
+                    or not (witness_path == record["source_path"] or witness_path.endswith("/upstream/" + record["source_path"]))):
+                raise ValueError("Private disposition witness mismatch")
+            if fix := record.get("established_fix"):
+                if (finding.get("unit_id") != fix.get("unit_id") or record.get("implemented") is not True
+                        or record.get("notice_policy") != "private_evidence_only" or record.get("original_primary_record")):
+                    raise ValueError(f"Invalid private established fix: {record['finding_id']}")
+                private_fixes.append({**fix, **{key: record[key] for key in ("finding_id", "source_path", "source_sha256")}})
+            dispositions[record["finding_id"]] = record
+    established_path = repo / "evidence/ESTABLISHED_SOURCE_FIXES.jsonl"
+    established = jsonl(established_path) if established_path.is_file() else []
+    for item in established:
+        review_path = (repo / item["manager_review_path"]).resolve()
+        if not review_path.is_relative_to((repo / "evidence").resolve()) or item.get("not_source_audit") is not True:
+            raise ValueError("Invalid established-fix authority")
+        review_bytes = review_path.read_bytes()
+        decision = next((d for d in json.loads(review_bytes)["decisions"]
+                         if d["finding_id"] == item["finding_id"]), None)
+        if digest(review_bytes) != item["manager_review_sha256"] or decision is None or any(
+                decision[key] != item[key] for key in ("unit_id", "source_path", "source_sha256")):
+            raise ValueError("Established-fix review mismatch")
+    all_corrections = jsonl(data_dir / "SOURCE_CORRECTIONS.jsonl") + established + private_fixes
+    if len({item["finding_id"] for item in all_corrections}) != len(all_corrections):
+        raise ValueError("Duplicate historical or established source treatment")
+    correction_records = [item for item in all_corrections
+                          if (item["status"].startswith("applied") or
+                              item["status"] == "source_proof_gap_disclosed_structural_qa_pass")
+                          and dispositions.get(item["finding_id"], {}).get("implemented") is not False]
+    for item in jsonl(data_dir / "SOURCE_CORRECTIONS.jsonl"):
+        disposition = dispositions.get(item["finding_id"], {})
+        if disposition.get("original_primary_record") is not None and disposition["original_primary_record"] != item:
+            raise ValueError("Historical primary treatment differs from retained disposition evidence")
     source_manifest = jsonl(data_dir / "SOURCE_MANIFEST.jsonl")
     expected_source_units = sum(
         (repo / "translation" / Path(str(item["source_path"]))).is_file()
@@ -120,7 +183,9 @@ def main() -> None:
     occurrence_ids: set[str] = set()
     checked_files: dict[str, str] = {}
     reader_status_counts: dict[str, int] = {}
-    accepted_reader = repo / "output" / "html" / "full" / "index.html"
+    reader_input = os.environ.get("OPENLOGIC_FULL_HTML_INPUT")
+    accepted_reader = ((Path(reader_input).resolve() if reader_input else repo / "output" / "html" / "full")
+                       / "index.html")
     reader_bytes = accepted_reader.read_bytes() if accepted_reader.is_file() else b""
     reader_hash = digest(reader_bytes) if reader_bytes else None
     reader_text = reader_bytes.decode("utf-8") if reader_bytes else ""
@@ -175,6 +240,13 @@ def main() -> None:
                     raw = referred_path.read_bytes()
                     if digest(raw) != reference["sha256"] or len(raw) != reference.get("bytes", len(raw)):
                         raise ValueError(f"Evidence reference mismatch: {reference['path_or_uri']}")
+                elif reference.get("version_or_ref", "").startswith("private_"):
+                    referred_path = Path(reference["path_or_uri"]).resolve()
+                    if not private_overlay or data_dir.is_relative_to(repo) or referred_path.is_relative_to(repo):
+                        raise ValueError("Private authority requires private output and external evidence")
+                    raw = referred_path.read_bytes()
+                    if digest(raw) != reference["sha256"] or len(raw) != reference.get("bytes", len(raw)):
+                        raise ValueError("Private authority reference mismatch")
 
     with (data_dir / "DECISION_OCCURRENCES.csv").open("r", encoding="utf-8", newline="") as handle:
         csv_rows = list(csv.DictReader(handle))
@@ -273,7 +345,9 @@ def main() -> None:
                                          or "Leaving reader-visible explanatory prose untranslated" in alternative_line
                                          or "Translate the defective source wording" in alternative_line):
             raise ValueError(f"Review alternatives retain untranslated explanation: {decision['decision_id']}")
-    review_dir = repo / "docs" / "review"
+    review_dir = Path(args.review_dir).resolve() if args.review_dir else repo / "docs" / "review"
+    if private_overlay and (data_dir.is_relative_to(repo) or review_dir.is_relative_to(repo)):
+        raise ValueError("Private validation outputs must stay outside the repository")
     full_sections = review_sections(full_text)
     priority_sections = review_sections(priority_text)
     priority_order = [item["decision_id"] for item in decisions if item["review_priority"] in {"urgent", "high"}]
@@ -362,7 +436,9 @@ def main() -> None:
 
     artifacts = [artifact(data_dir / name, f"evidence/{name}") for name in SURFACES]
     review_artifacts = [review_dir / "index.html", review_dir / "priority.html", review_dir / "review.css", *full_pages, *priority_pages]
-    artifacts.extend(artifact(item, item.relative_to(repo).as_posix()) for item in review_artifacts)
+    artifacts.extend(artifact(item, (item.relative_to(repo).as_posix() if item.is_relative_to(repo)
+                                    else "private-review/" + item.relative_to(review_dir).as_posix()))
+                     for item in review_artifacts)
     qa = {
         "schema": "openlogic-translation-decision-qa/1",
         "status": "pass",

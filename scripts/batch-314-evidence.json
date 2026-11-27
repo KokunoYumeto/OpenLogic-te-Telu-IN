@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/quantifiers.tex",
   "blocks": 16,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -23,7 +24,8 @@
       "OLTEPTNATQUA-001"
     ],
     "12": [
-      "OLTEPTNATQUA-002"
+      "OLTEPTNATQUA-002",
+      "OLTEPTNATQUA-003"
     ]
   },
   "previous_segments": 9854,
@@ -35,21 +37,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "క్రమబద్ధ నిరూపణ, ఐగెన్ చరరాశి షరతు, స్థిరాంక ప్రతిస్థాపన, నాలుగు పరిమాణీకరణిక సందర్భాలు, అశుభ్ర నిగమనాల ఆగమనాన్ని మూలంతో పోల్చాం; రెండు మూల నిరూపణ లోపాలను ప్రకటితంగా సరిచేశాం.",
-  "evidence_limit": "క్రమబద్ధం/శుభ్రమైనది పదరూపాలు భావానువాదాలు; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. సాధనలుగా వదిలిన సందర్భాలు ఇక్కడ విస్తరించలేదు; మొత్తం నిరూపణకు స్వతంత్ర formal verification లేదా TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "పరిమాణీకరణిక ప్రతిస్థాపన, క్రమబద్ధీకరణ విభాగాన్ని స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం. రెండు అవసరమైన పూర్వ సవరణలను నిలిపి, అశుభ్రమైన నిగమనాల సంఖ్య సరిగ్గా n-1 అన్న వాదనను n కంటే తక్కువగా సరిచేశాం; ఈజెన్‌చరరాశి పదరూపాన్ని ఏకరీతిగా ఉంచాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. స్థిర మూలం, స్థానిక నిరూపణ నిర్మాణం, నమోదైన పరిమిత సాక్ష్యాల ఆధారంగా చేసిన తాజా ఏజెంట్ సమీక్ష మాత్రమే; పూర్తి ప్రథమ క్రమ నిరూపణ కర్నెల్, బ్రౌజర్ దృశ్య అంగీకారం, విజయవంతమైన TeX కంపైల్ కాదు.",
   "term_decision": {
     "term_id": "TE-T355",
     "source_term": "regular proof; eigenvariable condition; clean and dirty eigenvariable inference",
-    "telugu": "క్రమబద్ధమైన నిరూపణ; ఐగెన్ చరరాశి షరతు; శుభ్రమైన, అశుభ్రమైన ఐగెన్ చరరాశి నిగమనం",
-    "status": "quantifier_regularization_two_proof_repairs_disclosed",
+    "telugu": "క్రమబద్ధమైన నిరూపణ; ఈజెన్‌చరరాశి షరతు; శుభ్రమైన, అశుభ్రమైన ఈజెన్‌చరరాశి నిగమనం",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_regularization_three_necessary_treatments",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "ఐగెన్ చరరాశి పరిమితి, ప్రతిస్థాపన లెమ్మా, క్రమబద్ధీకరణ ఆగమనం నిలిచాయి; రెండు మూల నిరూపణ లోపాలు పక్కనే సరిచేసి ప్రకటించాం.",
+    "basis": "పరిమాణీకరణిక ప్రతిస్థాపన, క్రమబద్ధీకరణ విభాగాన్ని స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం. రెండు అవసరమైన పూర్వ సవరణలను నిలిపి, అశుభ్రమైన నిగమనాల సంఖ్య సరిగ్గా n-1 అన్న వాదనను n కంటే తక్కువగా సరిచేశాం; ఈజెన్‌చరరాశి పదరూపాన్ని ఏకరీతిగా ఉంచాం.",
     "uncertainty": "శుభ్రమైన/అశుభ్రమైన నిగమనం అనువాదం స్థానిక ఉపమానం; పూర్తిస్థాయి నిరూపణ ధృవీకరణ జరగలేదు.",
-    "borrowing": "N1c/N1i/N2c/N2i names, formula variables, and proof-tree labels remain source-identifying."
-  }
+    "borrowing": "N1c/N1i/N2c/N2i names, formula variables, and proof-tree labels remain source-identifying.",
+    "historical_semantic_status": "quantifier_regularization_two_proof_repairs_disclosed",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "క్రమబద్ధ నిరూపణ, ఐగెన్ చరరాశి షరతు, స్థిరాంక ప్రతిస్థాపన, నాలుగు పరిమాణీకరణిక సందర్భాలు, అశుభ్ర నిగమనాల ఆగమనాన్ని మూలంతో పోల్చాం; రెండు మూల నిరూపణ లోపాలను ప్రకటితంగా సరిచేశాం.",
+  "pre_redo_evidence_limit": "క్రమబద్ధం/శుభ్రమైనది పదరూపాలు భావానువాదాలు; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. సాధనలుగా వదిలిన సందర్భాలు ఇక్కడ విస్తరించలేదు; మొత్తం నిరూపణకు స్వతంత్ర formal verification లేదా TeX దృశ్య తనిఖీ లేదు."
 }

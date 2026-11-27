@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/translation-G2i.tex",
   "blocks": 12,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -15,6 +16,9 @@
     11
   ],
   "corrections_by_block": {
+    "6": [
+      "OLTEPTNATG2I-008"
+    ],
     "8": [
       "OLTEPTNATG2I-001"
     ],
@@ -38,21 +42,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "G2i కట్-సహిత సీక్వెంట్ నిరూపణను N2iకు అనువదించే బహుసమితి/గుర్తు సమితి అనురూపత, ఎనిమిది నియమ సందర్భాలు, ఏడు ప్రకటిత మూల సవరణలను పోల్చాం.",
-  "evidence_limit": "అనురూపత, బహుసమితి పదాలు భావపారదర్శక ఎంపికలు; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. అన్ని నియమ సందర్భాలు మూలంలోని పరిమిత నిర్మాణానుసారం మాత్రమే; స్వతంత్ర formal verification లేదా TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "G2i నుంచి N2iకి పూర్తి స్థిర మూల జంటను మళ్లీ పోల్చి, ఏడు అవసరమైన సవరణలను నిలిపి, ఖాళీ కాని ఫలిత సూత్రం పేరును సరిచేశాం. ముందే నిర్వచించిన నిరూపణ ప్రతిస్థాపన ఈజెన్ షరతును కొత్త లోపంగా పేర్కొనలేదు.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. చూపిన నియమ నోడ్లు, గుర్తుల తొలగింపు, బహుసమితి ప్రతుల సంఖ్య, అసత్య ప్రత్యేక సందర్భాల పరిమిత సాక్ష్యాలు మాత్రమే; పూర్తి ప్రథమ క్రమ కర్నెల్, వదిలిన అన్ని కేసుల నిరూపణ లేదా బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T360",
     "source_term": "G2i-to-N2i translation; multiset correspondence; labelled formula multiplicity",
     "telugu": "G2i నుంచి N2iకి అనువాదం; బహుసమితి అనురూపత; గుర్తు గల సూత్ర బహుళత్వం",
-    "status": "G2i_N2i_translation_seven_source_repairs_disclosed",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_G2_N2_correspondence_scoped_empty_succedent_repairs",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "బహుసమితి/గుర్తు సమితి పరిమాణ షరతు, బలహీనీకరణ, సంకోచనం, అన్వయం, సంయోగం, కట్ సందర్భాలు నిలిచాయి; ఏడు మూల లోపాలు సరిచేసి ప్రకటించాం.",
+    "basis": "G2i నుంచి N2iకి పూర్తి స్థిర మూల జంటను మళ్లీ పోల్చి, ఏడు అవసరమైన సవరణలను నిలిపి, ఖాళీ కాని ఫలిత సూత్రం పేరును సరిచేశాం. ముందే నిర్వచించిన నిరూపణ ప్రతిస్థాపన ఈజెన్ షరతును కొత్త లోపంగా పేర్కొనలేదు.",
     "uncertainty": "బహుసమితి సాంకేతిక పదం భావానువాదం; నిరూపణల పూర్తి formal ధృవీకరణ జరగలేదు.",
-    "borrowing": "G2i/N2i, Cut, context and derivation symbols remain source-identifying."
-  }
+    "borrowing": "G2i/N2i, Cut, context and derivation symbols remain source-identifying.",
+    "historical_semantic_status": "G2i_N2i_translation_seven_source_repairs_disclosed",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "G2i కట్-సహిత సీక్వెంట్ నిరూపణను N2iకు అనువదించే బహుసమితి/గుర్తు సమితి అనురూపత, ఎనిమిది నియమ సందర్భాలు, ఏడు ప్రకటిత మూల సవరణలను పోల్చాం.",
+  "pre_redo_evidence_limit": "అనురూపత, బహుసమితి పదాలు భావపారదర్శక ఎంపికలు; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. అన్ని నియమ సందర్భాలు మూలంలోని పరిమిత నిర్మాణానుసారం మాత్రమే; స్వతంత్ర formal verification లేదా TeX దృశ్య తనిఖీ లేదు."
 }

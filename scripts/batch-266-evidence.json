@@ -5,12 +5,52 @@
   "unit_order": 617,
   "source_path": "content/methods/induction/inductive-definitions.tex",
   "blocks": 18,
-  "linguistic_blocks": [5,6,7,8,9,10,11,12,13,14,15,16,17],
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+  ],
   "previous_segments": 9124,
   "previous_terms": 306,
   "expected_corrections": 532,
-  "canon_default": ["TE-P003", "TE-P004", "TE-P024"],
-  "consultation_phase": "ఆగమనాత్మక నిర్వచనాల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ ఆగమన/పదం/నిరూపణ పదాలు, స్థానిక తర్క-గణిత సాక్షులు పోల్చాం; నిర్మాణ నియమాలు, పరిమిత నిర్మాణం, బ్రాకెట్ లెక్క బలమైన ఆగమన నిరూపణ, అత్యంత చక్కని పదాల ప్రశ్న తనిఖీ చేశాం.",
-  "evidence_limit": "ఆగమన సాధారణ పదానికి స్థానిక సాక్షి ఉంది; చక్కని పదాల నిర్మాణ ఉదాహరణ, అసమానత నిరూపణ మూల గణితం ఆధారితం. సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T307","source_term":"inductive definition; nice term; supernice term","telugu":"ఆగమనాత్మక నిర్వచనం; చక్కని పదం; అత్యంత చక్కని పదం","status":"finite_constructor_closure_strong_induction_bracket_bound_source_controlled","passages":["TE-P003","TE-P004","TE-P024"],"basis":"నాలుగు అక్షరాల ఆధార పదాలు, ద్విపద నిర్మాణ నియమం, మరేదీ కాదు అనే మూసివేత, బలమైన ఆగమనంలో ఉపపదాల పొడవుల చిన్నదనం, బ్రాకెట్ లెక్క అసమానత నిలిచాయి.","uncertainty":"చక్కని/అత్యంత చక్కని పదాలు ఉదాహరణకు మాత్రమే ఇచ్చిన స్థానిక పేర్లు; ఆగమనాత్మక నిర్మాణ గణితం మూలం నియంత్రితం.","borrowing":"Letter symbols, bracket strings, circle and inequality notation remain unchanged."}
+  "canon_default": [
+    "TE-P003",
+    "TE-P004",
+    "TE-P024"
+  ],
+  "consultation_phase": "2026-10-01న స్థిర మూలం, ప్రస్తుత తెలుగు లక్ష్యం పూర్తిగా మళ్లీ పోల్చాం. అక్షర ఆధార పదాలు, ద్విపద నిర్మాణ నియమం, పరిమిత నిర్మాణం అప్పుడూ అప్పుడే అన్న నిబంధన, బలమైన ఆగమనంలోని చిన్న ఉపపదాలు, బ్రాకెట్ లెక్క అసమానత మూలానికి అనుగుణంగా నిలిచాయి.",
+  "evidence_limit": "ఇది ఇదే ఏజెంట్ తాజా పాఠ్య, వాదన సమీక్ష; కొత్త స్థానిక మూల సంప్రదింపు లేదా స్వతంత్ర మానవ నిపుణుడి ధృవీకరణ కాదు. పూర్వ పద సాక్షుల పరిధులు యథాతథం. TeX, బ్రౌజర్ దృశ్య ఆమోదం నిర్ధారితం కాదు.",
+  "term_decision": {
+    "term_id": "TE-T307",
+    "source_term": "inductive definition; nice term; supernice term",
+    "telugu": "ఆగమనాత్మక నిర్వచనం; చక్కని పదం; అత్యంత చక్కని పదం",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P003",
+      "TE-P004",
+      "TE-P024"
+    ],
+    "basis": "అక్షర ఆధార పదాలు, ద్విపద నిర్మాణ నియమం, పరిమిత నిర్మాణం అప్పుడూ అప్పుడే అన్న నిబంధన, బలమైన ఆగమనంలోని చిన్న ఉపపదాలు, బ్రాకెట్ లెక్క అసమానత మూలానికి అనుగుణంగా నిలిచాయి.",
+    "uncertainty": "చక్కని/అత్యంత చక్కని పదాలు ఉదాహరణకు మాత్రమే ఇచ్చిన స్థానిక పేర్లు; ఆగమనాత్మక నిర్మాణ గణితం మూలం నియంత్రితం.",
+    "borrowing": "Letter symbols, bracket strings, circle and inequality notation remain unchanged.",
+    "historical_status": "finite_constructor_closure_strong_induction_bracket_bound_source_controlled",
+    "historical_basis": "నాలుగు అక్షరాల ఆధార పదాలు, ద్విపద నిర్మాణ నియమం, మరేదీ కాదు అనే మూసివేత, బలమైన ఆగమనంలో ఉపపదాల పొడవుల చిన్నదనం, బ్రాకెట్ లెక్క అసమానత నిలిచాయి.",
+    "historical_uncertainty": "చక్కని/అత్యంత చక్కని పదాలు ఉదాహరణకు మాత్రమే ఇచ్చిన స్థానిక పేర్లు; ఆగమనాత్మక నిర్మాణ గణితం మూలం నియంత్రితం.",
+    "fresh_review_date": "2026-10-01",
+    "fresh_review_path": "evidence/SOL6-REDO-INDUCTION-REVIEW.md",
+    "fresh_review_path_sha256": "651fdbac6425ebbacc5cac37a0b30fba5f3f9407d96bfabec8eb6a4bd1a04bf3"
+  },
+  "historical_consultation_phase": "ఆగమనాత్మక నిర్వచనాల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ ఆగమన/పదం/నిరూపణ పదాలు, స్థానిక తర్క-గణిత సాక్షులు పోల్చాం; నిర్మాణ నియమాలు, పరిమిత నిర్మాణం, బ్రాకెట్ లెక్క బలమైన ఆగమన నిరూపణ, అత్యంత చక్కని పదాల ప్రశ్న తనిఖీ చేశాం.",
+  "historical_evidence_limit": "ఆగమన సాధారణ పదానికి స్థానిక సాక్షి ఉంది; చక్కని పదాల నిర్మాణ ఉదాహరణ, అసమానత నిరూపణ మూల గణితం ఆధారితం. సమగ్ర TeX దృశ్య తనిఖీ లేదు."
 }

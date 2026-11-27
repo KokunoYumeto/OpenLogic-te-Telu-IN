@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/rules-N1.tex",
   "blocks": 5,
   "linguistic_blocks": [
+    1,
     4
   ],
   "corrections_by_block": {
@@ -22,21 +23,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "N1i/N1c ప్రవేశ/తొలగింపు నియమాల పూర్తి పట్టిక, ఐగెన్ స్థిరాంకం షరతు, FalseInt/FalseCl భేదం మూలంతో పోల్చాం; అసాధ్యమైన మూల శీర్షిక షరతును ప్రకటితంగా సరిచేశాం.",
-  "evidence_limit": "పట్టికలోని వృక్షాలు యథాతథం; తెలుగు ప్రధానంగా శీర్షికలో ఉంది. ఐగెన్ చరరాశి షరతు సరైన అర్థాన్ని పోల్చినా TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "N1 నియమ పట్టికను స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం; విసర్జించబడే ఉపపత్తిని ఉపపూర్వపక్షంగా పొరబడిన మునుపటి మూల దోష వాదనను ఉపసంహరించి, ప్రధాన పూర్వపక్షం సహా రెండు పూర్వపక్షాలలో ఈజెన్ స్థిరాంకం లేకపోవాలనే మూల షరతును పునరుద్ధరించాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పూర్తి స్థిర మూల జంట పోలిక, పరిమిత నియమ/సందర్భ సాక్ష్యాలు, రెండు అంశాల ప్రతినమూనా ఆధారంగా తాజా ఏజెంట్ సమీక్ష మాత్రమే; పూర్తి ప్రథమ క్రమ నిరూపణ కర్నెల్ లేదా బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T356",
     "source_term": "N1 introduction/elimination rules; existential eigenconstant side condition",
-    "telugu": "N1 ప్రవేశ/తొలగింపు నియమాలు; అస్తిత్వ ఐగెన్ స్థిరాంకం షరతు",
-    "status": "N1_rule_table_side_condition_repaired",
+    "telugu": "N1 ప్రవేశ, తొలగింపు నియమాలు; అస్తిత్వ ఈజెన్ స్థిరాంకం షరతు",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_N1_premise_guard_restored_false_claim_withdrawn",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "నియమ వృక్షాలు నిలిపి, N1iలో FalseCl లేకపోవడం, ఐగెన్ స్థిరాంకం ఫలితం/తెరిచి మిగిలే ఉపపత్తుల్లో లేకపోవడం వర్ణించాం.",
+    "basis": "N1 నియమ పట్టికను స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం; విసర్జించబడే ఉపపత్తిని ఉపపూర్వపక్షంగా పొరబడిన మునుపటి మూల దోష వాదనను ఉపసంహరించి, ప్రధాన పూర్వపక్షం సహా రెండు పూర్వపక్షాలలో ఈజెన్ స్థిరాంకం లేకపోవాలనే మూల షరతును పునరుద్ధరించాం.",
     "uncertainty": "పట్టిక గద్యానికి తెలుగు నిఘంటు సాక్ష్యం పరిమితం; దృశ్య కంపైలేషన్ పెండింగ్.",
-    "borrowing": "N1i/N1c, inference-rule macros and diagram formulas remain source-identifying."
-  }
+    "borrowing": "N1i/N1c, inference-rule macros and diagram formulas remain source-identifying.",
+    "historical_semantic_status": "N1_rule_table_side_condition_repaired",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "N1i/N1c ప్రవేశ/తొలగింపు నియమాల పూర్తి పట్టిక, ఐగెన్ స్థిరాంకం షరతు, FalseInt/FalseCl భేదం మూలంతో పోల్చాం; అసాధ్యమైన మూల శీర్షిక షరతును ప్రకటితంగా సరిచేశాం.",
+  "pre_redo_evidence_limit": "పట్టికలోని వృక్షాలు యథాతథం; తెలుగు ప్రధానంగా శీర్షికలో ఉంది. ఐగెన్ చరరాశి షరతు సరైన అర్థాన్ని పోల్చినా TeX దృశ్య తనిఖీ లేదు."
 }

@@ -5,12 +5,37 @@
   "unit_order": 642,
   "source_path": "content/reference/fraktur-alphabet/fraktur-alphabet.tex",
   "blocks": 6,
-  "linguistic_blocks": [4],
+  "linguistic_blocks": [
+    1,
+    4
+  ],
   "previous_segments": 9438,
   "previous_terms": 331,
   "expected_corrections": 542,
-  "canon_default": ["TE-P003", "TE-P004"],
-  "consultation_phase": "ఫ్రాక్టూర్ వర్ణమాల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ లిపి పేర్ల వాడుక పోల్చాం; లాటిన్-ఫ్రాక్టూర్ పెద్ద/చిన్న అక్షరాల పట్టిక గ్లిఫ్‌లను మార్పులేకుండా నిలిపాం.",
-  "evidence_limit": "పట్టికలోని లాటిన్ అక్షరాలు పద్యానువాదం కావు, చిహ్నాలుగా నిలిచాయి; TeX పట్టిక దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T332","source_term":"Fraktur alphabet","telugu":"ఫ్రాక్టూర్ వర్ణమాల","status":"fraktur_title_localized_symbol_table_preserved","passages":["TE-P003","TE-P004"],"basis":"శీర్షిక తెలుగు లిప్యంతరీకరణ, A–Z/a–z ఫ్రాక్టూర్ గణిత గ్లిఫ్ జతలు మూల పట్టికలోలాగే ఉన్నాయి.","uncertainty":"ఫ్రాక్టూర్ అనే లిపి పేరు లిప్యంతరీకరణ; గణిత సంకేతాలకు అనిశ్చితి లేదు.","borrowing":"Latin letter symbols, Fraktur TeX commands and chapter IDs remain source-identifying."}
+  "canon_default": [
+    "TE-P003",
+    "TE-P004"
+  ],
+  "consultation_phase": "2026-10-01 తాజా ఏజెంట్ పూర్తి మూల/లక్ష్య సమీక్ష. 26 పెద్ద/చిన్న లాటిన్ అక్షర జతలు, 52 ఫ్రాక్టూర్ గ్లిఫ్‌లు మళ్లీ పోల్చాం; సంకేతాల పట్టికను పద్యానువాదంగా చూడలేదు. కొత్త కానాన్ సంప్రదింపు లేదా స్వతంత్ర మానవ ధ్రువీకరణ లేదు.",
+  "evidence_limit": "ఇది పూర్తి మూల/లక్ష్య జత పరిశీలన; పూర్వ కానాన్ సాక్షులు చారిత్రకమైనవే. కొత్త స్థానిక పదప్రయోగ ధ్రువీకరణ, TeX లేదా బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T332",
+    "source_term": "Fraktur alphabet",
+    "telugu": "ఫ్రాక్టూర్ వర్ణమాల",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P003",
+      "TE-P004"
+    ],
+    "basis": "26 పెద్ద/చిన్న లాటిన్ అక్షర జతలు, 52 ఫ్రాక్టూర్ గ్లిఫ్‌లు మళ్లీ పోల్చాం; సంకేతాల పట్టికను పద్యానువాదంగా చూడలేదు.",
+    "uncertainty": "ఇది పూర్తి మూల/లక్ష్య జత పరిశీలన; పూర్వ కానాన్ సాక్షులు చారిత్రకమైనవే. కొత్త స్థానిక పదప్రయోగ ధ్రువీకరణ, TeX లేదా బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+    "borrowing": "దిగుమతి, సూచన గుర్తింపులు, పట్టిక అక్షరాలు, రక్షిత గణిత సంకేతాలు మూలాన్ని గుర్తించేవిగా నిలిచాయి.",
+    "historical_status": "fraktur_title_localized_symbol_table_preserved",
+    "historical_basis": "శీర్షిక తెలుగు లిప్యంతరీకరణ, A–Z/a–z ఫ్రాక్టూర్ గణిత గ్లిఫ్ జతలు మూల పట్టికలోలాగే ఉన్నాయి.",
+    "historical_uncertainty": "ఫ్రాక్టూర్ అనే లిపి పేరు లిప్యంతరీకరణ; గణిత సంకేతాలకు అనిశ్చితి లేదు.",
+    "historical_borrowing": "Latin letter symbols, Fraktur TeX commands and chapter IDs remain source-identifying.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "ఫ్రాక్టూర్ వర్ణమాల స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ లిపి పేర్ల వాడుక పోల్చాం; లాటిన్-ఫ్రాక్టూర్ పెద్ద/చిన్న అక్షరాల పట్టిక గ్లిఫ్‌లను మార్పులేకుండా నిలిపాం.",
+  "historical_evidence_limit": "పట్టికలోని లాటిన్ అక్షరాలు పద్యానువాదం కావు, చిహ్నాలుగా నిలిచాయి; TeX పట్టిక దృశ్య తనిఖీ లేదు."
 }

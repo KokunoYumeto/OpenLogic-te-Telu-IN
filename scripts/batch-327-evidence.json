@@ -5,30 +5,89 @@
   "unit_order": 678,
   "source_path": "content/proof-theory/normalization/translations.tex",
   "blocks": 24,
-  "linguistic_blocks": [5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23],
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
   "corrections_by_block": {
-    "6": ["OLTEPTNORTR-001"],
-    "8": ["OLTEPTNORTR-002"],
-    "11": ["OLTEPTNORTR-003"],
-    "17": ["OLTEPTNORTR-004"],
-    "18": ["OLTEPTNORTR-005"],
-    "20": ["OLTEPTNORTR-006", "OLTEPTNORTR-007"],
-    "22": ["OLTEPTNORTR-008"]
+    "6": [
+      "OLTEPTNORTR-001"
+    ],
+    "8": [
+      "OLTEPTNORTR-002"
+    ],
+    "11": [
+      "OLTEPTNORTR-003"
+    ],
+    "14": [
+      "OLTEPTNORTR-012"
+    ],
+    "16": [
+      "OLTEPTNORTR-011"
+    ],
+    "17": [
+      "OLTEPTNORTR-004"
+    ],
+    "18": [
+      "OLTEPTNORTR-005",
+      "OLTEPTNORTR-009"
+    ],
+    "20": [
+      "OLTEPTNORTR-006",
+      "OLTEPTNORTR-007",
+      "OLTEPTNORTR-010"
+    ],
+    "22": [
+      "OLTEPTNORTR-008",
+      "OLTEPTNORTR-013"
+    ]
   },
   "previous_segments": 10014,
   "previous_terms": 367,
   "expected_corrections": 617,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "సాధారణ సహజ నిగమన నిరూపణ నుంచి కట్-రహిత సీక్వెంట్ నిరూపణకు అనువాదం, ప్రధాన శాఖ, గుర్తులతో/లేని సందర్భాల అనురూపత, ఉపసూత్ర పరిధిని మునుపటి అనువాద విభాగాలతో పోల్చాం.",
-  "evidence_limit": "ఎనిమిది స్థానిక మూల లోపాలు ప్రకటితంగా సరిచేశాం; పూర్తి క్లాసికల్/అంతఃప్రజ్ఞావాద నిర్మాణ నిరూపణను స్వతంత్రంగా formalize చేయలేదు. TeX దృశ్య తనిఖీ లేదు.",
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "పూర్తి 24 ఖండాల జంటను స్థిర మూలంతో మళ్లీ పోల్చాం. ఆరు అవసరమైన గత సవరణలు నిలిచాయి; రెండు దోష వాదనలు ఉపసంహరించాం. ఖాళీ కుడివైపు, ఆగమన సూచన, పునర్వాడిన గుర్తులు, క్లాసికల్ పరిధి, పరిమాణక ఉపసూత్ర పరిధి సరిచేశాం.",
+  "evidence_limit": "కొత్త కానన్ లేదా మానవ ధృవీకరణ లేదు. చూపిన కేసుల స్థానిక రకం-సహిత పరీక్షలే; పూర్తి మొదటి-క్రమ కర్నెల్, అభ్యాస పరిష్కారం, బ్రౌజర్ లేదా TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T368",
     "source_term": "normal-proof translation; branch; main branch; correspondence of labelled and unlabelled contexts",
     "telugu": "సాధారణ నిరూపణ అనువాదం; శాఖ; ప్రధాన శాఖ; గుర్తులతో/లేని సందర్భాల అనురూపత",
-    "status": "normal_translation_eight_disclosed_source_corrections",
-    "passages": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-    "basis": "ప్రధాన శాఖ పాత్ర, సందర్భాలను తొలగింపు-ఎడమ నియమాలుగా మార్చడం, సాధారణ రూపం ద్వారా కట్ నివారణ, తెరిచి ఉన్న ఊహలతో ఉపసూత్ర పరిధి నిలిచాయి.",
-    "uncertainty": "మూలం మిగిలిన కేసులను అభ్యాసాలుగా వదిలింది; పూర్తి స్వతంత్ర నిరూపణ, TeX దృశ్య తనిఖీ ఇంకా లేదు.",
-    "borrowing": "N2i/N2c/G2i/G2c and sequent notation remain source-identifying."
-  }
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_normal_translation_scope_and_output_repaired",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "పూర్తి 24 ఖండాల జంటను స్థిర మూలంతో మళ్లీ పోల్చాం. ఆరు అవసరమైన గత సవరణలు నిలిచాయి; రెండు దోష వాదనలు ఉపసంహరించాం. ఖాళీ కుడివైపు, ఆగమన సూచన, పునర్వాడిన గుర్తులు, క్లాసికల్ పరిధి, పరిమాణక ఉపసూత్ర పరిధి సరిచేశాం.",
+    "uncertainty": "కొత్త కానన్ లేదా మానవ ధృవీకరణ లేదు. చూపిన కేసుల స్థానిక రకం-సహిత పరీక్షలే; పూర్తి మొదటి-క్రమ కర్నెల్, అభ్యాస పరిష్కారం, బ్రౌజర్ లేదా TeX అంగీకారం కాదు.",
+    "borrowing": "N2i/N2c/G2i/G2c and sequent notation remain source-identifying.",
+    "historical_semantic_status": "normal_translation_eight_disclosed_source_corrections",
+    "fresh_review_date": "2026-10-15"
+  },
+  "pre_redo_consultation_phase": "సాధారణ సహజ నిగమన నిరూపణ నుంచి కట్-రహిత సీక్వెంట్ నిరూపణకు అనువాదం, ప్రధాన శాఖ, గుర్తులతో/లేని సందర్భాల అనురూపత, ఉపసూత్ర పరిధిని మునుపటి అనువాద విభాగాలతో పోల్చాం.",
+  "pre_redo_evidence_limit": "ఎనిమిది స్థానిక మూల లోపాలు ప్రకటితంగా సరిచేశాం; పూర్తి క్లాసికల్/అంతఃప్రజ్ఞావాద నిర్మాణ నిరూపణను స్వతంత్రంగా formalize చేయలేదు. TeX దృశ్య తనిఖీ లేదు."
 }

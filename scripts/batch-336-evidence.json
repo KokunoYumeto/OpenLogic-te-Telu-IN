@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/propositions-as-types/normalization.tex",
   "blocks": 24,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -39,6 +40,9 @@
     "10": [
       "OLTEPTPTYNOR-006"
     ],
+    "12": [
+      "OLTEPTPTYNOR-007"
+    ],
     "14": [
       "OLTEPTPTYNOR-007"
     ],
@@ -56,10 +60,7 @@
       "OLTEPTPTYNOR-012"
     ]
   },
-  "proof_gap_ids": [
-    "OLTEPTPTYNOR-007",
-    "OLTEPTPTYNOR-009"
-  ],
+  "proof_gap_ids": [],
   "previous_segments": 10150,
   "previous_terms": 376,
   "expected_corrections": 640,
@@ -69,21 +70,33 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "సాధారణీకరణ, రెడెక్స్ స్థాయి, ప్రతిస్థాపన, సంగమ లక్షణం, న్యూమన్ వాదనలను పూర్వ లాంబ్డా పదజాలంతో పోల్చి మూల నిరూపణ పరిమితులను విడిగా ప్రకటించాం.",
-  "evidence_limit": "మొత్తం-పద స్థాయి ఆగమనం, బలహీన చర్చ్--రోసర్ సందర్భాల మూల నిరూపణ ఖాళీలు ప్రకటించాం; పూర్తి సాధారణీకరణ/బలమైన సాధారణీకరణ నిరూపణగా ధృవీకరించలేదు. ప్రత్యేక పదాలకు నిర్వచనాత్మక విస్తరణ; TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "పూర్తి స్థిర మూల-తెలుగు జంటను మళ్లీ పోల్చాం. తప్పుడు మొత్తం-పద స్థాయి వాదనను రకాలపై తగ్గింపుసాధ్యత నిరూపణతో మార్చి, ప్రక్షేపణ-కేసు స్థానమార్పుతో సహా స్థానిక సంగమ సందర్భాలను పూరించాం. సున్నా గరిష్ఠం దోష వాదనను ఉపసంహరించాం.",
+  "evidence_limit": "కొత్త కానన్ లేదా మానవ ధృవీకరణ లేదు. ప్రస్తుత గణిత వాదన, స్థానిక రకం-సహిత తగ్గింపు పరీక్షలే; స్వతంత్రంగా యాంత్రీకరించిన బలమైన సాధారణీకరణ కర్నెల్, అన్ని ఇతర పరివర్తనాల నిరూపణ, బ్రౌజర్ లేదా TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T377",
     "source_term": "normalization; cut rank; maximum rank; strong normalization; confluence; weak Church–Rosser; Newman lemma",
     "telugu": "సాధారణీకరణ; కట్ స్థాయి; గరిష్ఠ స్థాయి; బలమైన సాధారణీకరణ; సంగమ లక్షణం; బలహీన చర్చ్--రోసర్; న్యూమన్ లెమ్మా",
-    "status": "typed_normalization_local_repairs_two_source_proof_gaps_disclosed",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_typed_normalization",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "ఒక తగ్గింపు క్రమం ముగియడం, ప్రతి క్రమం ముగియడం, రెండు ఫలితాలు ఉమ్మడి ఫలితానికి చేరడం వేర్వేరుగా నిలిపాం. మూలంలోని రెండు పూర్తి కాని వాదనలను నిరూపితంగా ప్రకటించలేదు.",
-    "uncertainty": "కట్ స్థాయి, సంగమ లక్షణం నిర్వచనాత్మక పదాలు; మూల సిద్ధాంతానికి పూర్తి స్వతంత్ర formalization ఇంకా లేదు.",
-    "borrowing": "Redex, Church–Rosser and Newman remain explicit technical/name borrowings."
-  }
+    "basis": "పూర్తి స్థిర మూల-తెలుగు జంటను మళ్లీ పోల్చాం. తప్పుడు మొత్తం-పద స్థాయి వాదనను రకాలపై తగ్గింపుసాధ్యత నిరూపణతో మార్చి, ప్రక్షేపణ-కేసు స్థానమార్పుతో సహా స్థానిక సంగమ సందర్భాలను పూరించాం. సున్నా గరిష్ఠం దోష వాదనను ఉపసంహరించాం.",
+    "uncertainty": "కొత్త కానన్ లేదా మానవ ధృవీకరణ లేదు. ప్రస్తుత గణిత వాదన, స్థానిక రకం-సహిత తగ్గింపు పరీక్షలే; స్వతంత్రంగా యాంత్రీకరించిన బలమైన సాధారణీకరణ కర్నెల్, అన్ని ఇతర పరివర్తనాల నిరూపణ, బ్రౌజర్ లేదా TeX అంగీకారం కాదు.",
+    "borrowing": "Redex, Church–Rosser and Newman remain explicit technical/name borrowings.",
+    "historical_semantic_status": "typed_normalization_local_repairs_two_source_proof_gaps_disclosed",
+    "fresh_review_date": "2026-10-15"
+  },
+  "pre_redo_consultation_phase": "సాధారణీకరణ, రెడెక్స్ స్థాయి, ప్రతిస్థాపన, సంగమ లక్షణం, న్యూమన్ వాదనలను పూర్వ లాంబ్డా పదజాలంతో పోల్చి మూల నిరూపణ పరిమితులను విడిగా ప్రకటించాం.",
+  "pre_redo_evidence_limit": "మొత్తం-పద స్థాయి ఆగమనం, బలహీన చర్చ్--రోసర్ సందర్భాల మూల నిరూపణ ఖాళీలు ప్రకటించాం; పూర్తి సాధారణీకరణ/బలమైన సాధారణీకరణ నిరూపణగా ధృవీకరించలేదు. ప్రత్యేక పదాలకు నిర్వచనాత్మక విస్తరణ; TeX దృశ్య తనిఖీ లేదు.",
+  "pre_redo_proof_gap_ids": [
+    "OLTEPTPTYNOR-007",
+    "OLTEPTPTYNOR-009"
+  ],
+  "current_repaired_proof_gap_ids": [
+    "OLTEPTPTYNOR-007",
+    "OLTEPTPTYNOR-009"
+  ]
 }

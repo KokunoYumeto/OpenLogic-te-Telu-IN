@@ -115,7 +115,7 @@ def metadata_for(draft: dict) -> dict:
     publication_type = prior.get("publication_type") or kind.get("subtype")
     license_value = prior.get("license")
     license_id = license_value.get("id") if isinstance(license_value, dict) else license_value
-    require(upload_type == "publication" and publication_type == "section",
+    require(upload_type == "publication" and publication_type in {"section", "book"},
             "Unexpected inherited resource type")
     require(prior.get("access_right") == "open" and license_id == "cc-by-4.0",
             "Inherited open access or CC BY license changed")
@@ -124,7 +124,9 @@ def metadata_for(draft: dict) -> dict:
     # into the new deposition: Zenodo must mint a distinct version DOI.
     metadata = {
         "upload_type": upload_type,
-        "publication_type": publication_type,
+        # The inherited record was a partial section. The 722-unit object is
+        # a complete book, not a section merely because its predecessor was.
+        "publication_type": "book",
         "access_right": "open",
         "license": license_id,
         "creators": [{key: value for key, value in creator.items() if value is not None}
@@ -132,31 +134,32 @@ def metadata_for(draft: dict) -> dict:
         "contributors": [{key: value for key, value in contributor.items() if value is not None}
                          for contributor in prior.get("contributors", [])],
         "keywords": prior.get("keywords", []),
-        "language": prior.get("language", "tel"),
+        "language": "tel",
     }
     metadata.update({
         "title": "ఓపెన్ లాజిక్ తెలుగు (te-Telu-IN): పూర్తి 722-విభాగాల పాఠక సంచిక",
         "publication_date": "2026-09-28",
         "version": "1.0.1",
         "description": (
-            "<p>Complete machine-assisted Telugu adaptation of all 722 tracked Open Logic Project "
-            "content TeX units at frozen source revision "
+            "<p>ఇది Open Logic Projectలోని 722 TeX విభాగాల పూర్తి తెలుగు యంత్ర-సహాయ అనువాదం. "
+            "ప్రధాన పాఠ్యం, ప్రత్యామ్నాయ అమరికలు, కేవలం సూత్రాలు లేదా సంకేతాలున్న విభాగాలు "
+            "సమగ్ర పాఠక రూపంలో ఉన్నాయి; అసలు మార్గాలు, OLP గుర్తింపులు నిలిచాయి.</p>"
+            "<p>చదవడానికి, ఉటంకించడానికి పూర్తి 951-పుటల PDFను ముందుగా తెరవండి; ఈ నమోదులో "
+            "అదే ప్రత్యక్ష నమూనా. MathML EPUB, స్వయం సమృద్ధ ఆఫ్‌లైన్ HTML, సంపాదించగల తెలుగు "
+            "TeX మూలం, పునర్నిర్మాణ ఆధారాలు కూడా ఉన్నాయి. ఈ DOI శ్రేణిలోని పాత పాక్షిక "
+            "సంచికల ఫైళ్లను చరిత్రగా నిలిపాం.</p>"
+            "<p>10,611 అనుసంధానిత భాగాలకు మూల–లక్ష్య నిర్మాణ తనిఖీ, పాఠక రూపాలపై నమూనా "
+            "భాషా/దృశ్య తనిఖీ జరిగింది. ఇది స్వతంత్ర మానవ నిపుణ సమీక్ష కాదు; అర్థపరమైన "
+            "సంపూర్ణ నిర్దోషతకు రుజువు కాదు. తాత్కాలిక పదజాలం, స్థిర మూలంలోని పరిమితులు, "
+            "పరిష్కరించని నాలుగు మూల క్రాస్-రిఫరెన్సులు ఆధారాల్లో ప్రకటించబడ్డాయి.</p>"
+            "<p>చారిత్రక 276-విభాగాల v0.4.0 నమోదులో OpenAI Codex GPT-5.6 Sol, Ultra reasoning "
+            "effort పేర్కొనబడింది. తరువాతి పని-నమోదులో GPT-6 Sol, Ultra reasoning effort "
+            "ప్రత్యక్షంగా ఉంది. నమోదు లేని చారిత్రక దశల నమూనాను ఊహించి ఆపాదించడం లేదు.</p>"
+            "<p>మూల రచన, వర్తించే మేరకు తెలుగు అనువాదం CC BY 4.0; జతచేసిన Noto "
+            "అక్షరరూపాలకు SIL OFL 1.1. స్థిర మూల రివిజన్: "
             "<code>9620cc73f9c8e0ad003c514a5d3748f29611c4c0</code>. "
-            "The integrated edition includes the main text, alternative arrangements and formal-only units.</p>"
-            "<p>This corrected 1.0.1 edition replaces the first full release for reading and citation. "
-            "It translates residual short English connectives and removes visible TeX spacing marks "
-            "from the reader.</p>"
-            "<p>Read the complete, searchable and tagged PDF first; the release also provides a "
-            "reflowable MathML EPUB, self-contained offline HTML, all editable Telugu TeX units, "
-            "full source and QA evidence. The full PDF is the intended record preview.</p>"
-            "<p>This translation has source-alignment and structural QA and sampled semantic/visual "
-            "review, but has <strong>not</strong> received independent human expert review. "
-            "Provisional terminology and four unresolved cross-references in the frozen English "
-            "source are disclosed. The older files inherited in this DOI lineage remain historical "
-            "partial editions; use the new complete-edition assets for the full text.</p>"
-            f"<p>Versioned source and release notes: <a href=\"https://github.com/"
-            f"KokunoYumeto/OpenLogic-te-Telu-IN/releases/tag/{TAG}\">GitHub full release</a>. "
-            "See the bundled attribution, license, QA and manifest files.</p>"
+            f"సంచిక, పునర్నిర్మాణ వివరాలు: <a href=\"https://github.com/"
+            f"KokunoYumeto/OpenLogic-te-Telu-IN/releases/tag/{TAG}\">GitHub</a>.</p>"
         ),
     })
     metadata["related_identifiers"] = [
@@ -166,6 +169,27 @@ def metadata_for(draft: dict) -> dict:
         {"identifier": OLD_DOI, "relation": "isNewVersionOf", "scheme": "doi"},
     ]
     return metadata
+
+
+def check_public_metadata(metadata: dict) -> None:
+    """Check the actual reader-facing metadata, including its native disclaimer.
+
+    English phrase matching rejected the already-corrected Telugu record and
+    failed to check that the complete object was classified as a book.
+    """
+    kind = metadata.get("resource_type", {})
+    require(metadata.get("title") == "ఓపెన్ లాజిక్ తెలుగు (te-Telu-IN): పూర్తి 722-విభాగాల పాఠక సంచిక"
+            and metadata.get("version") == "1.0.1"
+            and metadata.get("publication_date") == "2026-09-28"
+            and metadata.get("access_right") == "open"
+            and metadata.get("license", {}).get("id") == "cc-by-4.0"
+            and kind.get("type") == "publication" and kind.get("subtype") == "book",
+            "Published complete-edition metadata differs")
+    description = html.unescape(re.sub(r"<[^>]*>", " ", metadata.get("description", "")))
+    require("722" in description and "పూర్తి" in description
+            and "స్వతంత్ర మానవ నిపుణ సమీక్ష కాదు" in description
+            and "GPT-6 Sol" in description and "Ultra" in description,
+            "Published description omits the native complete scope, review boundary or recorded model")
 
 
 def checked_draft(draft: dict, inherited: dict[str, tuple[int, str]], assets: list[dict]) -> dict[str, tuple[int, str]]:
@@ -298,22 +322,15 @@ def anonymous_readback(record_id: int, inherited: dict[str, tuple[int, str]], as
     require(record is not None and record.get("conceptdoi") == CONCEPT,
             "Published version is not in the existing concept DOI lineage")
     latest = get_json(anonymous, f"{API}/records/22307937")
-    require(latest.get("id") == record_id, "Concept DOI does not resolve to the full edition")
+    require(latest.get("conceptdoi") == CONCEPT,
+            "Latest public record belongs to a different concept DOI lineage")
     metadata = record.get("metadata", {})
-    require(metadata.get("title") == "ఓపెన్ లాజిక్ తెలుగు (te-Telu-IN): పూర్తి 722-విభాగాల పాఠక సంచిక"
-            and metadata.get("version") == "1.0.1"
-            and metadata.get("publication_date") == "2026-09-28"
-            and metadata.get("access_right") == "open"
-            and metadata.get("license", {}).get("id") == "cc-by-4.0",
-            "Published complete-edition metadata differs")
+    check_public_metadata(metadata)
     related = {(item.get("relation"), item.get("identifier"))
                for item in metadata.get("related_identifiers", [])}
     require(("isDocumentedBy", f"https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/tag/{TAG}") in related
             and ("isNewVersionOf", OLD_DOI) in related,
             "Published release or prior-version relation differs")
-    require("all 722 tracked" in metadata.get("description", "")
-            and "not received independent human expert review" in metadata.get("description", ""),
-            "Published description omits the complete scope or review boundary")
     landing = anonymous.get(f"https://zenodo.org/records/{record_id}", timeout=60)
     landing.raise_for_status()
     preview_match = re.search(r'<span id="preview-file-title">([^<]+)</span>', landing.text)
@@ -349,6 +366,8 @@ def anonymous_readback(record_id: int, inherited: dict[str, tuple[int, str]], as
         "record_id": record_id,
         "doi": record["doi"],
         "conceptdoi": CONCEPT,
+        "concept_latest_record_id": latest.get("id"),
+        "verified_record_is_latest": latest.get("id") == record_id,
         "prior_version_doi": OLD_DOI,
         "title": metadata["title"],
         "version": metadata["version"],

@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/introduction.tex",
   "blocks": 14,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -33,21 +34,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "సహజ నిగమనం, ప్రవేశ/తొలగింపు నియమాలు, ఉపపత్తి విసర్జన, గెంట్జెన్/యాష్కోవ్‌స్కీ భేదం, సీక్వెంట్ రూపం, రెండు మూల సవరణలను స్థిర మూలంతో పోల్చాం.",
-  "evidence_limit": "సహజ నిగమనం, విసర్జన పదరూపాలు భావపారదర్శక ఎంపికలు; ప్రత్యక్ష నిఘంటు ఆధారం పరిమితం. చారిత్రక వివరాలను స్వతంత్రంగా పరిశోధించలేదు; TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "సహజ నిగమనం పరిచయాన్ని స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం; షరతు ప్రవేశ నిగమన సవరణను నిలిపి, పెట్టెలో Bనే మొదటి చివరి వరుసలు అన్న ఆధారం లేని మూల దోష వాదనను ఉపసంహరించాం. శీర్షిక వ్యాఖ్యలు, తార్కిక సంకేత పరిధి, విడివిడి సూత్రాల పదబంధం సరిచేశాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. స్థిర మూలం, స్థానిక నిరూపణ నిర్మాణం, నమోదైన పరిమిత సాక్ష్యాల ఆధారంగా చేసిన తాజా ఏజెంట్ సమీక్ష మాత్రమే; పూర్తి ప్రథమ క్రమ నిరూపణ కర్నెల్, బ్రౌజర్ దృశ్య అంగీకారం, విజయవంతమైన TeX కంపైల్ కాదు.",
   "term_decision": {
     "term_id": "TE-T353",
     "source_term": "natural deduction; introduction and elimination rules; discharge of assumptions",
     "telugu": "సహజ నిగమనం; ప్రవేశ, తొలగింపు నియమాలు; ఉపపత్తుల విసర్జన",
-    "status": "natural_deduction_introduction_two_source_repairs_disclosed",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_intro_one_repair_retained_box_claim_withdrawn",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "జంట నిగమన నియమాలు, గెంట్జెన్/యాష్కోవ్‌స్కీ వ్యవస్థల వివరణ, ఉపపత్తుల విసర్జన, N1/N2 భేదం నిలిచాయి; రెండు స్థానిక మూల లోపాలు ప్రకటితంగా సరిచేశాం.",
+    "basis": "సహజ నిగమనం పరిచయాన్ని స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం; షరతు ప్రవేశ నిగమన సవరణను నిలిపి, పెట్టెలో Bనే మొదటి చివరి వరుసలు అన్న ఆధారం లేని మూల దోష వాదనను ఉపసంహరించాం. శీర్షిక వ్యాఖ్యలు, తార్కిక సంకేత పరిధి, విడివిడి సూత్రాల పదబంధం సరిచేశాం.",
     "uncertainty": "సహజ నిగమనం సాంకేతిక తెలుగు రూపం భావానువాదం; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం.",
-    "borrowing": "Gentzen, Jaśkowski and N1/N2 system labels remain source-identifying."
-  }
+    "borrowing": "Gentzen, Jaśkowski and N1/N2 system labels remain source-identifying.",
+    "historical_semantic_status": "natural_deduction_introduction_two_source_repairs_disclosed",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "సహజ నిగమనం, ప్రవేశ/తొలగింపు నియమాలు, ఉపపత్తి విసర్జన, గెంట్జెన్/యాష్కోవ్‌స్కీ భేదం, సీక్వెంట్ రూపం, రెండు మూల సవరణలను స్థిర మూలంతో పోల్చాం.",
+  "pre_redo_evidence_limit": "సహజ నిగమనం, విసర్జన పదరూపాలు భావపారదర్శక ఎంపికలు; ప్రత్యక్ష నిఘంటు ఆధారం పరిమితం. చారిత్రక వివరాలను స్వతంత్రంగా పరిశోధించలేదు; TeX దృశ్య తనిఖీ లేదు."
 }

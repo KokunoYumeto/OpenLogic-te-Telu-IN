@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/natural-deduction/rules-proofs.tex",
   "blocks": 20,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -22,6 +23,9 @@
     19
   ],
   "corrections_by_block": {
+    "9": [
+      "OLTEPTNATRPR-006"
+    ],
     "12": [
       "OLTEPTNATRPR-001"
     ],
@@ -45,21 +49,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "N1 నిగమన నియమాల ముఖ్య/ఉప పూర్వపక్షాలు, విసర్జన గుర్తులు, ఐగెన్ చరరాశి, నిరూపణ ఆగమన నిర్వచనం, ఎత్తు ఉదాహరణను స్థిర మూలంతో పోల్చాం; ఐదు మూల లోపాలు పక్కనే ప్రకటించాం.",
-  "evidence_limit": "పూర్వపక్షం, విసర్జన, ఉపనిరూపణ పదాలు భావపారదర్శక రూపాలు; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. వృక్షాల క్రమం, సంకేతాలు యథాశక్తి పోల్చినా స్వతంత్ర formal proof లేదా TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "నియమాలు, నిరూపణల పూర్తి జంటను స్థిర మూలంతో మళ్లీ పోల్చాం. సూత్ర వృక్షం, మూడో పూర్వపక్షం, N1 పట్టిక పేరు, ఎత్తు లెక్క సవరణలు నిలిపాం. గుర్తు-పరిధి దోష వాదనను ఉపసంహరించి, సూత్రమే ఉపనిరూపణ కాదన్న వాదనను తొలగించాం. విసర్జన జరగని నిగమనం గుర్తును వాక్యంతో సరిపోల్చాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. స్థిర మూల జంట, స్థానిక గుర్తు/సందర్భ/ఎత్తు సాక్ష్యాల తాజా ఏజెంట్ సమీక్ష మాత్రమే; పూర్తి ప్రథమ క్రమ నిరూపణ కర్నెల్, అన్ని సాధన సందర్భాల పరిష్కారం లేదా బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T358",
     "source_term": "major/minor premise; discharge label; open assumption; proof height",
     "telugu": "ముఖ్య/ఉప పూర్వపక్షం; విసర్జన గుర్తు; తెరిచి ఉన్న ఉపపత్తి; నిరూపణ ఎత్తు",
-    "status": "N1_rules_proofs_five_source_repairs_disclosed",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_proof_height_retained_label_claim_withdrawn_vacuous_display_reconciled",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "నియమ వృక్షాలు, ప్రధాన సూత్రం, విసర్జన ప్రక్రియ, నిరూపణ నిర్మాణం, ఎత్తు లెక్క నిలిచాయి; ఐదు స్థానిక మూల లోపాలు సరిచేసి ప్రకటించాం.",
+    "basis": "నియమాలు, నిరూపణల పూర్తి జంటను స్థిర మూలంతో మళ్లీ పోల్చాం. సూత్ర వృక్షం, మూడో పూర్వపక్షం, N1 పట్టిక పేరు, ఎత్తు లెక్క సవరణలు నిలిపాం. గుర్తు-పరిధి దోష వాదనను ఉపసంహరించి, సూత్రమే ఉపనిరూపణ కాదన్న వాదనను తొలగించాం. విసర్జన జరగని నిగమనం గుర్తును వాక్యంతో సరిపోల్చాం.",
     "uncertainty": "పూర్వపక్షం, ఉపనిరూపణ రూపాలు సందర్భానుసార భావానువాదాలు; పూర్తిస్థాయి formal proof ధృవీకరణ జరగలేదు.",
-    "borrowing": "N1c/N1i, labelled proof-tree syntax, A/B/C and delta identifiers remain source-identifying."
-  }
+    "borrowing": "N1c/N1i, labelled proof-tree syntax, A/B/C and delta identifiers remain source-identifying.",
+    "historical_semantic_status": "N1_rules_proofs_five_source_repairs_disclosed",
+    "fresh_review_date": "2026-10-01"
+  },
+  "pre_redo_consultation_phase": "N1 నిగమన నియమాల ముఖ్య/ఉప పూర్వపక్షాలు, విసర్జన గుర్తులు, ఐగెన్ చరరాశి, నిరూపణ ఆగమన నిర్వచనం, ఎత్తు ఉదాహరణను స్థిర మూలంతో పోల్చాం; ఐదు మూల లోపాలు పక్కనే ప్రకటించాం.",
+  "pre_redo_evidence_limit": "పూర్వపక్షం, విసర్జన, ఉపనిరూపణ పదాలు భావపారదర్శక రూపాలు; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. వృక్షాల క్రమం, సంకేతాలు యథాశక్తి పోల్చినా స్వతంత్ర formal proof లేదా TeX దృశ్య తనిఖీ లేదు."
 }

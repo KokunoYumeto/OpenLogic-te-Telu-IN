@@ -5,12 +5,39 @@
   "unit_order": 601,
   "source_path": "content/methods/methods.tex",
   "blocks": 9,
-  "linguistic_blocks": [4,5],
+  "linguistic_blocks": [
+    1,
+    4,
+    5
+  ],
   "previous_segments": 8883,
   "previous_terms": 290,
   "expected_corrections": 522,
-  "canon_default": ["TE-P004", "TE-P018"],
-  "consultation_phase": "పద్ధతులు భాగం స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ పదం, స్థానిక సిద్ధాంత/తర్క వాడుక పోల్చాం; పాఠక భాగ శీర్షిక, సంపాదక వర్ణన, రెండు అధ్యాయ దిగుమతులు తనిఖీ చేశాం.",
-  "evidence_limit": "పద్ధతిశాస్త్రం ప్రత్యేక తాత్త్విక పదానికి ప్రత్యక్ష స్థానిక సాక్షి లేదు; సాధారణ పద్ధతి, నిరూపణ వాడుక ఆధారమైంది. సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T291","source_term":"Methods; proof methods; induction (part title and editorial)","telugu":"పద్ధతులు; నిరూపణ పద్ధతులు; ఆగమనం","status":"methods_part_heading_editorial_and_imports_source_controlled","passages":["TE-P004","TE-P018"],"basis":"పాఠక భాగ శీర్షికతో పాటు నిరూపణలు, ఆగమనం అధ్యాయాల ప్రస్తుత స్థితి మరియు అదనపు విభాగాల ప్రణాళికను వేరుగా నిలిపాం.","uncertainty":"పద్ధతిశాస్త్రం, ఆగమనం ప్రత్యేక పదాల ప్రత్యక్ష సాక్షి పరిమితం; పూర్వ అనువాద నిర్ణయాలు, మూల విభాగ నిర్మాణం ఆధారం.","borrowing":"TeX part identifier, imports and end hook remain unchanged."}
+  "canon_default": [
+    "TE-P004",
+    "TE-P018"
+  ],
+  "consultation_phase": "2026-10-01 తాజా ఏజెంట్ అర్థ సమీక్ష: భాగ శీర్షిక, సంపాదక వివరణలో ప్రస్తుత రెండు అధ్యాయాలు మరియు భవిష్య ప్రణాళిక భేదం, రెండు దిగుమతులు, చివరి హుక్ పూర్తిగా పోల్చాం.",
+  "evidence_limit": "స్థిర ఆంగ్ల మూలం, ప్రస్తుత తెలుగు లక్ష్యం పూర్తిగా చదివి పోల్చాం. పూర్వ స్థానిక సాక్షుల నమోదు, వాటి పరిమితులనే వాడాం; కొత్త స్థానిక సాక్షి పుటను లేదా స్వతంత్ర మానవ నిపుణ సమ్మతిని ప్రకటించలేదు. నిర్మాణ పరీక్ష గణిత నిరూపణకు ప్రత్యామ్నాయం కాదు; TeX, బ్రౌజర్ దృశ్య నిర్ధారణ వేరు.",
+  "term_decision": {
+    "term_id": "TE-T291",
+    "source_term": "Methods; proof methods; induction (part title and editorial)",
+    "telugu": "పద్ధతులు; నిరూపణ పద్ధతులు; ఆగమనం",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_source_controlled_native_register_partly_attested",
+    "passages": [
+      "TE-P004",
+      "TE-P018"
+    ],
+    "basis": "2026-10-01 పూర్తి మూల–లక్ష్య పోలిక. భాగ శీర్షిక, సంపాదక వివరణలో ప్రస్తుత రెండు అధ్యాయాలు మరియు భవిష్య ప్రణాళిక భేదం, రెండు దిగుమతులు, చివరి హుక్ పూర్తిగా పోల్చాం. పాఠక భాగ శీర్షికతో పాటు నిరూపణలు, ఆగమనం అధ్యాయాల ప్రస్తుత స్థితి మరియు అదనపు విభాగాల ప్రణాళికను వేరుగా నిలిపాం.",
+    "uncertainty": "పూర్వ స్థానిక పద సాక్షుల పరిమితులు అలాగే ఉన్నాయి; కొత్త స్థానిక పుట లేదా మానవ నిపుణ సమ్మతి లేదు. పద్ధతిశాస్త్రం, ఆగమనం ప్రత్యేక పదాల ప్రత్యక్ష సాక్షి పరిమితం; పూర్వ అనువాద నిర్ణయాలు, మూల విభాగ నిర్మాణం ఆధారం.",
+    "borrowing": "TeX part identifier, imports and end hook remain unchanged.",
+    "historical_status": "methods_part_heading_editorial_and_imports_source_controlled",
+    "historical_basis": "పాఠక భాగ శీర్షికతో పాటు నిరూపణలు, ఆగమనం అధ్యాయాల ప్రస్తుత స్థితి మరియు అదనపు విభాగాల ప్రణాళికను వేరుగా నిలిపాం.",
+    "historical_uncertainty": "పద్ధతిశాస్త్రం, ఆగమనం ప్రత్యేక పదాల ప్రత్యక్ష సాక్షి పరిమితం; పూర్వ అనువాద నిర్ణయాలు, మూల విభాగ నిర్మాణం ఆధారం.",
+    "fresh_review_date": "2026-10-01",
+    "fresh_review_path": "evidence/SOL6-REDO-METHODS-PROOFS-REVIEW.md"
+  },
+  "historical_consultation_phase": "పద్ధతులు భాగం స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ పదం, స్థానిక సిద్ధాంత/తర్క వాడుక పోల్చాం; పాఠక భాగ శీర్షిక, సంపాదక వర్ణన, రెండు అధ్యాయ దిగుమతులు తనిఖీ చేశాం.",
+  "historical_evidence_limit": "పద్ధతిశాస్త్రం ప్రత్యేక తాత్త్విక పదానికి ప్రత్యక్ష స్థానిక సాక్షి లేదు; సాధారణ పద్ధతి, నిరూపణ వాడుక ఆధారమైంది. సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
+  "corrections_by_block": {}
 }

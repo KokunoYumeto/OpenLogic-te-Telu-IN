@@ -1,6 +1,6 @@
 # Start here: Telugu translation decisions
 
-Status: **complete reader coverage — 722 of 722 source units translated**. The canonical register currently contains **1117 decisions** (412 terminology/sense decisions and 705 source-correction decisions) with **2446 concrete occurrences**.
+Status: **complete reader coverage — 722 of 722 source units translated**. The canonical register currently contains **1227 decisions** (412 terminology/sense decisions and 815 source-correction decisions) with **2623 concrete occurrences**.
 
 Use these views:
 

@@ -20,7 +20,7 @@ $receipt = [ordered]@{
     schema = 'openlogic-te-cumulative-pdf-build/1'
     started_utc = [DateTime]::UtcNow.ToString('o')
     mutex = 'Global\InterlanguageTeXSlotV1'
-    timeout_ms = 30000
+    timeout_ms = 0
     acquired = $false
     abandoned_recovery = $false
     commands = @()
@@ -45,7 +45,8 @@ function Invoke-CapturedProcess {
 }
 
 try {
-    try { $held = $mutex.WaitOne(30000) }
+    # One nonblocking attempt; a busy compiler slot never suspends translation.
+    try { $held = $mutex.WaitOne(0) }
     catch [Threading.AbandonedMutexException] { $held = $true; $receipt.abandoned_recovery = $true }
     $receipt.acquired = $held
     if (-not $held) { $receipt.status = 'slot_busy'; throw 'TeX slot occupied; no process launched.' }

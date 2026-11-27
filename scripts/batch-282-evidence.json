@@ -5,12 +5,42 @@
   "unit_order": 633,
   "source_path": "content/history/set-theory/set-theory.tex",
   "blocks": 7,
-  "linguistic_blocks": [4,5],
+  "linguistic_blocks": [
+    1,
+    4,
+    5
+  ],
   "previous_segments": 9341,
   "previous_terms": 322,
   "expected_corrections": 532,
-  "canon_default": ["TE-P002", "TE-P003", "TE-P008"],
-  "consultation_phase": "సమితి సిద్ధాంతపు చరిత్ర అధ్యాయ డ్రైవర్ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ సమితి సిద్ధాంతం/చరిత్ర పదాలు, స్థానిక సమితి సాక్షి పోల్చాం; సంపాదకీయ మూల క్రెడిట్, ఆరు దిగుమతి మార్గాలు తనిఖీ చేశాం.",
-  "evidence_limit": "స్థానిక సాక్షి సమితి/తర్క నేపథ్యం మాత్రమే; టిమ్ బటన్ రచన చారిత్రక క్రెడిట్ మూల పాఠ్యం ఆధారితం. TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T323","source_term":"History and Mythology of Set Theory; historical prelude","telugu":"సమితి సిద్ధాంతపు చరిత్ర మరియు పురాణాలు; చారిత్రక ఉపోద్ఘాతం","status":"editorial_attribution_and_six_imports_preserved","passages":["TE-P002","TE-P003","TE-P008"],"basis":"అధ్యాయ శీర్షిక, టిమ్ బటన్ ఓపెన్ సెట్ థియరీ పాఠ్యానికి సంపాదకీయ క్రెడిట్ తెలుగులో; ఆరు దిగుమతుల క్రమం, సంకేతాలు యథాతథం.","uncertainty":"పురాణాలు అనే శీర్షిక మూల mythology పదానికి అనుగుణం; పాఠ్య క్రెడిట్ బాహ్యంగా ధృవీకరించలేదు.","borrowing":"Tim Button and Open Set Theory are source-identifying names; import paths remain unchanged."}
+  "canon_default": [
+    "TE-P002",
+    "TE-P003",
+    "TE-P008"
+  ],
+  "consultation_phase": "2026 అక్టోబరు 1న పూర్తి స్థిర మూలం–తెలుగు లక్ష్య జతను తాజాగా మళ్లీ చదివిన ఏజెంట్ సమీక్ష. కొత్త స్వతంత్ర తెలుగు కానన్ సంప్రదింపు కాదు. అధ్యాయాన్ని పూర్తిగా మళ్లీ చదివాం; ఇక్కడ mythology అనేది చరిత్ర గురించి ఏర్పడిన అపోహలు, మత పురాణాలు కాదు. శీర్షికను సరిచేసి, సంపాదకీయ క్రెడిట్‌, ఆరు దిగుమతుల క్రమం నిలిపాం.",
+  "evidence_limit": "పూర్వ స్థానిక కానన్ సూచనలు చారిత్రక భాషా నేపథ్యం మాత్రమే; ఈ తాజా సమీక్ష కొత్త స్థానిక ప్రత్యక్ష సాక్ష్యం లేదా మానవ ధృవీకరణ కాదు. TeX విజయవంతమైన సంకలనం, బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T323",
+    "source_term": "History and Mythology of Set Theory; historical prelude",
+    "telugu": "సమితి సిద్ధాంతపు చరిత్ర మరియు అపోహలు; చారిత్రక ఉపోద్ఘాతం",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P002",
+      "TE-P003",
+      "TE-P008"
+    ],
+    "basis": "అధ్యాయాన్ని పూర్తిగా మళ్లీ చదివాం; ఇక్కడ mythology అనేది చరిత్ర గురించి ఏర్పడిన అపోహలు, మత పురాణాలు కాదు. శీర్షికను సరిచేసి, సంపాదకీయ క్రెడిట్‌, ఆరు దిగుమతుల క్రమం నిలిపాం.",
+    "uncertainty": "పూర్వ స్థానిక కానన్ సూచనలు చారిత్రక భాషా నేపథ్యం మాత్రమే; ఈ తాజా సమీక్ష కొత్త స్థానిక ప్రత్యక్ష సాక్ష్యం లేదా మానవ ధృవీకరణ కాదు. TeX విజయవంతమైన సంకలనం, బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+    "borrowing": "వ్యక్తుల పేర్లు, అసలు ఉటంకింపు భాష, ఉదహరణ గుర్తింపులు, రక్షిత చిత్ర నిర్దేశాంకాలు, సూచన సంకేతాలు మూలాన్ని గుర్తించే అంశాలుగా నిలిచాయి; ప్రకటిత సవరణలు తప్ప గణిత సంకేతాలు మారలేదు.",
+    "historical_telugu": "సమితి సిద్ధాంతపు చరిత్ర మరియు పురాణాలు; చారిత్రక ఉపోద్ఘాతం",
+    "historical_status": "editorial_attribution_and_six_imports_preserved",
+    "historical_basis": "అధ్యాయ శీర్షిక, టిమ్ బటన్ ఓపెన్ సెట్ థియరీ పాఠ్యానికి సంపాదకీయ క్రెడిట్ తెలుగులో; ఆరు దిగుమతుల క్రమం, సంకేతాలు యథాతథం.",
+    "historical_uncertainty": "పురాణాలు అనే శీర్షిక మూల mythology పదానికి అనుగుణం; పాఠ్య క్రెడిట్ బాహ్యంగా ధృవీకరించలేదు.",
+    "historical_borrowing": "Tim Button and Open Set Theory are source-identifying names; import paths remain unchanged.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "సమితి సిద్ధాంతపు చరిత్ర అధ్యాయ డ్రైవర్ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ సమితి సిద్ధాంతం/చరిత్ర పదాలు, స్థానిక సమితి సాక్షి పోల్చాం; సంపాదకీయ మూల క్రెడిట్, ఆరు దిగుమతి మార్గాలు తనిఖీ చేశాం.",
+  "historical_evidence_limit": "స్థానిక సాక్షి సమితి/తర్క నేపథ్యం మాత్రమే; టిమ్ బటన్ రచన చారిత్రక క్రెడిట్ మూల పాఠ్యం ఆధారితం. TeX దృశ్య తనిఖీ లేదు.",
+  "review_path": "evidence/SOL6-REDO-HISTORY-SET-THEORY-REVIEW.md"
 }

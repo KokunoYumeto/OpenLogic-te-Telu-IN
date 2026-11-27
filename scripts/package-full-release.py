@@ -42,7 +42,8 @@ def accepted(path: str, status: str = "COMPLETE_PASS") -> dict:
 
 
 def zip_entries(target: Path, entries: list[tuple[str, bytes]]) -> None:
-    with zipfile.ZipFile(target, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
+    buffer = io.BytesIO()
+    with zipfile.ZipFile(buffer, "w", compression=zipfile.ZIP_DEFLATED, compresslevel=9) as archive:
         for name, data in sorted(entries):
             normalized = PurePosixPath(name)
             require(not normalized.is_absolute() and ".." not in normalized.parts, f"Unsafe archive path: {name}")
@@ -50,6 +51,29 @@ def zip_entries(target: Path, entries: list[tuple[str, bytes]]) -> None:
             info.compress_type = zipfile.ZIP_DEFLATED
             info.external_attr = 0o100644 << 16
             archive.writestr(info, data, compress_type=zipfile.ZIP_DEFLATED, compresslevel=9)
+    payload = buffer.getvalue()
+    if target.exists():
+        require(digest(target) == hashlib.sha256(payload).hexdigest(),
+                f"Refusing to overwrite changed versioned archive: {target.name}")
+        return
+    # Exclusive creation also refuses an archive appearing after the check.
+    with target.open("xb") as output:
+        output.write(payload)
+
+
+def verify_reader_bindings(html_sha: str, epub: dict, pdf: dict, html_qa_sha: str) -> None:
+    require(epub.get("source_html_sha256") == html_sha,
+            "Accepted EPUB was built from a different HTML reader")
+    require(pdf.get("source_html_qa_sha256") == html_qa_sha,
+            "Accepted PDF was checked against a different HTML QA receipt")
+
+
+def verify_existing_release_identity(commit: str) -> None:
+    manifest_path = OUT / f"release-manifest-{TAG}.json"
+    if manifest_path.exists():
+        existing = json.loads(manifest_path.read_text(encoding="utf-8"))
+        require(existing.get("repository_commit") == commit,
+                "This version already belongs to another commit; its assets are immutable")
 
 
 def put_versioned(path: Path, source: Path) -> None:
@@ -67,6 +91,7 @@ def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     require(not git("status", "--porcelain"), "Commit all release sources before packaging")
     commit = git("rev-parse", "HEAD")
+    verify_existing_release_identity(commit)
     source_manifest = [json.loads(line) for line in (ROOT / "evidence" / "SOURCE_MANIFEST.jsonl").read_text(encoding="utf-8").splitlines() if line]
     require(len(source_manifest) == 722, "The frozen source manifest is not complete")
     require({item["order"] for item in source_manifest} == set(range(1, 723)), "Source unit order is incomplete")
@@ -83,9 +108,16 @@ def main() -> None:
     pdf = accepted("evidence/FULL-PDF-STRUCTURAL-QA.json", "structural_pass_visual_pending")
     visual = accepted("evidence/FULL-PDF-VISUAL-QA.json")
     language = accepted("evidence/FULL-READER-LANGUAGE-TRIAGE.json")
+    math_prose = accepted("evidence/FULL-MATH-PROSE-QA.json")
     decisions = accepted("evidence/TRANSLATION_DECISION_QA.json", "pass")
+    html_sha = next(item["sha256"] for item in html["files"] if item["name"] == "index.html")
+    verify_reader_bindings(html_sha, epub, pdf, digest(ROOT / "evidence/FULL-HTML-QA.json"))
     require(html["units"] == epub["units"] == decisions["coverage"]["reader_units"] == 722, "Reader or decision coverage differs")
     require(token_headings["html_sha256"] == next(item["sha256"] for item in html["files"] if item["name"] == "index.html"), "Token-heading audit covers different HTML")
+    require(math_prose["html_sha256"] == token_headings["html_sha256"]
+            and math_prose["units"] == 722 and math_prose["complete_unit_coverage"]
+            and not math_prose["flags"] and language.get("math_prose_flags") == 0,
+            "Math prose was not checked against the accepted full reader")
     require(epub["epubcheck"]["errors"] == epub["epubcheck"]["warnings"] == 0, "EPUBCheck is not clean")
     require(pdf["pages"] == visual["pages"] and pdf["sha256"] == visual["pdf_sha256"], "PDF visual review does not bind the accepted PDF")
     require(not pdf["orphan_unit_labels"] and not pdf["empty_pages"], "PDF has a pagination defect")

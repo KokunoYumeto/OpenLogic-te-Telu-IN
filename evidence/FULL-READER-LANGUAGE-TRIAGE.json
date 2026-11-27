@@ -1,8 +1,11 @@
 {
   "schema": "openlogic-te-language-triage/1",
-  "scope": "all 722 Telugu faces; English disclosure and MathML excluded",
-  "blocks_examined": 12949,
+  "html_sha256": "a06aa205ee80ca2d13639f6808f6f2ee26f2d35eb675876e8530f9e9678b4040",
+  "html_bytes": 36624851,
+  "scope": "all 722 Telugu faces; English disclosure and mathematical symbols excluded; MathML mtext prose checked separately",
+  "blocks_examined": 12608,
   "likely_untranslated_prose": [],
   "status": "COMPLETE_PASS",
-  "note": "Heuristic triage only, including short English connectives outside MathML; a pass does not establish semantic adequacy."
+  "math_prose_flags": 0,
+  "note": "Heuristic triage only, including English connective prose inside and outside MathML; a pass does not establish semantic adequacy."
 }

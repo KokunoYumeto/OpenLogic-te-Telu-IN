@@ -5,26 +5,65 @@
   "unit_order": 684,
   "source_path": "content/proof-theory/proof-search/tableaux.tex",
   "blocks": 17,
-  "linguistic_blocks": [5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16],
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
   "corrections_by_block": {
-    "7": ["OLTEPTPSTAB-001"],
-    "11": ["OLTEPTPSTAB-002"],
-    "15": ["OLTEPTPSTAB-003"]
+    "7": [
+      "OLTEPTPSTAB-001"
+    ],
+    "11": [
+      "OLTEPTPSTAB-002"
+    ],
+    "13": [
+      "OLTEPTPSTAB-004"
+    ],
+    "15": [
+      "OLTEPTPSTAB-003"
+    ],
+    "16": [
+      "OLTEPTPSTAB-005"
+    ]
   },
   "previous_segments": 10113,
   "previous_terms": 373,
   "expected_corrections": 627,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "చిహ్నిత టాబ్లోలు, శాఖ విస్తరణ, మూసుకున్న శాఖ, పునర్వినియోగ పరిమాణ సూత్రాల ఘటనలు, సీక్వెంట్ అనువాదాన్ని మునుపటి టాబ్లో పదజాలంతో పోల్చాం; మూడు లోపాలు ప్రకటించాం.",
-  "evidence_limit": "రెండు ఉదాహరణ వృక్షాలు మూలానుసారం నిలిచాయి; పూర్తి అల్గోరిథం అమలు పరీక్ష, TeX దృశ్య తనిఖీ ఇంకా లేదు.",
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "పూర్తి మూల-తెలుగు జంటను మళ్లీ పోల్చాం. అన్వేషణలో అర్హమైన సూత్రాల ఎంపిక, స్థిరాంకాలు, పద నమూనా, చిహ్నిత నియమాలు, మూసుకున్న శాఖల G3c మార్పిడి పరిధులను పక్క విభాగాలతో తనిఖీ చేశాం.",
+  "evidence_limit": "కొత్త కానన్ లేదా మానవ ధృవీకరణ లేదు. స్థానిక రకం-సహిత నియమ, సందర్భ, సముచిత ఎంపిక పరీక్షలే; పూర్తి మొదటి-క్రమ కర్నెల్, అభ్యాస పరిష్కారం, బ్రౌజర్ లేదా TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T374",
     "source_term": "signed tableau; semantic tableau; closed branch; truth tree",
     "telugu": "చిహ్నిత టాబ్లో; అర్థవిచార టాబ్లో; మూసుకున్న శాఖ; సత్య వృక్షం",
-    "status": "tableaux_three_disclosed_source_repairs",
-    "passages": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-    "basis": "సత్య/అసత్య చిహ్నాలు, విస్తరణ-శాఖ విభజన, శాఖ మూసుకోవడం, నమూనా అన్వేషణ, G3c అనువాదం భావాలను వేరు చేశాం.",
-    "uncertainty": "టాబ్లో లిప్యంతరీకరణను కొనసాగించాం; అర్థవిచార పదానికి ప్రత్యేక ప్రమాణిత పదసూచి సాక్ష్యం పరిమితం.",
-    "borrowing": "Tableau/Tc/G3c and signed-formula notation remain explicit borrowings."
-  }
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_proof_search",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "పూర్తి మూల-తెలుగు జంటను మళ్లీ పోల్చాం. అన్వేషణలో అర్హమైన సూత్రాల ఎంపిక, స్థిరాంకాలు, పద నమూనా, చిహ్నిత నియమాలు, మూసుకున్న శాఖల G3c మార్పిడి పరిధులను పక్క విభాగాలతో తనిఖీ చేశాం.",
+    "uncertainty": "కొత్త కానన్ లేదా మానవ ధృవీకరణ లేదు. స్థానిక రకం-సహిత నియమ, సందర్భ, సముచిత ఎంపిక పరీక్షలే; పూర్తి మొదటి-క్రమ కర్నెల్, అభ్యాస పరిష్కారం, బ్రౌజర్ లేదా TeX అంగీకారం కాదు.",
+    "borrowing": "Tableau/Tc/G3c and signed-formula notation remain explicit borrowings.",
+    "historical_semantic_status": "tableaux_three_disclosed_source_repairs",
+    "fresh_review_date": "2026-10-15"
+  },
+  "pre_redo_consultation_phase": "చిహ్నిత టాబ్లోలు, శాఖ విస్తరణ, మూసుకున్న శాఖ, పునర్వినియోగ పరిమాణ సూత్రాల ఘటనలు, సీక్వెంట్ అనువాదాన్ని మునుపటి టాబ్లో పదజాలంతో పోల్చాం; మూడు లోపాలు ప్రకటించాం.",
+  "pre_redo_evidence_limit": "రెండు ఉదాహరణ వృక్షాలు మూలానుసారం నిలిచాయి; పూర్తి అల్గోరిథం అమలు పరీక్ష, TeX దృశ్య తనిఖీ ఇంకా లేదు."
 }

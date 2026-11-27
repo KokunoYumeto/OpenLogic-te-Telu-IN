@@ -5,13 +5,52 @@
   "unit_order": 599,
   "source_path": "content/set-theory/choice/banach.tex",
   "blocks": 12,
-  "linguistic_blocks": [3,4,5,6,7,8,9,10,11],
-  "corrections_by_block": {"9": ["OLTESTCHOICEBANACH-001"]},
+  "linguistic_blocks": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "corrections_by_block": {
+    "9": [
+      "OLTESTCHOICEBANACH-001"
+    ]
+  },
   "previous_segments": 8834,
   "previous_terms": 288,
   "expected_corrections": 517,
-  "canon_default": ["TE-P004", "TE-P005", "TE-P008", "TE-P018"],
-  "consultation_phase": "బనాక్--టార్స్కీ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ ఎంపిక/బాహ్య సమర్థన/ఘనపరిమాణ పదాలు, స్థానిక గణిత/తర్క సాక్షులు పోల్చాం; ఘన గోళ విభజన, కొలవలేని ముక్కలు, మూడు పోలికలు, భౌతిక పదార్థంతో సూత్ర భేదం తనిఖీ చేశాం.",
-  "evidence_limit": "కొలవదగిన ప్రత్యేక పదానికి ప్రత్యక్ష సాక్షి లేదు; మూల ఘనపరిమాణ వాదన నియంత్రించింది. టాంజెంట్ వ్యక్తీకరణలో అదనపు కుండలీకరణం OLTESTCHOICEBANACH-001గా ప్రకటించబడింది; చారిత్రక వాదనలు మూలం నుంచి అనువదించబడ్డాయి; సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T289","source_term":"Banach--Tarski paradox; nonmeasurable pieces","telugu":"బనాక్--టార్స్కీ వైరుధ్యాభాసం; కొలవదగని ముక్కలు","status":"solid_ball_nonmeasurability_distinction_source_controlled_tangent_notation_repaired","passages":["TE-P004","TE-P005","TE-P008","TE-P018"],"basis":"పరిమిత ముక్కల ఘన గోళ నిర్మాణం, దృఢ చలనాలు ఘనపరిమాణ పరిరక్షణ, ముక్కల కొలవలేనితనం, ఎంపికపై బాహ్య వాదన భేదం నిలిచాయి.","uncertainty":"కొలవదగిన ప్రత్యేక పదానికి ప్రత్యక్ష సాక్షి లేదు; గణిత సందర్భం, మూల వాదన నియంత్రించాయి.","borrowing":"Banach--Tarski and original-language anagram remain source-controlled."}
+  "canon_default": [
+    "TE-P004",
+    "TE-P005",
+    "TE-P008",
+    "TE-P018"
+  ],
+  "consultation_phase": "ఈ చాట్‌లో స్థిర మూలం, పూర్తి తెలుగు లక్ష్యాన్ని మళ్లీ చదివి నిర్వచనాలు, నిరూపణ దశలు, పూర్వ సవరణలు, పద వాడుకను తనిఖీ చేశాం. బూలాస్ పేరు, టాంజెంట్ కుండలీకరణం, కనీసం ఒక ముక్క కొలవలేనిదనే నిషేధ పరిధి నిలిచాయి.",
+  "evidence_limit": "ఇది అదే ఏజెంట్ చేసిన పూర్తి మూల-లక్ష్య పరిశీలన; కొత్త స్థానిక సాక్షి సంప్రదింపు లేదా స్వతంత్ర మానవ నిపుణ ధ్రువీకరణ కాదు. ప్రత్యేక ఎంపిక, భ్రమణ, కొలత విషయాలకు మూలం నియంత్రణ ఉంది. ప్రస్తుత బ్రౌజర్ లేదా సమగ్ర TeX దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T289",
+    "source_term": "Banach--Tarski paradox; nonmeasurable pieces",
+    "telugu": "బనాక్--టార్స్కీ వైరుధ్యాభాసం; కొలవదగని ముక్కలు",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "fresh_review_date": "2026-10-01",
+    "passages": [
+      "TE-P004",
+      "TE-P005",
+      "TE-P008",
+      "TE-P018"
+    ],
+    "basis": "బూలాస్ పేరు, టాంజెంట్ కుండలీకరణం, కనీసం ఒక ముక్క కొలవలేనిదనే నిషేధ పరిధి నిలిచాయి. పూర్వ స్థానిక సాక్షులు సాధారణ తర్క, సమితి వాడుకకే ఆధారం.",
+    "uncertainty": "ప్రత్యేక ఎంపిక-సిద్ధాంత పదాలకు కొత్త ప్రత్యక్ష సాక్షి లేదు; అదే ఏజెంట్ పరిశీలనను స్వతంత్ర నిపుణ సమీక్షగా చూపడం లేదు.",
+    "borrowing": "Banach--Tarski and original-language anagram remain source-controlled.",
+    "historical_status": "solid_ball_nonmeasurability_distinction_source_controlled_tangent_notation_repaired",
+    "historical_basis": "పరిమిత ముక్కల ఘన గోళ నిర్మాణం, దృఢ చలనాలు ఘనపరిమాణ పరిరక్షణ, ముక్కల కొలవలేనితనం, ఎంపికపై బాహ్య వాదన భేదం నిలిచాయి.",
+    "historical_uncertainty": "కొలవదగిన ప్రత్యేక పదానికి ప్రత్యక్ష సాక్షి లేదు; గణిత సందర్భం, మూల వాదన నియంత్రించాయి."
+  },
+  "historical_consultation_phase": "బనాక్--టార్స్కీ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ ఎంపిక/బాహ్య సమర్థన/ఘనపరిమాణ పదాలు, స్థానిక గణిత/తర్క సాక్షులు పోల్చాం; ఘన గోళ విభజన, కొలవలేని ముక్కలు, మూడు పోలికలు, భౌతిక పదార్థంతో సూత్ర భేదం తనిఖీ చేశాం.",
+  "historical_evidence_limit": "కొలవదగిన ప్రత్యేక పదానికి ప్రత్యక్ష సాక్షి లేదు; మూల ఘనపరిమాణ వాదన నియంత్రించింది. టాంజెంట్ వ్యక్తీకరణలో అదనపు కుండలీకరణం OLTESTCHOICEBANACH-001గా ప్రకటించబడింది; చారిత్రక వాదనలు మూలం నుంచి అనువదించబడ్డాయి; సమగ్ర TeX దృశ్య తనిఖీ లేదు."
 }

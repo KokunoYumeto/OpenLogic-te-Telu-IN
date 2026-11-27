@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/normalization/introduction.tex",
   "blocks": 9,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -25,21 +26,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "ప్రవేశ-తొలగింపు పక్కదారి, సాధారణీకరణ, సాధారణ నిరూపణ, ఉపసూత్ర లక్షణాన్ని మూలంతో పోల్చాం; ఉపనిరూపణ గుర్తుల స్థానిక లోపాన్ని ప్రకటించాం.",
-  "evidence_limit": "సాధారణీకరణ పదం భావపారదర్శక ఎంపిక; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. కట్-తొలగింపు పోలిక మూలానుసారం; TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "స్థిర మూలంతో పూర్తి పరిచయ జంటను మళ్లీ పోల్చాం; అవసరమైన నిరూపణ గుర్తు సవరణను నిలిపి, పక్కదారి ఫలిత సూత్రం, తెరిచి ఉన్న ఉపపత్తుల పరిమిత సాక్ష్యాలను తనిఖీ చేశాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పూర్తి స్థానిక మూల జంట పోలిక, పరిమిత నిరూపణ/కొలమాన సాక్ష్యాలు మాత్రమే; అన్ని పరివర్తన కేసుల లేదా బలమైన సాధారణీకరణ స్వతంత్ర నిరూపణ, బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T362",
     "source_term": "normalization; normal proof; detour; subformula property",
     "telugu": "సాధారణీకరణ; సాధారణ నిరూపణ; పక్కదారి; ఉపసూత్ర లక్షణం",
-    "status": "normalization_intro_derivation_labels_repaired",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_normalization_opening_scope_checked",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "ప్రవేశ వెంట తొలగింపు పక్కదారి, సాధారణీకరణ భావం, కట్ తొలగింపుతో పోలిక, ఉపసూత్ర లక్షణం నిలిచాయి; గుర్తు అసంగతి ప్రకటితంగా సరిచేశాం.",
+    "basis": "స్థిర మూలంతో పూర్తి పరిచయ జంటను మళ్లీ పోల్చాం; అవసరమైన నిరూపణ గుర్తు సవరణను నిలిపి, పక్కదారి ఫలిత సూత్రం, తెరిచి ఉన్న ఉపపత్తుల పరిమిత సాక్ష్యాలను తనిఖీ చేశాం.",
     "uncertainty": "సాధారణీకరణ సాంకేతిక అర్థం పరిసర నిర్వచనంతో స్థిరం; నిఘంటు సాక్ష్యం పరిమితం.",
-    "borrowing": "N1c/N1i and derivation labels remain source-identifying."
-  }
+    "borrowing": "N1c/N1i and derivation labels remain source-identifying.",
+    "historical_semantic_status": "normalization_intro_derivation_labels_repaired",
+    "fresh_review_date": "2026-10-12"
+  },
+  "pre_redo_consultation_phase": "ప్రవేశ-తొలగింపు పక్కదారి, సాధారణీకరణ, సాధారణ నిరూపణ, ఉపసూత్ర లక్షణాన్ని మూలంతో పోల్చాం; ఉపనిరూపణ గుర్తుల స్థానిక లోపాన్ని ప్రకటించాం.",
+  "pre_redo_evidence_limit": "సాధారణీకరణ పదం భావపారదర్శక ఎంపిక; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం. కట్-తొలగింపు పోలిక మూలానుసారం; TeX దృశ్య తనిఖీ లేదు."
 }

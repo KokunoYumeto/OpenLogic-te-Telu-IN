@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/propositions-as-types/sequent-natural-deduction.tex",
   "blocks": 15,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -33,21 +34,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "సీక్వెంట్ గద్యం, విడుదల చేయని ఊహల నమోదు, అక్షయ/నియమ నిర్మాణం పూర్వ సహజ నిగమన పదాలతో పోల్చాం.",
-  "evidence_limit": "రక/సీక్వెంట్ పదాలు నిర్వచనాత్మక విస్తరణ; పూర్తి స్వతంత్ర formalization లేదా TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "పూర్తి స్థిర మూల-తెలుగు జంటను తాజాగా మళ్లీ చదివి, నిరూపణ పద నిర్మాణం, రక నియమాలు, షరతుల దిశ, ఉదాహరణలు, పూర్వ గుర్తుల సంప్రదాయాలను పోల్చాం.",
+  "evidence_limit": "కొత్త కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పరిమిత రక-సహిత సాక్ష్య పరీక్షలు పూర్తి యాంత్రీకృత రకశాస్త్రం, బ్రౌజర్ లేదా TeX అంగీకారం కావు.",
   "term_decision": {
     "term_id": "TE-T384",
     "source_term": "sequent natural deduction; undischarged assumptions; context union; assumption discharge",
     "telugu": "సీక్వెంట్ సహజ నిగమనం; విడుదల చేయని ఊహలు; సందర్భాల సమ్మేళనం; ఊహ విడుదల",
-    "status": "definition_controlled_translation_structural_qa_pass",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_proof_terms_typing",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "ప్రతి దశలో సూత్రంతో పాటు తెరిచి ఉన్న ఊహలు నమోదు చేయడం స్పష్టం; చివరి చిత్రంలో ఊహ విడుదల స్థానం తనిఖీ చేశాం.",
-    "uncertainty": "రక/సీక్వెంట్ పదాలు నిర్వచనాత్మక విస్తరణ; పూర్తి స్వతంత్ర formalization లేదా TeX దృశ్య తనిఖీ లేదు.",
-    "borrowing": "Named systems and formal symbols are retained."
-  }
+    "basis": "పూర్తి స్థిర మూల-తెలుగు జంటను తాజాగా మళ్లీ చదివి, నిరూపణ పద నిర్మాణం, రక నియమాలు, షరతుల దిశ, ఉదాహరణలు, పూర్వ గుర్తుల సంప్రదాయాలను పోల్చాం.",
+    "uncertainty": "కొత్త కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పరిమిత రక-సహిత సాక్ష్య పరీక్షలు పూర్తి యాంత్రీకృత రకశాస్త్రం, బ్రౌజర్ లేదా TeX అంగీకారం కావు.",
+    "borrowing": "Named systems and formal symbols are retained.",
+    "historical_semantic_status": "definition_controlled_translation_structural_qa_pass",
+    "fresh_review_date": "2026-10-15"
+  },
+  "pre_redo_consultation_phase": "సీక్వెంట్ గద్యం, విడుదల చేయని ఊహల నమోదు, అక్షయ/నియమ నిర్మాణం పూర్వ సహజ నిగమన పదాలతో పోల్చాం.",
+  "pre_redo_evidence_limit": "రక/సీక్వెంట్ పదాలు నిర్వచనాత్మక విస్తరణ; పూర్తి స్వతంత్ర formalization లేదా TeX దృశ్య తనిఖీ లేదు."
 }

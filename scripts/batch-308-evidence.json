@@ -5,13 +5,52 @@
   "unit_order": 659,
   "source_path": "content/proof-theory/cut-elimination/introduction.tex",
   "blocks": 13,
-  "linguistic_blocks": [5,6,7,8,9,10,11,12],
-  "corrections_by_block": {"12": ["OLTEPTCUTINT-001"]},
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "corrections_by_block": {
+    "12": [
+      "OLTEPTCUTINT-001"
+    ]
+  },
   "previous_segments": 9782,
   "previous_terms": 348,
   "expected_corrections": 566,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "కట్ తొలగింపు పరిచయ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ సిద్ధాంతం/సీక్వెంట్/కట్ ఎత్తు పదాలు పోల్చాం; రెండు కట్ చిత్రాలు, సంపూర్ణత వాదన, నిర్మాణాత్మక అన్వయం, ఒక మూల లేబుల్ లోపం తనిఖీ చేశాం.",
-  "evidence_limit": "చరిత్రాత్మక పేర్లు, అన్వయాల వర్ణన మూలం ప్రకారమే; స్వతంత్ర చరిత్ర పరిశోధన కాదు. TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T349","source_term":"cut elimination; admissible rule; context-sharing cut; constructive proof","telugu":"కట్ తొలగింపు; అనుమతిత నియమం; సందర్భం పంచుకునే కట్; నిర్మాణాత్మక నిరూపణ","status":"cut_elimination_introduction_label_repair_disclosed","passages":["TE-P008","TE-P018","TE-P024","TE-P025"],"basis":"జెంట్సెన్ Hauptsatz, కట్ ద్వారా లెమ్మాల కలయిక, సంపూర్ణత ప్రేరణ, రెండు తొలగింపు పద్ధతులు నిలిచాయి; CutCS చిత్ర లేబుల్ సరిచేసి ప్రకటించాం.","uncertainty":"చరిత్రాత్మక విశేషణాలు మూల వచన పరిమితిలోనే ఉన్నాయి; స్వతంత్ర చరిత్రాత్మక నిర్ధారణ కాదు.","borrowing":"Cut, CutCS, LK, G1c, G3c, Hauptsatz and named researchers remain source-identifying."}
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "2026-10-01న పరిచయ పూర్తి స్థిర మూలం, తెలుగు లక్ష్యం మళ్లీ చదివాం; సాధారణ Cut, CutCS చిత్రాలు, అనుమతిత్వం, లెమ్మాల కలయిక, సంపూర్ణత ప్రేరణ, నిర్మాణాత్మక అన్వయం, రెండు పద్ధతులు తనిఖీ చేసి శీర్షిక వ్యాఖ్యలను, అంతర్వర్తన పద స్థిరత్వాన్ని సరిచేశాం.",
+  "evidence_limit": "మూల చారిత్రక వర్ణనలు పరిమితిగా నిలిచాయి; స్వతంత్ర చరిత్ర పరిశోధన లేదా కొత్త తెలుగు సాక్ష్యం కాదు. నిర్మాణ, పాఠక, స్థానిక నిరూపణ పరీక్షలు వేరు; అంతర్నిర్మిత TeX అమరిక మూల అంచనాకు ముందే విఫలమైంది.",
+  "term_decision": {
+    "term_id": "TE-T349",
+    "source_term": "cut elimination; admissible rule; context-sharing cut; constructive proof",
+    "telugu": "కట్ తొలగింపు; అనుమతిత నియమం; సందర్భం పంచుకునే కట్; నిర్మాణాత్మక నిరూపణ",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "CutCS చిత్ర లేబుల్ సవరణ నిలిచింది; సాధారణ Cut చిత్రం మారలేదు. రెండు పద్ధతులు, సంపూర్ణత ప్రేరణ, నిర్మాణాత్మక అంతర్వర్తన వివరణ పూర్తి మూలంతో పోల్చి నిలిపాం.",
+    "uncertainty": "మూల చరిత్రాత్మక వివరాలకు స్వతంత్ర నిర్ధారణ లేదా తెలుగు నిపుణ సాక్ష్యం లేదు; పదాలు పూర్వ నమోదు పరిమితిలోనే తాత్కాలికంగా ఉన్నాయి.",
+    "borrowing": "Cut, CutCS, LK, G1c, G3c, Hauptsatz and named researchers remain source-identifying.",
+    "historical_status": "cut_elimination_introduction_label_repair_disclosed",
+    "historical_basis": "జెంట్సెన్ Hauptsatz, కట్ ద్వారా లెమ్మాల కలయిక, సంపూర్ణత ప్రేరణ, రెండు తొలగింపు పద్ధతులు నిలిచాయి; CutCS చిత్ర లేబుల్ సరిచేసి ప్రకటించాం.",
+    "historical_uncertainty": "చరిత్రాత్మక విశేషణాలు మూల వచన పరిమితిలోనే ఉన్నాయి; స్వతంత్ర చరిత్రాత్మక నిర్ధారణ కాదు.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "కట్ తొలగింపు పరిచయ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ నిరూపణ సిద్ధాంతం/సీక్వెంట్/కట్ ఎత్తు పదాలు పోల్చాం; రెండు కట్ చిత్రాలు, సంపూర్ణత వాదన, నిర్మాణాత్మక అన్వయం, ఒక మూల లేబుల్ లోపం తనిఖీ చేశాం.",
+  "historical_evidence_limit": "చరిత్రాత్మక పేర్లు, అన్వయాల వర్ణన మూలం ప్రకారమే; స్వతంత్ర చరిత్ర పరిశోధన కాదు. TeX దృశ్య తనిఖీ లేదు."
 }

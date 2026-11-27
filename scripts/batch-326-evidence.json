@@ -5,26 +5,55 @@
   "unit_order": 677,
   "source_path": "content/proof-theory/normalization/segments.tex",
   "blocks": 12,
-  "linguistic_blocks": [5, 6, 7, 8, 9, 10, 11],
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
   "corrections_by_block": {
-    "6": ["OLTEPTNORSEG-001"],
-    "7": ["OLTEPTNORSEG-002"],
-    "10": ["OLTEPTNORSEG-003"]
+    "6": [
+      "OLTEPTNORSEG-001"
+    ],
+    "7": [
+      "OLTEPTNORSEG-002"
+    ],
+    "10": [
+      "OLTEPTNORSEG-003"
+    ]
   },
   "previous_segments": 10002,
   "previous_terms": 366,
   "expected_corrections": 609,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "ఖండం, కట్, కట్ స్థాయి/పొడవు నిర్వచనాలను ప్రక్కనున్న పరివర్తన విభాగాలతో పోల్చాం; వరుస క్రమం, సూత్ర గుర్తు, అసత్య నియమంపై మూడు స్థానిక లోపాలను ప్రకటించాం.",
-  "evidence_limit": "మూలంలోని తర్క దోషాల స్థానిక సవరణలు ఆడిట్‌లో నమోదు; ప్రదర్శిత నిరూపణ వృక్షాల దృశ్య తనిఖీ ఇంకా లేదు.",
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "ఖండాల జంటను స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం. వరుస దిశ, తదుపరి సూత్ర గుర్తు, ఒక-ఘటన అసత్య ప్రవేశ ప్రత్యామ్నాయ సవరణలను నిలిపాం; ప్రధాన/ఉప పూర్వపక్ష మార్గాలు, గరిష్ఠ కట్ పొడవుల మొత్తం తనిఖీ చేశాం.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. చూపిన పరిమిత పరివర్తన నోడ్లు, సందర్భాలు, ఖండ మార్గాలు మాత్రమే; పూర్తి సాధారణీకరణ కర్నెల్, వదిలిన కేసుల నిరూపణ లేదా బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T367",
     "source_term": "segment; cut; cut rank; cut length",
     "telugu": "ఖండం; కట్; కట్ స్థాయి; కట్ పొడవు",
-    "status": "segment_cut_definitions_three_disclosed_source_corrections",
-    "passages": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-    "basis": "వరుసలోని ఉప పూర్వపక్షం-నిష్కర్ష సంబంధం, ఒక-ఘటన కట్ ప్రత్యామ్నాయాలు, గరిష్ఠ కట్‌ల పొడవు మొత్తం స్పష్టంగా నిలిచాయి.",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_reduction_segment_context_and_notation_checked",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "ఖండాల జంటను స్థిర మూలంతో పూర్తిగా మళ్లీ పోల్చాం. వరుస దిశ, తదుపరి సూత్ర గుర్తు, ఒక-ఘటన అసత్య ప్రవేశ ప్రత్యామ్నాయ సవరణలను నిలిపాం; ప్రధాన/ఉప పూర్వపక్ష మార్గాలు, గరిష్ఠ కట్ పొడవుల మొత్తం తనిఖీ చేశాం.",
     "uncertainty": "కట్‌కు లిప్యంతరీకరణను కొనసాగించాం; ప్రామాణిక తెలుగు సమానార్థానికి బాహ్య నిఘంటు సాక్ష్యం పరిమితం.",
-    "borrowing": "N1i, cut and proof-tree notation remain source-identifying."
-  }
+    "borrowing": "N1i, cut and proof-tree notation remain source-identifying.",
+    "historical_semantic_status": "segment_cut_definitions_three_disclosed_source_corrections",
+    "fresh_review_date": "2026-10-14"
+  },
+  "pre_redo_consultation_phase": "ఖండం, కట్, కట్ స్థాయి/పొడవు నిర్వచనాలను ప్రక్కనున్న పరివర్తన విభాగాలతో పోల్చాం; వరుస క్రమం, సూత్ర గుర్తు, అసత్య నియమంపై మూడు స్థానిక లోపాలను ప్రకటించాం.",
+  "pre_redo_evidence_limit": "మూలంలోని తర్క దోషాల స్థానిక సవరణలు ఆడిట్‌లో నమోదు; ప్రదర్శిత నిరూపణ వృక్షాల దృశ్య తనిఖీ ఇంకా లేదు."
 }

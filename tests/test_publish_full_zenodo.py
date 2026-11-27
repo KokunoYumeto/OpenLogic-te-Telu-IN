@@ -58,6 +58,45 @@ class FakeSession:
         })
 
 
+class MetadataTests(unittest.TestCase):
+    def setUp(self):
+        self.prior = {"metadata": {
+            "upload_type": "publication", "publication_type": "section",
+            "access_right": "open", "license": "cc-by-4.0",
+            "creators": [{"name": "The Open Logic Project"}], "language": "eng",
+        }}
+
+    def test_complete_book_does_not_inherit_partial_section_type(self):
+        metadata = zenodo.metadata_for(self.prior)
+        self.assertEqual(metadata["publication_type"], "book")
+        self.assertEqual(metadata["language"], "tel")
+        self.assertIn("స్వతంత్ర మానవ నిపుణ సమీక్ష కాదు", metadata["description"])
+        self.assertNotIn("Complete machine-assisted", metadata["description"])
+        self.assertNotIn("doi", metadata)
+        self.assertEqual(metadata["creators"], self.prior["metadata"]["creators"])
+
+    def public_metadata(self):
+        metadata = zenodo.metadata_for(self.prior)
+        metadata["license"] = {"id": metadata["license"]}
+        metadata["resource_type"] = {"type": "publication", "subtype": metadata["publication_type"]}
+        return metadata
+
+    def test_native_description_is_accepted_without_english_check_phrases(self):
+        zenodo.check_public_metadata(self.public_metadata())
+
+    def test_section_classification_is_rejected(self):
+        metadata = self.public_metadata()
+        metadata["resource_type"]["subtype"] = "section"
+        with self.assertRaisesRegex(RuntimeError, "metadata differs"):
+            zenodo.check_public_metadata(metadata)
+
+    def test_missing_review_disclaimer_is_rejected(self):
+        metadata = self.public_metadata()
+        metadata["description"] = metadata["description"].replace("స్వతంత్ర మానవ నిపుణ సమీక్ష కాదు", "")
+        with self.assertRaisesRegex(RuntimeError, "review boundary"):
+            zenodo.check_public_metadata(metadata)
+
+
 class PreviewOrderTests(unittest.TestCase):
     def setUp(self):
         self.draft = {

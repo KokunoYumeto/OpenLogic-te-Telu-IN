@@ -5,13 +5,61 @@
   "unit_order": 635,
   "source_path": "content/history/set-theory/limits.tex",
   "blocks": 15,
-  "linguistic_blocks": [5,6,7,8,11,12,13,14],
-  "corrections_by_block": {"7": ["OLTEHISSETLIM-001"], "8": ["OLTEHISSETLIM-002"], "11": ["OLTEHISSETLIM-003"]},
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    11,
+    12,
+    13,
+    14
+  ],
+  "corrections_by_block": {
+    "7": [
+      "OLTEHISSETLIM-001"
+    ],
+    "8": [
+      "OLTEHISSETLIM-002"
+    ],
+    "11": [
+      "OLTEHISSETLIM-003"
+    ]
+  },
   "previous_segments": 9361,
   "previous_terms": 324,
   "expected_corrections": 535,
-  "canon_default": ["TE-P003", "TE-P004", "TE-P006", "TE-P017"],
-  "consultation_phase": "పరిమితి కచ్చిత నిర్వచన స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ పరిమితి/అవకలనం పదాలు, స్థానిక వాస్తవసంఖ్య సాక్షులు పోల్చాం; భేద భాగహారం-స్థిర వ్యుత్పన్నం, రంధ్రిత పరిసర పరిమాణకాలు, పరమ విలువ చిత్రం, కుడి/ఎడమ వాలు, అవిచ్ఛిన్నత తనిఖీ చేశాం.",
-  "evidence_limit": "స్థానిక సాక్షులు విశ్లేషణ సాధారణ నేపథ్యం మాత్రమే; పరిమితి కచ్చిత గణితం మూలం/సమీప ఉదాహరణలతో నియంత్రితం. మూడు మూల సవరణలు ప్రకటించాం; పూర్తి TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T325","source_term":"rigorous limit; epsilon-delta definition; differentiable; continuous","telugu":"కచ్చిత పరిమితి; ఎప్సిలాన్-డెల్టా నిర్వచనం; అవకలనీయ; అవిచ్ఛిన్న","status":"punctured_neighborhood_limit_derivative_two_sided_continuity_three_disclosures","passages":["TE-P003","TE-P004","TE-P006","TE-P017"],"basis":"x=cను మినహాయించే రంధ్రిత పరిసరంతో సాధారణ పరిమితి, |x|కు కుడి/ఎడమ వాలు భేదం, పరిమితి ఉన్నప్పుడే అవకలనీయత, f(c)=lim f(x) అవిచ్ఛిన్నత నిలిచాయి.","uncertainty":"ఎప్సిలాన్-డెల్టా ప్రత్యేక పదాలకు ప్రత్యక్ష స్థానిక సాక్షి లేదు; మూల ప్రదర్శనలో మూడు ప్రకటిత సవరణలు ఉన్నాయి.","borrowing":"Cauchy, Weierstrass, Bolzano names, Greek symbols, absolute-value and limit formulas remain source-controlled except the declared puncture repair."}
+  "canon_default": [
+    "TE-P003",
+    "TE-P004",
+    "TE-P006",
+    "TE-P017"
+  ],
+  "consultation_phase": "2026 అక్టోబరు 1న పూర్తి స్థిర మూలం–తెలుగు లక్ష్య జతను తాజాగా మళ్లీ చదివిన ఏజెంట్ సమీక్ష. కొత్త స్వతంత్ర తెలుగు కానన్ సంప్రదింపు కాదు. మూలం, తెలుగు లక్ష్యాన్ని పూర్తిగా మళ్లీ చదివాం; స్థిర వ్యుత్పన్నానికి భేద భాగహారానికి ఉన్న వ్యత్యాసం, రంధ్రిత పరిసరంలో సర్వ పరిమాణకం, పరమ విలువ రెండు వాలులు, అవిచ్ఛిన్నత పోల్చాం. పూర్వ LIM-002 సవరణకు ఆధారమైన వివరణలోనూ కేంద్రాన్ని మినహాయించి ప్రతి ఆర్గ్యుమెంట్‌ను పేర్కొన్నాం.",
+  "evidence_limit": "పూర్వ స్థానిక కానన్ సూచనలు చారిత్రక భాషా నేపథ్యం మాత్రమే; ఈ తాజా సమీక్ష కొత్త స్థానిక ప్రత్యక్ష సాక్ష్యం లేదా మానవ ధృవీకరణ కాదు. TeX విజయవంతమైన సంకలనం, బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T325",
+    "source_term": "rigorous limit; epsilon-delta definition; differentiable; continuous",
+    "telugu": "కచ్చిత పరిమితి; ఎప్సిలాన్-డెల్టా నిర్వచనం; అవకలనీయ; అవిచ్ఛిన్న",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P003",
+      "TE-P004",
+      "TE-P006",
+      "TE-P017"
+    ],
+    "basis": "మూలం, తెలుగు లక్ష్యాన్ని పూర్తిగా మళ్లీ చదివాం; స్థిర వ్యుత్పన్నానికి భేద భాగహారానికి ఉన్న వ్యత్యాసం, రంధ్రిత పరిసరంలో సర్వ పరిమాణకం, పరమ విలువ రెండు వాలులు, అవిచ్ఛిన్నత పోల్చాం. పూర్వ LIM-002 సవరణకు ఆధారమైన వివరణలోనూ కేంద్రాన్ని మినహాయించి ప్రతి ఆర్గ్యుమెంట్‌ను పేర్కొన్నాం.",
+    "uncertainty": "పూర్వ స్థానిక కానన్ సూచనలు చారిత్రక భాషా నేపథ్యం మాత్రమే; ఈ తాజా సమీక్ష కొత్త స్థానిక ప్రత్యక్ష సాక్ష్యం లేదా మానవ ధృవీకరణ కాదు. TeX విజయవంతమైన సంకలనం, బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+    "borrowing": "వ్యక్తుల పేర్లు, అసలు ఉటంకింపు భాష, ఉదహరణ గుర్తింపులు, రక్షిత చిత్ర నిర్దేశాంకాలు, సూచన సంకేతాలు మూలాన్ని గుర్తించే అంశాలుగా నిలిచాయి; ప్రకటిత సవరణలు తప్ప గణిత సంకేతాలు మారలేదు.",
+    "historical_telugu": "కచ్చిత పరిమితి; ఎప్సిలాన్-డెల్టా నిర్వచనం; అవకలనీయ; అవిచ్ఛిన్న",
+    "historical_status": "punctured_neighborhood_limit_derivative_two_sided_continuity_three_disclosures",
+    "historical_basis": "x=cను మినహాయించే రంధ్రిత పరిసరంతో సాధారణ పరిమితి, |x|కు కుడి/ఎడమ వాలు భేదం, పరిమితి ఉన్నప్పుడే అవకలనీయత, f(c)=lim f(x) అవిచ్ఛిన్నత నిలిచాయి.",
+    "historical_uncertainty": "ఎప్సిలాన్-డెల్టా ప్రత్యేక పదాలకు ప్రత్యక్ష స్థానిక సాక్షి లేదు; మూల ప్రదర్శనలో మూడు ప్రకటిత సవరణలు ఉన్నాయి.",
+    "historical_borrowing": "Cauchy, Weierstrass, Bolzano names, Greek symbols, absolute-value and limit formulas remain source-controlled except the declared puncture repair.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "పరిమితి కచ్చిత నిర్వచన స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ పరిమితి/అవకలనం పదాలు, స్థానిక వాస్తవసంఖ్య సాక్షులు పోల్చాం; భేద భాగహారం-స్థిర వ్యుత్పన్నం, రంధ్రిత పరిసర పరిమాణకాలు, పరమ విలువ చిత్రం, కుడి/ఎడమ వాలు, అవిచ్ఛిన్నత తనిఖీ చేశాం.",
+  "historical_evidence_limit": "స్థానిక సాక్షులు విశ్లేషణ సాధారణ నేపథ్యం మాత్రమే; పరిమితి కచ్చిత గణితం మూలం/సమీప ఉదాహరణలతో నియంత్రితం. మూడు మూల సవరణలు ప్రకటించాం; పూర్తి TeX దృశ్య తనిఖీ లేదు.",
+  "review_path": "evidence/SOL6-REDO-HISTORY-SET-THEORY-REVIEW.md"
 }

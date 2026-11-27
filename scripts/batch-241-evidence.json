@@ -5,12 +5,40 @@
   "unit_order": 592,
   "source_path": "content/set-theory/choice/choice.tex",
   "blocks": 7,
-  "linguistic_blocks": [4],
+  "linguistic_blocks": [
+    1,
+    4
+  ],
   "previous_segments": 8742,
   "previous_terms": 281,
   "expected_corrections": 508,
-  "canon_default": ["TE-P004", "TE-P005", "TE-P008", "TE-P018"],
-  "consultation_phase": "ఎంపిక అధ్యాయ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ ఎంపిక స్వయంసిద్ధ పదం, స్థానిక తర్క/సమితి సాక్షులు పోల్చి శీర్షిక, ఎనిమిది దిగుమతులు తనిఖీ చేశాం.",
-  "evidence_limit": "ఎంపిక ప్రత్యేక స్వయంసిద్ధ పదానికి ప్రత్యక్ష సాక్షి లేదు; పూర్వ అధ్యాయ పద నిర్ణయం అనుసరించాం. సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T282","source_term":"Choice (chapter title)","telugu":"ఎంపిక","status":"chapter_heading_translated_import_graph_preserved","passages":["TE-P004","TE-P005","TE-P008","TE-P018"],"basis":"ఎనిమిది దిగుమతులు, అధ్యాయ ముగింపు హుక్ నిలిచాయి.","uncertainty":"ఎంపిక స్వయంసిద్ధం ప్రత్యేక పదానికి ప్రత్యక్ష సాక్షి లేదు; పూర్వ వాడుకను కొనసాగించాం.","borrowing":"TeX chapter identifiers remain unchanged."}
+  "canon_default": [
+    "TE-P004",
+    "TE-P005",
+    "TE-P008",
+    "TE-P018"
+  ],
+  "consultation_phase": "ఈ చాట్‌లో స్థిర మూలం, పూర్తి తెలుగు లక్ష్యాన్ని మళ్లీ చదివి నిర్వచనాలు, నిరూపణ దశలు, పూర్వ సవరణలు, పద వాడుకను తనిఖీ చేశాం. ఎనిమిది దిగుమతులు, అధ్యాయ హుక్ నిలిపి భాగం, అధ్యాయం వ్యాఖ్యలను స్థానికీకరించాం.",
+  "evidence_limit": "ఇది అదే ఏజెంట్ చేసిన పూర్తి మూల-లక్ష్య పరిశీలన; కొత్త స్థానిక సాక్షి సంప్రదింపు లేదా స్వతంత్ర మానవ నిపుణ ధ్రువీకరణ కాదు. ప్రత్యేక ఎంపిక, భ్రమణ, కొలత విషయాలకు మూలం నియంత్రణ ఉంది. ప్రస్తుత బ్రౌజర్ లేదా సమగ్ర TeX దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T282",
+    "source_term": "Choice (chapter title)",
+    "telugu": "ఎంపిక",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "fresh_review_date": "2026-10-01",
+    "passages": [
+      "TE-P004",
+      "TE-P005",
+      "TE-P008",
+      "TE-P018"
+    ],
+    "basis": "ఎనిమిది దిగుమతులు, అధ్యాయ హుక్ నిలిపి భాగం, అధ్యాయం వ్యాఖ్యలను స్థానికీకరించాం. పూర్వ స్థానిక సాక్షులు సాధారణ తర్క, సమితి వాడుకకే ఆధారం.",
+    "uncertainty": "ప్రత్యేక ఎంపిక-సిద్ధాంత పదాలకు కొత్త ప్రత్యక్ష సాక్షి లేదు; అదే ఏజెంట్ పరిశీలనను స్వతంత్ర నిపుణ సమీక్షగా చూపడం లేదు.",
+    "borrowing": "TeX chapter identifiers remain unchanged.",
+    "historical_status": "chapter_heading_translated_import_graph_preserved",
+    "historical_basis": "ఎనిమిది దిగుమతులు, అధ్యాయ ముగింపు హుక్ నిలిచాయి.",
+    "historical_uncertainty": "ఎంపిక స్వయంసిద్ధం ప్రత్యేక పదానికి ప్రత్యక్ష సాక్షి లేదు; పూర్వ వాడుకను కొనసాగించాం."
+  },
+  "historical_consultation_phase": "ఎంపిక అధ్యాయ స్థిర మూలం, తెలుగు లక్ష్యం, పూర్వ ఎంపిక స్వయంసిద్ధ పదం, స్థానిక తర్క/సమితి సాక్షులు పోల్చి శీర్షిక, ఎనిమిది దిగుమతులు తనిఖీ చేశాం.",
+  "historical_evidence_limit": "ఎంపిక ప్రత్యేక స్వయంసిద్ధ పదానికి ప్రత్యక్ష సాక్షి లేదు; పూర్వ అధ్యాయ పద నిర్ణయం అనుసరించాం. సమగ్ర TeX దృశ్య తనిఖీ లేదు."
 }

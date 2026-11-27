@@ -1,6 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
+import {activeSourceTreatments} from './source-treatment-state.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const args = process.argv.slice(2);
@@ -20,9 +21,11 @@ const manifest = fs.readFileSync(path.join(root, 'evidence', 'SOURCE_MANIFEST.js
   .trim().split(/\r?\n/).map(JSON.parse);
 const manifestByUnit = new Map(manifest.map(unit => [unit.unit_id, unit]));
 const correctionsPath = path.join(path.dirname(ledgerPath), 'SOURCE_CORRECTIONS.jsonl');
-const corrections = fs.readFileSync(correctionsPath, 'utf8')
-  .trim().split(/\r?\n/).map(JSON.parse)
-  .filter(correction => correction.status.startsWith('applied'));
+const ledgerRelative = path.relative(root, ledgerPath);
+const privateLedger = ledgerRelative.startsWith('..' + path.sep) || path.isAbsolute(ledgerRelative);
+const corrections = activeSourceTreatments(fs.readFileSync(correctionsPath, 'utf8')
+  .trim().split(/\r?\n/).map(JSON.parse),root)
+  .filter(correction => privateLedger || !correction.current_treatment_disposition?.established_fix);
 const correctionsByUnit = new Map();
 for (const correction of corrections) {
   const unitCorrections = correctionsByUnit.get(correction.unit_id) ?? [];
@@ -50,6 +53,10 @@ function correctionIdsForBlock(unit, sourceBlock, targetBlock) {
     .filter(correction => {
       if (macroIds.has(correction.finding_id)) return true;
       if (correction.source_path !== unit.source_path) return false;
+      const disposition = correction.current_treatment_disposition;
+      if (disposition?.notice_policy === 'private_evidence_only'
+          && disposition.current_target_anchor
+          && targetBlock.block.includes(disposition.current_target_anchor)) return true;
       return sourceRanges(correction.source_locator).some(range =>
         range.start <= sourceBlock.endLine && sourceBlock.startLine <= range.end,
       );

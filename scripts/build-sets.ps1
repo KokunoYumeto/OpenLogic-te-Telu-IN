@@ -8,9 +8,10 @@ $enginePath=if($engine){$engine.Source}else{Join-Path ([Environment]::GetFolderP
 if(-not (Test-Path -LiteralPath $enginePath)){throw 'XeLaTeX is not installed or on PATH.'}
 $mutex=[Threading.Mutex]::new($false,'Global\InterlanguageTeXSlotV1')
 $held=$false
-$receipt=[ordered]@{schema='openlogic-te-public-build/1';started_utc=[DateTime]::UtcNow.ToString('o');mutex='Global\InterlanguageTeXSlotV1';timeout_ms=30000;acquired=$false;abandoned_recovery=$false;passes=@();status='not_started'}
+$receipt=[ordered]@{schema='openlogic-te-public-build/1';started_utc=[DateTime]::UtcNow.ToString('o');mutex='Global\InterlanguageTeXSlotV1';timeout_ms=0;acquired=$false;abandoned_recovery=$false;passes=@();status='not_started'}
 try{
-    try{$held=$mutex.WaitOne(30000)}catch [Threading.AbandonedMutexException]{$held=$true;$receipt.abandoned_recovery=$true}
+    # One nonblocking attempt; a busy compiler slot never suspends translation.
+    try{$held=$mutex.WaitOne(0)}catch [Threading.AbandonedMutexException]{$held=$true;$receipt.abandoned_recovery=$true}
     $receipt.acquired=$held
     if(-not $held){$receipt.status='slot_busy';throw 'TeX slot occupied; no process launched.'}
     for($pass=1;$pass -le 4;$pass++){

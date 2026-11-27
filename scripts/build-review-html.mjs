@@ -5,8 +5,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-const evidence = path.join(root, 'evidence');
-const destination = path.join(root, 'docs', 'review');
+const dataArg = process.argv.find(arg => arg.startsWith('--data-dir='));
+const outputArg = process.argv.find(arg => arg.startsWith('--output-dir='));
+if (process.argv.slice(2).some(arg => !arg.startsWith('--data-dir=') && !arg.startsWith('--output-dir='))) throw new Error('Unknown review output option');
+if (process.env.OPENLOGIC_PRIVATE_DISPOSITIONS && (!dataArg || !outputArg)) throw new Error('Private reviews require explicit data and output directories outside the repository');
+const evidence = dataArg ? path.resolve(dataArg.slice(11)) : path.join(root, 'evidence');
+const destination = outputArg ? path.resolve(outputArg.slice(13)) : path.join(root, 'docs', 'review');
+if (process.env.OPENLOGIC_PRIVATE_DISPOSITIONS && [evidence,destination].some(p => p === root || p.startsWith(root + path.sep))) throw new Error('Private review outputs must stay outside the repository');
 const fullSource = fs.readFileSync(path.join(evidence, 'TRANSLATION_DECISIONS_FULL.md'), 'utf8');
 const prioritySource = fs.readFileSync(path.join(evidence, 'PRIORITY_REVIEW.md'), 'utf8');
 const decisions = JSON.parse(fs.readFileSync(path.join(evidence, 'DECISIONS.json'), 'utf8')).decisions;
@@ -111,6 +116,8 @@ const fullGroups = chunks(fullSections, pageSize);
 const priorityGroups = chunks(prioritySections, priorityPageSize);
 const fullLocations = new Map(fullSections.map((section, index) => [section.id, fileName('full', Math.floor(index / pageSize))]));
 fs.mkdirSync(destination, {recursive: true});
+const stylesheet = path.join(root, 'docs', 'review', 'review.css');
+if (path.resolve(stylesheet) !== path.join(destination, 'review.css')) fs.copyFileSync(stylesheet, path.join(destination, 'review.css'));
 for (const [index, group] of fullGroups.entries()) fs.writeFileSync(path.join(destination, fileName('full', index)), renderPage('full', group, index, fullGroups, fullLocations));
 for (const [index, group] of priorityGroups.entries()) fs.writeFileSync(path.join(destination, fileName('priority', index)), renderPage('priority', group, index, priorityGroups, fullLocations));
 

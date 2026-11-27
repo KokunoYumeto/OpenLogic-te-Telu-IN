@@ -5,12 +5,51 @@
   "unit_order": 605,
   "source_path": "content/methods/proofs/using-definitions.tex",
   "blocks": 17,
-  "linguistic_blocks": [5,6,7,8,9,10,11,12,13,14,15,16],
+  "linguistic_blocks": [
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+  ],
   "previous_segments": 8929,
   "previous_terms": 294,
   "expected_corrections": 522,
-  "canon_default": ["TE-P004", "TE-P008", "TE-P024"],
-  "consultation_phase": "నిర్వచన వినియోగ విభాగ మూలం, తెలుగు లక్ష్యం, పూర్వ సమితి సమానత్వం/సమ్మేళనం/నిరూపణ పదాలు, స్థానిక సమితి-నిరూపణ సాక్షులు పోల్చాం; నిర్వచ్య-నిర్వచక భేదం, స్థానభర్తీ, రెండు దిశల సభ్యత్వం, సమ్మేళనాన్ని పూర్తిగా విప్పడం, చివరి సమస్య తనిఖీ చేశాం.",
-  "evidence_limit": "నిర్వచ్యపదం, నిర్వచక భాగం సాంకేతిక రూపాలకు ప్రత్యక్ష స్థానిక నామసాక్షి లేదు; వెంటనే ఇచ్చిన మూల నిర్వచనాలు అర్థాన్ని నియంత్రిస్తాయి. సమితి సభ్యత్వం, సమ్మేళనానికి స్థానిక ఆధారం ఉంది; సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T295","source_term":"definiendum; definiens; unpacking definitions","telugu":"నిర్వచ్యపదం; నిర్వచక భాగం; నిర్వచనాలను విప్పడం","status":"definition_parts_and_placeholder_substitution_source_controlled_set_example_preserved","passages":["TE-P004","TE-P008","TE-P024"],"basis":"నిర్వచించే సంక్షిప్త పదం, దాని పూర్తి షరతు వేరు చేసి, సమితుల సమానత్వ నిర్వచనంలో A/B స్థానభర్తీలను సమ్మేళనాలుగా సరిగ్గా మార్చి, రెండు దిశల సభ్యత్వాన్ని విప్పాం.","uncertainty":"నిర్వచ్యపదం, నిర్వచక భాగం ప్రత్యేక నామాలకు ప్రత్యక్ష సాక్షి లేదు; మూల వివరణ అర్థాన్ని నిర్ధారిస్తుంది.","borrowing":"Latin termini definiendum/definiens are parenthetical technical glosses; mathematical variables, set notation and protected source tokens remain unchanged."}
+  "canon_default": [
+    "TE-P004",
+    "TE-P008",
+    "TE-P024"
+  ],
+  "consultation_phase": "2026-10-01 తాజా ఏజెంట్ అర్థ సమీక్ష: నిర్వచ్యపదం–నిర్వచక భాగం, సమితి తాదాత్మ్య ద్విసోపాధికం, చరరాశుల పాత్రల సరిపోలిక, సమ్మేళన నిర్వచనం పూర్తిగా పోల్చాం; తెలుగు ద్విసోపాధిక మాటను సరిచేశాం. మూల mod గుర్తింపును అలాగే ఉంచాం.",
+  "evidence_limit": "స్థిర ఆంగ్ల మూలం, ప్రస్తుత తెలుగు లక్ష్యం పూర్తిగా చదివి పోల్చాం. పూర్వ స్థానిక సాక్షుల నమోదు, వాటి పరిమితులనే వాడాం; కొత్త స్థానిక సాక్షి పుటను లేదా స్వతంత్ర మానవ నిపుణ సమ్మతిని ప్రకటించలేదు. నిర్మాణ పరీక్ష గణిత నిరూపణకు ప్రత్యామ్నాయం కాదు; TeX, బ్రౌజర్ దృశ్య నిర్ధారణ వేరు.",
+  "term_decision": {
+    "term_id": "TE-T295",
+    "source_term": "definiendum; definiens; unpacking definitions",
+    "telugu": "నిర్వచ్యపదం; నిర్వచక భాగం; నిర్వచనాలను విప్పడం",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_source_controlled_native_register_partly_attested",
+    "passages": [
+      "TE-P004",
+      "TE-P008",
+      "TE-P024"
+    ],
+    "basis": "2026-10-01 పూర్తి మూల–లక్ష్య పోలిక. నిర్వచ్యపదం–నిర్వచక భాగం, సమితి తాదాత్మ్య ద్విసోపాధికం, చరరాశుల పాత్రల సరిపోలిక, సమ్మేళన నిర్వచనం పూర్తిగా పోల్చాం; తెలుగు ద్విసోపాధిక మాటను సరిచేశాం. మూల mod గుర్తింపును అలాగే ఉంచాం. నిర్వచించే సంక్షిప్త పదం, దాని పూర్తి షరతు వేరు చేసి, సమితుల సమానత్వ నిర్వచనంలో A/B స్థానభర్తీలను సమ్మేళనాలుగా సరిగ్గా మార్చి, రెండు దిశల సభ్యత్వాన్ని విప్పాం.",
+    "uncertainty": "పూర్వ స్థానిక పద సాక్షుల పరిమితులు అలాగే ఉన్నాయి; కొత్త స్థానిక పుట లేదా మానవ నిపుణ సమ్మతి లేదు. నిర్వచ్యపదం, నిర్వచక భాగం ప్రత్యేక నామాలకు ప్రత్యక్ష సాక్షి లేదు; మూల వివరణ అర్థాన్ని నిర్ధారిస్తుంది.",
+    "borrowing": "Latin termini definiendum/definiens are parenthetical technical glosses; mathematical variables, set notation and protected source tokens remain unchanged.",
+    "historical_status": "definition_parts_and_placeholder_substitution_source_controlled_set_example_preserved",
+    "historical_basis": "నిర్వచించే సంక్షిప్త పదం, దాని పూర్తి షరతు వేరు చేసి, సమితుల సమానత్వ నిర్వచనంలో A/B స్థానభర్తీలను సమ్మేళనాలుగా సరిగ్గా మార్చి, రెండు దిశల సభ్యత్వాన్ని విప్పాం.",
+    "historical_uncertainty": "నిర్వచ్యపదం, నిర్వచక భాగం ప్రత్యేక నామాలకు ప్రత్యక్ష సాక్షి లేదు; మూల వివరణ అర్థాన్ని నిర్ధారిస్తుంది.",
+    "fresh_review_date": "2026-10-01",
+    "fresh_review_path": "evidence/SOL6-REDO-METHODS-PROOFS-REVIEW.md"
+  },
+  "historical_consultation_phase": "నిర్వచన వినియోగ విభాగ మూలం, తెలుగు లక్ష్యం, పూర్వ సమితి సమానత్వం/సమ్మేళనం/నిరూపణ పదాలు, స్థానిక సమితి-నిరూపణ సాక్షులు పోల్చాం; నిర్వచ్య-నిర్వచక భేదం, స్థానభర్తీ, రెండు దిశల సభ్యత్వం, సమ్మేళనాన్ని పూర్తిగా విప్పడం, చివరి సమస్య తనిఖీ చేశాం.",
+  "historical_evidence_limit": "నిర్వచ్యపదం, నిర్వచక భాగం సాంకేతిక రూపాలకు ప్రత్యక్ష స్థానిక నామసాక్షి లేదు; వెంటనే ఇచ్చిన మూల నిర్వచనాలు అర్థాన్ని నియంత్రిస్తాయి. సమితి సభ్యత్వం, సమ్మేళనానికి స్థానిక ఆధారం ఉంది; సమగ్ర TeX దృశ్య తనిఖీ లేదు.",
+  "corrections_by_block": {}
 }

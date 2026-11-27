@@ -5,12 +5,40 @@
   "unit_order": 648,
   "source_path": "content/incompleteness/representability-in-q/c.tex",
   "blocks": 7,
-  "linguistic_blocks": [4,5,6],
+  "linguistic_blocks": [
+    1,
+    4,
+    5,
+    6
+  ],
   "previous_segments": 9586,
   "previous_terms": 337,
   "expected_corrections": 547,
-  "canon_default": ["TE-P008", "TE-P018", "TE-P024", "TE-P025"],
-  "consultation_phase": "C ప్రమేయాల మూల నిర్వచనం, తెలుగు లక్ష్యం, పూర్వ ఆదిమ పునరావృత/అపరిమిత శోధన/సంయోజన పదాలు పోల్చాం; ఆరు మూల ప్రమేయాలు, రెండు సంవృత క్రియలు, మొత్తం ఫలిత పరిమితి తనిఖీ చేశాం.",
-  "evidence_limit": "ఈ విభాగం C వర్గ నిర్వచనం, ముందస్తు ఫలిత ప్రకటన మాత్రమే; పునరావృతత విలోమ నిరూపణ తరువాత వస్తుంది. TeX దృశ్య తనిఖీ లేదు.",
-  "term_decision": {"term_id":"TE-T338","source_term":"C functions; regular unbounded search; primitive recursion","telugu":"C ప్రమేయాలు; మొత్తం ఫలితంతో అపరిమిత శోధన; ఆదిమ పునరావృతం","status":"c_function_class_definition_source_controlled","passages":["TE-P008","TE-P018","TE-P024","TE-P025"],"basis":"సున్నా, ఉత్తరవర్తి, కూడిక, గుణకారం, ప్రక్షేపణలు, సమానత్వ లక్షణ ప్రమేయం; సంయోజనం/అపరిమిత శోధన సంవృతం; మొత్తం ఫలిత పరిమితి నిలిచాయి.","uncertainty":"Cలోని అన్ని పునరావృత ప్రమేయాల విలోమ చేర్పు ఈ విభాగంలో ప్రకటిత లక్ష్యం మాత్రమే.","borrowing":"C, mu and characteristic-function notation remain source-identifying."}
+  "canon_default": [
+    "TE-P008",
+    "TE-P018",
+    "TE-P024",
+    "TE-P025"
+  ],
+  "consultation_phase": "2026-10-01 తాజా ఏజెంట్ పూర్తి మూల/లక్ష్య సమీక్ష. ఆరు మూల ప్రమేయాలు, రెండు సంవృత క్రియలు, క్రమబద్ధత/మొత్తం ఫలిత షరతు నిలిచాయి. కొత్త కానాన్ సంప్రదింపు లేదా స్వతంత్ర మానవ ధ్రువీకరణ లేదు.",
+  "evidence_limit": "విలోమ చేర్పు ఇక్కడ ముందస్తు ప్రకటన మాత్రమే; తరువాతి నిరూపణను ఈ విభాగానికి ఆపాదించలేదు. TeX లేదా బ్రౌజర్ దృశ్య ఆమోదం లేదు.",
+  "term_decision": {
+    "term_id": "TE-T338",
+    "source_term": "C functions; regular unbounded search; primitive recursion",
+    "telugu": "C ప్రమేయాలు; మొత్తం ఫలితంతో అపరిమిత శోధన; ఆదిమ పునరావృతం",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation",
+    "passages": [
+      "TE-P008",
+      "TE-P018",
+      "TE-P024",
+      "TE-P025"
+    ],
+    "basis": "ఆరు మూల ప్రమేయాలు, రెండు సంవృత క్రియలు, క్రమబద్ధత/మొత్తం ఫలిత షరతు నిలిచాయి.",
+    "uncertainty": "విలోమ చేర్పు ఇక్కడ ముందస్తు ప్రకటన మాత్రమే; తరువాతి నిరూపణను ఈ విభాగానికి ఆపాదించలేదు. పూర్వ కానాన్ సాక్షులు చారిత్రకమైనవే; కొత్త మానవ ధ్రువీకరణ లేదు.",
+    "borrowing": "C, mu and characteristic-function notation remain source-identifying.",
+    "fresh_review_date": "2026-10-01"
+  },
+  "historical_consultation_phase": "C ప్రమేయాల మూల నిర్వచనం, తెలుగు లక్ష్యం, పూర్వ ఆదిమ పునరావృత/అపరిమిత శోధన/సంయోజన పదాలు పోల్చాం; ఆరు మూల ప్రమేయాలు, రెండు సంవృత క్రియలు, మొత్తం ఫలిత పరిమితి తనిఖీ చేశాం.",
+  "historical_evidence_limit": "ఈ విభాగం C వర్గ నిర్వచనం, ముందస్తు ఫలిత ప్రకటన మాత్రమే; పునరావృతత విలోమ నిరూపణ తరువాత వస్తుంది. TeX దృశ్య తనిఖీ లేదు.",
+  "fresh_review_path": "evidence/SOL6-REDO-LEGACY-SECTIONS-REVIEW.md"
 }

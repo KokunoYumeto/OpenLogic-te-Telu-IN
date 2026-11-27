@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/normalization/normalization.tex",
   "blocks": 7,
   "linguistic_blocks": [
+    1,
     4
   ],
   "previous_segments": 9963,
@@ -17,21 +18,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "సాధారణీకరణ అధ్యాయ శీర్షికను పరిచయం, ప్రమేయ విభాగాలతో పోల్చి, దిగుమతి పథాలు మరియు క్రమాన్ని యథాతథంగా ఉంచాం.",
-  "evidence_limit": "శీర్షిక మాత్రమే భాషా అనువాదం; మిగిలినవి TeX నిర్మాణం. దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "పూర్తి అధ్యాయ చట్ర జంటను మళ్లీ పోల్చి శీర్షిక, ఆరు దిగుమతుల క్రమం, ముగింపు hookను నిలిపాం. ఇంకా సమీక్షించని దిగుమతి విభాగాలకు ఈ చట్ర సమీక్ష ధ్రువీకరణ కాదు.",
+  "evidence_limit": "కొత్త స్వదేశీ కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పూర్తి స్థానిక మూల జంట పోలిక, పరిమిత నిరూపణ/కొలమాన సాక్ష్యాలు మాత్రమే; అన్ని పరివర్తన కేసుల లేదా బలమైన సాధారణీకరణ స్వతంత్ర నిరూపణ, బ్రౌజర్/TeX అంగీకారం కాదు.",
   "term_decision": {
     "term_id": "TE-T364",
     "source_term": "Normalization (chapter heading)",
     "telugu": "సాధారణీకరణ",
-    "status": "normalization_chapter_heading_aligned",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_normalization_opening_scope_checked",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "మునుపటి సాధారణీకరణ విభాగాలతో సమాన శీర్షిక పదాన్ని ఉపయోగించి దిగుమతి పథాలు మార్చలేదు.",
+    "basis": "పూర్తి అధ్యాయ చట్ర జంటను మళ్లీ పోల్చి శీర్షిక, ఆరు దిగుమతుల క్రమం, ముగింపు hookను నిలిపాం. ఇంకా సమీక్షించని దిగుమతి విభాగాలకు ఈ చట్ర సమీక్ష ధ్రువీకరణ కాదు.",
     "uncertainty": "పదం భావపారదర్శక ఎంపిక; ప్రత్యక్ష ప్రమాణిత పదసూచి పరిమితం.",
-    "borrowing": "pt/nor identifier and TeX import paths remain source-identifying."
-  }
+    "borrowing": "pt/nor identifier and TeX import paths remain source-identifying.",
+    "historical_semantic_status": "normalization_chapter_heading_aligned",
+    "fresh_review_date": "2026-10-12"
+  },
+  "pre_redo_consultation_phase": "సాధారణీకరణ అధ్యాయ శీర్షికను పరిచయం, ప్రమేయ విభాగాలతో పోల్చి, దిగుమతి పథాలు మరియు క్రమాన్ని యథాతథంగా ఉంచాం.",
+  "pre_redo_evidence_limit": "శీర్షిక మాత్రమే భాషా అనువాదం; మిగిలినవి TeX నిర్మాణం. దృశ్య తనిఖీ లేదు."
 }

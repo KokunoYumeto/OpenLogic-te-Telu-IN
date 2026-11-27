@@ -6,6 +6,7 @@
   "source_path": "content/proof-theory/propositions-as-types/proof-terms.tex",
   "blocks": 14,
   "linguistic_blocks": [
+    1,
     5,
     6,
     7,
@@ -35,21 +36,25 @@
     "TE-P024",
     "TE-P025"
   ],
-  "consultation_phase": "ఊహ-చరం, విడుదల-బంధనం, నిరూపణ-పదం అనురూపతలను పూర్వ లాంబ్డా పదజాలంతో సమన్వయం చేసి ప్రమాణిత నిరూపణ/నియమ గద్యాన్ని సంప్రదించాం.",
-  "evidence_limit": "ప్రత్యేక type-theory పదాలకు నేర తెలుగు నిఘంటు సాక్ష్యం పరిమితం; TeX దృశ్య తనిఖీ లేదు.",
+  "consultation_phase": "పూర్తి స్థిర మూల-తెలుగు జంటను తాజాగా మళ్లీ చదివి, నిరూపణ పద నిర్మాణం, రక నియమాలు, షరతుల దిశ, ఉదాహరణలు, పూర్వ గుర్తుల సంప్రదాయాలను పోల్చాం.",
+  "evidence_limit": "కొత్త కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పరిమిత రక-సహిత సాక్ష్య పరీక్షలు పూర్తి యాంత్రీకృత రకశాస్త్రం, బ్రౌజర్ లేదా TeX అంగీకారం కావు.",
   "term_decision": {
     "term_id": "TE-T378",
     "source_term": "proof term; constructor; destructor; discharge label; correct proof term",
     "telugu": "నిరూపణ పదం; నిర్మాణ చిహ్నం/నిర్మాత; విచ్ఛేదకం; విడుదల గుర్తు; సరైన నిరూపణ పదం",
-    "status": "definition_controlled_translation_structural_qa_pass",
+    "status": "fresh_agent_semantic_review_no_new_canon_attestation_proof_terms_typing",
     "passages": [
       "TE-P008",
       "TE-P018",
       "TE-P024",
       "TE-P025"
     ],
-    "basis": "నిర్మాణం, విచ్ఛేదం అనే పాత్రలు నియమ నిర్వచనాలతో నియంత్రితమైనవి; బద్ధ చరాలు, రకాలకు పూర్వ పదజాలం నిలిపాం.",
-    "uncertainty": "ప్రత్యేక type-theory పదాలకు నేర తెలుగు నిఘంటు సాక్ష్యం పరిమితం; TeX దృశ్య తనిఖీ లేదు.",
-    "borrowing": "Named systems and formal symbols are retained."
-  }
+    "basis": "పూర్తి స్థిర మూల-తెలుగు జంటను తాజాగా మళ్లీ చదివి, నిరూపణ పద నిర్మాణం, రక నియమాలు, షరతుల దిశ, ఉదాహరణలు, పూర్వ గుర్తుల సంప్రదాయాలను పోల్చాం.",
+    "uncertainty": "కొత్త కానన్ సంప్రదింపు లేదా మానవ ధృవీకరణ లేదు. పరిమిత రక-సహిత సాక్ష్య పరీక్షలు పూర్తి యాంత్రీకృత రకశాస్త్రం, బ్రౌజర్ లేదా TeX అంగీకారం కావు.",
+    "borrowing": "Named systems and formal symbols are retained.",
+    "historical_semantic_status": "definition_controlled_translation_structural_qa_pass",
+    "fresh_review_date": "2026-10-15"
+  },
+  "pre_redo_consultation_phase": "ఊహ-చరం, విడుదల-బంధనం, నిరూపణ-పదం అనురూపతలను పూర్వ లాంబ్డా పదజాలంతో సమన్వయం చేసి ప్రమాణిత నిరూపణ/నియమ గద్యాన్ని సంప్రదించాం.",
+  "pre_redo_evidence_limit": "ప్రత్యేక type-theory పదాలకు నేర తెలుగు నిఘంటు సాక్ష్యం పరిమితం; TeX దృశ్య తనిఖీ లేదు."
 }
