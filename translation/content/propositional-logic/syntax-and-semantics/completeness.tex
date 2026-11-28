@@ -12,12 +12,12 @@
 
 \begin{defn}
 \ollabel{def:MaxCon}
-\tetoken{సూత్రాల}{!!{formula}s} సమితి $\Gamma$ సుసంగతమని అనుకుందాం. $\Gamma \subseteq \Delta$ అయ్యే ప్రతి సుసంగత సమితి $\Delta$కూ $\Gamma = \Delta$ అయితే, $\Gamma$ను \emph{గరిష్ఠ సుసంగత సమితి} అంటాం.
+\tetoken{సూత్రాల}{!!{formula}s} సమితి $\Gamma$ అవిరుద్ధమైనదని అనుకుందాం. $\Gamma \subseteq \Delta$ అయ్యే ప్రతి అవిరుద్ధ సమితి $\Delta$కూ $\Gamma = \Delta$ అయితే, $\Gamma$ను \emph{గరిష్ఠ అవిరుద్ధ సమితి} అంటాం.
 \end{defn}
 
 \begin{lem}[సత్య ఉపసిద్ధాంతం]
   \ollabel{lem:truth}
-$\Gamma$ గరిష్ఠ సుసంగత సమితి అనుకుందాం. అప్పుడు కింది మూడు వాక్యాలూ నిజం.
+$\Gamma$ గరిష్ఠ అవిరుద్ధ సమితి అనుకుందాం. అప్పుడు కింది మూడు వాక్యాలూ నిజం.
 \begin{enumerate}
 \item \ollabel{lem:truth-1} $!A \in \Gamma$ కావడానికి $\lnot !A \notin \Gamma$ అవసరం. ఆ షరతు సరిపోతుంది కూడా.
 \item \ollabel{lem:truth-2} $\Gamma \Proves !A$ కావడానికి $!A \in \Gamma$ అవసరం. ఆ షరతు సరిపోతుంది కూడా.
@@ -27,8 +27,8 @@ $\Gamma$ గరిష్ఠ సుసంగత సమితి అనుకు�
 
 \begin{proof}
 \begin{enumerate}
-\item $!A \in \Gamma$, $\lnot !A \in \Gamma$ రెండూ అయితే $\Gamma$ అసంగతమవుతుంది. మరోవైపు, $!A$, $\lnot!A$ రెండూ $\Gamma$లో లేకపోతే, \olref[axd]{prop:phi} ప్రకారం $\Gamma\cup\{!A\}$, $\Gamma \cup \{\lnot !A\}$ రెండింటిలో కనీసం ఒకటి సుసంగతం. అప్పుడు $\Gamma$ గరిష్ఠమైనది కాదు.
-\item $!A \in \Gamma$ అయితే $\Gamma \Proves !A$ అని స్పష్టమే. ఇక $\Gamma \Proves !A$ అనుకుందాం. $!A \notin \Gamma$ అయితే \olref{lem:truth-1} ప్రకారం $\lnot !A \in \Gamma$. అప్పుడు $\Gamma \Proves !A$, $\Gamma \Proves \lnot !A$ రెండూ వస్తాయి. ఇది వైరుధ్యం.
+\item $!A \in \Gamma$, $\lnot !A \in \Gamma$ రెండూ అయితే $\Gamma$ వైరుధ్యభరితమవుతుంది. మరోవైపు, $!A$, $\lnot!A$ రెండూ $\Gamma$లో లేకపోతే, \olref[pl][axd][prv]{prop:provability-exhaustive} ప్రకారం $\Gamma\cup\{!A\}$, $\Gamma \cup \{\lnot !A\}$ రెండింటిలో కనీసం ఒకటి అవిరుద్ధమైనది. అప్పుడు $\Gamma$ గరిష్ఠమైనది కాదు.
+\item $!A \in \Gamma$ అయితే $\Gamma \Proves !A$ అని స్పష్టమే. ఇక $\Gamma \Proves !A$ అనుకుందాం. $!A \notin \Gamma$ అయితే \olref{lem:truth-1} ప్రకారం $\lnot !A \in \Gamma$. అప్పుడు $\Gamma \Proves !A$, $\Gamma \Proves \lnot !A$ రెండూ వస్తాయి. ఇది విరోధం.
 \item అభ్యాసం.
 \end{enumerate}
 \end{proof}
@@ -41,16 +41,16 @@ $\Gamma$ గరిష్ఠ సుసంగత సమితి అనుకు�
 
 \begin{thm}[సంపూర్ణత]
 \ollabel{thm:completeness}
-$\Gamma$ సుసంగతమైతే, $\Gamma$ సంతృప్తిపరచదగినది.
+$\Gamma$ అవిరుద్ధమైనదైతే, $\Gamma$ సంతృప్తిపరచదగినది.
 \end{thm}
 
 \begin{proof}
-భాషలోని \tetoken{సూత్రాలన్నింటినీ}{!!{formula}s} $!A_0$, $!A_1$,~\dots గా వరుసగా రాశామనుకుందాం. \tetoken{సూత్రాల}{!!{formula}s} సమితుల ఆరోహణ శ్రేణి $\Gamma_0$, $\Gamma_1$,~\dotsను పునరావర్తన పద్ధతిలో ఇలా నిర్వచిస్తాం.
+భాషలోని \tetoken{సూత్రాలన్నింటినీ}{!!{formula}s} $!A_0$, $!A_1$,~\dots గా వరుసగా రాశామనుకుందాం. \tetoken{సూత్రాల}{!!{formula}s} సమితుల ఆరోహణ క్రమం $\Gamma_0$, $\Gamma_1$,~\dots{}ను పునరావర్తన పద్ధతిలో ఇలా నిర్వచిస్తాం.
 \begin{align*}
 \Gamma_0 & = \Gamma\\
 \Gamma_{n+1} &  =
 \begin{cases}
-  \Gamma_n \cup \{!A_n\} & \text{$\Gamma_n \cup \{!A_n\}$ సుసంగతమైతే;}\\
+  \Gamma_n \cup \{!A_n\} & \text{$\Gamma_n \cup \{!A_n\}$ అవైరుధ్యమైనదైతే;}\\
   \Gamma_n \cup \{\lnot !A_n\} & \text{లేకపోతే}.
 \end{cases}
 \end{align*}
@@ -60,11 +60,11 @@ $\Gamma$ సుసంగతమైతే, $\Gamma$ సంతృప్తిపర
 \]
 నిరూపణలో కింది విషయాలను వరుసగా నిరూపిస్తాం:
 \begin{enumerate}
-\item ప్రతి $n$కు $\Gamma_n$ సుసంగతం (\olref[axd]{prop:phi}ను ఉపయోగించి $n$పై ఆగమనంతో);
-\item $\Gamma^*$ సుసంగతం;
+\item ప్రతి $n$కు $\Gamma_n$ అవిరుద్ధమైనది (\olref[pl][axd][prv]{prop:provability-exhaustive}ను ఉపయోగించి $n$పై ఆగమనంతో);
+\item $\Gamma^*$ అవిరుద్ధమైనది;
 \item $\Gamma^*$ గరిష్ఠమైనది.
 \end{enumerate}
-ఇప్పుడు $p_i \in \Gamma^*$ ఉన్నప్పుడే $v(p_i) = \True$ అయ్యేలా సత్యమూల్య కేటాయింపు $v$ను నిర్వచిస్తాం. $!A$పై ఆగమనంతో కింది విషయాన్ని చూపుతాం. మరింత సంక్లిష్టమైన \tetoken{వాక్యాల}{!!{sentence}s} విషయంలో కూడా $\Gamma^*$లో ఉండడమూ $v$ ప్రకారం సత్యం కావడమూ సమానార్థకాలు. అంటే $!A \in \Gamma^*$ ఉన్నప్పుడే $\overline{v}(!A) = \True$. ముఖ్యంగా, $v$ అనేది $\Gamma^*$ను సంతృప్తిపరుస్తుంది. $\Gamma \subseteq \Gamma^*$ కాబట్టి $\Gamma$ కూడా సంతృప్తిపరచదగినదే. మనం చూపవలసింది ఇదే.
+ఇప్పుడు $v(p_i) = \True$ కావడం $p_i \in \Gamma^*$తో తుల్యమయ్యేలా సత్యమూల్య కేటాయింపు $v$ను నిర్వచిస్తాం. $!A$పై ఆగమనంతో కింది విషయాన్ని చూపుతాం. మరింత సంక్లిష్టమైన \tetoken{వాక్యాల}{!!{sentence}s} విషయంలో కూడా $\Gamma^*$లో ఉండడమూ $v$ ప్రకారం సత్యం కావడమూ సమానార్థకాలు. అంటే $\overline{v}(!A) = \True$ కావడానికి అవసరమైన మరియు సరిపడే షరతు $!A \in \Gamma^*$ కావడం. ముఖ్యంగా, $v$ అనేది $\Gamma^*$ను సంతృప్తిపరుస్తుంది. $\Gamma \subseteq \Gamma^*$ కాబట్టి $\Gamma$ కూడా సంతృప్తిపరచదగినదే. మనం చూపవలసింది ఇదే.
 \end{proof}
 
 \begin{cor}
@@ -72,7 +72,7 @@ $\Gamma \Entails !A$ అయితే $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{proof}
-$\Gamma\Proves/ !A$ అయితే, \olref[axd]{prop:prov-incons} ప్రకారం $\Gamma \cup \{\lnot !A\}$ సుసంగతం. సంపూర్ణత సిద్ధాంతం ప్రకారం $\Gamma \cup \{\lnot !A\}$ సంతృప్తిపరచదగినది; అందువల్ల $\Gamma \Entails/ !A$.
+$\Gamma\Proves/ !A$ అయితే, \olref[pl][axd][prv]{prop:prov-incons} ప్రకారం $\Gamma \cup \{\lnot !A\}$ అవిరుద్ధమైనది. సంపూర్ణత సిద్ధాంతం ప్రకారం $\Gamma \cup \{\lnot !A\}$ సంతృప్తిపరచదగినది; అందువల్ల $\Gamma \Entails/ !A$.
 \end{proof}
 
 \begin{prop}[సంహతత్వ సిద్ధాంతం]
@@ -81,7 +81,7 @@ $\Gamma$ సంతృప్తిపరచదగినది కావడాన�
 \end{prop}
 
 \begin{proof}
-$\Gamma$ అసంగతమైనప్పుడే అది సంతృప్తిపరచలేనిది. దానిలో అసంగతమైన పరిమిత ఉపసమితి $\Gamma_0$ ఒకటి ఉన్నప్పుడే అది అసంగతం. అలాంటి ఉపసమితి ఉండేది $\Gamma$లో సంతృప్తిపరచలేని పరిమిత ఉపసమితి $\Gamma_0$ ఒకటి ఉన్నప్పుడే.
+$\Gamma$ సంతృప్తిపరచలేనిదిగా ఉండటం, అది వైరుధ్యభరితమైనదిగా ఉండటానికి తుల్యం. ఇది, $\Gamma$లో వైరుధ్యభరితమైన పరిమిత ఉపసమితి $\Gamma_0$ ఒకటి ఉండటానికి తుల్యం. చివరి షరతు, $\Gamma$లో సంతృప్తిపరచలేని పరిమిత ఉపసమితి $\Gamma_0$ ఒకటి ఉండటానికి తుల్యం.
 \end{proof}
 
 \begin{cor}

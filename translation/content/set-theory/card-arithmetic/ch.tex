@@ -51,11 +51,11 @@ $\cardfont{a}$ అనంత కార్డినల్ సంఖ్య అయ�
 \end{prop}
 
 \begin{proof}
-అనంత కార్డినల్ సంఖ్యలపై అతిపరిమిత ఆగమనం చేద్దాం. మొదటి ఆలెఫ్ నిర్వచనమే ఆధార సందర్భం. ఆగమన పరికల్పనగా $\cardfont{b} < \cardfont{a}$ అయ్యే అనంత కార్డినల్ సంఖ్యకు $\cardfont{b} =
+అనంత కార్డినల్ సంఖ్యలపై అతిపరిమిత ఆగమనం చేద్దాం. ఆధార సందర్భంలో $\cardfont{a}=\omega$ అయితే $\cardfont{a}=\aleph_0$. ఆగమన పరికల్పనగా $\cardfont{b} < \cardfont{a}$ అయ్యే అనంత కార్డినల్ సంఖ్యకు $\cardfont{b} =
 \aleph_{\gamma_\cardfont{b}}$ అని అనుకుందాం. ఏదో అనంత $\cardfont{b}$కు $\cardfont{a} =
 \cardsucc{\cardfont{b}}$ అయితే $\cardfont{a} =
 \cardsucc{(\aleph_{\gamma_\cardfont{b}})}=
-\aleph_{\gamma_\cardfont{b}+1}$. $\cardfont{a}$ ఏ అనంత కార్డినల్ సంఖ్యకూ ఉత్తరవర్తి కాకపోతే, కార్డినల్ సంఖ్యలూ క్రమసంఖ్యలే కాబట్టి $\cardfont{a} = \bigcup_{\cardfont{b} < \cardfont{a}} \cardfont{b} =
+\aleph_{\gamma_\cardfont{b}+1}$. మిగిలిన సందర్భంలో $\omega<\cardfont{a}$; $\cardfont{a}$ ఏ కార్డినల్ సంఖ్యకూ ఉత్తరవర్తి కాదు. అప్పుడు, కార్డినల్ సంఖ్యలూ క్రమసంఖ్యలే కాబట్టి $\cardfont{a} = \bigcup_{\omega\leq\cardfont{b} < \cardfont{a}} \cardfont{b} =
 \bigcup_{\omega\leq\cardfont{b} < \cardfont{a}}{\aleph_{\gamma_\cardfont{b}}}$. అందువల్ల $\gamma =
 \bigcup_{\omega\leq\cardfont{b} < \cardfont{a}}\gamma_\cardfont{b}$ అనుకుంటే $\cardfont{a} = \aleph_\gamma$.
 \end{proof}
@@ -74,14 +74,14 @@ $\cardfont{a}$ అనంత కార్డినల్ సంఖ్య అయ�
 \cardsucc{\cardfont{a}}$ మధ్య ఉంటుందని చూపవచ్చు. ఆ రెండు అవకాశాల్లో ఏది వస్తుందో నిర్ణయించే కచ్చితమైన షరతులనూ చెప్పవచ్చు (అంటే $\cardfont{a} = \cardexpo{\cardfont{a}}{\cardfont{b}}$నా, లేక $\cardexpo{\cardfont{a}}{\cardfont{b}} =
 \cardsucc{\cardfont{a}}$నా).\footnote{ఆ షరతును \emph{సహాంత్యత} నిర్ణయిస్తుంది.}
 
-కానీ GCH ఒక \emph{పరికల్పన}, \emph{సిద్ధాంతం} కాదు. నిజానికి $\ZFC$ అవైరుధ్యమైతే $\ZFC + \text{GCH}$ కూడా అవైరుధ్యమని \citet{Godel1938} నిరూపించారు. తరువాత $\lnot$GCHనూ $\ZFC$కు చేర్చవచ్చని తేలింది. ముఖ్యంగా GCHలోని అతి సరళమైన, అల్పం కాని \emph{సందర్భాన్ని} చూడండి:
+కానీ GCH ఒక \emph{పరికల్పన}, \emph{సిద్ధాంతం} కాదు. నిజానికి $\ZFC$ అవిరుద్ధమైతే $\ZFC + \text{GCH}$ కూడా అవిరుద్ధమని \citet{Godel1938} నిరూపించారు. తరువాత $\lnot$GCHనూ $\ZFC$కు చేర్చవచ్చని తేలింది. ముఖ్యంగా GCHలోని అతి సరళమైన, అల్పం కాని \emph{సందర్భాన్ని} చూడండి:
 
 \begin{defish}
 \emph{సాతత్య పరికల్పన} (CH). $\aleph_1 = \beth_1$.
 \end{defish}
 
-$\ZFC$ అవైరుధ్యమైతే $\ZFC
-+ \lnot\text{CH}$ కూడా అవైరుధ్యమని \citet{Cohen1963} నిరూపించారు. కాబట్టి సాతత్య పరికల్పన $\ZFC$ నుంచి స్వతంత్రం.
+$\ZFC$ అవిరుద్ధమైతే $\ZFC
++ \lnot\text{CH}$ కూడా అవిరుద్ధమని \citet{Cohen1963} నిరూపించారు. కాబట్టి సాతత్య పరికల్పన $\ZFC$ నుంచి స్వతంత్రం.
 
 ``సాతత్యం'' అనేది వాస్తవ సంఖ్యల రేఖ $\Real$కు మరొక పేరు కాబట్టి దీనిని సాతత్య పరికల్పన అంటారు. $\card{\Real} =
 \beth_1$ అని \olref[opps]{continuumis2aleph0} చెబుతుంది. అందువల్ల సహజ సంఖ్యల సమితి పరిమాణమైన $\aleph_0 = \beth_0$కూ, సాతత్య పరిమాణమైన $\beth_1$కూ మధ్య కార్డినల్ సంఖ్య ఏదీ లేదని సాతత్య పరికల్పన చెబుతుంది.

@@ -1,0 +1,11 @@
+unit	what was missing	English	restored text
+OLP-0017	English singular/plural explanatory aside.	vertices (plural of vertex)	ఆంగ్లంలో vertex అనే ఏకవచన పదానికి బహువచన రూపం vertices.
+OLP-0048	under Realequiv in theorem and exercise	equivalence classes of Cauchy sequences under $\Realequiv$	కౌషీ క్రమాల $\Realequiv$ కింద తుల్యతా వర్గాలు
+OLP-0065	Gamma0 as the name of the existentially selected sequence	there is some sequence Gamma0	ఏదో ఒక క్రమం~$\Gamma_0$
+OLP-0070	Universal qualification in the true branch of the initial-sequent definition.	for any sentence A in the language follows both source branches	భాషలోని ఏ వాక్యం Aకైనా placed before the branch test
+OLP-0106	Correct explicit inserted-line index after historical omission of the wrong index	class-b corrected line n+2	వరుస~$n+2$
+OLP-0157	Reader-visible emphasized sentence noun after the article	\article{sentence} \emph{!!{sentence}}	\article{sentence} \emph{\tetoken{వాక్యం}{!!{sentence}}}
+OLP-0549	Explicit clause that the new ordering has a last element; previously implicit in the following description.	our first ordering had no last element; our new ordering does	మొదటి క్రమానికి చివరి మూలకం లేదు; కొత్త క్రమానికి ఉంది.
+OLP-0553	Emphasis on the reductio method in the quoted historical passage.	by \emph{reductio ad absurdum}	\emph{వైరుధ్యం ద్వారా చేసిన నిరూపణతో}
+OLP-0568	Degree adjective highly in the translated quotation.	a highly desirable result	ఎంతో కోరదగిన ఫలితం
+OLP-0623	Church’s Thesis as a separate reading subject.	on the Entscheidungsproblem and on the lambda calculus and Church’s Thesis	నిర్ణయ సమస్యపై, అలాగే లాంబ్డా కలనశాస్త్రం, చర్చ్ సిద్ధాంతప్రతిపాదనపై చర్చ్ రాసిన మూల వ్యాసాలు

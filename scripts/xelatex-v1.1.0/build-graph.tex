@@ -1,0 +1,137 @@
+% Preserve the source import graph while storing every unit body once.
+\makeatletter
+\newif\ifOLPSupplement
+\OLPSupplementfalse
+\newcounter{olpPhysicalPage}
+\AddToHook{shipout/before}{\stepcounter{olpPhysicalPage}}
+\newcommand{\olpPhysicalPageValue}{\arabic{olpPhysicalPage}}
+\newcommand{\OLPChapterPage}[5]{}
+\newcommand{\OLPWriteChapter}[2]{%
+  \protected@write\@auxout{\let\olpPhysicalPageValue\relax}{%
+    \string\OLPChapterPage{#1}{#2}{\olCurrentUnitID}{\thepage}{\olpPhysicalPageValue}}}
+\newcommand{\OLPUnitPage}[5]{}% read-only auxiliary-file record
+\newcommand{\OLPUnitWritePage}[2]{%
+  \protected@write\@auxout{\let\olpPhysicalPageValue\relax}{%
+    \string\OLPUnitPage{#1}{\csname OLPCount@#1\endcsname}{#2}{\thepage}{\olpPhysicalPageValue}}}
+\newcommand{\OLPUnitBegin}[2]{%
+  \ifOLPSupplement
+    \ifcsname OLPSeen@#1\endcsname
+      \typeout{OLPUNIT-SKIP #1 ALREADY-RENDERED}%
+      \endinput
+    \else\OLPUnitStart{#1}{#2}\fi
+  \else\OLPUnitStart{#1}{#2}\fi}
+\newcommand{\OLPUnitStart}[2]{%
+  \expandafter\gdef\csname OLPSeen@#1\endcsname{1}%
+  \ifcsname OLPCount@#1\endcsname
+    \expandafter\xdef\csname OLPCount@#1\endcsname{\number\numexpr\csname OLPCount@#1\endcsname+1\relax}%
+  \else\expandafter\gdef\csname OLPCount@#1\endcsname{1}\fi
+  \def\olCurrentUnitID{#1}%
+  \ifcsname OLPContext@#1\endcsname\csname OLPContext@#1\endcsname\fi
+  \edef\olUnitStartHeight{\the\pagetotal}%
+  \edef\olUnitStartShips{\arabic{olpPhysicalPage}}%
+  \iftag{FOL}{\def\olUnitLogic{FOL}}{\def\olUnitLogic{PL}}%
+  \typeout{OLPUNIT-BEGIN #1 RUN=\csname OLPCount@#1\endcsname\space LOGIC=\olUnitLogic\space SUPPLEMENT=\ifOLPSupplement yes\else no\fi\space PAGE=\thepage\space HEIGHT=\the\pagetotal\space SHIPPED=\arabic{olpPhysicalPage}}%
+  \OLPUnitWritePage{#1}{begin}%
+  \OLPTagSnapshot{#1}{begin}%
+}
+\newcommand{\OLPUnitEnd}[1]{%
+  \typeout{OLPUNIT-END #1 RUN=\csname OLPCount@#1\endcsname\space PAGE=\thepage\space HEIGHT=\the\pagetotal\space SHIPPED=\arabic{olpPhysicalPage}}%
+  \OLPUnitWritePage{#1}{end}%
+  \OLPTagSnapshot{#1}{end}%
+}
+% A supplied unwrapped proof fragment has no local olfileid. Its relative
+% references belong to the proof-theory/cut-elimination chapter.
+\expandafter\def\csname OLPContext@OLP-0660\endcsname{\olfileid{pt}{cut}{intuitionistic}}
+% The supplemental axiomatic-provability treatment reuses the main section's
+% identifier. Give all its own targets a unit namespace; keep legacy aliases
+% only where they do not collide with the main provability-consistency unit.
+\NewCommandCopy\olOriginalFileID\olfileid
+\RenewDocumentCommand\olfileid{o m m m}{%
+  \ifdefstring{\olCurrentUnitID}{OLP-0643}{%
+    \IfNoValueTF{#1}{\olOriginalFileID{#2}{#3}{#4-olp0643}}{\olOriginalFileID[#1]{#2}{#3}{#4-olp0643}}%
+  }{\IfNoValueTF{#1}{\olOriginalFileID{#2}{#3}{#4}}{\olOriginalFileID[#1]{#2}{#3}{#4}}}}
+\let\olOriginalLabel\ollabel
+\renewcommand{\ollabel}[1]{%
+  \olOriginalLabel{#1}%
+  \ifdefstring{\olCurrentUnitID}{OLP-0643}{%
+    \ifstrequal{#1}{sec}{}{%
+      \ifstrequal{#1}{prop:provability-contr}{}{%
+        \ifstrequal{#1}{prop:provability-exhaustive}{}{%
+          \label{\theolpart:\theolchapter:prv:#1}}}}%
+  }{}}
+% Two alternate reductions sections contain the same explicitly global label.
+% Preserve the main exercise target (0034) for the Turing-machine reference;
+% give the fully retained alternate exercise (0040) its own build-time target.
+% cleveref installs its own companion-label writer at begin-document. Capture
+% the completed writer afterward so both the base and @cref keys are isolated.
+\AddToHook{begindocument/end}[olp-label-remap]{%
+  \NewCommandCopy\OLPOriginalDirectLabel\label
+  \RenewDocumentCommand\label{o m}{%
+    \def\OLPLabelTarget{#2}%
+    \ifdefstring{\olCurrentUnitID}{OLP-0040}{%
+      \ifstrequal{#2}{sfr:siz:red:prob:nat-nat}{\def\OLPLabelTarget{sfr:siz:red-alt:prob:nat-nat}}{}%
+    }{}%
+    \IfNoValueTF{#1}{\expandafter\OLPOriginalDirectLabel\expandafter{\OLPLabelTarget}}{\OLPOriginalDirectLabel[#1]{\OLPLabelTarget}}}}
+
+% The long inline set abstract in OLP0310 needs a line break before its opening
+% brace. Add only an inline line break; all printed text/formula tokens stay.
+\NewCommandCopy\OLPOriginalSetabs\Setabs
+\RenewDocumentCommand\Setabs{m m}{%
+  \ifdefstring{\olCurrentUnitID}{OLP-0310}{\ifinner\hfill\break\fi}{}%
+  \OLPOriginalSetabs{#1}{#2}}
+
+% Floats may ship after the enclosing unit ends. These auxiliary markers
+% record the actual pages containing their material, separately from body flow.
+\AtBeginEnvironment{table}{\OLPUnitWritePage{\olCurrentUnitID}{float-request}}
+\AtEndEnvironment{table}{\OLPUnitWritePage{\olCurrentUnitID}{float-end}}
+\AtBeginEnvironment{figure}{\OLPUnitWritePage{\olCurrentUnitID}{float-request}}
+\AtEndEnvironment{figure}{\OLPUnitWritePage{\olCurrentUnitID}{float-end}}
+% All explanatory/tagged exercises remain active under the edition defaults.
+\tagtrue{novice,math,prfSC,prfND,prfAX,prfTab}
+% Repeated alternate driver headings retain the first real chapter target.
+\NewCommandCopy\olOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+  \ifcsname OLPChapterSeen@#2:#3\endcsname
+    \typeout{OLPHEADING-SKIP CHAPTER #2:#3 UNIT=\olCurrentUnitID}%
+  \else
+    \expandafter\gdef\csname OLPChapterSeen@#2:#3\endcsname{1}%
+    \IfNoValueTF{#1}{\olOriginalChapter{#2}{#3}{#4}}{\olOriginalChapter[#1]{#2}{#3}{#4}}%
+    \OLPWriteChapter{#2}{#3}%
+  \fi}
+\NewCommandCopy\olOriginalPart\olpart
+\RenewDocumentCommand\olpart{o m m}{%
+  \ifcsname OLPPartSeen@#2\endcsname
+    \typeout{OLPHEADING-SKIP PART #2 UNIT=\olCurrentUnitID}%
+  \else
+    \expandafter\gdef\csname OLPPartSeen@#2\endcsname{1}%
+    \IfNoValueTF{#1}{\olOriginalPart{#2}{#3}}{\olOriginalPart[#1]{#2}{#3}}%
+  \fi}
+
+% Observe the actual supplied conditional profile without changing any choice.
+% The source tag lists use OR, not conjunction. A false branch is still embedded
+% in the single-file body and remains available for a different source profile.
+\newcount\OLPGuardCounter
+\newcommand{\OLPTagChoice}[2]{%
+  \global\advance\OLPGuardCounter by1\relax
+  \typeout{OLPTAG-CHOICE ID=\the\OLPGuardCounter\space UNIT=\ifdefined\olCurrentUnitID\olCurrentUnitID\else PREAMBLE\fi\space LINE=\the\inputlineno\space TAGS=#1 BRANCH=#2}%
+}
+\let\OLPOriginalIfTag\iftag
+\renewcommand{\iftag}[3]{%
+  \OLPOriginalIfTag{#1}{\OLPTagChoice{#1}{true}#2}{\OLPTagChoice{#1}{false}#3}}
+\let\OLPOriginalTagTrue\tagtrue
+\let\OLPOriginalTagFalse\tagfalse
+\renewcommand{\tagtrue}[1]{%
+  \OLPOriginalTagTrue{#1}%
+  \typeout{OLPTAG-SET UNIT=\ifdefined\olCurrentUnitID\olCurrentUnitID\else PREAMBLE\fi\space LINE=\the\inputlineno\space TAGS=#1 VALUE=true}}
+\renewcommand{\tagfalse}[1]{%
+  \OLPOriginalTagFalse{#1}%
+  \typeout{OLPTAG-SET UNIT=\ifdefined\olCurrentUnitID\olCurrentUnitID\else PREAMBLE\fi\space LINE=\the\inputlineno\space TAGS=#1 VALUE=false}}
+\newcommand{\OLPTagSnapshot}[2]{%
+  \begingroup
+  \def\OLPActiveTags{}%
+  \def\do##1{\iftoggle{##1}{\edef\OLPActiveTags{\OLPActiveTags,##1}}{}}%
+  \docsvlist{FOL,prvNot,prvOr,prvAnd,prvIf,prvIff,prvTrue,prvFalse,prvEx,prvAll,prvBox,prvDiamond,defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll,defBox,defDiamond,probNot,probOr,probAnd,probIf,probIff,probEx,probAll,probBox,probDiamond,limitClause,tagTrue,TMs,lambda,prfSC,prfND,prfAX,prfTab,cmplCCS,cmplMCS,novice,math,compsci,phil,olphotos,olphotos-lowres}%
+  \typeout{OLPTAG-STATE UNIT=#1 PHASE=#2 RUN=\csname OLPCount@#1\endcsname\space ACTIVE=\OLPActiveTags}%
+  \endgroup}
+
+\makeatother

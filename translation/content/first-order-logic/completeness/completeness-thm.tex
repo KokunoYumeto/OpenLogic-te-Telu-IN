@@ -18,16 +18,16 @@
 
 \begin{thm}[సంపూర్ణతా సిద్ధాంతం]
 \ollabel{thm:completeness}
-$\Gamma$ ఒక \tetoken{వాక్యాల}{!!{sentence}s} సమితి అనుకుందాం. $\Gamma$ అవైరుధ్యమైతే,
+$\Gamma$ ఒక \tetoken{వాక్యాల}{!!{sentence}s} సమితి అనుకుందాం. $\Gamma$ అవిరుద్ధమైతే,
 అది సంతృప్తిపరచదగినది.
 \end{thm}
 
 \begin{proof}
-$\Gamma$ అవైరుధ్యమని అనుకుందాం.\iftag{FOL}{
+$\Gamma$ అవిరుద్ధమని అనుకుందాం.\iftag{FOL}{
   \olref[hen]{lem:henkin} ప్రకారం, $\Gamma' \supseteq \Gamma$ అయ్యే
-  సంతృప్తీకృత అవైరుధ్య సమితి ఉంది.}{}
+  సంతృప్తీకృత అవిరుద్ధ సమితి ఉంది.}{}
 \olref[lin]{lem:lindenbaum} ప్రకారం,
-$\Gamma^* \supseteq \iftag{FOL}{\Gamma'}{\Gamma}$ అయ్యే అవైరుధ్య,
+$\Gamma^* \supseteq \iftag{FOL}{\Gamma'}{\Gamma}$ అయ్యే అవిరుద్ధ,
 \tetoken{సంపూర్ణ}{!!{complete}} సమితి ఉంది.
 \iftag{FOL}{
   $\Gamma' \subseteq \Gamma^*$ కనుక, ప్రతి \tetoken{సూత్రం}{!!{formula}}~$!A(x)$కు
@@ -36,15 +36,15 @@ $\Gamma^* \supseteq \iftag{FOL}{\Gamma'}{\Gamma}$ అయ్యే అవైర�
         {$\lexists[x][!A(x)] \lif !A(c)$}
         {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c)$}
   రూపంలోని \tetoken{ఒక వాక్యం}{!!a{sentence}} ఉంటుంది. అందువల్ల $\Gamma^*$
-  సంతృప్తీకృతమైనది. $\Gamma$లో~$\eq$ లేకపోతే,}{అప్పుడు}
+  సంతృప్తీకృతమైనది. $\Gamma$లో~$\eq$ లేకపోతే, తాదాత్మ్య విధేయం లేని వాక్యాలకు}{అప్పుడు}
 \olref[mod]{lem:truth} ప్రకారం,
-$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ అయినప్పుడు,
-అప్పుడు మాత్రమే $!A \in \Gamma^*$. ప్రత్యేకంగా, ప్రతి $!A \in
+$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ కావడం
+$!A \in \Gamma^*$ కావడానికి తుల్యం. ప్రత్యేకంగా, ప్రతి $!A \in
 \Gamma$కు $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$.
 కాబట్టి $\Gamma$ సంతృప్తిపరచదగినది.\iftag{FOL}{
   $\Gamma$లో~$\eq$ ఉంటే, \olref[ide]{lem:truth} ప్రకారం ప్రతి
-  \tetoken{వాక్యం}{!!{sentence}s}~$!A$కూ $\Sat{\equivclass{M}{\approx}}{!A}$ అయినప్పుడు,
-  అప్పుడు మాత్రమే $!A \in \Gamma^*$. ప్రత్యేకంగా, ప్రతి $!A \in
+  \tetoken{వాక్యం}{!!{sentence}s}~$!A$కూ $\Sat{\equivclass{M}{\approx}}{!A}$ కావడం
+  $!A \in \Gamma^*$ కావడానికి తుల్యం. ప్రత్యేకంగా, ప్రతి $!A \in
   \Gamma$కు $\Sat{\equivclass{M}{\approx}}{!A}$. కాబట్టి $\Gamma$
   సంతృప్తిపరచదగినది.}{}
 \end{proof}
@@ -58,10 +58,10 @@ $\Gamma \Proves !A$.
 \begin{proof}
 \olref{cor:completeness}, \olref{thm:completeness}లలోని~$\Gamma$లు
 సార్వత్రికంగా పరిమాణీకృతమయ్యాయని గమనించండి. వాటిని వేరుగా గుర్తించడానికి
-\olref{thm:completeness}ను వేరొక చరరాశితో మళ్లీ చెబుదాం. ఏ
-\tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Delta$కైనా, $\Delta$ అవైరుధ్యమైతే అది
-సంతృప్తిపరచదగినది. విపర్యయాన్ని తీసుకుంటే, $\Delta$
-సంతృప్తిపరచదగినది కాకపోతే $\Delta$ వైరుధ్యభరితమైనది. ఉపఫలితాన్ని
+\olref{thm:completeness}ను వేరొక చరంతో మళ్లీ చెబుదాం. ఏ
+\tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Delta$కైనా, $\Delta$ అవిరుద్ధమైతే అది
+సంతృప్తిపరచదగినది. ప్రతివిపర్యయాన్ని తీసుకుంటే, $\Delta$
+సంతృప్తిపరచదగినది కాకపోతే $\Delta$ వైరుధ్యభరితమైనది. అనుబంధ ఫలితాన్ని
 నిరూపించడానికి దీన్ని ఉపయోగిస్తాం.
 
 $\Gamma \Entails !A$ అని అనుకుందాం. అప్పుడు

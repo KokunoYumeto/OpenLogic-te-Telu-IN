@@ -38,10 +38,17 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \BinaryInf$!A \lor !B, \Gamma \fCenter \Delta$
 \DisplayProof
 &
-\Axiom$\Gamma \fCenter !A_i$
+\begin{tabular}[t]{@{}r@{}}
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A_1 \lor !A_2$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
+\\[3ex]
+\Axiom$ \Gamma \fCenter \Delta, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
+\DisplayProof\\[3ex]
+\end{tabular}
 \\[4ex]
 \Axiom$!A \lif !B, \Gamma \fCenter !A$
 \Axiom$!B, \Gamma \fCenter \Delta$
@@ -74,7 +81,7 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \UnaryInf$ \Gamma \fCenter \lexists[x][!A(x)]$
 \DisplayProof
 \end{tabular}
-\caption{అంతఃప్రజ్ఞావాద తర్కానికి \Log{G3i} నియమాలు. కుడి వియోగ నియమంలో సూచిక విలువ ఒకటి లేదా రెండు. $\RightR{\forall}$, $\LeftR{\exists}$ నియమాల్లో వాడే \tetoken{స్థిరసంకేతం}{!!{constant}}~$a$ నిష్కర్ష సీక్వెంట్‌లో కనిపించకూడదు. $\Gamma$ అనేది \tetoken{సూత్రాల}{!!{formula}s} బహుసమితి. $\Delta$ ఖాళీగా ఉండవచ్చు. ఖాళీగా లేనప్పుడు అందులో ఒక్క \tetoken{సూత్రమే}{!!{formula}} ఉండవచ్చు. స్వీకృతాల్లో \tetoken{సూత్రం}{!!{formula}}~$!C$ పరమాణు సూత్రమై ఉండాలి. \Log{G1i}లో \RightR{\Weakening}ను, స్వీకృతం $\lfalse \Sequent \quad$ను తీసేస్తే \Log{G1m} వస్తుంది.}
+\caption{అంతఃప్రజ్ఞావాద తర్కానికి \Log{G3i} నియమాలు. $\RightR{\forall}$, $\LeftR{\exists}$ నియమాల్లో వాడే \tetoken{స్థిరసంకేతం}{!!{constant}}~$a$ నిష్కర్ష సీక్వెంట్‌లో కనిపించకూడదు. $\Gamma$ అనేది \tetoken{సూత్రాల}{!!{formula}s} బహుసమితి. $\Delta$ ఖాళీగా ఉండవచ్చు. ఖాళీగా లేనప్పుడు అందులో ఒక్క \tetoken{సూత్రమే}{!!{formula}} ఉండవచ్చు. స్వీకృతాల్లో \tetoken{సూత్రం}{!!{formula}}~$!C$ పరమాణు సూత్రమై ఉండాలి. \Log{G1i}లో \RightR{\Weakening}ను, స్వీకృతం $\lfalse \Sequent \quad$ను తీసేస్తే \Log{G1m} వస్తుంది.}
 \ollabel{tab:G3i}
 \end{table}
 

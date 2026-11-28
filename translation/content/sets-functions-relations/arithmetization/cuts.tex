@@ -25,12 +25,12 @@ $\alpha$ గరిష్ఠ అధో అవధి. అకరణీయ సంఖ
 
 \begin{defn}[కోత]
 \emph{కోత} $\alpha$ అంటే అకరణీయ సంఖ్యలలో గరిష్ఠ మూలకం లేని
-శూన్యేతర ఆరంభ ఖండం. అది మొత్తం అకరణీయ సంఖ్యల సమితికి సమానం కాకూడదు.
+శూన్యేతర ఆద్య ఖండం. అది మొత్తం అకరణీయ సంఖ్యల సమితికి సమానం కాకూడదు.
 అంటే, $\alpha$ ఒక కోత
 కావడానికి అవసరమైన, సరిపడే షరతులు ఇవి:
 \begin{enumerate}
 	\item \emph{శూన్యేతరం, మొత్తం సమితి కాదు}: $\emptyset \neq \alpha \subsetneq \Rat$
-	\item \emph{ఆరంభ ఖండం}: అన్ని $p,q \in \Rat$లకు: $p < q \in \alpha$ అయితే $p \in \alpha$
+	\item \emph{ఆద్య ఖండం}: అన్ని $p,q \in \Rat$లకు: $p < q \in \alpha$ అయితే $p \in \alpha$
 	\item \emph{గరిష్ఠం లేదు}: ప్రతి $p \in \alpha$కు $p < q$ అయ్యే ఏదో $q \in \alpha$ ఉంది
 \end{enumerate}
 అప్పుడు $\Real$ కోతల సమితి.
@@ -47,7 +47,7 @@ $\alpha$ గరిష్ఠ అధో అవధి. అకరణీయ సంఖ
 \end{align*}
 ఈ క్రమ నిర్వచనం ప్రధాన ఫలితాన్ని \emph{ప్రకటించడానికి} వీలు కల్పిస్తుంది:
 కోతల సమితికి సంపూర్ణతా ధర్మం ఉంది. దీన్ని పూర్తిగా ఇలా చెప్పవచ్చు.
-$S$ ఊర్ధ్వ అవధి గల శూన్యేతర కోతల సమితి అయితే, $S$కు కనిష్ఠ ఊర్ధ్వ
+$S$ అనేది ఊర్ధ్వ అవధి గల, కోతలతో కూడిన శూన్యేతర సమితి అయితే, $S$కు కనిష్ఠ ఊర్ధ్వ
 అవధి ఉంటుంది. మరింత వివరంగా: $S$కు ఊర్ధ్వ అవధి అయిన ఒక కోత
 $\lambda$ ఉంది, అంటే $(\forall \alpha \in S)\alpha \subseteq
 \lambda$; అంతేకాక $\lambda$ అటువంటి కోతల్లో కనిష్ఠమైనది, అంటే
@@ -59,7 +59,7 @@ $(\forall \beta \in \Real)((\forall \alpha \in S)\alpha \subseteq
 \end{thm}
 
 \begin{proof}
-$S$ ఊర్ధ్వ అవధి గల ఏదైనా శూన్యేతర కోతల సమితి అనుకుందాం.
+$S$ అనేది ఊర్ధ్వ అవధి గల, కోతలతో కూడిన ఏదైనా శూన్యేతర సమితి అనుకుందాం.
 $\lambda = \bigcup S$గా తీసుకుందాం.
 %\Setabs{p \in \Rat}{(\exists \alpha \in S)p \in \alpha}$$
 మొదట $\lambda$ ఒక కోత అని వాదిస్తాం:
@@ -114,8 +114,8 @@ $p \in \Rat$కు $p_\Real = \Setabs{q \in \Rat}{q < p}$ అని
 	\alpha \times \beta &\defis
 	\begin{cases}
 		\mathord{-}\alpha \times \mathord{-}\beta &\text{ఒకవేళ }\alpha < 0_\Real\text{ మరియు }\beta < 0_\Real\\
-		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{ఒకవేళ }\alpha < 0_\Real \text{ మరియు }\beta > 0_\Real\\
-		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{ఒకవేళ }\alpha > 0_\Real \text{ మరియు }\beta < 0_\Real
+		\mathord{-}(\mathord{-}\alpha \times \beta) &\text{ఒకవేళ }\alpha < 0_\Real \text{ మరియు }\beta \geq 0_\Real\\
+		\mathord{-}(\alpha \times \mathord{-}\beta) &\text{ఒకవేళ }\alpha \geq 0_\Real \text{ మరియు }\beta < 0_\Real
 	\end{cases}
 \end{align*}
 ఈ నిర్వచనాల్లో ప్రతి ఒక్కటీ ఎల్లప్పుడూ ఒక కోతనే ఇస్తుందని తనిఖీ

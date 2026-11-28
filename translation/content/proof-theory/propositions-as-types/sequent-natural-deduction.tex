@@ -10,12 +10,12 @@
 
 \olsection{సీక్వెంట్ సహజ నిగమనం}
 
-ఒక సహజ నిగమన \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} $\Gamma$లోని సూత్రాలు \tetoken{విసర్జించని}{!!{undischarged}} ఉపపత్తులుగా, $!A$ నిష్కర్షగా ఉంటే $\Gamma \Sequent !A$ అని రాద్దాం. $\Gamma$ ఖాళీగా ఉంటే $\Sequent !A$ అని రాస్తాం.
+ఒక సహజ నిగమన \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} $\Gamma$లోని సూత్రాలు \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలుగా, $!A$ నిష్కర్షగా ఉంటే $\Gamma \Sequent !A$ అని రాద్దాం. $\Gamma$ ఖాళీగా ఉంటే $\Sequent !A$ అని రాస్తాం.
 
 $\Gamma \cup \{!A_1, \dots,
 !A_n\}$కు $\Gamma, !A_1, \dots, !A_n$ అని, $\Gamma \cup \Delta$కు $\Gamma, \Delta$ అని రాస్తాం.
 
-$\Gamma \Sequent !A \land !A$ ఉందంటే, $\Gamma$ \tetoken{విసర్జించని}{!!{undischarged}} ఉపపత్తులుగా, $!A \land !A$ చివరి \tetoken{సూత్రంగా}{!!{formula}} ఉన్న \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} ఉందన్నమాట. దాని చివర $\Elim{\land}$ను వర్తింపజేస్తే, అవే \tetoken{విసర్జించని}{!!{undischarged}} ఉపపత్తులుగా, $!A$ నిష్కర్షగా ఉన్న \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} వస్తుంది. అంటే $\Gamma
+$\Gamma \Sequent !A \land !A$ ఉందంటే, $\Gamma$ \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలుగా, $!A \land !A$ చివరి \tetoken{సూత్రంగా}{!!{formula}} ఉన్న \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} ఉందన్నమాట. దాని చివర $\Elim{\land}$ను వర్తింపజేస్తే, అవే \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలుగా, $!A$ నిష్కర్షగా ఉన్న \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} వస్తుంది. అంటే $\Gamma
 \Sequent !A \land !B$ అయితే $\Gamma \Sequent !A$.
 \begin{prooftree}
   \Axiom$\Gamma \fCenter !A \land !B$
@@ -28,9 +28,9 @@ $\Gamma \Sequent !A \land !A$ ఉందంటే, $\Gamma$ \tetoken{విసర
 \end{prooftree}
 $\Elim{\land}$ అనే గుర్తు దీనికీ సహజ నిగమనంలో అదే పేరున్న నియమానికీ మధ్య సంబంధాన్ని సూచిస్తుంది.
 
-అలాగే $\Gamma, !A \Sequent !B$ ఉందనుకుందాం. అంటే \tetoken{విసర్జించని}{!!{undischarged}} ఉపపత్తులుగా $\Gamma, !A$, చివరి \tetoken{సూత్రంగా}{!!{formula}}~$!B$ ఉన్న \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} ఉంది. $\Intro{\lif}$ నియమాన్ని వర్తింపజేస్తే, $\Gamma$ \tetoken{విసర్జించని}{!!{undischarged}} ఉపపత్తులుగా, $!A
+అలాగే $\Gamma, !A \Sequent !B$ ఉందనుకుందాం. అంటే \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలుగా $\Gamma, !A$, చివరి \tetoken{సూత్రంగా}{!!{formula}}~$!B$ ఉన్న \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} ఉంది. $\Intro{\lif}$ నియమాన్ని వర్తింపజేస్తే, $\Gamma$ \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలుగా, $!A
 \lif !B$ చివరి \tetoken{సూత్రంగా}{!!{formula}} గల \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} వస్తుంది; అంటే $\Gamma \Sequent !A \lif
-!B$. ఇలా రాయడం వల్ల ఉపపత్తుల \tetoken{విసర్జన}{!!{discharge}} మరింత స్పష్టంగా కనిపిస్తుందని గమనించండి.
+!B$. ఇలా రాయడం వల్ల పరికల్పనల \tetoken{ఉపసంహరణ}{!!{discharge}} మరింత స్పష్టంగా కనిపిస్తుందని గమనించండి.
 \begin{prooftree}
   \Axiom $\Gamma, !A \fCenter !B$
   \RightLabel{$\Intro{\lif}$}
@@ -86,14 +86,14 @@ $\Elim{\land}$ అనే గుర్తు దీనికీ సహజ ని�
   \DisplayProof
 \end{gather*}
 
-ఉపపత్తి $!A$ ఒక్కటే దాని నుంచి~$!A$ను ఇచ్చే \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} అవుతుంది. అంటే $!A \Sequent !A$ ఎప్పుడూ ఉంటుంది.
+పరికల్పన $!A$ ఒక్కటే దాని నుంచి~$!A$ను ఇచ్చే \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} అవుతుంది. అంటే $!A \Sequent !A$ ఎప్పుడూ ఉంటుంది.
 
 \begin{prooftree}
   \AxiomC{$ $}
   \UnaryInfC{$!A \fCenter !A$}
 \end{prooftree}
 
-ఈ నియమాలన్నీ కలిసి సహజ నిగమనంలో ఏ \tetoken{వ్యుత్పత్తులు}{!!{derivation}s} ఉన్నాయో తెలిపే కలనంగా పనిచేస్తాయి. దీన్ని సహజ నిగమనాన్ని సూచించే సంకేత పద్ధతిగా కూడా చూడవచ్చు. ఇందులో ప్రతి దశలోనూ \tetoken{వ్యుత్పన్నమైన}{!!{derive}d} \tetoken{సూత్రాన్నీ}{!!{formula}}, అది ఏ \tetoken{విసర్జించని}{!!{undischarged}} ఉపపత్తుల నుంచి \tetoken{వ్యుత్పన్నమైందో}{!!{derive}d} కూడా నమోదు చేస్తాం.
+ఈ నియమాలన్నీ కలిసి సహజ నిగమనంలో ఏ \tetoken{వ్యుత్పత్తులు}{!!{derivation}s} ఉన్నాయో తెలిపే కలనంగా పనిచేస్తాయి. దీన్ని సహజ నిగమనాన్ని సూచించే సంకేత పద్ధతిగా కూడా చూడవచ్చు. ఇందులో ప్రతి దశలోనూ \tetoken{వ్యుత్పన్నమైన}{!!{derive}d} \tetoken{సూత్రాన్నీ}{!!{formula}}, అది ఏ \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనల నుంచి \tetoken{వ్యుత్పన్నమైందో}{!!{derive}d} కూడా నమోదు చేస్తాం.
 
 \begin{prooftree}
   \Axiom$!A \fCenter !A$

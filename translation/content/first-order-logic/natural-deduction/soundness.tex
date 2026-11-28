@@ -19,9 +19,9 @@
 పరిశీలిస్తున్న నిరూపణ-సిద్ధాంత ధర్మాన్ని బట్టి, ఉదాహరణకు
 కిందివి తెలుసుకోవాలనుకుంటాం:
 \begin{enumerate}
-\item ప్రతి \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} \tetoken{వాక్యం}{!!{sentence}} ఒక \iftag{FOL}{చెల్లుబాటు
+\item ప్రతి \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} \tetoken{వాక్యం}{!!{sentence}} \iftag{FOL}{చెల్లుబాటు
   అయ్యేది}{సర్వసత్యం};
-\item ఒక \tetoken{వాక్యం}{!!a{sentence}} కొన్ని ఇతర వాక్యాల నుంచి \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} అయితే,
+\item ఒక \tetoken{వాక్యం}{!!a{sentence}} కొన్ని ఇతర వాక్యాల నుంచి \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే,
   అది వాటి పర్యవసానం కూడా;
 \item ఒక \tetoken{వాక్యాల}{!!{sentence}s} సమితి వైరుధ్యభరితమైతే, అది సంతృప్తిపరచలేనిది.
 \end{enumerate}
@@ -33,7 +33,7 @@
 
 \begin{thm}[నిర్దుష్టత]
 \ollabel{thm:soundness}
-\tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు $\Gamma$ నుంచి $!A$ \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} అయితే,
+\tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు $\Gamma$ నుంచి $!A$ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే,
 $\Gamma \Entails !A$.
 \end{thm}
 
@@ -42,7 +42,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
 నిగమనాల సంఖ్యపై ఆగమనం ద్వారా నిరూపిస్తాం.
 
 నిగమనాల సంఖ్య $0$ అయిన సందర్భంతో ఆగమనాన్ని మొదలుపెడతాం.
-ఈ సందర్భంలో $\delta$ ఒకే \tetoken{వాక్యం}{!!{sentence}}~$!A$, అంటే ఒక పరికల్పన మాత్రమే
+ఈ సందర్భంలో $\delta$లో ఒకే \tetoken{వాక్యం}{!!{sentence}}~$!A$, అంటే ఒక పరికల్పన మాత్రమే
 ఉంటుంది. నిగమనాల ద్వారా మాత్రమే పరికల్పనలు \tetoken{ఉపసంహరించబడగలవు}{!!{discharged}}.
 ఇక్కడ నిగమనాలే లేవు కనుక ఆ పరికల్పన \tetoken{ఉపసంహరించబడకుండా}{!!{undischarged}}
 ఉంటుంది. అందువల్ల నిరూపణలోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలన్నిటినీ
@@ -71,7 +71,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
   ఆగమన పరికల్పన ప్రకారం $\delta_1$లోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు
-  $\Gamma \cup \{!A\}$ నుంచి $\lfalse$ అనుగమిస్తుంది. ఒక
+  $\Gamma \cup \{!A\}$ నుంచి $\lfalse$ అనుగమిస్తుంది. 
   \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించండి. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ అయితే
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$ అని చూపాలి. వైరుధ్య
@@ -101,9 +101,9 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ అనుకుందాం. మన ఆగమన
   పరికల్పన ($\Gamma \Entails !A \land !B$) ప్రకారం
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$. నిర్వచనం ప్రకారం
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ అయినప్పుడు, అప్పుడు మాత్రమే
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ మరియు
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. ($!A \land !B$ నుంచి $!B$ను
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ నెరవేరడానికి అవసరమైన మరియు సరిపడే షరతు
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$,
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ రెండూ నెరవేరడం. ($!A \land !B$ నుంచి $!B$ను
   నిగమించే సందర్భాన్ని కూడా ఇలాగే పరిష్కరిస్తాం.)
 
 \item చివరి నిగమనం \Intro{\lor}: దీనికి రెండు రూపాలున్నాయి: పూర్వాధారం
@@ -117,7 +117,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
   ఆగమన పరికల్పన ప్రకారం $\delta_1$లోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు
-  $\Gamma$ నుంచి $!A$ అనుగమిస్తుంది. ఒక
+  $\Gamma$ నుంచి $!A$ అనుగమిస్తుంది. 
   \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించండి. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ అయితే
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$ అని చూపాలి.
@@ -138,18 +138,18 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
   \end{prooftree}
   ఆగమన పరికల్పన ప్రకారం $\delta_1$లోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనల
   నుంచి $!B$ అనుగమిస్తుంది; అంటే
-  $\Gamma \cup \{!A\} \Entails !B$. ఒక
+  $\Gamma \cup \{!A\} \Entails !B$. 
   \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించండి. చివరి నిగమనం వద్ద $!A$ ఉపసంహరించబడింది కనుక
   $\delta$లోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు $\Gamma$ మాత్రమే. కాబట్టి
-  $\Gamma \Entails !A \lif !B$ అని చూపాలి. వైరుధ్య నిరూపణ కోసం,
+  $\Gamma \Entails !A \lif !B$ అని చూపాలి. విరోధం ద్వారా నిరూపణ కోసం,
   ఏదో \iftag{FOL}{\tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$}{\tetoken{సత్యమూల్య కేటాయింపు}{!!{valuation}}~$\pAssign{v}$}కు
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ కానీ
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$ అనుకుందాం. అప్పుడు
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ అలాగే
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$. కానీ పరికల్పన ప్రకారం
   $!B$ అనేది $\Gamma \cup \{!A\}$ నుంచి అనుగమిస్తుంది. అంటే
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. ఇది వైరుధ్యం. కనుక
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. ఇది విరోధం. కనుక
   $\Gamma \Entails !A \lif !B$.
 
 \item చివరి నిగమనం \FalseInt: ఇక్కడ $\delta$ ఇలా ముగుస్తుంది:
@@ -185,7 +185,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
   పరికల్పనల సమితి $\Gamma$ నుంచి అనుగమిస్తుంది. $\Sat{M}{\Gamma}$ అయ్యే ఒక
   నిర్మాణం $\Struct{M}$ను పరిశీలించండి. మనం
   $\Sat{M}{\lforall[x][!A(x)]}$ అని చూపాలి. $\lforall[x][!A(x)]$
-  ఒక \tetoken{వాక్యం}{!!a{sentence}} కనుక ప్రతి చరరాశి విలువనిర్ణయం~$s$కు
+  ఒక \tetoken{వాక్యం}{!!a{sentence}} కనుక ప్రతి చర నిర్దేయం~$s$కు
   $\Sat{M}{!A(x)}[s]$ అని చూపాలి
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ అంతా వాక్యాలతోనే
   కూడి ఉంది కనుక ప్రతి $!B \in \Gamma$కు
@@ -199,10 +199,10 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
   $\Sat{M'}{!A(a)}[s]$. $!A(a)$ అనేది
   $\Subst{!A(x)}{a}{x}$ మాత్రమేనని గుర్తుచేసుకుంటే,
   \olref[syn][ext]{prop:ext-formulas} ప్రకారం
-  $\Sat{M'}{!A(x)}[s]$ అయినప్పుడు, అప్పుడు మాత్రమే $\Sat{M'}{!A(a)}$.
+  $\Sat{M'}{!A(x)}[s]$ నెరవేరడానికి అవసరమైన మరియు సరిపడే షరతు $\Sat{M'}{!A(a)}$ నెరవేరడం.
   కనుక $\Sat{M'}{!A(x)}[s]$. $!A(x)$లో $a$ కనిపించదు కనుక
   \olref[syn][ext]{prop:extensionality} ప్రకారం
-  $\Sat{M}{!A(x)}[s]$. $s$ ఏ చరరాశి విలువనిర్ణయమైనా కావచ్చు కనుక
+  $\Sat{M}{!A(x)}[s]$. $s$ ఏ చర నిర్దేయమైనా కావచ్చు కనుక
   $\Sat{M}{\lforall[x][!A(x)]}$.
 
 \item చివరి నిగమనం \Intro{\lexists}: అభ్యాసం.
@@ -212,7 +212,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
 \end{enumerate}
 
 ఇప్పుడు అనేక పూర్వాధారాలు గల సాధ్యమైన నిగమనాలను పరిశీలిద్దాం:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif},
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif},
   \Elim{\lexists}}{\Elim{\lif}}.
 \begin{enumerate}
 
@@ -234,7 +234,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
   $\delta$లోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు $\Gamma_1 \cup \Gamma_2$;
   కాబట్టి $\Gamma_1 \cup \Gamma_2 \Entails !A \land !B$ అని చూపాలి.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ అయ్యే
-  ఒక \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
+  \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించండి. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$, మరియు
   $\Gamma_1 \Entails !A$ కనుక
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. అలాగే
@@ -260,7 +260,7 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
   ఆగమన పరికల్పన ప్రకారం $\delta_1$లోని \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు
   $\Gamma_1$ నుంచి $!A \lif !B$ అనుగమిస్తుంది; $\delta_2$లోని
   \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు $\Gamma_2$ నుంచి $!A$ అనుగమిస్తుంది.
-  ఒక \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
+  \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించండి. $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup
     \Gamma_2}$ అయితే $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ అని చూపాలి.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$ అనుకుందాం.
@@ -293,16 +293,16 @@ $!A$కు ఒక \tetoken{వ్యుత్పత్తిని}{!!a{derivati
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-$\Proves !A$ అయితే $!A$ ఒక \iftag{FOL}{చెల్లుబాటు అయ్యేది}{సర్వసత్యం}.
+$\Proves !A$ అయితే $!A$ \iftag{FOL}{చెల్లుబాటు అయ్యేది}{సర్వసత్యం}.
 \end{cor}
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-$\Gamma$ సంతృప్తిపరచదగినదైతే అది అవైరుధ్యమైనది.
+$\Gamma$ సంతృప్తిపరచదగినదైతే అది అవిరుద్ధమైనది.
 \end{cor}
 
 \begin{proof}
-ప్రతివర్తనాన్ని నిరూపిస్తాం. $\Gamma$ అవైరుధ్యమైనది కాదనుకుందాం.
+ప్రతివర్తనాన్ని నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదనుకుందాం.
 అప్పుడు $\Gamma \Proves \lfalse$; అంటే $\Gamma$లోని
 \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనల నుంచి $\lfalse$ యొక్క ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}}
 ఉంటుంది. \olref{thm:soundness} ప్రకారం $\Gamma$ను సంతృప్తిపరచే ఏ

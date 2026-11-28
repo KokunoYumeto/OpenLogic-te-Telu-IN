@@ -159,40 +159,36 @@ $!A$పై ఆగమనం ద్వారా.
 \tagitem{prvTrue}{%
   \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$.}}{}
 
-\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ కావడం,
-  $\pAssign{v}(\Obj p_i) = \True$ అయినప్పుడు, అయినప్పుడు మాత్రమే.}
+\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+  $\pAssign{v}(\Obj p_i) = \True$ కావడం.}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ కావడం,
-    $\pSat/{v}{!B}$ అయినప్పుడు, అయినప్పుడు మాత్రమే.}}{}
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat/{v}{!B}$ కావడం.}}{}
 
 \tagitem{prvAnd}{%
-  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ కావడం,
-    $\pSat{v}{!B}$ మరియు $\pSat{v}{!C}$ అయినప్పుడు, అయినప్పుడు మాత్రమే.}}{}
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat{v}{!B}$ మరియు $\pSat{v}{!C}$ కావడం.}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ కావడం,
-    $\pSat{v}{!B}$ లేదా $\pSat{v}{!C}$ (లేదా రెండూ) అయినప్పుడు,
-    అయినప్పుడు మాత్రమే.}}{}
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat{v}{!B}$ లేదా $\pSat{v}{!C}$ (లేదా రెండూ) కావడం.}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ కావడం,
-    $\pSat/{v}{!B}$ లేదా $\pSat{v}{!C}$ (లేదా రెండూ) అయినప్పుడు,
-    అయినప్పుడు మాత్రమే.}}{}
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat/{v}{!B}$ లేదా $\pSat{v}{!C}$ (లేదా రెండూ) కావడం.}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ కావడం,
-    $\pSat{v}{!B}$, $\pSat{v}{!C}$ రెండూ సత్యం కావడం లేదా
-    $\pSat{v}{!B}$, $\pSat{v}{!C}$ రెండూ అసత్యం కావడం జరిగినప్పుడు,
-    జరిగినప్పుడు మాత్రమే.}}{}
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat{v}{!B}$, $\pSat{v}{!C}$ రెండూ వర్తించడం లేదా
+    $\pSat{v}{!B}$, $\pSat{v}{!C}$ రెండూ వర్తించకపోవడం.}}{}
 \end{enumerate}
-$\Gamma$ ఒక \tetoken{సూత్రాల}{!!{formula}s} సమితి అయితే, $\pSat{v}{\Gamma}$ కావడం,
-ప్రతి~$!A \in \Gamma$కు $\pSat{v}{!A}$ అయినప్పుడు, అయినప్పుడు మాత్రమే.
+$\Gamma$ ఒక \tetoken{సూత్రాల}{!!{formula}s} సమితి అయితే, $\pSat{v}{\Gamma}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+ప్రతి~$!A \in \Gamma$కు $\pSat{v}{!A}$ కావడం.
 \end{defn}
 
 \begin{prop}\ollabel{prop:sat-value}
-  $\pSat{v}{!A}$ కావడం, $\pValue{v}(!A) = \True$ అయినప్పుడు,
-  అయినప్పుడు మాత్రమే.
+  $\pSat{v}{!A}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు $\pValue{v}(!A) = \True$ కావడం.
 \end{prop}
 
 \begin{proof}

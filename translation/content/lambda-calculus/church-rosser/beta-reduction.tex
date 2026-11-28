@@ -13,7 +13,8 @@
 \begin{lem}\ollabel{lem:one-par}
   $M \bredone M'$ అయితే $M \bredpar M'$.
 \end{lem}
-\begin{proof} $M \bredone M'$ అయితే,
+\begin{proof} $M \bredone M'$ను ఇచ్చే వ్యుత్పత్తిపై ఆగమనంతో నిరూపిస్తాం.
+    చివరి నియమం మూలస్థానంలోని రెడెక్స్‌ను సంకోచిస్తే,
     $M$ రూపం $(\lambd[x][N])Q$, $M'$ రూపం
     $\Subst{N}{Q}{x}$. ఇక్కడ
     $x$ ఒక చరం, $N$, $Q$ పదాలు. \olref[pb]{thm:refl}
@@ -21,7 +22,14 @@
     \olref[pb]{defn:bredpar}\olref[pb]{defn:bredpar4}
     ప్రకారం వెంటనే $(\lambd[x][N])Q
     \bredpar \Subst{N}{Q}{x}$.
-    %
+    చివరి నియమం అమూర్తీకరణ లోపల సంకోచిస్తే, అంతర్భాగానికి
+    ఆగమన పరికల్పనను వర్తింపజేసి
+    \olref[pb]{defn:bredpar2}తో ఫలితాన్ని పొందుతాం.
+    చివరి నియమం ప్రయోగంలోని ఎడమ లేదా కుడి ఉపపదాన్ని సంకోచిస్తే,
+    ఆ ఉపపదానికి ఆగమన పరికల్పనను వాడుతాం; మారని ఉపపదానికి
+    \olref[pb]{thm:refl}ను వాడి, \olref[pb]{defn:bredpar3}తో
+    మొత్తం ప్రయోగానికి కావలసిన సమాంతర తగ్గింపును పొందుతాం.
+    ఇవే అనుకూల సంకోచనం నిర్వచనంలోని అన్ని సందర్భాలు.
 \end{proof}
 
 \begin{lem}\ollabel{lem:par-red}
@@ -61,26 +69,28 @@
 \end{proof}
 
 \begin{lem}\ollabel{lem:str}
-  $\bredpar$ను కలిగిన సంక్రమణ సంబంధాలన్నిటిలో $\bred$ కనిష్ఠమైనది.
+  $\bredpar$ను కలిగిన సంక్రామక సంబంధాలన్నిటిలో $\bred$ కనిష్ఠమైనది.
 \end{lem}
 
 \begin{proof}
-  $\bredpar$ను కలిగి ఉండే కనిష్ఠ సంక్రమణ సంబంధాన్ని
+  $\bredpar$ను కలిగి ఉండే కనిష్ఠ సంక్రామక సంబంధాన్ని
   $\xred$ అనుకుందాం.
 
   $\bred \subseteq \xred$ అని చూపడానికి $M \bred M'$ అనుకుందాం.
   అంటే $M \ident M_1
   \bredone \dots \bredone M_k \ident M'$.
-  \olref{lem:one-par} ప్రకారం $M
+  సంకోచన దశలు సున్నా అయితే $M=M'$; \olref[pb]{thm:refl}
+  ప్రకారం $M\bredpar M$, కాబట్టి $M\xred M'$.
+  మిగిలిన సందర్భంలో \olref{lem:one-par} ప్రకారం $M
   \ident M_1 \bredpar \dots \bredpar M_k \ident M'$.
-  $\xred$ ఒక సంక్రమణ సంబంధం. అందులో $\bredpar$ ఉంది. కాబట్టి $M \xred M'$.
+  $\xred$ ఒక సంక్రామక సంబంధం. అందులో $\bredpar$ ఉంది. కాబట్టి $M \xred M'$.
 
   $\xred \subseteq \bred$ అని చూపడానికి $M \xred M'$ అనుకుందాం.
   అంటే $M
   \ident M_1 \bredpar \dots \bredpar M_k \ident M'$.
   \olref{lem:par-red} ప్రకారం $M \ident M_1
   \bred \dots \bred M_k \ident M'$. $\bred$
-  సంక్రమణ సంబంధం కనుక $M \bred M'$.
+  సంక్రామక సంబంధం కనుక $M \bred M'$.
 \end{proof}
 
 \begin{thm}\ollabel{thm:cr}

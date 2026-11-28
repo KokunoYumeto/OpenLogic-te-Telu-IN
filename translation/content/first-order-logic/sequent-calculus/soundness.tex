@@ -21,7 +21,7 @@
 \begin{enumerate}
 \item ప్రతి \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}}~$!A$ అనేది \iftag{FOL}{చెల్లుబాటు
   అయ్యేది}{సర్వసత్యం};
-\item ఒక \tetoken{వాక్యం}{!!a{sentence}} కొన్ని ఇతర వాక్యాల నుంచి \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} అయితే,
+\item ఒక \tetoken{వాక్యం}{!!a{sentence}} కొన్ని ఇతర వాక్యాల నుంచి \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే,
   అది వాటి నుంచి అర్థపరంగా అనుగమిస్తుంది;
 \item ఒక \tetoken{వాక్యాల}{!!{sentence}s} సమితి వైరుధ్యభరితమైతే, అది
   సంతృప్తిపరచలేనిది.
@@ -36,7 +36,7 @@
 నిరూపించాలంటే \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} సీక్వెంట్ల అర్థపర ధర్మాలకు సంబంధించిన ఒక ఫలితాన్ని
 నిరూపించాలి. మొదట ఒక సీక్వెంట్ \emph{చెల్లుబాటు} కావడం అంటే ఏమిటో
 నిర్వచించి, తరువాత ప్రతి \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} సీక్వెంట్ చెల్లుబాటు అవుతుందని
-చూపుతాం. అప్పుడు ఈ ఫలితం నుంచి (1)--(3) ఉపసిద్ధాంతాలుగా వస్తాయి.
+చూపుతాం. అప్పుడు ఈ ఫలితం నుంచి (1)--(3) అనుబంధ ఫలితాలుగా వస్తాయి.
 \end{explain}
 
 \begin{defn}
@@ -146,7 +146,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
     \RightLabel{\LeftR{\land}}
     \UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
   \end{prooftree}
-  ఇక్కడ $\Theta = !A \land !B, \Gamma$, $\Xi = \Delta$. ఒక
+  ఇక్కడ $\Theta = !A \land !B, \Gamma$, $\Xi = \Delta$.
   \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct
     M$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను పరిశీలించండి. ఆగమన పరికల్పన
   ప్రకారం $!A, \Gamma \Sequent \Delta$ చెల్లుబాటు కనుక, (a)
@@ -162,9 +162,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$; $\Xi = \Delta$ కనుక అదే
   $!C \in \Xi$ కూడా. అందువల్ల ప్రతి సందర్భంలో
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} అనేది
-  $!A \land !B, \Gamma \Sequent \Delta$ను సంతృప్తిపరుస్తుంది.
+  $!A \land !B, \Gamma \Sequent \Delta$ను, అంటే $\Theta \Sequent \Xi$ను, సంతృప్తిపరుస్తుంది.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ఏదైనా కావచ్చు
-  కనుక $!A \land !B, \Gamma \Sequent \Delta$ చెల్లుబాటు అవుతుంది.
+  కనుక $\Theta \Sequent \Xi$ చెల్లుబాటు అవుతుంది.
   $!B$ నుంచి $!A \land !B$ను నిగమించే సందర్భాన్ని కూడా ఇదే విధంగా,
   $!A$ను $!B$గా మార్చి నిరూపించవచ్చు.
 \item చివరి నిగమనం \RightR{\lor}: దీనికి రెండు రూపాలు ఉన్నాయి.
@@ -176,7 +176,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
     \RightLabel{\RightR{\lor}}
     \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
   \end{prooftree}
-  ఇప్పుడు $\Theta = \Gamma$, $\Xi = \Delta, !A \lor !B$. ఒక
+  ఇప్పుడు $\Theta = \Gamma$, $\Xi = \Delta, !A \lor !B$.
   \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించండి. $\Gamma \Sequent \Delta, !A$ చెల్లుబాటు కనుక,
   (a) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, (b) ఏదో
@@ -218,9 +218,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   (d) సందర్భంలో ఏదో $!C \in \Delta$కు
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. ప్రతి సందర్భంలో
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} అనేది
-  $\Gamma \Sequent \Delta, !A \lif !B$ను సంతృప్తిపరుస్తుంది.
+  $\Gamma \Sequent \Delta, !A \lif !B$ను, అంటే $\Theta \Sequent \Xi$ను, సంతృప్తిపరుస్తుంది.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ఏదైనా కావచ్చు
-  కనుక $\Gamma \Sequent \Delta, !A \lif !B$ చెల్లుబాటు అవుతుంది.
+  కనుక $\Theta \Sequent \Xi$ చెల్లుబాటు అవుతుంది.
   \iftag{FOL}{%
 \item చివరి నిగమనం \LeftR{\lforall}: అప్పుడు ఒక \tetoken{సూత్రం}{!!a{formula}}~$!A(x)$,
   ఒక సంవృత పదం~$t$ ఉండి, $\pi$ ఇలా ముగుస్తుంది:
@@ -242,7 +242,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   సందర్భాల్లో కూడా $\Struct{M}$ అనేది
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ను సంతృప్తిపరుస్తుంది.
   $\Struct M$ ఏ నిర్మాణమైనా కావచ్చు కనుక
-  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$ చెల్లుబాటు అవుతుంది.
+  $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, అంటే $\Theta \Sequent \Xi$, చెల్లుబాటు అవుతుంది.
 \item చివరి నిగమనం \RightR{\lexists}: అభ్యాసం.
 \item చివరి నిగమనం \RightR{\lforall}: అప్పుడు ఒక
   \tetoken{సూత్రం}{!!a{formula}}~$!A(x)$, ఒక \tetoken{స్థిరసంకేతం}{!!a{constant}}~$a$ ఉండి, $\pi$ ఇలా ముగుస్తుంది:
@@ -252,7 +252,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
     \RightLabel{\RightR{\lforall}}
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
   \end{prooftree}
-  ఇక్కడ ఐగెన్ చరరాశి షరతు తీరుతుంది. అంటే $a$ అనేది $!A(x)$,
+  ఇక్కడ ఐగెన్ చర షరతు తీరుతుంది. అంటే $a$ అనేది $!A(x)$,
   $\Gamma$, $\Delta$లలో కనిపించదు. చివరి నిగమనం పూర్వాధారం
   చెల్లుబాటు అవుతుందని ఆగమన పరికల్పన చెబుతుంది. దాని నిష్కర్ష కూడా
   చెల్లుబాటు అవుతుందని చూపాలి. అంటే ఏ \tetoken{నిర్మాణం}{!!{structure}}~$\Struct M$కైనా,
@@ -264,9 +264,9 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   $!C \in \Gamma$కు $\Sat{M}{!C}$; ప్రతి $!C \in \Delta$కు
   $\Sat/{M}{!C}$. మనం (a), అంటే
   $\Sat{M}{\lforall[x][!A(x)]}$ చెల్లుతుందని చూపాలి.
-  \olref[syn][ass]{prop:sat-quant} ప్రకారం, ప్రతి చరరాశి
-  విలువనిర్ణయం~$s$కు $\Sat{M}{!A(x)}[s]$ అని చూపితే చాలు. అందువల్ల
-  $s$ను ఏదైనా చరరాశి విలువనిర్ణయంగా తీసుకుందాం.
+  \olref[syn][ass]{prop:sat-quant} ప్రకారం, ప్రతి చర
+  నిర్దేశం~$s$కు $\Sat{M}{!A(x)}[s]$ అని చూపితే చాలు. అందువల్ల
+  $s$ను ఏదైనా చర నిర్దేశంగా తీసుకుందాం.
   $\Struct{M}$లాగే ఉండి $\Assign{a}{M'} = s(x)$ మాత్రమే అయ్యేలా
   $\Struct{M'}$ను నిర్మించండి. \olref[syn][ext]{cor:extensionality-sent}
   ప్రకారం ఏ $!C \in \Gamma$కైనా $\Sat{M'}{!C}$, ఎందుకంటే $a$ అనేది
@@ -278,8 +278,8 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
   అందువల్ల \olref[syn][ext]{prop:ext-formulas} వర్తించి
   $\Sat{M'}{!A(x)}[s]$ వస్తుంది. $a$ అనేది $!A(x)$లో కనిపించదు కనుక
   \olref[syn][ext]{prop:extensionality} ప్రకారం
-  $\Sat{M}{!A(x)}[s]$. $s$ ఏ చరరాశి విలువనిర్ణయమైనా కావచ్చు కనుక ప్రతి
-  చరరాశి విలువనిర్ణయానికీ $\Sat{M}{!A(x)}[s]$ అని నిరూపించాం.
+  $\Sat{M}{!A(x)}[s]$. $s$ ఏ చర నిర్దేశమైనా కావచ్చు కనుక ప్రతి
+  చర నిర్దేశానికీ $\Sat{M}{!A(x)}[s]$ అని నిరూపించాం.
 \item చివరి నిగమనం \LeftR{\lexists}: అభ్యాసం.
 }{}
 \end{enumerate}
@@ -318,12 +318,12 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
     \RightLabel{\RightR{\land}}
     \BinaryInf$\Gamma \fCenter \Delta, !A \land !B$
   \end{prooftree}
-  ఒక \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct
+  \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct
     M$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను పరిశీలించండి.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} అనేది
   $\Gamma \Sequent \Delta$ను సంతృప్తిపరిస్తే పని పూర్తయింది. అది
   సంతృప్తిపరచదని అనుకుందాం. ఆగమన పరికల్పన ప్రకారం
-  $\Gamma \fCenter \Delta, !A$ చెల్లుబాటు కనుక
+  $\Gamma \Sequent \Delta, !A$ చెల్లుబాటు కనుక
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. అదే విధంగా
   $\Gamma \Sequent \Delta, !B$ చెల్లుబాటు కనుక
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. అందువల్ల
@@ -338,7 +338,7 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
     \RightLabel{\LeftR{\lif}}
     \BinaryInf$!A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$
   \end{prooftree}
-  మళ్లీ ఒక
+  మళ్లీ
   \iftag{FOL}{\tetoken{ఒక నిర్మాణం}{!!a{structure}}~$\Struct{M}$}{\tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$}ను
   పరిశీలించి, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} అనేది
   $\Gamma, \Pi \Sequent \Delta, \Lambda$ను సంతృప్తిపరచదని
@@ -387,12 +387,12 @@ $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ కూడా.
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-$\Gamma$ సంతృప్తిపరచదగినదైతే అది అవైరుధ్యమైనది.
+$\Gamma$ సంతృప్తిపరచదగినదైతే అది అవిరుద్ధమైనది.
 \end{cor}
 
 \begin{proof}
-ప్రతివర్తనాన్ని నిరూపిస్తాం. $\Gamma$ అవైరుధ్యమైనది కాదనుకుందాం.
-అప్పుడు ఒక పరిమిత $\Gamma_0 \subseteq \Gamma$, దానికి
+ప్రతివర్తనాన్ని నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదనుకుందాం.
+అప్పుడు $\Gamma_0 \subseteq \Gamma$ అనే ఒక పరిమిత ఉపసమితి,
 $\Gamma_0 \Sequent \quad$కు ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}} ఉంటాయి.
 \olref{thm:sequent-soundness} ప్రకారం $\Gamma_0 \Sequent \quad$
 చెల్లుబాటు అవుతుంది. మరోలా చెప్పాలంటే, ప్రతి

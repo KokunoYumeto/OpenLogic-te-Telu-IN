@@ -9,7 +9,7 @@
 \olfileid{cmp}{rec}{seq}
 \olsection{క్రమాలు}
 
-ఆదిమ పునరావృత్త ప్రమేయాల సమితి ఎంతో ఉపయోగకరమైనది. అయితే
+ఆదిమ పునరావృత్త ప్రమేయాల సమితికి బలమైన సంవృతి ధర్మాలు ఉన్నాయి. అయితే
 \emph{క్రమాలను} నిర్వహించడానికి తగిన పద్ధతిని రూపొందించాక మరిన్ని పనులు చేయగలం.
 సహజ సంఖ్యల పరిమిత క్రమాలకు కింది విధంగా సహజ సంఖ్యలను జతచేస్తాం. క్రమం $\langle a_0,a_1,a_2,\dots,a_k\rangle$కు
 అనుగుణమైన సంఖ్య
@@ -163,8 +163,9 @@ $v=\prod_{i<\len{v}}p_i^{(v)_i+1}$ అవుతుంది. ఈ లబ్ధా
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\fn{Seq}(v) \land \len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i\mid v)} \land {}\\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}

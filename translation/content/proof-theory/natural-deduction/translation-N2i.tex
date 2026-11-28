@@ -20,7 +20,7 @@
 
 $\delta$ నిగమన నియమంతో ముగిస్తే, సందర్భాలను విడివిడిగా పరిశీలిద్దాం:
 \begin{enumerate}
-  \item $R$ అనేది \Intro{\lif} అయి, దాని ప్రధాన సూత్రం $!B \lif !C$ అయి, పూర్వాపేక్ష సందర్భంలో $x:!B$ ఉండి ముగింపు సందర్భంలో లేకపోతే,~$\delta$ ఇలా ముగుస్తుంది:
+  \item $R$ అనేది \Intro{\lif} అయి, దాని ప్రధాన సూత్రం $!B \lif !C$ అయి, పూర్వాధారం సందర్భంలో $x:!B$ ఉండి ముగింపు సందర్భంలో లేకపోతే,~$\delta$ ఇలా ముగుస్తుంది:
   \[
   \AxiomC{}
   \RightLabel{$\delta_1$}
@@ -32,7 +32,7 @@ $\delta$ నిగమన నియమంతో ముగిస్తే, సం�
   ఆగమన పరికల్పన ప్రకారం $!B, \Gamma'
   \Sequent !C$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1$ వస్తుంది ($!C \ident \lfalse$ అయితే $!B, \Gamma'
   \Sequent \ $కు). $!C \ident \lfalse$ అయితే ముందుగా \RightR{\Weakening}ను వర్తింపజేస్తాం. తరువాత~\RightR{\lif}ను వర్తింపజేసి~$\pi$ను పొందుతాం.
-  \item $R$ అనేది \Intro{\lif} అయినా పూర్వాపేక్ష సందర్భంలో $x:!B$ లేకపోతే,~$\delta$ ఇలా ముగుస్తుంది:
+  \item $R$ అనేది \Intro{\lif} అయినా పూర్వాధారం సందర్భంలో $x:!B$ లేకపోతే,~$\delta$ ఇలా ముగుస్తుంది:
   \[
   \AxiomC{}
   \RightLabel{$\delta_1$}
@@ -55,7 +55,7 @@ $\delta$ నిగమన నియమంతో ముగిస్తే, సం�
   \BinaryInf$\Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  ఇక్కడ $\Gamma = \Gamma_1 \cup \Gamma_2$. ఆగమన పరికల్పన ప్రకారం $\Gamma_1' \Sequent !B \lif !A$కు~$\pi_1$, $\Gamma_2' \Sequent !B$కు~$\pi_2$ అనే \tetoken{నిరూపణలు}{!!{proof}s} వస్తాయి; $!B \ident \lfalse$ అయితే, రెండో పూర్వపక్షానికి ఆగమనంతో వచ్చే ఖాళీ ఉత్తరాంగంపై \RightR{\Weakening}ను ముందుగా వర్తింపజేసి చూపిన రెండో సీక్వెంట్‌ను పొందుతాం. \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను ఇలా పొందుతాం:
+  ఇక్కడ $\Gamma = \Gamma_1 \cup \Gamma_2$. ఆగమన పరికల్పన ప్రకారం $\Gamma_1' \Sequent !B \lif !A$కు~$\pi_1$, $\Gamma_2' \Sequent !B$కు~$\pi_2$ అనే \tetoken{నిరూపణలు}{!!{proof}s} వస్తాయి; $!B \ident \lfalse$ అయితే, రెండో పూర్వాధారానికి ఆగమనంతో వచ్చే ఖాళీ ఉత్తరాంగంపై \RightR{\Weakening}ను ముందుగా వర్తింపజేసి చూపిన రెండో సీక్వెంట్‌ను పొందుతాం. \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను ఇలా పొందుతాం:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -73,8 +73,8 @@ $\delta$ నిగమన నియమంతో ముగిస్తే, సం�
   బహుసమితి $\Gamma_1' \cup \Gamma_2'$ $\Gamma' =
   (\Gamma_1 \cup \Gamma_2)'$కు సమానం కాకపోవచ్చు. ఉదాహరణకు, $\Gamma_1$, $\Gamma_2$ రెండింటిలోనూ $x:!C$ ఉంటే~$\Gamma_1' \cup \Gamma_2'$లో~$!C$ రెండు ప్రతులు ఉంటాయి. అయితే $(\Gamma_1 \cup \Gamma_2)'$లో ఒక్క ప్రతే ఉంటుంది. కావలసిన బహుసమితిని పొందడానికి తగిన \LeftR{\Contraction} నిగమనాలు చేర్చవచ్చు.
 
-  $!A \ident \lfalse$ సందర్భంలో, $!B \ident \lfalse$ అయితే~$\delta_2$కు ఆగమన పరికల్పన వర్తిస్తే $\Gamma_2' \Sequent \ $కు నిరూపణ వస్తుంది; మొదటి పూర్వాపేక్ష సందర్భంలోని సూత్రాలను ఎడమ బలహీనీకరణతో చేర్చవచ్చు. లేకపోతే~$\delta_2$కు ఆగమన పరికల్పన వర్తిస్తే $\Gamma_2' \Sequent !B$కు \tetoken{ఒక నిరూపణ}{!!a{proof}} వస్తుంది. $\lfalse \Sequent \ $ స్వీకృతంతో \LeftR{\lif}ను ఉపయోగించి $!B \lif \lfalse, \Gamma_2' \Sequent \ $ను, ఆ తరువాత~$\pi_1$తో \Cutను ఉపయోగించి $\Gamma_1', \Gamma_2' \Sequent \ $ను పొందవచ్చు. రెండు సందర్భాలలోనూ అవసరమైన \LeftR{\Contraction}లను వర్తింపజేస్తే లక్ష్య బహుసమితికి గల \tetoken{నిరూపణ}{!!{proof}}~$\pi$ వస్తుంది.
-\item $R$ అనేది \FalseCl అయితే~$\delta$ ఇలా ముగుస్తుంది:
+  $!A \ident \lfalse$ సందర్భంలో, $!B \ident \lfalse$ అయితే~$\delta_2$కు ఆగమన పరికల్పన వర్తిస్తే $\Gamma_2' \Sequent \ $కు నిరూపణ వస్తుంది; మొదటి పూర్వాధారం సందర్భంలోని సూత్రాలను ఎడమ బలహీనీకరణతో చేర్చవచ్చు. లేకపోతే~$\delta_2$కు ఆగమన పరికల్పన వర్తిస్తే $\Gamma_2' \Sequent !B$కు \tetoken{ఒక నిరూపణ}{!!a{proof}} వస్తుంది. $\lfalse \Sequent \ $ స్వీకృతంతో \LeftR{\lif}ను ఉపయోగించి $!B \lif \lfalse, \Gamma_2' \Sequent \ $ను, ఆ తరువాత~$\pi_1$తో \Cut{}ను ఉపయోగించి $\Gamma_1', \Gamma_2' \Sequent \ $ను పొందవచ్చు. రెండు సందర్భాలలోనూ అవసరమైన \LeftR{\Contraction}లను వర్తింపజేస్తే లక్ష్య బహుసమితికి గల \tetoken{నిరూపణ}{!!{proof}}~$\pi$ వస్తుంది.
+\item $R$ అనేది \FalseCl అయి, $\lnot !A$ పరికల్పనను ఉపసంహరిస్తే~$\delta$ ఇలా ముగుస్తుంది:
   \[
   \AxiomC{}
   \RightLabel{$\delta_1$}
@@ -97,8 +97,9 @@ $\delta$ నిగమన నియమంతో ముగిస్తే, సం�
   \DisplayProof
   \]
   ఈ సందర్భంలో~$!A \ident \lfalse$ అయితే, చిత్రంలో వచ్చిన $\Gamma' \Sequent !A$ను $\lfalse \Sequent \ $ స్వీకృతంతో \Cut చేయడం ద్వారా లక్ష్యమైన $\Gamma' \Sequent \ $ను పొందుతాం.
+  ఆ నియమం ఏ పరికల్పననూ ఉపసంహరించకపోతే, ఆగమన పరికల్పన నేరుగా $\Gamma' \Sequent \ $కు నిరూపణ ఇస్తుంది. $!A \ident \lfalse$ అయితే అదే కావలసిన నిరూపణ. లేకపోతే \RightR{\Weakening}తో $\Gamma' \Sequent !A$ను పొందుతాం.
 \end{enumerate}
-\FalseCl{}ను అనువదించినప్పుడే ఉత్తరాంగంలో ఒకటి కంటే ఎక్కువ \tetoken{సూత్రాలు}{!!{formula}} గల \tetoken{నిరూపణ}{!!a{proof}}~$\pi$ వస్తుందని గమనించండి. అంటే \Log{N2i}లోని \tetoken{నిరూపణ}{!!{proof}}ను అనువదిస్తే \Log{G2i}లోని \tetoken{నిరూపణ}{!!{proof}} వస్తుంది.
+\FalseCl{}ను అనువదించినప్పుడే ఉత్తరాంగంలో ఒకటి కంటే ఎక్కువ \tetoken{సూత్రాలు}{!!{formula}} గల \tetoken{నిరూపణ}{!!a{proof}}~$\pi$ వస్తుందని గమనించండి. అంటే \Log{N2i}లోని \tetoken{నిరూపణ}{!!{proof}}ను అనువదిస్తే $\Log{G2i} + \Cut$లోని \tetoken{నిరూపణ}{!!{proof}} వస్తుంది.
 \end{proof}
 
 \end{document}

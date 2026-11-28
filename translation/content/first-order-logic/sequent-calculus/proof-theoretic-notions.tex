@@ -7,7 +7,7 @@
 \begin{document}
 
 \begin{editorial}
-  ఈ విభాగం సీక్వెంట్ కలనానికి సంబంధించిన నిరూపణీయతా సంబంధం,
+  ఈ విభాగం సీక్వెంట్ కలనానికి సంబంధించిన నిరూప్యతా సంబంధం,
   అవైరుధ్యం నిర్వచనాలను ఒకచోట చేర్చుతుంది.
 \end{editorial}
 
@@ -46,12 +46,12 @@ $\Gamma_0' \Sequent !A$ను \tetoken{నిగమనం}{!!{derive}s} చే�
 
 సంకోచనం, బలహీనీకరణ, మార్పిడి నియమాల వల్ల $\Gamma_0'$లోని
 \tetoken{వాక్యాల}{!!{sentence}s} క్రమమూ, వాటి సంఖ్యా ముఖ్యం కాదు. $\Gamma_0' \Sequent !A$
-సీక్వెంట్ \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} అయితే, $\Gamma_0'$లో ఉన్న \tetoken{వాక్యాలే}{!!{sentence}s}
+సీక్వెంట్ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే, $\Gamma_0'$లో ఉన్న \tetoken{వాక్యాలే}{!!{sentence}s}
 కలిగిన ఏ $\Gamma_0''$కైనా $\Gamma_0'' \Sequent !A$ కూడా
-నిగమించదగినది. ఉదాహరణకు $\Gamma_0 = \{!B, !C\}$ అయితే,
+వ్యుత్పాదించదగినది. ఉదాహరణకు $\Gamma_0 = \{!B, !C\}$ అయితే,
 $\Gamma_0' = \tuple{!B, !B, !C}$, $\Gamma_0'' =
 \tuple{!C, !C, !B}$ రెండూ $\Gamma_0$లోని \tetoken{వాక్యాలే}{!!{sentence}s} కలిగిన
-క్రమాలు. వీటిలో ఒకదాన్ని కలిగిన సీక్వెంట్ \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} అయితే
+క్రమాలు. వీటిలో ఒకదాన్ని కలిగిన సీక్వెంట్ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే
 మరొకదాన్ని కలిగినదీ అలాగే అవుతుంది. ఉదాహరణకు:
 \begin{prooftree}
   \AxiomC{}
@@ -74,7 +74,7 @@ $\Gamma_0 \Sequent \quad$ను $\Log{LK}$ \tetoken{నిగమనం}{!!{deriv
 మాత్రమే వాక్యాల సమితి~$\Gamma$ \emph{వైరుధ్యభరితం}. $\Gamma$
 వైరుధ్యభరితం కాకపోతే, అంటే ప్రతి పరిమిత $\Gamma_0 \subseteq \Gamma$కు
 $\Log{LK}$ అనేది $\Gamma_0 \Sequent \quad$ను \tetoken{నిగమనం}{!!{derive}} చేయకపోతే,
-దాన్ని \emph{అవైరుధ్యమైనది} అంటాం.
+దాన్ని \emph{అవిరుద్ధమైనది} అంటాం.
 \end{defn}
 
 \begin{prop}[స్వావర్తనత్వం]
@@ -95,7 +95,7 @@ $\Delta \Proves !A$.
 
 \begin{proof}
 $\Gamma \Proves !A$ అనుకుందాం. అంటే $\Gamma_0 \subseteq \Gamma$ అనే
-ఒక పరిమిత సమితికి $\Gamma_0 \Sequent !A$ \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} అవుతుంది.
+ఒక పరిమిత సమితికి $\Gamma_0 \Sequent !A$ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అవుతుంది.
 $\Gamma \subseteq \Delta$ కనుక $\Gamma_0$ అనేది $\Delta$కు కూడా
 పరిమిత ఉపసమితి. కాబట్టి $\Gamma_0 \Sequent !A$కు ఇచ్చిన \tetoken{వ్యుత్పత్తి}{!!{derivation}}
 $\Delta \Proves !A$ అని కూడా చూపుతుంది.
@@ -143,7 +143,7 @@ $\Gamma$ వైరుధ్యభరితం.
 \end{proof}
 
 \begin{prob}
-\olref[fol][seq][ptn]{prop:incons}ను నిరూపించండి.
+\olref{prop:incons}ను నిరూపించండి.
 \end{prob}
 
 \begin{prop}[సంహతత్వం]
@@ -151,8 +151,8 @@ $\Gamma$ వైరుధ్యభరితం.
   \begin{enumerate}
   \item $\Gamma \Proves !A$ అయితే $\Gamma_0 \Proves !A$ అయ్యేలా
     $\Gamma_0 \subseteq \Gamma$ అనే ఒక పరిమిత ఉపసమితి ఉంటుంది.
-  \item $\Gamma$లోని ప్రతి పరిమిత ఉపసమితి అవైరుధ్యమైతే,
-    $\Gamma$ అవైరుధ్యమైనది.
+  \item $\Gamma$లోని ప్రతి పరిమిత ఉపసమితి అవిరుద్ధమైతే,
+    $\Gamma$ అవిరుద్ధమైనది.
   \end{enumerate}
 \end{prop}
 

@@ -12,7 +12,7 @@
 \begin{explain}
 స్వేచ్ఛా చరాలు పరిసరంలోని చరాలను సూచిస్తాయి. అందువల్ల ఒక స్వేచ్ఛా
 చరం స్థానంలో నిర్దిష్ట విలువను పెట్టడం అర్థవంతమే. ఉదాహరణకు,
-$\lambd[x][f x]$లోని $f$ను తాదాత్మ్య ప్రమేయమైన
+$\lambd[x][f x]$లోని $f$ను తత్సమ ప్రమేయమైన
 $\lambd[y][y]$ వంటి నిర్దిష్ట పదంతో మార్చాలనుకోవచ్చు. అప్పుడు
 $\lambd[x][(\lambd[y][y]) x]$ వస్తుంది. స్వేచ్ఛా చరాలను లాంబ్డా
 పదాలతో ఇలా మార్చే ప్రక్రియను ప్రతిస్థాపన అంటారు.
@@ -82,7 +82,7 @@ $\lambd[y][x]$లో $x$ స్థానంలో $y$ను,
     $x \notin \FV{\lambd[y][P]}$ కనుక
     $x \notin \FV{P}$. అప్పుడు:
     \begin{multline*}
-      \FV{\Subst{\lambd[y][P]}{N}{x}} = \\
+      \FV{\Subst{\lambd[y][P]}{N}{x}} \\
     \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} &&
       \text{\olref{defn:substitution-4} ప్రకారం}\\
@@ -121,7 +121,7 @@ $\lambd[y][x]$లో $x$ స్థానంలో $y$ను,
     $y \notin \FV{N}$. ఇంకా $x \in
     \FV{\lambd[y][P]}$ కనుక $x \in \FV{P}$. ఇప్పుడు:
     \begin{multline*}
-      \FV{\Subst{(\lambd[y][P])}{N}{x}} = \\
+      \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\

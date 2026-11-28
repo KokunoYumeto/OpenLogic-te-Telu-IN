@@ -53,7 +53,7 @@ $\approx$ సంబంధానికి కింది ధర్మాలు �
 \end{prop}
 
 \begin{proof}
-$\Gamma^*$ అవైరుధ్యమైనది, \tetoken{సంపూర్ణ}{!!{complete}} కనుక $\eq[t][t'] \in
+$\Gamma^*$ అవిరుద్ధమైనది, \tetoken{సంపూర్ణ}{!!{complete}} కనుక $\eq[t][t'] \in
 \Gamma^*$ అయినప్పుడు, అప్పుడు మాత్రమే $\Gamma^* \Proves \eq[t][t']$.
 అందువల్ల కింది వాటిని చూపితే చాలు:
 \begin{enumerate}
@@ -85,11 +85,12 @@ $t_{i-1}$, $t_{i+1}$, \dots,~$t_n$కు వర్తిస్తుంది.
 \begin{defn}
 $\Gamma^*$ అనేది భాష~$\Lang L$లోని అవైరుధ్య, \tetoken{సంపూర్ణ}{!!{complete}} సమితి,
 $t$ ఒక సంవృత పదం, $\approx$ ముందరి నిర్వచనంలో ఉన్నట్లే అనుకుందాం.
-అప్పుడు:
+ఇక్కడ $T_0$ అనేది ఈ భాషలోని సంవృత పదాల సమితి. కింది భాగలబ్ధి
+సమితులలో ఈ సమితినే తీసుకుంటాం. అప్పుడు:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in T_0, t \approx t'}
 \]
-ఇంకా $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
+ఇంకా $\equivclass{T_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in T_0}$.
 \end{defn}
 
 \begin{defn}
@@ -98,7 +99,7 @@ $\Struct M = \Struct M(\Gamma^*)$ అనేది \olref[mod]{defn:termmodel}
 లోని~$\Gamma^*$ పద నమూనా అనుకుందాం. అప్పుడు
 $\Struct{\equivclass{M}{\approx}}$ కింది \tetoken{నిర్మాణం}{!!{structure}}:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{T_0}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -110,7 +111,7 @@ $\Struct{\equivclass{M}{\approx}}$ కింది \tetoken{నిర్మా�
 \end{defn}
 
 \begin{explain}
-$\equivclass{\Trm[L]}{\approx}$లోని మూలకాల కోసం
+$\equivclass{T_0}{\approx}$లోని మూలకాల కోసం
 $\Assign{f}{\equivclass{M}{\approx}}$, $\Assign{R}{\equivclass{M}{\approx}}$
 లను $\equivrep{t}{\approx}$ అని సూచిస్తూ, అంటే
 $t \in \equivrep{t}{\approx}$ అనే \emph{ప్రతినిధులు} ద్వారా

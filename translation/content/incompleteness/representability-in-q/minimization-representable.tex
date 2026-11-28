@@ -22,7 +22,7 @@ $f$ను $f(z)=\umin{x}{[g(x,z)=0]}$గా నిర్వచించారన
 \]
 సాధారణ సందర్భంలో $z$ స్థానంలో $z_0$,~\dots,~$z_k$లను పెట్టాలి.
 
-ఈ నిరూపణలోనూ $\Th{Q}$లో ఏయే విషయాలను నిరూపించగలమో తెలిపే ఉపపత్తులు అవసరం.
+ఈ నిరూపణలోనూ $\Th{Q}$లో ఏయే విషయాలను నిరూపించగలమో తెలిపే ఉపసిద్ధాంతాలు అవసరం.
 
 \begin{lem}
 \ollabel{lem:succ} ప్రతి \tetoken{స్థిరసంకేతం}{!!{constant}}~$a$కు, ప్రతి సహజ సంఖ్య~$n$కు
@@ -53,9 +53,9 @@ $\Th{Q}$ అనేది $\eq[(a'+\num{n}')][(a+\num{n}')']$ను నిరూ�
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)']
   \quad \text{$!Q_5$ స్వీకృతం వల్ల} \ollabel{step5}\\
   \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n)'']
-  \quad \text{ఆగమన పరికల్పన, సర్వసమానతా తర్కం వల్ల} \ollabel{step6}\\
+  \quad \text{ఆగమన పరికల్పన, తాదాత్మ్య తర్కం వల్ల} \ollabel{step6}\\
   \Th{Q} & \Proves \eq[(a + \num n')'][(a + \num n)'']
-  \quad \text{$!Q_5$, సర్వసమానతా తర్కం వల్ల}\\
+  \quad \text{$!Q_5$, తాదాత్మ్య తర్కం వల్ల}\\
   \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')']
   \quad \text{\olref{step5}, \olref{step6}, ముందరి సమీకరణం వల్ల.}\notag
 \end{align}
@@ -185,7 +185,7 @@ $m+1$, $a$లకు సంబంధించిన అనుగుణ విక�
 
 \begin{prop}
 \ollabel{prop:rep-minimization}
-$!A_g(x,z,y)$ అనేది~$g(x,z)$కు~$\Th{Q}$లో ప్రాతినిధ్యం చేస్తే,
+$g$ సక్రమమైనదై, $!A_g(x,z,y)$ అనేది~$g(x,z)$కు~$\Th{Q}$లో ప్రాతినిధ్యం చేస్తే,
 \[
 !A_f(z,y) \ident !A_g(y, z, \Obj 0) \land \lforall[w][(w < y \lif \lnot
   !A_g(w, z, \Obj 0))]

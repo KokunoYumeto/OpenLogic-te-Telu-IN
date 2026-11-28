@@ -36,8 +36,8 @@ $!A \Proves !B$ అయితే $\Gamma \Proves !B$ అని
 \begin{proof}
   $\{!A, !A \lif !B\} \Proves !B$ అని మనకు తెలుసు:
   \begin{derivation}
-    1. & $!A$ & Hyp.\\
-    2. & $!A \lif !B$ & Hyp.\\
+    1. & $!A$ & పరికల్పన\\
+    2. & $!A \lif !B$ & పరికల్పన\\
     3. & $!B$ & 1, 2, MP
   \end{derivation}
   \olref[ptn]{prop:transitivity} వల్ల, $\Gamma \Proves !B$.
@@ -46,8 +46,8 @@ $!A \Proves !B$ అయితే $\Gamma \Proves !B$ అని
 ఈ సందర్భంలో మనం ఉపయోగించే అత్యంత ముఖ్యమైన ఫలితం నిగమన సిద్ధాంతం:
 
 \begin{thm}[నిగమన సిద్ధాంతం]
-\ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ అయితే,
-అప్పుడు మాత్రమే $\Gamma \Proves !A \lif !B$.
+\ollabel{thm:deduction-thm} $\Gamma \cup \{!A\} \Proves !B$ కావడానికి
+అవసరమైన మరియు సరిపడే షరతు $\Gamma \Proves !A \lif !B$ కావడం.
 \end{thm}
 
 \begin{proof}
@@ -73,9 +73,12 @@ $!B \in \Gamma \cup \{!A\}$ లేదా అది ఒక స్వీకృత�
 
 ఆగమన దశలో, $\Gamma \cup \{!A\}$ నుంచి~$!B$కు గల \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}},
 మోడస్ పోనెన్స్ సమర్థించే~$!B$ దశతో ముగుస్తుందని అనుకుందాం.
-(అది మోడస్ పోనెన్స్ ద్వారా సమర్థించబడకపోతే, $!B \in \Gamma$,
+(అది \iftag{FOL}{మోడస్ పోనెన్స్ లేదా పరిమాణీకరణిక నియమం}{మోడస్ పోనెన్స్}
+ద్వారా సమర్థించబడకపోతే, $!B \in \Gamma$,
 $!B \ident !A$, లేదా $!B$ ఒక స్వీకృతం. అప్పుడు ఆగమన ప్రాతిపదికలోని
-అదే వాదన వర్తిస్తుంది.) అప్పుడు, ఏదో \tetoken{సూత్రం}{!!{formula}}~$!C$కు,
+అదే వాదన వర్తిస్తుంది.) \iftag{FOL}{పరిమాణీకరణిక నియమంతో ముగిసే
+అదనపు సందర్భాలను \olref[ddq]{thm:deduction-thm-q}లో పరిశీలిస్తాం.}{}
+అప్పుడు, ఏదో \tetoken{సూత్రం}{!!{formula}}~$!C$కు,
 ఆ \tetoken{వ్యుత్పత్తిలోని}{!!{derivation}} ముందరి దశలలో $!C \lif !B$, $!C$ ఉంటాయి. అంటే
 $\Gamma \cup \{!A\} \Proves !C \lif !B$, $\Gamma \cup \{!A\}
 \Proves !C$. వాటి \tetoken{వ్యుత్పత్తుల}{!!{derivation}s} పొడవు తక్కువ కనుక ఆగమన పరికల్పన

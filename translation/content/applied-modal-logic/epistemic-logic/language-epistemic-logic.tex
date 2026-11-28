@@ -17,21 +17,21 @@ $G$ అనేది కర్తలను సూచించే సంకేత�
   \tagitem{prvFalse}{\tetoken{అసత్యం}{!!{falsity}} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\lfalse$.}{}
   \tagitem{prvTrue}{\tetoken{సత్యం}{!!{truth}} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\ltrue$.}{}
   \item \tetoken{ప్రతిజ్ఞావాక్య చరాల}{!!{propositional variable}s}
-    \tetoken{అనంతంగా లెక్కించదగిన}{!!{denumerable}s} సమితి: $\Obj
+    \tetoken{అనంతంగా లెక్కించదగిన}{!!{denumerable}} సమితి: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item ప్రతిజ్ఞావాక్య సంయోజకాలు: \startycommalist
-  \iftag{prvNot}{\ycomma $\lnot$ (నిరాకరణ)}{}%
-  \iftag{prvAnd}{\ycomma $\land$ (సంయోజనం)}{}%
-  \iftag{prvOr}{\ycomma $\lor$ (విడియోజనం)}{}%
+  \iftag{prvNot}{\ycomma $\lnot$ (నిషేధం)}{}%
+  \iftag{prvAnd}{\ycomma $\land$ (సంయోగం)}{}%
+  \iftag{prvOr}{\ycomma $\lor$ (వికల్పం)}{}%
   \iftag{prvIf}{\ycomma $\lif$ (\tetoken{సోపాధికం}{!!{conditional}})}{}%
   \iftag{prvIff}{\ycomma $\liff$ (\tetoken{ద్విసోపాధికం}{!!{biconditional}})}{}.
-  \item ప్రతి $a \in G$కు జ్ఞాన సంయోజకం $\Knows_a$.
+  \item ప్రతి $a \in G$కు జ్ఞాన సంచాలకం $\Knows_a$.
 \end{enumerate}
 \end{defn}
 
 మన వ్యవస్థలో ఒక్క కర్తకు తెలిసిన విషయాలనే పరిగణిస్తే,
 $G$ సమితినీ, కర్తలనూ విడివిడిగా సూచించనవసరం లేదు.
-అప్పుడు ప్రాథమిక సంయోజకం~$\Knows$ ఒక్కటే ఉంటుంది.
+అప్పుడు ప్రాథమిక సంచాలకం~$\Knows$ ఒక్కటే ఉంటుంది.
 
 \begin{defn}
 జ్ఞానసంబంధ భాషలోని \emph{\tetoken{సూత్రాలను}{!!^{formula}s}}
@@ -65,8 +65,8 @@ $G$ సమితినీ, కర్తలనూ విడివిడిగా 
 \end{enumerate}
 \end{defn}
 
-\tetoken{ఒక సూత్రం}{!!a{formula}}~$!A$లో ఏ కర్తకూ చెందిన $\Knows_a$ సంయోజకమూ లేకపోతే, దానిని
-\emph{మోడల్ సంయోజకాలు లేని సూత్రం} అంటాం.
+\tetoken{ఒక సూత్రం}{!!a{formula}}~$!A$లో ఏ కర్తకూ చెందిన $\Knows_a$ సంచాలకమూ లేకపోతే, దానిని
+\emph{మోడల్ సంచాలకాలు లేని సూత్రం} అంటాం.
 
 \begin{defn}
   $\Knows$ వ్యక్తిగత జ్ఞానాన్ని సూచిస్తుంది. తరచూ ``అందరికీ తెలుసు'' అని చదివే $\EKnows$

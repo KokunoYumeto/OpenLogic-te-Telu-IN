@@ -33,14 +33,14 @@
 \begin{prop}
   $!A$ ఒక స్వీకృతమైతే,
   \iftag{FOL}
-    {ప్రతి \tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$, చరరాశి విలువనిర్ణయం~$s$కు $\Sat{M}{!A}[s]$.}
+    {ప్రతి \tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$, చర నిర్దేశం~$s$కు $\Sat{M}{!A}[s]$.}
     {ప్రతి \tetoken{సత్యమూల్య కేటాయింపు}{!!{valuation}}~$\pAssign{v}$కు $\pSat{v}{!A}$.}
 \end{prop}
 
 \begin{proof}
 \iftag{FOL}{స్వీకృతాలన్నీ చెల్లుబాటు అవుతాయని నిర్ధారించాలి.
   ఉదాహరణకు, \olref[qua]{ax:q1} సందర్భాన్ని పరిశీలిద్దాం. $t$ అనేది $!A$లో
-  $x$కు \tetoken{ప్రతిస్థాపనకు స్వేచ్ఛగా}{!!{free for}} అని, $\Sat{M}{\lforall[x][!A]}[s]$ అని
+  $x$కు \tetoken{ప్రతిస్థాపనకు స్వేచ్ఛగా}{!!{free for}} ఉందని, $\Sat{M}{\lforall[x][!A]}[s]$ అని
   అనుకుందాం. అప్పుడు సంతృప్తి నిర్వచనం ప్రకారం, ప్రతి
   $\varAssign{s'}{s}{x}$కు $\Sat{M}{!A}[s']$ కూడా నెరవేరుతుంది. ముఖ్యంగా
   $s'(x) = \Value{t}{M}[s]$ అయినప్పుడు ఇది చెల్లుతుంది.
@@ -56,12 +56,19 @@ $\Gamma \Proves !A$ అయితే, $\Gamma \Entails !A$.
 \end{thm}
 
 \begin{proof}
+\iftag{FOL}{ముందుగా $\Gamma_0 \subseteq \Gamma$ అనే పరిమిత
+పూర్వాధారాల సాక్ష్యసమితిని ఎంచుకుంటాం. $\Gamma_0 \Entails !A$ అని
+చూపితే, అర్థపర అనుగమనపు ఏకదిశత వల్ల $\Gamma \Entails !A$ వస్తుంది.
+కింది ఆగమన వాదనలో సంక్షిప్తంగా ఈ పరిమిత సాక్ష్యసమితినే $\Gamma$గా
+సూచిస్తాం.}{}
 $\Gamma$ నుంచి $!A$కు గల \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} నిగమన నియమాలతో సమర్థించిన దశల సంఖ్యపై ఆగమనం చేస్తాం.
 నిగమనాలతో సమర్థించిన దశలేవీ లేకపోతే, ఆ \tetoken{వ్యుత్పత్తిలోని}{!!{derivation}} అన్ని
 \tetoken{సూత్రాలు}{!!{formula}s} స్వీకృతాల దృష్టాంతాలై ఉండాలి లేదా~$\Gamma$లో ఉండాలి. ముందరి
 ప్రతిపాదన వల్ల స్వీకృతాలన్నీ \iftag{FOL}{చెల్లుబాటు అవుతాయి}{సర్వసత్యాలు};
 అందువల్ల $!A$ ఒక స్వీకృతమైతే $\Gamma \Entails !A$. $!A \in \Gamma$
-అయితే, స్పష్టంగానే $\Gamma \Entails !A$.
+అయితే, స్పష్టంగానే $\Gamma \Entails !A$. చివరి పంక్తి స్వీకృతమో
+పూర్వాధారమో అయినప్పుడల్లా, దానికి ముందు నిగమన దశలు ఉన్నా సరే,
+ఇదే వాదన వర్తిస్తుంది.
 
 ~$!A$కు గల \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} చివరి దశను మోడస్ పోనెన్స్ సమర్థిస్తే,
 ఆ \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} $!B$, $!B \lif !A$ అనే \tetoken{సూత్రాలు}{!!{formula}s} ఉంటాయి. ఆ
@@ -83,8 +90,7 @@ $\Gamma \cup \{!C\} \Entails !B(c)$.
 
 $\Sat{M}{\Gamma \cup \{!C\}}$ నెరవేరే ఒక నిర్మాణం~$\Struct{M}$ను
 తీసుకుందాం. $\Sat{M}{\lforall[x][!B(x)]}$ అని చూపాలి.
-$\lforall[x][!B(x)]$ ఒక \tetoken{వాక్యం}{!!a{sentence}} కనుక, ప్రతి చరరాశి
-విలువనిర్ణయం~$s$కు $\Sat{M}{!B(x)}[s]$ అని చూపాలి
+$\lforall[x][!B(x)]$ ఒక \tetoken{వాక్యం}{!!a{sentence}} కనుక, ప్రతి చర నిర్దేశం~$s$కు $\Sat{M}{!B(x)}[s]$ అని చూపాలి
 (\olref[syn][ass]{prop:sat-quant}). $\Gamma \cup \{!C\}$ పూర్తిగా
 వాక్యాలతోనే కూడి ఉంది కనుక, \olref[syn][sat]{defn:satisfaction}
 ప్రకారం ప్రతి $!D \in \Gamma$కు $\Sat{M}{!D}[s]$. $\Struct{M}$లాగే
@@ -95,11 +101,11 @@ $\Sat{M'}{\Gamma \cup \{!C\}}$. $\Gamma \cup \{!C\} \Entails
 !B(c)$ కనుక, $\Sat{M'}{!B(c)}$. $!B(c)$ ఒక \tetoken{వాక్యం}{!!a{sentence}} కనుక,
 \olref[syn][ass]{prop:sentence-sat-true} వల్ల
 $\Sat{M'}{!B(c)}[s]$. \olref[syn][ext]{prop:ext-formulas} వల్ల
-$\Sat{M'}{!B(x)}[s]$ అయితే, అప్పుడు మాత్రమే $\Sat{M'}{!B(c)}[s]$
+$\Sat{M'}{!B(x)}[s]$ నెరవేరడానికి అవసరమైన మరియు సరిపడే షరతు $\Sat{M'}{!B(c)}[s]$ నెరవేరడం
 ($!B(c)$ అంటే $\Subst{!B(x)}{c}{x}$ అని గుర్తుచేసుకోండి). కాబట్టి
 $\Sat{M'}{!B(x)}[s]$. $c$ అనేది~$!B(x)$లో కనిపించదు కనుక,
 \olref[syn][ext]{prop:extensionality} వల్ల $\Sat{M}{!B(x)}[s]$.
-$s$ ఏ చరరాశి విలువనిర్ణయమైనా కావచ్చు కనుక
+$s$ ఏ చర నిర్దేశమైనా కావచ్చు కనుక
 $\Sat{M}{\lforall[x][!B(x)]}$. ఈ విధంగా $\Gamma \cup \{!C\}
 \Entails \lforall[x][!B(x)]$. \olref[syn][sem]{thm:sem-deduction}
 వల్ల $\Gamma \Entails !C \lif \lforall[x][!B(x)]$.
@@ -121,11 +127,11 @@ $\Proves !A$ అయితే, $!A$ \iftag{FOL}{చెల్లుబాటు �
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-$\Gamma$ సంతృప్తిపరచదగినదైతే, అది అవైరుధ్యమైనది.
+$\Gamma$ సంతృప్తిపరచదగినదైతే, అది అవిరుద్ధమైనది.
 \end{cor}
 
 \begin{proof}
-విపర్యయ పద్ధతిలో నిరూపిస్తాం. $\Gamma$ అవైరుధ్యమైనది కాదని అనుకుందాం.
+విపర్యయ పద్ధతిలో నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదని అనుకుందాం.
 అప్పుడు $\Gamma \Proves \lfalse$. అంటే~$\Gamma$ నుంచి $\lfalse$కు
 ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}} ఉంది. \olref{thm:soundness} వల్ల, $\Gamma$ను
 సంతృప్తిపరిచే ఏ

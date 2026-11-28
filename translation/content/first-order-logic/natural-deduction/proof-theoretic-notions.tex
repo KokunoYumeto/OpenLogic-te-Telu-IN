@@ -13,7 +13,7 @@
 \olsection{నిరూపణ-సిద్ధాంత భావనలు}
 
 \begin{editorial}
-ఈ విభాగంలో సహజ నిగమనపు వ్యుత్పాద్యతా సంబంధానికీ అవైరుధ్యానికీ
+ఈ విభాగంలో సహజ నిగమనపు నిరూప్యతా సంబంధానికీ అవైరుధ్యానికీ
 నిర్వచనాలను ఒకచోట ఇస్తాం.
 \end{editorial}
 
@@ -40,7 +40,7 @@
 నిష్కర్ష~$!A$గా ఉండి, ప్రతి పరికల్పనా \tetoken{ఉపసంహరించబడే}{!!{discharged}} లేదా
 $\Gamma$లో ఉండే ఒక \tetoken{వ్యుత్పత్తి}{!!{derivation}} ఉంటే, \tetoken{వాక్యాల}{!!{sentence}s}
 సమితి~$\Gamma$ నుంచి \tetoken{ఒక వాక్యం}{!!^a{sentence}}~$!A$ \emph{\tetoken{వ్యుత్పాదించదగినది}{!!{derivable}}}, అంటే
-$\Gamma \Proves !A$. $\Gamma$ నుంచి $!A$ \tetoken{వ్యుత్పాదించదగిన}{!!{derivable}} కాకపోతే
+$\Gamma \Proves !A$. $\Gamma$ నుంచి $!A$ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} కాకపోతే
 $\Gamma \Proves/ !A$ అని రాస్తాం.
 \end{defn}
 
@@ -48,7 +48,7 @@ $\Gamma \Proves/ !A$ అని రాస్తాం.
 \tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$కు $\Gamma \Proves \lfalse$ అయినప్పుడు,
 అప్పుడు మాత్రమే అది \emph{వైరుధ్యభరితమైనది}. $\Gamma$ వైరుధ్యభరితం
 కాకపోతే, అంటే $\Gamma \Proves/ \lfalse$ అయితే, దాన్ని
-\emph{అవైరుధ్యమైనది} అంటాం.
+\emph{అవిరుద్ధమైనది} అంటాం.
 \end{defn}
 
 \begin{prop}[స్వావర్తనత్వం]
@@ -80,10 +80,10 @@ $\Gamma \cup \Delta \Proves !B$.
 \end{prop}
 
 \begin{proof}
-$\Gamma \Proves !A$ అయితే, $\Gamma$లో ఉండే \tetoken{ఉపసంహరించని}{!!{undischarged}}
-పరికల్పనలన్నీ ఉన్న $!A$కు ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}}~$\delta_0$ ఉంటుంది.
-$\{!A\} \cup \Delta \Proves !B$ అయితే, $\{!A\} \cup \Delta$లో ఉండే
-\tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలన్నీ ఉన్న $!B$కు ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}}~$\delta_1$
+$\Gamma \Proves !A$ అయితే, \tetoken{ఉపసంహరించని}{!!{undischarged}}
+పరికల్పనలన్నీ $\Gamma$లో ఉండే $!A$కు ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}}~$\delta_0$ ఉంటుంది.
+$\{!A\} \cup \Delta \Proves !B$ అయితే, \tetoken{ఉపసంహరించని}{!!{undischarged}}
+పరికల్పనలన్నీ $\{!A\} \cup \Delta$లో ఉండే $!B$కు ఒక \tetoken{వ్యుత్పత్తి}{!!a{derivation}}~$\delta_1$
 ఉంటుంది. ఇప్పుడు కిందిదాన్ని పరిశీలించండి:
 \begin{prooftree}
   \AxiomC{$\Delta, \Discharge{!A}{1}$}
@@ -98,7 +98,7 @@ $\{!A\} \cup \Delta \Proves !B$ అయితే, $\{!A\} \cup \Delta$లో ఉ�
   \BinaryInfC{$!B$}
 \end{prooftree}
 ఇప్పుడు \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలన్నీ $\Gamma \cup \Delta$లోనివే.
-దీనితో $\Gamma \cup \Delta \Proves !B$ అని చూపుతుంది.
+ఇది $\Gamma \cup \Delta \Proves !B$ అని చూపుతుంది.
 \end{proof}
 
 $\Gamma = \{!A_1, !A_2, \ldots, !A_k\}$ ఒక పరిమిత సమితి అయితే,
@@ -141,8 +141,8 @@ $i$కి $\Gamma \Proves !A_i$ అయితే $\Gamma \Proves !B$ అని �
   \begin{enumerate}
   \item $\Gamma \Proves !A$ అయితే, $\Gamma_0 \Proves !A$ అయ్యే
     పరిమిత ఉపసమితి $\Gamma_0 \subseteq \Gamma$ ఒకటి ఉంటుంది.
-  \item $\Gamma$లోని ప్రతి పరిమిత ఉపసమితీ అవైరుధ్యమైనదైతే,
-    $\Gamma$ అవైరుధ్యమైనది.
+  \item $\Gamma$లోని ప్రతి పరిమిత ఉపసమితీ అవిరుద్ధమైనదైతే,
+    $\Gamma$ అవిరుద్ధమైనది.
   \end{enumerate}
 \end{prop}
 

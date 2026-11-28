@@ -23,14 +23,14 @@ $\cardfont{a}, \cardfont{b}, \cardfont{c}$ ఏ కార్డినల్ స�
 \begin{proof}
 మొదటి సమానతను నిరూపించడానికి $f \colon
 (\cardfont{b}\disjointsum\cardfont{c}) \to \cardfont{a}$ అనే ప్రమేయాన్ని తీసుకుందాం. ప్రతి $\beta \in \cardfont{b}$కు $f_\cardfont{b}(\beta) = f(\beta, 0)$గా, ప్రతి $\gamma \in \cardfont{c}$కు $f_\cardfont{c}(\gamma) = f(\gamma, 1)$గా నిర్వచించి దాన్ని ``రెండుగా విడదీద్దాం''. $f \mapsto
-(f_{\cardfont{b}}, f_\cardfont{c})$ అనే ప్రతిచిత్రణ $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
+(f_{\cardfont{b}}, f_\cardfont{c})$ అనే ప్రమేయం $\funfromto{\cardfont{b} \disjointsum \cardfont{c}}{\cardfont{a}} \to
 (\funfromto{\cardfont{b}}{\cardfont{a}} \times
 \funfromto{\cardfont{c}}{\cardfont{a}})$ \tetoken{ద్విగుణ ప్రమేయం}{!!a{bijection}}.
 
 రెండో సమానతను నిరూపించడానికి $f \colon \cardfont{c} \to
 (\funfromto{\cardfont{b}}{\cardfont{a}})$ ప్రమేయాన్ని తీసుకుందాం. అప్పుడు ప్రతి $\gamma \in
 \cardfont{c}$కు $f(\gamma) \colon \cardfont{b} \to
-\cardfont{a}$ అనే ప్రమేయం ఉంది. ప్రతి $\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$కు $f^*(\beta, \gamma) = (f(\gamma))(\beta)$గా నిర్వచిద్దాం. $f \mapsto f^*$ అనే ప్రతిచిత్రణ $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
+\cardfont{a}$ అనే ప్రమేయం ఉంది. ప్రతి $\tuple{\beta, \gamma} \in \cardfont{b} \times \cardfont{c}$కు $f^*(\beta, \gamma) = (f(\gamma))(\beta)$గా నిర్వచిద్దాం. $f \mapsto f^*$ అనే ప్రమేయం $\funfromto{\cardfont{c}}{(\funfromto{\cardfont{b}}{\cardfont{a}})}
 \to \funfromto{\cardfont{b} \times \cardfont{c}}{\cardfont{a}}$ \tetoken{ద్విగుణ ప్రమేయం}{!!a{bijection}}. కార్టీజియన్ లబ్ధపు పరిమాణమే కార్డినల్ లబ్ధం కాబట్టి కావలసిన సమానత్వం వస్తుంది.
 \end{proof}
 
@@ -58,7 +58,7 @@ $2 \leq \cardfont{a} \leq \cardfont{b}$, అలాగే $\cardfont{b}$ అన�
 \end{proof}
 
 దీన్ని ఇంకా సరళీకరించగలమని ఆశించడానికి కారణం లేదు. ఎందుకంటే
-\olref[card-arithmetic][opps]{lem:SizePowerset2Exp} ప్రకారం
+\olref[card-arithmetic][opps]{cantorcor} ప్రకారం
 $\cardfont{b} < \cardexpo{2}{\cardfont{b}}$. అయితే
 $\cardfont{b} < \cardfont{a}$ అయినప్పుడు
 $\cardexpo{\cardfont{a}}{\cardfont{b}}$ గురించి ఏమి చెప్పాలో ఈ

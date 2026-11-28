@@ -8,7 +8,7 @@
 దశలను $V_\alpha$లుగా నిర్వచించాం. ప్రతి సమితీ ఏదో ఒక
 దశకు ఉపసమితి అవుతుందని కూడా తెలుసు. ఇప్పుడు ఒక సమితి
 $A$కు \emph{స్థాయి}ని నిర్వచించవచ్చు. సహజంగా చూస్తే,
-$A$ ఏర్పడే తొలి దశ సూచికే దాని స్థాయి.
+$A$ను ఉపసమితిగా కలిగిన తొలి దశ సూచికే దాని స్థాయి.
 మరింత కచ్చితంగా:
 
 \begin{defn}\ollabel{defnsetrank}
@@ -34,7 +34,7 @@ $A$ ఏర్పడే తొలి దశ సూచికే దాని స�
 $\setrank{x} \in \alpha$ అయితే $x \subseteq V_{\setrank{x}} \in
 V_\alpha$. $V_\alpha$ సమర్థ సమితి కాబట్టి $x \in V_\alpha$
 (ఇక్కడ \olref[Valphabasic]{Valphabasicprops}ను పలుమార్లు వాడాం).
-మరో దిశలో, $x \in V_\alpha$ అయితే $x \subseteq V_\alpha$; కాబట్టి $\setrank{x} \leq \alpha$. ఇప్పుడు సరళ అతిపరిమిత ఆగమనం ద్వారా $\setrank{x} \neq \alpha$ అని చూపవచ్చు.
+మరో దిశలో, $x \in V_\alpha$ అయితే $x \subseteq V_\alpha$; కాబట్టి $\setrank{x} \leq \alpha$. ఇప్పుడు సరళ అతిపరిమిత ఆగమనం ద్వారా $\setrank{x} < \alpha$ అని చూపవచ్చు.
 \end{proof}
 \begin{prob}
 	\olref[sth][spine][rank]{valphalowerrank}లో ప్రస్తావించిన సరళ అతిపరిమిత ఆగమనాన్ని పూర్తి చేయండి.
@@ -69,7 +69,7 @@ $B \in A$ అయితే $\setrank{B} \in \setrank{A}$.
 A)\phi(x) \land \lnot \phi(A)$.
 \end{proof}\noindent ఈ బలమైన ఫలితాన్ని అనౌపచారికంగా ఇలా చెప్పవచ్చు. ఒక సమితిలోని
 ప్రతి \tetoken{మూలకం}{!!{element}} $\phi$ను సంతృప్తిపరిచినప్పుడల్లా
-ఆ సమితి కూడా $\phi$ను సంతృప్తిపరుస్తుందనే షరతు నెరవేరితేనే $\phi$ను
+ఆ సమితి కూడా $\phi$ను సంతృప్తిపరుస్తుందనే షరతు నెరవేరినప్పుడు, అప్పుడే మాత్రమే $\phi$ను
 \emph{వంశపారంపర్య ధర్మం} అంటాం. $\in$-ఆగమనం ప్రకారం
 $\phi$ వంశపారంపర్య ధర్మమైతే ప్రతి సమితీ $\phi$ను సంతృప్తిపరుస్తుంది.
 
@@ -99,10 +99,10 @@ $\alpha = \supstrict_{x \in A}\setrank{x}$ అనుకుందాం. \olref{r
 %
 %	Now note that $\alpha \subseteq V_\alpha$. For $\alpha =
 %	\Setabs{\beta}{\beta \in \alpha}$ by
-%	\olref[sfr][ordinals][basic]{ordissetofsmallerord}. And if
+%	\olref[sth][ordinals][basic]{ordissetofsmallerord}. And if
 %	$\beta \in \alpha$ then $\beta \subseteq V_{\setrank{\beta}} =
 %	V_\beta \in V_\alpha$, hence $\beta \in V_\alpha$, by
-%	\olref[sfr][spine][Valphabasic]{Valphabasicprops} twice.
+%	\olref[sth][spine][Valphabasic]{Valphabasicprops} twice.
 \end{proof}
 
 చివరగా, \olref[foundation]{sec} చివరలో నిరూపిస్తామని చెప్పిన ఫలితానికి

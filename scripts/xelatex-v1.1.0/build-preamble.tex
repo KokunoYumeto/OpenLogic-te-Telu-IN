@@ -1,0 +1,102 @@
+% Telugu edition build adapter. Unit text is not modified here.
+% The current English uses this wrapper, absent from the supplied older macros.
+\ProvideDocumentEnvironment{maxwidth}{+b}{%
+  \begin{center}\begin{adjustbox}{max width=\linewidth}#1\end{adjustbox}\end{center}}{}
+\setlrmarginsandblock{18mm}{18mm}{*}
+\setulmarginsandblock{19mm}{20mm}{*}
+\checkandfixthelayout
+\setlength{\parindent}{1.3em}
+\setlength{\emergencystretch}{3em}
+\tolerance=3000
+\setlength{\overfullrule}{0pt}% widths are measured from the log; do not enlarge hfuzz
+\setlength{\tabcolsep}{4pt}
+\setlength{\cftpartnumwidth}{3.6em}
+\setlength{\cftsectionnumwidth}{3.3em}
+\setpnumwidth{3em}
+\setrmarg{4em}
+% Signed formulas retain all symbols but let wide sign subscripts determine width.
+\newsavebox{\olSignBox}
+\RenewDocumentCommand\sFmla{m m o}{\ensuremath{%
+  \IfNoValueTF{#3}{}{#3\,}%
+  \sbox{\olSignBox}{$#1$}%
+  \ifdim\wd\olSignBox<.8em
+    \hbox to.8em{\usebox{\olSignBox}\hfil}%
+  \else\usebox{\olSignBox}\,\fi #2}}
+\AtBeginDocument{%
+\renewcommand{\partname}{భాగం}%
+\renewcommand{\chaptername}{అధ్యాయం}%
+\renewcommand{\figurename}{పటం}%
+\renewcommand{\tablename}{పట్టిక}%
+\renewcommand{\contentsname}{విషయ సూచిక}%
+\renewcommand{\theoremname}{సిద్ధాంతం}%
+\renewcommand{\examplename}{ఉదాహరణ}%
+\renewcommand{\definitionname}{నిర్వచనం}%
+\renewcommand{\lemmaname}{ఉపసిద్ధాంతం}%
+\renewcommand{\propositionname}{ప్రతిపాదన}%
+\renewcommand{\corollaryname}{అనుబంధ ఫలితం}%
+\renewcommand{\problemname}{సమస్య}%
+\renewcommand{\problemsname}{సమస్యలు}%
+\renewcommand{\remarkname}{వ్యాఖ్య}%
+\renewcommand{\axiomname}{స్వీకృతం}%
+\renewcommand{\notename}{గమనిక}%
+\renewcommand{\casename}{సందర్భం}%
+\renewcommand{\conventionname}{సంప్రదాయం}%
+\renewcommand{\proofname}{నిరూపణ}%
+\renewcommand{\bibname}{గ్రంథసూచి}%
+\renewcommand{\historyname}{చారిత్రక గమనికలు}%
+\renewcommand{\readingname}{అదనపు పఠనం}%
+\renewcommand{\photocreditsname}{ఛాయాచిత్రాల మూలాలు}%
+% Generated reference prose is part of the Telugu reader, including lists.
+\renewcommand{\crefrangeconjunction}{–}%
+\renewcommand{\crefpairconjunction}{ మరియు\nobreakspace}%
+\renewcommand{\crefmiddleconjunction}{, }%
+\renewcommand{\creflastconjunction}{ మరియు\nobreakspace}%
+\renewcommand{\crefpairgroupconjunction}{ మరియు\nobreakspace}%
+\renewcommand{\crefmiddlegroupconjunction}{, }%
+\renewcommand{\creflastgroupconjunction}{, మరియు\nobreakspace}%
+\crefname{thm}{సిద్ధాంతం}{సిద్ధాంతాలు}%
+\crefname{lem}{ఉపసిద్ధాంతం}{ఉపసిద్ధాంతాలు}%
+\crefname{prop}{ప్రతిపాదన}{ప్రతిపాదనలు}%
+\crefname{defn}{నిర్వచనం}{నిర్వచనాలు}%
+\crefname{cor}{అనుబంధ ఫలితం}{అనుబంధ ఫలితాలు}%
+\crefname{prob}{సమస్య}{సమస్యలు}%
+\crefname{ex}{ఉదాహరణ}{ఉదాహరణలు}%
+\crefname{section}{విభాగం}{విభాగాలు}%
+\crefname{chapter}{అధ్యాయం}{అధ్యాయాలు}%
+\crefname{part}{భాగం}{భాగాలు}%
+\crefname{figure}{పటం}{పటాలు}%
+\crefname{table}{పట్టిక}{పట్టికలు}%
+\crefname{enumi}{అంశం}{అంశాలు}%
+\crefname{enumii}{అంశం}{అంశాలు}%
+\crefname{enumiii}{అంశం}{అంశాలు}%
+\crefname{enumiv}{అంశం}{అంశాలు}%
+\crefname{rem}{వ్యాఖ్య}{వ్యాఖ్యలు}%
+\crefname{equation}{సమీకరణం}{సమీకరణాలు}%
+\Crefname{thm}{సిద్ధాంతం}{సిద్ధాంతాలు}%
+\Crefname{lem}{ఉపసిద్ధాంతం}{ఉపసిద్ధాంతాలు}%
+\Crefname{prop}{ప్రతిపాదన}{ప్రతిపాదనలు}%
+\Crefname{defn}{నిర్వచనం}{నిర్వచనాలు}%
+\Crefname{cor}{అనుబంధ ఫలితం}{అనుబంధ ఫలితాలు}%
+\Crefname{prob}{సమస్య}{సమస్యలు}%
+\Crefname{ex}{ఉదాహరణ}{ఉదాహరణలు}%
+\Crefname{section}{విభాగం}{విభాగాలు}%
+\Crefname{chapter}{అధ్యాయం}{అధ్యాయాలు}%
+\Crefname{part}{భాగం}{భాగాలు}%
+\Crefname{figure}{పటం}{పటాలు}%
+\Crefname{table}{పట్టిక}{పట్టికలు}%
+\Crefname{enumi}{అంశం}{అంశాలు}%
+\Crefname{enumii}{అంశం}{అంశాలు}%
+\Crefname{enumiii}{అంశం}{అంశాలు}%
+\Crefname{enumiv}{అంశం}{అంశాలు}%
+\Crefname{rem}{వ్యాఖ్య}{వ్యాఖ్యలు}%
+\Crefname{equation}{సమీకరణం}{సమీకరణాలు}%
+}
+% multirow's natural-width mode must not count source indentation after a box.
+\let\olOriginalMultirow\multirow
+\RenewDocumentCommand\multirow{O{c} m O{0} m O{0pt} +m}{%
+  \olOriginalMultirow[#1]{#2}[#3]{#4}[#5]{\ignorespaces#6\unskip}}
+% CM Bright's OML sans-italic alphabet is requested by the upstream isomath
+% configuration. Load its actual Type 1 outlines rather than substituting CMM.
+\AtBeginDvi{\special{pdf:mapfile +hfbright.map}}
+% Reader-visible proof-tree justification text follows the controlled glossary.
+\DeclareDocumentMacro \TAss {పరికల్పన}

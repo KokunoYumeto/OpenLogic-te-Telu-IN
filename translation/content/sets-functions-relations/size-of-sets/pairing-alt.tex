@@ -20,30 +20,30 @@
 తర్వాత ఒక ఖాళీ స్థానాన్ని వదిలి, రెండవదైన $\tuple{0,1}$ను తదుపరి
 ఖాళీ స్థానంలో పెట్టండి; మళ్లీ ఒకటి వదిలి ఇదే విధంగా కొనసాగండి.
 ఇప్పుడు మన అసంపూర్ణ లెక్కింపు ఆరంభం ఇలా ఉంటుంది:
-\[\small
+{\small\[
 \begin{array}{@{}c c c c c c c c c c c@{}}
 \mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
 \tuple{0,0} &  & \tuple{0,1} &  & \tuple{0,2} &  & \tuple{0,3} & & \tuple{0,4} &  & \dots \\
 \end{array}
-\]
+\]}
 ఇంకా ఖాళీగా ఉన్న స్థానాల్లో $\tuple{1,m}$ జతలతో ఇదే ప్రక్రియను
 చేయండి; ప్రతి రెండవ ఖాళీ స్థానాన్ని మళ్లీ వదిలివేయండి:
-\[\small
+{\small\[
 \begin{array}{@{}c c c c c c c c c c c@{}}
 \mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
 \tuple{0,0} & \tuple{1,0} & \tuple{0,1} &  & \tuple{0,2} & \tuple{1,1} &
 \tuple{0,3} & & \tuple{0,4} &  \tuple{1,2} & \dots \\
 \end{array}
-\]
+\]}
 ఇదే విధంగా $\tuple{2,m}$, $\tuple{3,m}$ మొదలైన జతలను చేర్చండి.
 పూర్తయిన మన లెక్కింపు ఇలా మొదలవుతుంది:
-\[\small
+{\small\[
 \begin{array}{@{}cc c c c c c c c c c@{}}
 \mathbf 1 & \mathbf 2 & \mathbf 3 & \mathbf 4 & \mathbf 5 & \mathbf 6 & \mathbf 7 & \mathbf 8 & \mathbf 9 & \mathbf{10} & \dots \\ \\
 \tuple{0,0} & \tuple{1,0} & \tuple{0,1} & \tuple{2,0}  & \tuple{0,2} &
 \tuple{1,1} & \tuple{0,3} & \tuple{3,0}  & \tuple{0,4} &  \tuple{1,2} & \dots \\
 \end{array}
-\]
+\]}
 పై లెక్కింపును అనుసరించి పట్టిక కణాలకు సంఖ్యలు ఇస్తే, చక్కని
 జిగ్‌జాగ్ గీత కనిపించదు; బదులుగా ఈ అమరిక వస్తుంది:
 \[
@@ -89,10 +89,10 @@ h(n,m) = 2^n (2m+1) - 1
 \end{ex}
 
 \begin{explain}
-అందువల్ల $\Nat^2$కు మన రెండవ లెక్కింపులో $\tuple{0,0}$ సంకేత సంఖ్య
-$h(0,0) = 2^0(2\cdot 0+1) - 1 = 0$; $\tuple{1,2}$ సంకేత సంఖ్య
+అందువల్ల $\Nat^2$కు మన రెండవ లెక్కింపులో $\tuple{0,0}$ సంకేతసంఖ్య
+$h(0,0) = 2^0(2\cdot 0+1) - 1 = 0$; $\tuple{1,2}$ సంకేతసంఖ్య
 $2^{1} \cdot (2 \cdot 2 + 1) - 1 = 2 \cdot 5 - 1 = 9$;
-$\tuple{2,6}$ సంకేత సంఖ్య $2^{2} \cdot (2 \cdot 6 + 1) - 1 = 51$.
+$\tuple{2,6}$ సంకేతసంఖ్య $2^{2} \cdot (2 \cdot 6 + 1) - 1 = 51$.
 \end{explain}
 
 కొన్నిసార్లు సంకేతీకరణ సంగ్రస్తం కావాలని కోరకుండానే సహజ సంఖ్యల
@@ -104,7 +104,7 @@ $\Nat^2$ జతలను సంకేతీకరిస్తే సరిపో
 j(n,m) = 2^n3^m
 \]
 అని ఇచ్చిన $j\colon \Nat^2 \to \Nat^+$ అనేది $\Nat^2 \to \Nat$
-\tetoken{ఒక ఒకటి-ఒకటి}{!!a{injective}} ప్రమేయం.
+\tetoken{ఒకటి-ఒకటి}{!!a{injective}} ప్రమేయం.
 \end{ex}
 
 \end{document}

@@ -205,12 +205,11 @@ $\lnot !A, !A \Entails !B$ అన్ని సందర్భాల్లోన�
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$లో $\Undef$ను నిర్దేశిత
-విలువగా తీసుకుంటే ఏమవుతుంది?
+ఇప్పుడు మూడవ విలువను కూడా నిర్దేశితంగా తీసుకుని,
+సోపాధిక సంయోజకానికి వేరొక సత్య పట్టికను వాడే తర్కాన్ని చూద్దాం.
 
 \begin{defn}
-  \emph{రెండు నిర్దేశిత విలువలతో మూడు-విలువల \L ukasiewicz}
-  తర్కం~$\LogRM[3]$ను కింది మాత్రికతో
+  \emph{మూడు-విలువల ఆర్-మింగిల్ తర్కం}~$\LogRM[3]$ను కింది మాత్రికతో
   నిర్వచిస్తాం:
   \begin{enumerate}
     \item $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$
@@ -219,7 +218,17 @@ $\LogLuk[3]$లో $\Undef$ను నిర్దేశిత
     \item సత్యమూల్యాల సమితి $V = \{\True, \Undef, \False\}$.
     \item $\True$, $\Undef$లు నిర్దేశిత విలువలు;
     అంటే $V^+ = \{\True, \Undef\}$.
-    \item అసత్య స్థిరాంకం $\lfalse$కు $\tf{\lfalse} = \False$.
+    \item $\lif$కు సత్యమూల్య ప్రమేయం కింది పట్టికలో ఉంది:
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    అసత్య స్థిరాంకం $\lfalse$కు $\tf{\lfalse} = \False$.
     మిగిలిన సత్యమూల్య ప్రమేయాలు \L ukasiewicz తర్కం~$\LogLuk[3]$లో ఉన్నట్లే ఉంటాయి.
   \end{enumerate}
   %

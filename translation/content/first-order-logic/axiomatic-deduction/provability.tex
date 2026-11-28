@@ -15,6 +15,24 @@
 
 \olsection{\usetoken{S}{derivability} ధర్మాలు}
 
+ఈ విభాగంలో స్వీకృతాలన్నిటి పరిమిత సార్వత్రిక సంవృతులను కూడా
+స్వీకృతాలుగా తీసుకునే స్వీకృతాధారిత వ్యవస్థను ఉపయోగిస్తాం. ఇక్కడ
+సూత్రాలకు స్వేచ్ఛా చరాలు ఉండవచ్చు; ఏకైక నిగమన నియమం మోడస్ పోనెన్స్.
+\textbf{Ax0} ప్రతిజ్ఞావాక్య పునరుక్తుల దృష్టాంతాలను సూచిస్తుంది.
+\textbf{Ax1} అనేది $\lforall[x][!A] \lif \Subst{!A}{t}{x}$,
+ఇందులో $!A$లో $x$ స్థానంలో $t$ను పెట్టడానికి స్వేచ్ఛ ఉండాలి.
+\textbf{Ax2} అనేది
+$\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$.
+\textbf{Ax3} అనేది $!A \lif \lforall[x][!A]$,
+ఇందులో $!A$లో $x$ స్వేచ్ఛగా ఉండకూడదు. అస్తిత్వ పరిమాణీకరణికాన్ని
+ప్రాథమికంగా తీసుకుంటే, అదే స్వేచ్ఛా షరతుతో
+$\Subst{!A}{t}{x} \lif \lexists[x][!A]$ను కూడా స్వీకృతంగా తీసుకుంటాం;
+లేకపోతే అస్తిత్వ పరిమాణీకరణాన్ని సార్వత్రిక పరిమాణీకరణం, నిషేధం
+ద్వారా నిర్వచిస్తాం. స్థిరసంకేతం స్థానంలో చరాన్ని పెట్టే ప్రతిస్థాపనకూ
+చరబంధం జరగకూడదనే ఇదే షరతు వర్తిస్తుంది. ఇవి ఈ విభాగంలోని
+\textbf{Ax0}--\textbf{Ax3} పేర్ల అర్థాలు; మునుపటి సంవృత-పద
+స్వీకృతాలు, \QR{} నియమాలతో కూడిన ప్రదర్శనతో వీటిని కలపకూడదు.
+
 \begin{prop}[ఏకదిశత] $\Gamma \subseteq \Delta$, $\Gamma \Proves !A$ అయితే $\Delta \Proves !A$ కూడా. \end{prop}
 
 \begin{proof} $\Gamma_0 \subseteq \Gamma$ అయిన ప్రతి పరిమిత ఉపసమితీ $\Delta$కు కూడా పరిమిత ఉపసమితి. కాబట్టి $\Gamma_0 \Proves !A$కు \tetoken{వ్యుత్పత్తి}{!!a{derivation}}, $\Delta \Proves !A$ అని కూడా చూపుతుంది. \end{proof}
@@ -91,10 +109,10 @@ $\Gamma_0 \subseteq \Gamma$, $\Gamma_1 \subseteq \Gamma$ కనుక $\Gamma_0 
 
 % prop:provability-lor-left
 \tagitem{defOr}{}{
-\iftag{probOr}{సాధన.}{సాధన.}}
+\iftag{probOr}{అభ్యాసం.}{అభ్యాసం.}}
 
 % prop:provability-lor-right
-\tagitem{defOr}{}{ \iftag{probOr}{సాధన.}{
+\tagitem{defOr}{}{ \iftag{probOr}{అభ్యాసం.}{
 $\Gamma_0 \Proves !A$ అని అనుకుందాం.
 
 \begin{derivation}
@@ -107,7 +125,7 @@ $\Gamma_0 \Proves !A$ అని అనుకుందాం.
 !B$ అనే సందర్భంలోనూ ఇదే పద్ధతిలో నిరూపించవచ్చు.}}
 
 % prop:provability-land-left
-\tagitem{defAnd}{}{ \iftag{probAnd}{సాధన}{
+\tagitem{defAnd}{}{ \iftag{probAnd}{అభ్యాసం}{
 $\Gamma_0 \Proves !A \land !B$ అని అనుకుందాం.
 
 \begin{derivation}
@@ -119,10 +137,10 @@ $\Gamma_0 \Proves !A \land !B$ అని అనుకుందాం.
 కాబట్టి $\Gamma \Proves !A$. ఇదే పద్ధతిలో మరో \tetoken{వ్యుత్పత్తితో}{!!{derivation}} $\Gamma \Proves !B$ అని చూపవచ్చు.}}
 
 % prop:provability-land-right
-\tagitem{defAnd}{}{\iftag{probAnd}{సాధన.}{సాధన.}}
+\tagitem{defAnd}{}{\iftag{probAnd}{అభ్యాసం.}{అభ్యాసం.}}
 
 % prop:provability-mp
-\tagitem{defIf}{}{ \iftag{probIf}{సాధన.}{మనం $\Gamma_0 \Proves !A$, $\Gamma_0 \Proves !A \lif !B $ రెండూ అనుకుందాం.
+\tagitem{defIf}{}{ \iftag{probIf}{అభ్యాసం.}{మనం $\Gamma_0 \Proves !A$, $\Gamma_0 \Proves !A \lif !B $ రెండూ అనుకుందాం.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves !A$ & పరికల్పన \\
@@ -133,7 +151,7 @@ $\Gamma_0 \Proves !A \land !B$ అని అనుకుందాం.
 $\Gamma_0 \subseteq \Gamma$ కాబట్టి $\Gamma \Proves !B$.}}
 
 % prop:provability-lif
-\tagitem{defIf}{}{\iftag{probIf}{సాధన.}{మొదట $\Gamma \Proves \lnot !A$ అని అనుకుందాం.
+\tagitem{defIf}{}{\iftag{probIf}{అభ్యాసం.}{మొదట $\Gamma \Proves \lnot !A$ అని అనుకుందాం.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves \lnot !A$ & పరికల్పన \\
@@ -184,7 +202,7 @@ $\Gamma \Proves !A$ కాగా $c$ అనేది $\Gamma$లో కనిప
 
 \begin{lem}
 \ollabel{lem:free-for}
-$!A$లో $c$ స్థానంలో $x$ను పెట్టడానికి స్వేచ్ఛ ఉండి, $!A$లో $y$ స్వేచ్ఛగా లేకపోతే, $\Subst{!A}{y}{c}$లో $y$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంటుంది.
+$!A$లో $c$ స్థానంలో $x$, $y$లను పెట్టడానికి స్వేచ్ఛ ఉండి, $!A$లో $y$ స్వేచ్ఛగా లేకపోతే, $\Subst{!A}{y}{c}$లో $y$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంటుంది.
 \end{lem}
 
 \begin{proof} $\Subst{!A}{y}{c}$లో $y$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} లేదనుకుందాం. అప్పుడు $\Subst{!A}{y}{c}$లో $y$ స్వేచ్ఛగా కనిపించే స్థానాల్లో కనీసం ఒకటి $\lforall[x]$ పరిమాణీకరణికం పరిధిలో పడుతుంది. కానీ పరికల్పన ప్రకారం $!A$లో $y$ స్వేచ్ఛగా లేదు; కాబట్టి అలా కనిపించే స్థానాలన్నీ $\Subst{}{y}{c}$ ప్రతిస్థాపన వల్లనే వచ్చాయి. అందుచేత $c$ కనిపించే స్థానాల్లో కనీసం ఒకటి $\lforall[x]$ పరిధిలో ఉంది; $!A$లో $c$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} లేదు.
@@ -220,6 +238,7 @@ $\Gamma \Proves !A$ కాగా $c$, $\Gamma$లో లేదు కనుక �
 
 \begin{thm}
 \ollabel{thm:provability-quantifiers}
+ఇక్కడ $!A(x)$లో $x$ స్థానంలో $t$ను పెట్టడానికి స్వేచ్ఛ ఉందని అనుకుంటాం.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$\Gamma \Proves !A(t)$ అయితే $\Gamma \Proves
   \lexists[x][!A(x)]$.}{}
@@ -231,7 +250,7 @@ $\Gamma \Proves !A$ కాగా $c$, $\Gamma$లో లేదు కనుక �
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
 %% అస్తిత్వ పరిమాణీకరణికానికి స్వీకృతాలు అవసరం.
-\tagitem{prvEx}{సాధన.}{}
+\tagitem{prvEx}{అభ్యాసం.}{}
 \tagitem{prvAll} {$\Gamma_0 \Proves \lforall[x][!A(x)]$ అని అనుకుందాం.
 
 \begin{derivation}

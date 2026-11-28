@@ -56,7 +56,7 @@
   $\Delta' \supseteq \Box^{-1}\Delta$ ఉంటుంది.
   $R^\Sigma$ నిర్వచనం \iftag{prvBox}{}{మరియు
     \olref[mod]{lem:box-iff-diamond} }ప్రకారం
-  $R^\Sigma \Delta\Delta'$ నెరవేరుతుంది. వైరుధ్యం ద్వారా చూపడానికి
+  $R^\Sigma \Delta\Delta'$ నెరవేరుతుంది. విరోధం ద్వారా చూపడానికి
   $\Box^{-1}\Delta$ $\Sigma$-అవిరుద్ధం \emph{కాదని}, అంటే
   $\Box^{-1}\Delta \Proves[\Sigma] \lfalse$ అని అనుకుందాం.
   \olref[mod]{lem:box2} ప్రకారం $\Delta \Proves[\Sigma]
@@ -197,15 +197,18 @@ $\Log{S5} = \Log{KT5} = \Log{KTB4}$ స్వావర్తనమూ
     $R^\Sigma \Delta_3\Delta_2$\iftag{prvBox}{(
       \olref[mod]{lem:box-iff-diamond} ప్రకారం)}{}.
 
-    వైరుధ్యాన్ని రాబట్టడానికి $\Gamma$ అవిరుద్ధం కాదని అనుకుందాం.
+    విరోధాన్ని రాబట్టడానికి $\Gamma$ అవిరుద్ధం కాదని అనుకుందాం.
     అప్పుడు $\Box!A_1$, \dots, $\Box!A_n \in \Delta_1$
     అయ్యే \tetoken{సూత్రాలు}{!!{formula}s}, అలాగే
     $!B_1$, \dots,~$!B_m \in \Delta_2$ ఉండి, \[!A_1, \dots,
     !A_n, \Diamond!B_1, \dots, \Diamond!B_m \Proves[\Sigma]
-    \lfalse.\] వైరుధ్య వ్యుత్పత్తి నిలుస్తుంది కాబట్టి, అవసరమైతే
-    మొదటి జాబితాకు మొదటి సమితిలో ఉండే అవశ్యకీకరించిన సర్వసత్యాన్నీ,
-    రెండో జాబితాకు రెండో సమితిలో ఉండే సర్వసత్యాన్నీ
-    సాక్షులుగా చేర్చి జాబితాలు రెండూ ఖాళీ కాకుండా తీసుకోవచ్చు.
+    \lfalse.\] మొదటి జాబితా ఖాళీ అయితే, అవశ్యకీకరించిన ఒక సర్వసత్యం
+    మొదటి సమితిలో ఉంటుంది కాబట్టి దాన్ని సాక్షిగా తీసుకోవచ్చు. రెండో
+    జాబితా ఖాళీ అయితే, రెండో సమితిలోని ఒక సర్వసత్యాన్ని సాక్షిగా
+    తీసుకుని, దాని డైమండ్ సూత్రాన్ని వ్యుత్పత్తికి అదనపు పూర్వాధారంగా
+    చేర్చవచ్చు. పూర్వాధారాలను చేర్చినా విరోధ వ్యుత్పత్తి నిలుస్తుంది.
+    కాబట్టి సమితులను మార్చకుండా సాక్షి జాబితాలు రెండూ ఖాళీ కాకుండా
+    తీసుకోవచ్చు.
     ప్రతి నార్మల్ మోడల్ తర్కంలో
     $\Diamond (!B_1 \land \dots \land !B_m) \to
     (\Diamond!B_1 \land \dots \land \Diamond!B_m)$
@@ -237,7 +240,7 @@ $\Log{S5} = \Log{KT5} = \Log{KTB4}$ స్వావర్తనమూ
       &\qquad\text{పథకం $\Box\Box!A \lif \Box!A$ ప్రకారం} \\
       \Delta_1 & \Proves[\Sigma]
       \Box\lnot (!B_1 \land \dots \land !B_m)\\
-      &\qquad\text{ఏకదిశత్వం, \olref[prf][prp]{prop:derivabilityfacts}\olref[prf][prp]{prop:derivabilityfacts-monotonicity} ప్రకారం} \\
+      &\qquad\text{ఏకదిశత, \olref[prf][prp]{prop:derivabilityfacts}\olref[prf][prp]{prop:derivabilityfacts-monotonicity} ప్రకారం} \\
       & \Box\lnot (!B_1 \land \dots \land !B_m) \in \Delta_1\\
       &\qquad\text{నిగమన సంవృతత వల్ల}; \\
       & \lnot (!B_1 \land \dots \land !B_m) \in \Delta_2\\

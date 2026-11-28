@@ -14,11 +14,12 @@
       {\olfileid{fol}{com}{ccs}}
       {\olfileid{pl}{com}{ccs}}
 
-\olsection{\usetoken{P}{sentence}ల సంపూర్ణ అవైరుధ్య సమితులు}
+\olsection{\tetoken{వాక్యాల}{\usetoken{P}{sentence}} సంపూర్ణ అవిరుద్ధ సమితులు}
 
 \begin{defn}[సంపూర్ణ సమితి]
 \ollabel{def:complete-set} \tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$ను
-\emph{\tetoken{సంపూర్ణమైనది}{!!{complete}}} అంటాం, కింది షరతు నెరవేరితే, ఆ సందర్భంలో మాత్రమే. ఏ \tetoken{వాక్యం}{!!{sentence}}~$!A$కైనా
+\emph{\tetoken{సంపూర్ణమైనది}{!!{complete}}} అనడానికి అవసరమైన మరియు సరిపడే షరతు:
+ఏ \tetoken{వాక్యం}{!!{sentence}}~$!A$కైనా
 $!A \in \Gamma$ లేదా $\lnot !A \in \Gamma$.
 \end{defn}
 
@@ -31,14 +32,15 @@ $!A \in \Gamma$ లేదా $\lnot !A \in \Gamma$.
 \end{explain}
 
 \begin{explain}
-సంపూర్ణతా నిరూపణలో \tetoken{సంపూర్ణ}{!!^{complete}} అవైరుధ్య సమితులు ముఖ్యమైనవి. ఎందుకంటే
+సంపూర్ణతా నిరూపణలో \tetoken{సంపూర్ణ}{!!^{complete}} అవిరుద్ధ సమితులు ముఖ్యమైనవి. ఎందుకంటే
 ప్రతి అవైరుధ్య \tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$ ఏదో ఒక \tetoken{సంపూర్ణ}{!!a{complete}}
-అవైరుధ్య సమితి~$\Gamma^*$లో ఇమిడి ఉంటుందని హామీ ఇవ్వగలం.
-\tetoken{ఒక సంపూర్ణ}{!!^a{complete}} అవైరుధ్య సమితిలో ప్రతి \tetoken{వాక్యం}{!!{sentence}}~$!A$కు $!A$ లేదా
+అవిరుద్ధ సమితి~$\Gamma^*$లో ఇమిడి ఉంటుందని హామీ ఇవ్వగలం.
+\tetoken{ఒక సంపూర్ణ}{!!^a{complete}} అవిరుద్ధ సమితిలో ప్రతి \tetoken{వాక్యం}{!!{sentence}}~$!A$కు $!A$ లేదా
 దాని నిషేధం $\lnot !A$ ఉంటుంది. రెండూ ఒకేసారి ఉండవు. ప్రత్యేకంగా ఇది
 \iftag{FOL}{పరమాణు \tetoken{వాక్యాలు}{!!{sentence}s}}{ప్రతిజ్ఞావాక్య చరాలు}కు వర్తిస్తుంది.
-కాబట్టి \iftag{FOL}{\tetoken{స్థిరసంకేతాలతో}{!!{constant}s} తగినట్లు విస్తరించిన భాషలోని}{}
-\tetoken{ఒక సంపూర్ణ}{!!a{complete}} అవైరుధ్య సమితి నుంచి, ఏ
+కాబట్టి \iftag{FOL}{\tetoken{స్థిరసంకేతాలతో}{!!{constant}s} తగినట్లు విస్తరించిన భాషలోని,
+సంతృప్తీకృతమైన}{}
+\tetoken{ఒక సంపూర్ణ}{!!a{complete}} అవిరుద్ధ సమితి నుంచి, ఏ
 \iftag{FOL}{పరమాణు \tetoken{వాక్యాలు}{!!{sentence}s}}{\tetoken{ప్రతిజ్ఞావాక్య చరాలు}{!!{propositional variable}s}}
 ~$\Gamma^*$లో ఉన్నాయో దాన్ని బట్టి
 \iftag{FOL}{\tetoken{విధేయ సంకేతాల}{!!{predicate}s} అర్థవివరణ}{ప్రతిజ్ఞావాక్య చరాలకు నిర్దేశించే
@@ -47,7 +49,7 @@ $!A \in \Gamma$ లేదా $\lnot !A \in \Gamma$.
 ~$\Gamma^*$లోని అన్ని \tetoken{వాక్యాలను}{!!{sentence}s} (అందువల్ల~$\Gamma$లోని
 వాటన్నింటినీ కూడా) సత్యం చేస్తుందని చూపవచ్చు. ఈ విషయాన్ని నిరూపించడానికి $\lnot !A \in \Gamma^*$ కావడానికి $!A \notin \Gamma^*$ అవసరమూ
 చాలినదీ కావడం, $(!A \lor !B) \in \Gamma^*$ కావడానికి $!A \in
-\Gamma^*$ లేదా $!B \in \Gamma^*$ అవసరమూ చాలినదీ కావడం ధర్మాలు
+\Gamma^*$ లేదా $!B \in \Gamma^*$ అవసరమూ చాలినదీ కావడం వంటి ధర్మాలు
 కావాలి.
 \end{explain}
 
@@ -59,26 +61,26 @@ $!A \in \Gamma$ లేదా $\lnot !A \in \Gamma$.
 
 \begin{prop}
 \ollabel{prop:ccs}
-$\Gamma$ \tetoken{సంపూర్ణమైనదీ}{!!{complete}} అవైరుధ్యమైనదీ అనుకుందాం. అప్పుడు:
+$\Gamma$ \tetoken{సంపూర్ణమైనదీ}{!!{complete}} అవిరుద్ధమైనదీ అనుకుందాం. అప్పుడు:
 \begin{enumerate}
 \item \ollabel{prop:ccs-prov-in} $\Gamma \Proves !A$ అయితే, $!A \in
   \Gamma$.
 
 \tagitem{prvAnd}{\ollabel{prop:ccs-and} $!A \land !B \in \Gamma$
-  అయినప్పుడు, అప్పుడు మాత్రమే $!A \in \Gamma$, $!B \in \Gamma$
-  రెండూ ఉంటాయి.}{}
+  కావడానికి అవసరమైన మరియు సరిపడే షరతు $!A \in \Gamma$, $!B \in \Gamma$
+  రెండూ నెరవేరడం.}{}
 
 \tagitem{prvOr}{\ollabel{prop:ccs-or} $!A \lor !B \in \Gamma$
-  అయినప్పుడు, అప్పుడు మాత్రమే $!A \in \Gamma$ లేదా $!B \in \Gamma$.}{}
+  కావడానికి అవసరమైన మరియు సరిపడే షరతు $!A \in \Gamma$ లేదా $!B \in \Gamma$ కావడం.}{}
 
 \tagitem{prvIf}{\ollabel{prop:ccs-if} $!A \lif !B \in \Gamma$
-  అయినప్పుడు, అప్పుడు మాత్రమే $!A \notin \Gamma$ లేదా $!B \in
-  \Gamma$.}{}
+  కావడానికి అవసరమైన మరియు సరిపడే షరతు $!A \notin \Gamma$ లేదా $!B \in
+  \Gamma$ కావడం.}{}
 \end{enumerate}
 \end{prop}
 
 \begin{proof}
-కింద అన్నింటిలోనూ~$\Gamma$ \tetoken{సంపూర్ణమైనదీ}{!!{complete}} అవైరుధ్యమైనదీ అని
+కింద అన్నింటిలోనూ~$\Gamma$ \tetoken{సంపూర్ణమైనదీ}{!!{complete}} అవిరుద్ధమైనదీ అని
 అనుకుందాం.
 \begin{enumerate}
 \item $\Gamma \Proves !A$ అయితే, $!A \in \Gamma$.
@@ -95,14 +97,14 @@ $\Gamma \Proves !A$ అని అనుకుందాం. దీనికి �
     prfND/{pl:ntd:prv:prop:explicit-inc},
     prfAX/{pl:axd:prv:prop:explicit-inc},
     prfTab/{pl:tab:prv:prop:explicit-inc}}},
-$\Gamma$ వైరుధ్యభరితమవుతుంది. ఇది~$\Gamma$ అవైరుధ్యమనే పరికల్పనకు
+$\Gamma$ వైరుధ్యభరితమవుతుంది. ఇది~$\Gamma$ అవిరుద్ధమనే పరికల్పనకు
 విరుద్ధం. కాబట్టి $!A \notin \Gamma$ కావడం అసాధ్యం. అందువల్ల $!A
 \in \Gamma$.
 
 \tagitem{defAnd}{}{%
 \iftag{probAnd}{అభ్యాసం.}{%
-$!A \land !B \in \Gamma$ అయినప్పుడు, అప్పుడు మాత్రమే $!A \in
-\Gamma$, $!B \in \Gamma$ రెండూ:
+$!A \land !B \in \Gamma$ కావడానికి అవసరమైన మరియు సరిపడే షరతు $!A \in
+\Gamma$, $!B \in \Gamma$ రెండూ నెరవేరడం:
 
 ముందు దిశలో $!A \land !B \in \Gamma$ అని అనుకుందాం. అప్పుడు
 కింది ఫలితంలోని అంశం~(1) ప్రకారం
@@ -148,7 +150,7 @@ $\Gamma \Proves !A \land !B$. \olref{prop:ccs-prov-in} ప్రకారం $!A
     prfND/{pl:ntd:ppr:prop:provability-lor},
     prfAX/{pl:axd:ppr:prop:provability-lor},
     prfTab/{pl:tab:ppr:prop:provability-lor}}},
-$\Gamma$ వైరుధ్యభరితమవుతుంది. ఇది వైరుధ్యం. కాబట్టి $!A \in
+$\Gamma$ వైరుధ్యభరితమవుతుంది. ఇది విరోధం. కాబట్టి $!A \in
 \Gamma$ లేదా $!B \in \Gamma$.
 
 తిరుగు దిశలో $!A \in \Gamma$ లేదా $!B \in \Gamma$ అనుకుందాం. కింది
