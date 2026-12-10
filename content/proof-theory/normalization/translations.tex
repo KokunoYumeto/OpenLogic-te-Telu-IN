@@ -1,0 +1,214 @@
+% భాగం: నిరూపణ సిద్ధాంతం
+% అధ్యాయం: సాధారణీకరణ
+% విభాగం: అనువాదాలు
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{pt}{nor}{tr}
+
+\olsection{సాధారణ \Log{N2i}-\tetoken{నిరూపణలకు}{\usetoken{P}{proof}}, \Log{G2i} నిరూపణలకు మధ్య అనువాదం}
+
+\Log{N2i}లోని \tetoken{నిరూపణలను}{!!^{proof}s} \Log{G2i}లోని \tetoken{నిరూపణలుగా}{!!{proof}s} అనువదించవచ్చు. విలోమ దిశలోనూ అనువదించవచ్చు. ముందుగా, కట్-రహిత \Log{2i} \tetoken{నిరూపణలను}{!!{proof}s} అనువదిస్తే సాధారణ \Log{N2i}-\tetoken{నిరూపణలు}{!!{proof}s} వస్తాయి.
+
+ఫలితాన్ని చెప్పేముందు~\Log{N2i}, \Log{G2i}లలోని సీక్వెంట్‌ల పూర్వాంగాలను సులువుగా పోల్చడానికి ఒక పదాన్ని నిర్వచిద్దాం. గుర్తులతో కూడిన \tetoken{సూత్రాల}{!!{formula}s} సమితి~$\Gamma'$, గుర్తులు లేని \tetoken{సూత్రాల}{!!{formula}s} బహుసమితి~$\Gamma$కు \emph{అనురూపం} కావాలంటే, ప్రతి \tetoken{సూత్రం}{!!{formula}}~$!A$కు,~$\Gamma'$లో $x : !A$ రూపంలో ఉన్న \tetoken{మూలకాల}{!!{element}s} సంఖ్య~$\Gamma$లోని~$!A$ బాహుళ్యాన్ని మించకూడదు.
+
+\begin{cor}
+$\Log{G2i} \Proves \Gamma \Sequent \Delta$ అయితే, $\Gamma' \Sequent !C$కు సాధారణ \Log{N2c}-\tetoken{నిరూపణ}{!!{proof}}~$\delta$ ఉంది. ఇక్కడ గుర్తులతో కూడిన \tetoken{సూత్రాల}{!!{formula}s} సమితి~$\Gamma'$, బహుసమితి~$\Gamma$కు అనురూపం. అంటే ప్రతి \tetoken{సూత్రం}{!!{formula}}~$!A$కు,~$\Gamma'$లోని $x : !A$ రూపపు \tetoken{మూలకాల}{!!{element}s} సంఖ్య~$\Gamma$లోని~$!A$ బాహుళ్యాన్ని (అంటే~$!A$ ప్రతుల సంఖ్యను) మించదు.
+\end{cor}
+
+\begin{proof}
+\olref[nat][tgi]{prop:G2i-to-N2i} నిరూపణను పరిశీలిస్తే సరిపోతుంది. \tetoken{ప్రవేశ}{!!{introduction}} నియమాలను \tetoken{నిరూపణల}{!!{proof}s} చివర్లో, \tetoken{తొలగింపు}{!!{elimination}} నియమాలను \tetoken{నిరూపణల}{!!{proof}s} పైభాగంలో మాత్రమే చేర్చుతాం. కాబట్టి \tetoken{ఒక తొలగింపు}{!!a{elimination}} నియమం పైన \tetoken{ప్రవేశ}{!!{introduction}} నియమాన్ని ఎప్పుడూ చేర్చం.
+\end{proof}
+
+అయితే \olref[nat][tgi]{prop:G2i-to-N2i}లో ఇచ్చిన \Cut{} నియమాన్ని అనువదిస్తే~$\delta$ అనే \Log{N2i}-\tetoken{నిరూపణ}{!!{proof}}లో కట్‌లు ఏర్పడవచ్చు. \Log{G2i} \tetoken{నిరూపణ}{!!{proof}} చివర~\Cut{} ఉండి, దాని తక్షణ ఉప\tetoken{నిరూపణలు}{!!{proof}s}~$\pi_1$, $\pi_2$ వరుసగా $\Gamma_1
+\Sequent !A$, $!A, \Gamma_2 \Sequent \Delta_2$కు అయితే,~$\pi_1$ అనువాదం~$\delta_1$ను~$\pi_2$ అనువాదం~$\delta_2$లోని $x:!A
+\Sequent !A$ స్వీకృతాల స్థానంలో అంటుకడతాం. $\delta_1$ చివర ప్రధాన \tetoken{సూత్రం}{!!{formula}}~$!A$తో కూడిన \tetoken{ఒక ప్రవేశ}{!!a{introduction}} నియమం ఉండి,~$\delta_2$లోని $x:!A \Sequent !A$ స్వీకృతం \tetoken{ఒక తొలగింపు}{!!a{elimination}} నియమానికి ముఖ్య పూర్వాధారం అయితే,~$\delta$లో కట్ ఏర్పడుతుంది.
+
+\Log{N2i}లోని \tetoken{నిరూపణలను}{!!{proof}s} \Log{G2i}లోని \tetoken{నిరూపణలుగా}{!!{proof}s} కూడా అనువదించవచ్చు. \olref[nat][tni]{prop:N2-to-G2} నిరూపణలో \Elim{\land}, \Elim{\lif}, \Elim{\lnot}, \Elim{\lforall} నియమాల అనువాదం వల్ల ఫలిత \Log{G2i} \tetoken{నిరూపణ}{!!{proof}}లో~\Cut{} నిగమనాలు వస్తాయి. అయితే ప్రారంభ \Log{N2i}-\tetoken{నిరూపణ}{!!{proof}} సాధారణ రూపంలో ఉంటే దీన్ని నివారించవచ్చు.
+
+\Log{N2i}-\tetoken{నిరూపణ}{!!{proof}}~$\delta$లోని సీక్వెంట్‌లు కనిపించే స్థానాల వరుస $S_1$, \dots,~$S_n$ను \emph{శాఖ} అనాలంటే $S_1$ ఒక స్వీకృతం కావాలి. అలాగే $S_i$ ఏదైనా నిగమనానికి ముఖ్య పూర్వాధారం అయినప్పుడల్లా $S_{i+1}$ ఆ నిగమనపు ముగింపు కావాలి. మరోలా చెప్పాలంటే, శాఖ ఒక స్వీకృతం నుంచి మొదలై~$\delta$లోని సీక్వెంట్ల వెంట కిందికి వెళ్తుంది. అది \tetoken{తొలగింపు}{!!{elimination}} నియమాల ఉప పూర్వాధారాల వద్ద ఆగిపోతుంది. $S_n$ అంత్య సీక్వెంట్ అయితే~$\delta$లోని ఆ శాఖను \emph{ప్రధాన శాఖ} అంటాం. ప్రతి \tetoken{నిరూపణ}{!!{proof}}~$\delta$కు కనీసం ఒక ప్రధాన శాఖ ఉంటుంది. ఎందుకంటే ప్రతి నియమానికీ కనీసం ఒక ముఖ్య పూర్వాధారం ఉంటుంది (రెండు ఉన్నది \Intro{\land}కు మాత్రమే).
+
+\begin{prop}\ollabel{prop:normal-N2i-to-G2i} $\delta$ అనేది~$\Gamma \Sequent !A$కు గల సాధారణ $\Log{N2c}$ లేదా $\Log{N2i}$-\tetoken{నిరూపణ}{!!{proof}} అయితే, $\Gamma' \Sequent \Delta$కు (కట్-రహిత) $\Log{G2c}$-\tetoken{నిరూపణ}{!!{proof}} ($\Log{G2i}$-\tetoken{నిరూపణ}{!!{proof}})~$\pi$ ఉంది. ఇక్కడ~$\Gamma$ నుంచి గుర్తులు తొలగిస్తే వచ్చే \tetoken{సూత్రాల}{!!{formula}s} బహుసమితి~$\Gamma'$;~$!A$ అనేది~$\lfalse$ కాకపోతే $\Delta = \{!A\}$, అదే అయితే $\Delta = \emptyset$.
+\end{prop}
+
+\begin{proof}
+ఈసారి~$\Gamma \Sequent !A$కు గల \tetoken{నిరూపణ}{!!{proof}}~$\delta$లోని నిగమనాల సంఖ్యపై ఆగమన పద్ధతిలో నిరూపిద్దాం. $\delta$లో నిగమనం లేకపోతే అది $x:!A \Sequent !A$ అనే స్వీకృతం; అప్పుడు~$\pi$ దానికి అనురూపమైన $!A \Sequent !A$ స్వీకృతం, లేదా $!A
+\ident \lfalse$ అయితే $\lfalse \Sequent \ $ స్వీకృతం.
+
+$\delta$ నిగమన నియమంతో ముగిస్తే, సందర్భాలను వేరు చేద్దాం:
+\begin{enumerate}
+  \item $R$ \tetoken{ఒక ప్రవేశ}{!!a{introduction}} నియమం లేదా~\FalseInt{} అయితే, అనువాదం \olref[nat][tni]{prop:N2-to-G2} నిరూపణలోలాగే సాగుతుంది. \Cut{} అవసరం లేదు.
+
+  \item $\delta$ చివరి నియమం~$R$, \tetoken{ఒక తొలగింపు}{!!a{elimination}} నియమమైతే, కింది విషయాలు గమనించండి:
+  \begin{enumerate}
+    \item $\delta$ ప్రధాన శాఖలో \tetoken{ప్రవేశ}{!!{introduction}} నియమాలేవీ ఉండవు; లేకపోతే ప్రధాన శాఖలో \tetoken{ఒక ప్రవేశ}{!!a{introduction}} నియమం లేదా~\FalseInt{} తరువాత \tetoken{ఒక తొలగింపు}{!!a{elimination}} నియమం వచ్చేది; అప్పుడు~$\delta$ సాధారణ రూపంలో ఉండదు.
+    \item ~$\delta$ ప్రధాన శాఖల వెంట \tetoken{ప్రవేశ}{!!{introduction}} నియమాలు లేవు కాబట్టి, ప్రధాన శాఖ ఒక్కటే ఉంటుంది. (రెండు ముఖ్య పూర్వాధారాలు ఉన్నది \Intro{\land}కు మాత్రమే; కాబట్టి అనేక ప్రధాన శాఖలు ఉండాలంటే అవి \Intro{\land} పూర్వాధారాల గుండా వెళ్లాలి.)
+    \item ప్రధాన శాఖలో \Elim{\lor} లేదా \Elim{\lexists} ముఖ్య పూర్వాధారం ఉంటే, అటువంటి నియమం ఒక్కటే ఉంటుంది. అదే చివరి నియమం~$R$. (లేకపోతే ప్రధాన శాఖలో ఏదో \Elim{\lor} లేదా \Elim{\lexists} నిష్కర్ష \tetoken{ఒక తొలగింపు}{!!a{elimination}} నియమానికి ముఖ్య పూర్వాధారం అయ్యేది; స్థానమార్పు పరివర్తన వర్తింపజేయగలం కాబట్టి ఆ నిరూపణ సాధారణ రూపంలో ఉండదు.)
+  \item \Elim{\lor}, \Elim{\lexists} తప్ప ఇతర \tetoken{తొలగింపు}{!!{elimination}} నియమాలేవీ పరికల్పనలను ఉపసంహరించవు. అంటే సీక్వెంట్‌ల ఎడమ సందర్భాన్ని మార్చవు. \Elim{\lor}, \Elim{\lexists} కూడా ఉప పూర్వాధారం పైనున్న పరికల్పనలను మాత్రమే ఉపసంహరిస్తాయి. అంటే వాటి ఉప పూర్వాధారాల ఎడమ సందర్భాన్నే మార్చుతాయి. మరోలా చెప్పాలంటే~$\delta$ ప్రధాన శాఖలోని సీక్వెంట్~$S_i$ సందర్భం~$\Gamma_1$ అయితే, $S_i$ ముఖ్య పూర్వాధారంగా ఉండే నిగమనపు ముగింపు~$S_{i+1}$ సందర్భం $\Gamma_1' \supseteq \Gamma_1$.
+  \item అందువల్ల ప్రధాన శాఖలోని అత్యుపరి సీక్వెంట్~$S_1$, $x: !C \Sequent !C$ అయితే, $x:!C \in \Gamma$.
+  \end{enumerate}
+  ఇప్పుడు~$!C$ రూపాన్ని బట్టి సందర్భాలను వేరు చేద్దాం. ప్రధాన శాఖలోని ప్రతి~$S_i$, \tetoken{ఒక తొలగింపు}{!!a{elimination}} నియమానికి ముఖ్య పూర్వాధారమే కాబట్టి, $x:!C \Sequent !C$కూ ఇదే వర్తిస్తుంది.
+
+  \item $!C \ident !D \land !E$. అప్పుడు~$\delta$ రూపం ఇది:
+  \[
+  \Axiom$x:!D \land !E \fCenter !D \land !E$
+  \RightLabel{\Elim{\land}[1]}
+  \UnaryInf$x:!D \land !E \fCenter !D$
+  \Deduce$x:!D \land !E, \Gamma_1 \fCenter !A$
+  \DisplayProof
+  \]
+  ప్రధాన శాఖలో $x:!D \land !E \Sequent !D$ ఉంటుంది. ఆ శాఖ \Intro{\lif}, \Intro{\lnot} నియమాల ముఖ్య పూర్వాధారం గుండా గానీ, \Elim{\lor}, \Elim{\lexists} నియమాల ఉప పూర్వాధారం గుండా గానీ వెళ్లదు. కాబట్టి $x:!D
+  \land !E$లోని సందర్భ \tetoken{సూత్రాలు}{!!{formula}s} ప్రధాన శాఖ వెంట మారవు. అందుచేత అంత్య సీక్వెంట్ సందర్భంలో~$x:!D \land !E$ తప్పనిసరిగా ఉంటుంది. అంతేకాకుండా, \Elim{\land}లో ముగిసే ఉప\tetoken{నిరూపణ}{!!{proof}} స్థానంలో $x:!D \Sequent !D$ను ఉంచి, ప్రధాన శాఖలోని ప్రతి సీక్వెంట్ సందర్భంలో $x:!D \land !E$ స్థానంలో $x:!D$ను ఉంచడం ద్వారా \tetoken{నిరూపణ}{!!{proof}}~$\delta$ను \tetoken{నిరూపణ}{!!{proof}}~$\delta_1$గా మార్చవచ్చు. అంటే
+  \[
+  \bottomAlignProof
+  \Axiom$x:!D \land !E \fCenter !D \land !E$
+  \RightLabel{\Elim{\land}[1]}
+  \UnaryInf$x:!D \land !E \fCenter !D$
+  \Deduce$x:!D \land !E, \Gamma_1 \fCenter !A$
+  \DisplayProof
+  \quad\text{ గా }\quad
+  \bottomAlignProof
+  \Axiom$x:!D \fCenter !D$
+  \Deduce$x:!D, \Gamma_1 \fCenter !A$
+  \DisplayProof
+  \]
+  $\delta_1$కు ఆగమన పరికల్పన వర్తిస్తుంది:~$\delta$లోని నిగమనాల సంఖ్య~$\delta'$లోని సంఖ్యకంటే~$1$ ఎక్కువ.
+
+  ఆగమన పరికల్పన ప్రకారం, $x:!D, \Gamma_1 \Sequent !A$కు \Log{G2i}-\tetoken{నిరూపణ}{!!{proof}}~$\pi_1$ ఉంది. \LeftR{\land} వర్తింపజేసి \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను పొందుతాం:
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \DisplayProof
+  \]
+  $!A \ident \lfalse$ అయితే, ఒక \RightR{\Weakening} చేర్చుతాం, ఉదాహరణకు,
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$!D, \Gamma_1' \fCenter $
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \DisplayProof
+  \]
+  \item $!C \ident !D \lor !E$ అయితే అది \Elim{\lor} ముఖ్య పూర్వాధారం అయి ఉండాలి; ఈ నిగమనం ప్రధాన శాఖలోని చివరి నిగమనం~$R$ కావాలి. మరోలా చెప్పాలంటే~$\delta$ రూపం ఇది:
+  \[
+  \Axiom$x:!D \lor !E \fCenter !D \lor !E$
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \Deduce$y:!D, \Gamma_1 \fCenter!A$
+  \AxiomC{}
+  \RightLabel{$\delta_2$}
+  \Deduce$z:!E, \Gamma_2 \fCenter !A$
+  \RightLabel{\Elim{\lor}}
+  \TrinaryInf$x:!D \lor !E, \Gamma_1, \Gamma_2 \fCenter !A$
+  \DisplayProof
+  \]
+  \tetoken{నిరూపణలకు}{!!{proof}s}~$\delta_1$, $\delta_2$ ఆగమన పరికల్పన వర్తిస్తుంది. దాని ప్రకారం వరుసగా $!D, \Gamma_1' \Sequent !A$, $!E, \Gamma_2' \Sequent !A$లకు \Log{G2i}-\tetoken{నిరూపణలు}{!!{proof}s}~$\pi_1$, $\pi_2$ వస్తాయి. $\LeftR{\lor}$ వర్తింపజేసి~$\pi$ను పొందుతాం:
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \RightLabel{\LeftR{\lor}}
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \DisplayProof
+  \]
+  $\Elim{\lor}$లో $y: !D$ లేదా $z: !E$ ఉపసంహరించబడకపోతే (అంటే అవి ఉప పూర్వాధారాల సందర్భాల్లో లేకపోతే), లేదా~$!A$ అనేది $\lfalse$ అయితే, కొన్ని \LeftR{\Weakening}, \RightR{\Weakening}లను చేర్చాలి. ఉదాహరణకు,
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$\Gamma_1' \fCenter $
+  \RightLabel{\LeftR{\Weakening}}
+  \UnaryInf$!D, \Gamma_1' \fCenter $
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \Deduce$\Gamma_2' \fCenter $
+  \RightLabel{\LeftR{\Weakening}}
+  \UnaryInf$!E, \Gamma_2' \fCenter $
+  \RightLabel{\LeftR{\lor}}
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \DisplayProof
+  \]
+
+  \item $!C \ident !D \lif !E$. అప్పుడు~$\delta$ రూపం ఇది:
+  \[
+  \Axiom$x:!D \lif !E \fCenter !D \lif !E$
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \Deduce$\Gamma_1 \fCenter!D$
+  \RightLabel{\Elim{\lif}}
+  \BinaryInf$x:!D \lif !E, \Gamma_1 \fCenter !E$
+  \RightLabel{$\delta_2$}
+  \Deduce$x:!D \lif !E, \Gamma_1, \Gamma_2 \fCenter !A$
+  \DisplayProof
+  \]
+  ఇక్కడ $x:!D \lif !E,
+  \Gamma_1 \Sequent !E$ను కలిగిన ప్రధాన శాఖ \Intro{\lif}, \Intro{\lnot} నియమాల ముఖ్య పూర్వాధారాల గుండా గానీ, \Elim{\lor}, \Elim{\lexists} నియమాల ఉప పూర్వాధారాల గుండా గానీ వెళ్లదు. అందువల్ల $x:!D \lif !E, \Gamma_1$లోని సందర్భ \tetoken{సూత్రాలు}{!!{formula}s} ప్రధాన శాఖ వెంట మారవు. అందుచేత అంత్య సీక్వెంట్ సందర్భంలో~$x:!D \lif !E, \Gamma_1$ తప్పనిసరిగా ఉంటుంది. అంతేకాకుండా, \Elim{\lif}లో ముగిసే ఉప\tetoken{నిరూపణ}{!!{proof}} స్థానంలో $x:!E \Sequent !E$ను ఉంచి, ప్రధాన శాఖలోని ప్రతి సీక్వెంట్ సందర్భంలో $x:!D \lif !E,
+  \Gamma_1$ స్థానంలో $x:!E$ను ఉంచడం ద్వారా \tetoken{నిరూపణ}{!!{proof}} ఖండం~$\delta_2$ను సరైన \tetoken{నిరూపణ}{!!{proof}}~$\delta_2'$గా మార్చవచ్చు. అంటే
+  \[
+  \bottomAlignProof
+  \Axiom$x:!D \lif !E, \Gamma_1 \fCenter !E$
+  \RightLabel{$\delta_2$}
+  \Deduce$x:!D \lif !E, \Gamma_1, \Gamma_2 \fCenter !A$
+  \DisplayProof
+  \quad\text{ గా }\quad
+  \bottomAlignProof
+  \Axiom$x:!E \fCenter !E$
+  \RightLabel{$\delta_2'$}
+  \Deduce$x:!E, \Gamma_2 \fCenter !A$
+  \DisplayProof
+  \]
+  $\delta_1$, $\delta_2'$లకు ఆగమన పరికల్పన వర్తిస్తుంది. ఎందుకంటే~$\delta$లోని నిగమనాల సంఖ్య,~$\delta_1$,~$\delta_2$లలోని నిగమనాల సంఖ్యల మొత్తంకంటే~$1$ ఎక్కువ. ఈ అదనపు నిగమనం ప్రధాన శాఖ మొదట్లోని \Elim{\lif}. (ఆ నిగమనమే~$\delta$లోని చివరి నిగమనం~$R$ కూడా అయితే,~$\delta_1$లో నిగమనాల సంఖ్య $0$.)
+
+  ఆగమన పరికల్పన ప్రకారం, $\Gamma_1 \Sequent !D$కు \Log{G2i}-\tetoken{నిరూపణలు}{!!{proof}s}~$\pi_1$, $!E, \Gamma_1' \Sequent !A$కు~$\pi_2$ ఉన్నాయి. \LeftR{\lif} వర్తింపజేసి \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను పొందుతాం:
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$\Gamma_1' \fCenter !D$
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \RightLabel{\LeftR{\lif}}
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \DisplayProof
+  \]
+  $!D$ మరియు/లేదా $!A \ident \lfalse$ అయితే, ఒకటి లేదా రెండు \RightR{\Weakening}లను చేర్చుతాం, ఉదాహరణకు,
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$\Gamma_1' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$\Gamma_1' \fCenter !D$
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \Deduce$!E, \Gamma_2' \fCenter $
+  \RightLabel{\RightR{\Weakening}}
+  \UnaryInf$!E, \Gamma_2' \fCenter !A$
+  \RightLabel{\LeftR{\lif}}
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \DisplayProof
+  \]
+
+\end{enumerate}
+మిగిలిన సందర్భాలను ఇలాగే పరిష్కరించవచ్చు. వాటిని సాధనలుగా వదిలేస్తాం.
+\end{proof}
+
+\begin{cor}
+సాధారణ \Log{N1i} లేదా \Log{N2i}-\tetoken{నిరూపణ}{!!{proof}}లో వచ్చే ప్రతి \tetoken{సూత్రం}{!!{formula}}, అంత్య-\tetoken{సూత్రం}{!!{formula}} లేదా అంత్య సీక్వెంట్ యొక్క ఉప-\tetoken{సూత్రం}{!!{formula}}.
+\end{cor}
+
+\begin{proof}
+  \olref{prop:normal-N2i-to-G2i} ప్రకారం, ప్రతి సాధారణ \Log{N2i}-\tetoken{నిరూపణ}{!!{proof}}ను \Log{G2i}-\tetoken{నిరూపణ}{!!{proof}}గా అనువదించవచ్చు. ఆ నిరూపణను పరిశీలిస్తే \Log{N2i}-\tetoken{నిరూపణ}{!!{proof}}లో వచ్చే ప్రతి \tetoken{సూత్రం}{!!{formula}}, \Log{G2i}-\tetoken{నిరూపణ}{!!{proof}}లోనూ వస్తుందని తెలుస్తుంది. \Cut{} నియమం లేని \Log{G2i}కు ఉప-\tetoken{సూత్ర}{!!{formula}} లక్షణం ఉంది.
+\end{proof}
+
+\end{document}

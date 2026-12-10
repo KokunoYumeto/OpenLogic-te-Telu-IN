@@ -1,0 +1,93 @@
+% Part: first-order-logic
+% Chapter: tableaux
+% Section: propositional-rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[te]{fol}{tab}{prl}}
+      {\olfileid[te]{pl}{tab}{prl}}
+
+\olsection{ప్రతిజ్ఞావాక్య నియమాలు}
+
+\subsection{$\lnot$కు నియమాలు}
+
+\begin{defish}
+\AxiomC{\sFmla{\True}{\lnot !A}}
+\RightLabel{\TRule{\True}{\lnot}}
+\UnaryInfC{\sFmla{\False}{!A}}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{\lnot !A}}
+\RightLabel{\TRule{\False}{\lnot}}
+\UnaryInfC{\sFmla{\True}{!A}}
+\DisplayProof
+\end{defish}
+
+\subsection{$\land$కు నియమాలు}
+
+\begin{defish}\noindent
+\AxiomC{\sFmla{\True}{!A \land !B}}
+\RightLabel{\TRule{\True}{\land}}
+\UnaryInfC{\sFmla{\True}{!A}}
+\noLine
+\UnaryInfC{\sFmla{\True}{!B}}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{!A \land !B}}
+\RightLabel{\TRule{\False}{\land}}
+\UnaryInfC{$\sFmla{\False}{!A} \quad \mid \quad \sFmla{\False}{!B}$}
+\DisplayProof
+\end{defish}
+
+\subsection{$\lor$కు నియమాలు}
+
+\begin{defish}
+\AxiomC{\sFmla{\True}{!A \lor !B}}
+\RightLabel{\TRule{\True}{\lor}}
+\UnaryInfC{$\sFmla{\True}{!A} \quad \mid \quad \sFmla{\True}{!B}$}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{!A \lor !B}}
+\RightLabel{\TRule{\False}{\lor}}
+\UnaryInfC{\sFmla{\False}{!A}}
+\noLine
+\UnaryInfC{\sFmla{\False}{!B}}
+\DisplayProof
+\end{defish}
+
+\subsection{$\lif$కు నియమాలు}
+
+\begin{defish}
+\AxiomC{\sFmla{\True}{!A \lif !B}}
+\RightLabel{\TRule{\True}{\lif}}
+\UnaryInfC{$\sFmla{\False}{!A} \quad \mid \quad \sFmla{\True}{!B}$}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{!A \lif !B}}
+\RightLabel{\TRule{\False}{\lif}}
+\UnaryInfC{\sFmla{\True}{!A}}
+\noLine
+\UnaryInfC{\sFmla{\False}{!B}}
+\DisplayProof
+\end{defish}
+
+\subsection{కట్ నియమం}
+
+\begin{defish}
+\AxiomC{}
+\RightLabel{\Cut}
+\UnaryInfC{$\sFmla{\True}{!A} \quad \mid \quad \sFmla{\False}{!A}$}
+\DisplayProof
+\end{defish}
+
+\Cut{} నియమం ముందున్న \tetoken{చిహ్నిత సూత్రానికి}{!!{signed formula}} వర్తించదు.
+ఈ నియమంతో \tetoken{ఒక టాబ్లోలోని}{!!a{tableau}} ప్రతి శాఖనూ రెండుగా విడగొట్టవచ్చు. ఒక శాఖలో
+$\sFmla{\True}{!A}$ను, మరొక శాఖలో~$\sFmla{\False}{!A}$ను ఉంచుతాం.
+సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉన్న ప్రతి \tetoken{చిహ్నిత సూత్రాల}{!!{signed formula}s}
+సమితికి \Cut{} వాడని ఒక సంవృత టాబ్లో కూడా ఉంటుంది. అందువల్ల ఈ నియమం అవసరం
+కాదు. అయితే ఈ నియమంతో \tetoken{టాబ్లోలను}{!!{tableau}s} సులభంగా కలపవచ్చు.
+
+\end{document}

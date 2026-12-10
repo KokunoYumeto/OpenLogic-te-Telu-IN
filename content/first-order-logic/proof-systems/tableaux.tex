@@ -1,0 +1,90 @@
+% Part: first-order-logic
+% Chapter: proof-systems
+% Section: tableaux
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[te]{fol}{prf}{tab}}
+      {\olfileid[te]{pl}{prf}{tab}}
+
+\olsection{\usetoken{P}{tableau}}
+
+అనేక \tetoken{వ్యుత్పత్తి}{!!{derivation}} వ్యవస్థలు \tetoken{వాక్యాల}{!!{sentence}s} అమరికలతో పనిచేస్తే,
+\tetoken{టాబ్లోలు}{!!{tableau}s} \tetoken{చిహ్నిత సూత్రాలతో}{!!{signed formula}s} పనిచేస్తాయి.
+\tetoken{ఒక చిహ్నిత సూత్రం}{!!^a{signed formula}} అంటే ఒక సత్యమూల్య సంకేతం ($\True$ లేదా
+$\False$), ఒక \tetoken{వాక్యం}{!!a{sentence}} కలిసిన జత:
+\[
+\sFmla{\True}{!A} \text{ లేదా } \sFmla{\False}{!A}.
+\]
+కిందికి శాఖలుగా విడిపోయే వృక్షంలో అమర్చిన \tetoken{చిహ్నిత సూత్రాలతో}{!!{signed formula}s}
+ఒక \tetoken{టాబ్లో}{!!^a{tableau}} ఏర్పడుతుంది. అది కొన్ని \emph{పరికల్పనలతో}
+మొదలై, పైనున్న \tetoken{చిహ్నిత సూత్రాలలో}{!!{signed formula}s} ఒకదానికి నిగమన నియమాల్లో
+ఒకదాన్ని వర్తింపజేయడం వల్ల వచ్చే \tetoken{చిహ్నిత సూత్రాలతో}{!!{signed formula}s} కొనసాగుతుంది.
+ప్రతి నియమం ఒక శాఖ చివరికి ఒకటి లేదా అంతకంటే ఎక్కువ \tetoken{చిహ్నిత సూత్రాలను}{!!{signed
+  formula}s} చేర్చనిస్తుంది, లేదా రెండు \tetoken{చిహ్నిత సూత్రాలను}{!!{signed formula}s} పక్కపక్కనే
+చేర్చనిస్తుంది. రెండవ సందర్భంలో శాఖ రెండుగా చీలి, కొత్తగా చేర్చిన
+రెండు \tetoken{చిహ్నిత సూత్రాలు}{!!{signed formula}s} ఆ రెండు శాఖల చివరలుగా ఏర్పడతాయి.
+
+ఒక సంక్లిష్ట \tetoken{చిహ్నిత సూత్రానికి}{!!{signed formula}} నియమాన్ని వర్తింపజేస్తే, దాని
+నేరుగా భాగాలుగా ఉన్న ఉప-\tetoken{సూత్రాలు}{!!{formula}s} అయిన \tetoken{చిహ్నిత సూత్రాలను}{!!{signed formula}s} చేర్చాలి.
+ఒక్కో జతలో రెండు సంకేతాలకూ ఒక్కో నియమం ఉంటుంది.
+ఉదాహరణకు, $\TRule{\True}{\land}$ నియమం
+$\sFmla{\True}{!A \land !B}$కు వర్తిస్తుంది;
+$\sFmla{\True}{!A \land !B}$ను కలిగి ఉన్న ఏ
+శాఖ చివరికైనా $\sFmla{\True}{!A}$, $\sFmla{\True}{!B}$ అనే రెండు
+\tetoken{చిహ్నిత సూత్రాలనూ}{!!{signed formula}s} చేర్చనిస్తుంది. $\TRule{\False}{!A \land !B}$
+నియమం $\sFmla{\False}{!A}$, $\sFmla{\False}{!B}$లను పక్కపక్కనే
+చేర్చి ఒక శాఖను రెండుగా చీల్చనిస్తుంది.
+ప్రతి శాఖలో $\sFmla{\True}{!A}$, $\sFmla{\False}{!A}$ అనే సరిపోలే
+\tetoken{చిహ్నిత సూత్రాల}{!!{signed formula}s} జత ఉంటే ఒక \tetoken{టాబ్లో}{!!^a{tableau}} సంవృతమైనది.
+
+\tetoken{టాబ్లోలు}{!!{tableau}s} ఆధారంగా $\Proves$ సంబంధాన్ని ఇలా నిర్వచిస్తాం:
+$\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ అనే ఏదో
+పరిమిత సమితి ఉండి, కింది పరికల్పనలకు ఒక సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉన్నప్పుడు,
+ఉన్నప్పుడు మాత్రమే $\Gamma \Proves !A$:
+\[
+\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+\]
+ఉదాహరణకు, $\Proves (!A \land !B) \lif !A$ అని చూపే సంవృత
+\tetoken{టాబ్లో}{!!{tableau}} ఇది:
+\begin{oltableau}
+  [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
+    [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
+      [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        ]
+      ]
+    ]
+  ]
+\end{oltableau}
+
+ప్రతి సూచికకు $!B_i \in \Gamma$ అయ్యేలా కొన్ని వాక్యాలను ఎంచుకొని, కింది పరికల్పనలకు ఒక సంవృత
+\tetoken{టాబ్లో}{!!{tableau}} పొందగలిగితే, సమితి $\Gamma$ \tetoken{టాబ్లో}{!!{tableau}} కలనంలో
+వైరుధ్యభరితమైనది:
+\[
+\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+\]
+
+1950లలో ఎవర్ట్ బెత్, యాకో హింటిక్కా ఒకరికొకరు స్వతంత్రంగా
+\tetoken{టాబ్లోలను}{!!^{tableau}s} కనుగొన్నారు; రేమండ్ స్మల్యన్ వాటిని సరళీకరించి
+ప్రాచుర్యంలోకి తెచ్చాడు. ఒక \tetoken{టాబ్లోను}{!!a{tableau}} నిర్మించడం ఎంతో
+క్రమబద్ధమైన ప్రక్రియ కనుక టాబ్లోలను ఉపయోగించడం చాలా సులభం.
+\tetoken{టాబ్లోల}{!!{tableau}s} క్రమబద్ధత వల్ల వాటిని కంప్యూటరులో అమలు చేయడం
+కూడా సులభం. అయితే, ఒక \tetoken{టాబ్లోను}{!!a{tableau}} చదవడం తరచుగా కష్టం;
+నిరూపణలతో దాని సంబంధం కొన్నిసార్లు సులభంగా కనిపించదు. ఈ విధానం
+ఎంతో సాధారణమైనది కూడా; అనేక వేర్వేరు తర్కవ్యవస్థలకు \tetoken{టాబ్లో}{!!{tableau}}
+వ్యవస్థలు ఉన్నాయి. ఇచ్చిన \tetoken{వాక్యాలను}{!!{sentence}s} (లేదా వాటి సమితులను) సంతృప్తిపరిచే
+\tetoken{నిర్మాణాలను}{!!{structure}s} కనుగొనడంలోనూ \tetoken{టాబ్లోలు}{!!^{tableau}s} సహాయపడతాయి: సమితి
+సంతృప్తిపరచదగినదైతే దానికి సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉండదు; అంటే ఏ
+\tetoken{టాబ్లోలోనైనా}{!!{tableau}} ఒక వివృత శాఖ ఉంటుంది. ఒక శాఖపై వర్తింపజేయగల
+ప్రతి నియమాన్నీ దానిపై వర్తింపజేసి ఉంటే, ఆ వివృత శాఖ నుంచి
+సంతృప్తిపరిచే \tetoken{నిర్మాణాన్ని}{!!{structure}} “చదివి తీసుకోవచ్చు.” సీక్వెంట్
+కలనంతో కూడా ఎంతో సన్నిహిత సంబంధం ఉంది: సారాంశంగా, సంవృత
+\tetoken{టాబ్లో}{!!{tableau}} అంటే తలకిందులుగా రాసిన, సీక్వెంట్ కలనంలోని సంక్షిప్త
+\tetoken{వ్యుత్పత్తి}{!!{derivation}}.
+
+\end{document}

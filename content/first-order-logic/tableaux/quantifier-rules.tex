@@ -1,0 +1,115 @@
+% Part: first-order-logic
+% Chapter: tableaux
+% Section: quantifier-rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{fol}{tab}{qrl}
+
+\olsection{పరిమాణీకరణ నియమాలు}
+
+\subsection{$\lforall$కు నియమాలు}
+
+\begin{defish}
+\AxiomC{\sFmla{\True}{\lforall[x][!A(x)]}}
+\RightLabel{\TRule{\True}{\forall}}
+\UnaryInfC{\sFmla{\True}{!A(t)}}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{\lforall[x][!A(x)]}}
+\RightLabel{\TRule{\False}{\lforall}}
+\UnaryInfC{\sFmla{\False}{!A(a)}}
+\DisplayProof
+\end{defish}
+
+\TRule{\True}{\lforall}లో $t$ ఒక సంవృత పదం (అంటే చరరాశులు
+లేని పదం). \TRule{\False}{\lforall}లో $a$ అనేది
+\TRule{\False}{\lforall} నియమం పైనున్న శాఖలో ఎక్కడా కనిపించకూడని
+ఒక \tetoken{స్థిరసంకేతం}{!!a{constant}}. $a$ను \TRule{\False}{\forall} నిగమనపు
+\emph{ఐగెన్ చరం} అంటాం.\footnote{పై నియమంలో $a$ ఒక
+\tetoken{స్థిరసంకేతం}{!!a{constant}} అయినప్పటికీ “ఐగెన్ చరం” అనే పేరునే ఉపయోగిస్తాం.
+దీనికి చారిత్రక కారణాలున్నాయి.}
+
+% F4-031: the observed complete-reader existential heading and panel.
+\ifdefstring{\oljobname}{open-logic-complete}{%
+  \typeout{OLP-TE-F4-031 complete:fol:tab:qrl existential source-heading=35}%
+  \Needspace{7\baselineskip}%
+}{}%
+\subsection{$\lexists$కు నియమాలు}
+
+\begin{defish}
+\AxiomC{\sFmla{\True}{\lexists[x][!A(x)]}}
+\RightLabel{\TRule{\True}{\lexists}}
+\UnaryInfC{\sFmla{\True}{!A(a)}}
+\DisplayProof
+\hfill
+\AxiomC{\sFmla{\False}{\lexists[x][!A(x)]}}
+\RightLabel{\TRule{\False}{\lexists}}
+\UnaryInfC{\sFmla{\False}{!A(t)}}
+\DisplayProof
+\end{defish}
+
+ఇక్కడ కూడా $t$ ఒక సంవృత పదం. $a$ అనేది
+\TRule{\True}{\lexists} నియమం పైనున్న శాఖలో కనిపించని ఒక
+\tetoken{స్థిరసంకేతం}{!!a{constant}}. \TRule{\True}{\lexists} నిగమనపు
+\emph{ఐగెన్ చరం} అని $a$ను అంటాం.
+
+\TRule{\False}{\lforall} లేదా \TRule{\True}{\lexists} నిగమనం
+పైనున్న శాఖలో ఐగెన్ చరం కనిపించకూడదనే షరతును
+\emph{ఐగెన్ చర షరతు} అంటాం.
+
+\begin{explain}
+\tetoken{చరం}{!!{variable}}~$x$ స్వేచ్ఛగా ఉన్న ఒక \tetoken{సూత్రాన్ని}{!!a{formula}} $!A$ సూచిస్తే,
+దాన్ని $!A(x)$గా సూచిస్తామనే పద్ధతిని గుర్తుచేసుకోండి. అదే సందర్భంలో
+$!A(t)$ అనేది~$\Subst{!A}{t}{x}$కు సంక్షిప్త రూపం. కాబట్టి
+\TRule{\False}{\lexists} నియమాన్ని ఇలా కూడా రాయవచ్చు:
+\begin{prooftree}
+  \AxiomC{\sFmla{\False}{\lexists[x][!A]}}
+  \RightLabel{\TRule{\False}{\lexists}}
+  \UnaryInfC{\sFmla{\False}{\Subst{!A}{t}{x}}}
+\end{prooftree}
+$t$ ఇప్పటికే~$!A$లో కనిపించవచ్చు. ఉదాహరణకు $!A$
+అనేది~$\Atom{\Obj P}{t,x}$ కావచ్చు. అందువల్ల
+$\sFmla{\False}{\Atom{\Obj P}{t,t}}$ను
+$ \sFmla{\False}{\lexists[x][\Atom{\Obj P}{t,x}]}$ నుంచి
+నిగమించడం~\TRule{\False}{\lexists}ను సరిగ్గా వర్తింపజేయడమే. అయితే
+\TRule{\False}{\lforall},~\TRule{\True}{\lexists} నియమాల్లోని ఐగెన్
+చరరాశి షరతులు \tetoken{స్థిరసంకేతం}{!!{constant}}~$a$ అనేది $!A$లో కనిపించకూడదని కోరుతాయి.
+కాబట్టి
+$\sFmla{\False}{\Atom{\Obj P}{a,a}}$ను
+$\sFmla{\False}{\lforall[x][\Atom{\Obj P}{a,x}]}$ నుంచి
+$\TRule{\False}{\lforall}$ ఉపయోగించి సరిగ్గా నిగమించలేం.
+\end{explain}
+
+\begin{explain}
+\TRule{\True}{\lforall}, \TRule{\False}{\lexists}లలో పదం~$t$ సంవృతమై ఉండాలి.
+ఇది తప్ప ఆ పదంపై మరే షరతూ లేదు. మరోవైపు, \TRule{\True}{\lexists},
+\TRule{\False}{\lforall} నియమాల్లో ఐగెన్ చర షరతు,
+\tetoken{స్థిరసంకేతం}{!!{constant}}~$a$ ఆయా నిగమనాలకు పైనున్న శాఖల్లో ఎక్కడా కనిపించకూడదని
+కోరుతుంది. వ్యవస్థ నిర్దుష్టంగా ఉండాలంటే ఈ షరతు అవసరం. ఈ షరతు లేకపోతే
+$\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]$కు
+కిందిది సంవృత \tetoken{టాబ్లో}{!!{tableau}} అవుతుంది:
+\begin{center}
+\begin{tableau}{}
+  [\sFmla{\False}{\lexists[x][\formula{A}(x)] \lif \lforall[x][\formula{A}(x)]}, just=\TAss
+    [\sFmla{\True}{\lexists[x][\formula{A}(x)]},
+      just={\TRule{\False}{\lif}[1]}
+      [\sFmla{\False}{\lforall[x][\formula{A}(x)]},
+        just={\TRule{\False}{\lif}[1]}
+        [\sFmla{\True}{\formula{A}(a)},
+          just={\TRule{\True}{\lexists}[2]}
+          [\sFmla{\False}{\formula{A}(a)},
+            just={\TRule{\False}{\lforall}[3]}, close]
+        ]
+      ]
+    ]
+  ]
+\end{tableau}
+\end{center}
+అయితే $\lexists[x][\formula{A}(x)] \lif
+\lforall[x][\formula{A}(x)]$ చెల్లుబాటు కాదు.
+\end{explain}
+
+\end{document}

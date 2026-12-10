@@ -1,0 +1,100 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{his}{set}{hilbertcurve}
+
+\olsection{అనుబంధం: హిల్బర్ట్ స్థలాన్ని నింపే వక్రరేఖలు}
+
+\olref[pathology]{sec}లో, రేఖలోనూ చతురస్రంలోనూ బిందువుల సంఖ్య సరిగ్గా సమానమని కాంటర్ ఇచ్చిన నిరూపణ (\olref[his][set][cantorplane]{thm:cantorplane}), స్థలాన్ని నింపే \emph{వక్రరేఖ} కూడా ఉండవచ్చా అని అడగడానికి పియానోను ప్రేరేపించిందని చెప్పాం. 1890లో అలాంటి వక్రరేఖ ఉండగలదని ఆయన చూపారు. ఈ విభాగంలో హిల్బర్ట్ స్థలాన్ని నింపే వక్రరేఖను (చిన్న మార్పుతో) ఎలా నిర్మించవచ్చో కొంత అనౌపచారికంగా వివరిస్తాం.\footnote{మరింత కచ్చితమైన వివరణకు \cite{Rose2010} చూడండి. ఈ మార్పు కింద చూపిన వక్రరేఖలకు ఎరుపు భాగాలను చేర్చడమే. దీనివల్ల వక్రరేఖ అవిచ్ఛిన్నమో లేదో చూసుకోవడం కొంచెం తేలికవుతుంది.}
+
+$h_1$, $h_2$, $h_3$, \dots\@ అనే ప్రమేయాల క్రమానికి అవధిగా $h$ అనే ప్రమేయాన్ని నిర్వచించాలి. ముందుగా నిర్మాణాన్ని వివరిస్తాం. తరువాత అది స్థలాన్ని నింపుతుందని చూపుతాం. ఆపై అది వక్రరేఖ అని చూపుతాం.
+
+$h$ వ్యాప్తిగా ప్రమాణ చతురస్రం $\unitsquare$ను తీసుకుందాం. $h$కు మొదటి ఉజ్జాయింపు, అంటే $h_1$, ఇదిగో:
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 40pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[oldiagcolorC, thick] (20pt, 0)--(20pt, 20pt);
+	\draw[oldiagcolorC, thick] (60pt, 0)--(60pt, 20pt);		
+	\begin{scope}[xshift=20pt, yshift=20pt]
+	\draw [black, thick, l-system={Hilbert curve, step=40pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+వక్రరేఖ దాని గమనాన్ని అనుసరించడానికి చతురస్రంపై $2 \times 2$ గడుల జాలం వేశాం. వక్రరేఖ ఎడమ దిగువ నాలుగో వంతులో మొదలై, ఎడమ ఎగువ భాగానికి, తరువాత కుడి ఎగువ భాగానికి, చివరగా కుడి దిగువ భాగానికి వెళ్తుందని ఊహించవచ్చు. నిర్మాణంలోని రెండో దశ, అంటే $h_2$, ఇదిగో:
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 20pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[oldiagcolorC, thick] (0pt, 10pt)--(10pt, 10pt);
+	\draw[oldiagcolorC, thick] (70pt, 10pt)--(80pt, 10pt);
+	\draw[thick, oldiagcolorE] (10pt, 30pt)--(10pt, 50pt);
+	\draw[thick, oldiagcolorE] (30pt, 50pt)--(50pt, 50pt);
+	\draw[thick, oldiagcolorE] (70pt, 50pt)--(70pt, 30pt); \begin{scope}[xshift=10pt, yshift=30pt]
+	\draw [thick, rotate=270,black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=10pt, yshift=50pt]
+	\draw [thick, black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=50pt, yshift=50pt]
+	\draw [thick, black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=70pt, yshift=10pt]
+	\draw [thick, rotate=90,black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+వేర్వేరు రంగులు $h_2$ నిర్మాణాన్ని వివరించడంలో తోడ్పడతాయి. ముందుగా $h_1$లోని \tetoken{ఎరుపు}{!!{colorC}} కాని భాగాన్ని చిన్నదిగా చేసి తీసిన ప్రతులను చతురస్రం ఎడమ దిగువ, ఎడమ ఎగువ, కుడి ఎగువ, కుడి దిగువ భాగాల్లో ఉంచుతాం (నలుపు రంగులో గీశాం). తరువాత ఈ నాలుగు చిత్రాలను (\tetoken{ఆకుపచ్చ}{!!{colorE}} రేఖలతో) కలుపుతాం. చివరగా చిత్రాన్ని చతురస్రం అంచుతో (\tetoken{ఎరుపు}{!!{colorC}} రేఖలతో) కలుపుతాం.
+
+ఇప్పుడు $h_3$ చూద్దాం. $h_1$లోని ఎరుపు కాని భాగం పరిమాణం తగ్గించి కలిపిన నాలుగు ప్రతులతో $h_2$ ఏర్పడినట్లే, $h_2$లోని ఎరుపు కాని భాగం నాలుగు చిన్న ప్రతులతో $h_3$ ఏర్పడుతుంది (నలుపు రంగులో గీశాం). వాటిని తరువాత (\tetoken{ఆకుపచ్చ}{!!{colorE}} రేఖలతో) కలిపి, చివరగా చతురస్రం అంచుతో (\tetoken{ఎరుపు}{!!{colorC}} రేఖలతో) కలుపుతాం.
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 10pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[thick, oldiagcolorC](5pt, 0pt)--(5pt, 5pt);
+	\draw[thick, oldiagcolorC] (75pt, 0pt)--(75pt, 5pt);
+	\draw[thick, oldiagcolorE] (75pt, 45pt)--(75pt, 35pt);
+	\draw[thick, oldiagcolorE] (5pt, 35pt)--(5pt, 45pt);
+	\draw[thick, oldiagcolorE] (35pt, 45pt)--(45pt, 45pt);
+	\draw[thick, oldiagcolorE] (75pt, 45pt)--(75pt, 35pt); \begin{scope}[xshift=5pt, yshift=35pt]
+	\draw [rotate=270, thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=5pt, yshift=45pt]
+	\draw [thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=45pt, yshift=45pt]
+	\draw [thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=75pt, yshift=5pt]
+	\draw [thick, rotate=90,black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+ఇలా $h_n$ నుంచి $h_{n+1}$ను నిర్వచించే సాధారణ నమూనా కనిపిస్తుంది. చివరగా $h_1$, $h_2$, \dots\@ అనే ఈ వరుస ప్రమేయాలకు ప్రతి బిందువు వద్దా అవధిని తీసుకుని $h$ వక్రరేఖనే \emph{స్వయంగా} నిర్వచిస్తాం. అంటే ప్రతి $x \in \unitsquare$కు:
+\begin{align*}
+	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
+\end{align*}
+ఇప్పుడు ఈ వక్రరేఖ స్థలాన్ని నింపుతుందని చూపుదాం. $h_n$ వక్రరేఖను గీసేటప్పుడు $\unitsquare$పై $2^n \times 2^n$ గడుల జాలం వేస్తాం. పైథాగరస్ సిద్ధాంతం ప్రకారం ప్రతి గడి కర్ణం పొడవు:
+\[
+\sqrt{\left(\nicefrac{1}{2^{n}}\right)^2+\left(\nicefrac{1}{2^{n}}\right)^2} = 2^{(\frac{1}{2}-n)}
+\]
+మరియు స్పష్టంగానే $h_n$ ప్రతి గడి గుండా వెళ్తుంది. కాబట్టి $\unitsquare$లోని ప్రతి బిందువు $h_n$పై ఉన్న ఏదో ఒక బిందువు నుంచి \emph{గరిష్ఠంగా} $2^{(\frac{1}{2}-n)}$ దూరంలో ఉంటుంది. ఇప్పుడు $h$ అనేది $h_1$, $h_2$, $h_3$, \dots\@ ప్రమేయాల అవధిగా నిర్వచితమైంది. కనుక ఏ బిందువుకైనా $h$ నుంచి ఉండే గరిష్ఠ దూరం:
+\[
+\lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
+\]
+అంటే $\unitsquare$లోని ప్రతి బిందువు~$h$ నుంచి $0$ దూరంలో ఉంటుంది. మరో మాటలో చెప్పాలంటే, $\unitsquare$లోని ప్రతి బిందువూ వక్రరేఖ \emph{మీదనే} ఉంటుంది. కాబట్టి $h$ స్థలాన్ని నింపుతుంది!{}
+
+$h$ నిజంగా ఒక \emph{వక్రరేఖ} అని చూపడం మిగిలింది. ఇందుకు ఆ భావనను నిర్వచించాలి. ఆధునిక నిర్వచనం 1887లో జోర్డాన్ ఇచ్చిన నిర్వచనంపై ఆధారపడింది (అంటే మొదటి స్థలాన్ని నింపే వక్రరేఖ నిర్మాణానికి కొన్ని సంవత్సరాల ముందే):
+
+\begin{defn}
+వక్రరేఖ అంటే $\unitline$ నుంచి $\Real^2$కు అవిచ్ఛిన్న పటం.
+\end{defn}
+
+ఈ నిర్వచనం సహజంగానే అనిపిస్తుంది. సహజంగా ఊహించుకుంటే, వక్రరేఖ అనేది ప్రమాణ రేఖఖండాన్ని తలం $\Real^2$లోకి పంపే ``నునుపైన'' పటం. మన ప్రమేయం $h$, $\unitline$ నుంచి $\Real^2$కు పటమే. కనుక $h$ అవిచ్ఛిన్నమని చూపాలి. \olref[limits]{sec}లో $\epsilon$/$\delta$ సంకేతాలతో అవిచ్ఛిన్నతను నిర్వచించాం. సాధారణ మాటల్లో మనం చూపవలసింది ఇది: \emph{$\unitsquare$లో ఒక బిందువు $p$ను, కావలసినంత కచ్చితత్వ స్థాయి $\epsilon$ను మీరు సూచిస్తే, $\unitline$లో ఒక వివృత భాగాన్ని కనుగొనగలం; ఆ వివృత భాగంలోని ఏ $x$కైనా $h(x)$, $p$కు $\epsilon$ దూరం లోపలే ఉంటుంది.}
+
+కాబట్టి $p$, $\epsilon$లను మీరు సూచించారని అనుకుందాం. ఇది వాస్తవానికి $\unitsquare$పై $p$ కేంద్రంగా $\epsilon$ వ్యాసార్థంతో ఒక వృత్తం గీయడమే. (ఆ వృత్తం $\unitsquare$ అంచు దాటి బయటకు పోవచ్చు, కానీ దానివల్ల ఇబ్బంది లేదు.) ఇప్పుడు $h_n$ ప్రమేయాన్ని వివరించేటప్పుడు $\unitsquare$పై $2^n \times 2^n$ గడుల జాలం గీశామని గుర్తుచేసుకోండి. $\epsilon$ ఎంత చిన్నదైనా, $\unitsquare$పై ఉన్న $2^n \times 2^n$ గడుల జాలంలోని ఏదో ఒక విడి గడి పూర్తిగా $p$ కేంద్రం, $\epsilon$ వ్యాసార్థం గల వృత్తం లోపలే ఉండేలా ఏదో ఒక $n$ ఉంటుందని స్పష్టమే.
+
+కనుక ఆ $n$ను తీసుకోండి; $h_n$ పూర్తిగా సంబంధిత గడిలోకి పంపే $\unitline$లోని అతిపెద్ద వివృత భాగాన్ని $I$ అనుకుందాం. ($h_n$ అనేది $2^n\times 2^n$ గడుల జాలంలోని ప్రతి గడి గుండా వెళ్తుందని ఇప్పటికే గమనించాం కాబట్టి $(a,b)$ ఉంటుందని స్పష్టమే.) ఇప్పుడు $x \in I$ అయినప్పుడల్లా $h(x)$ బిందువు అదే గడిలో ఉంటుందని చూపితే సరిపోతుంది. \emph{దీన్ని} చూపడానికి, ఏ $m > n$కైనా $h_m(x)$ అదే గడిలో ఉంటుందని చూపితే చాలు. అయితే ఇది స్పష్టమే. $m > n$ కోసం $h_m$ ఏం చేస్తుందో పరిశీలిస్తే, ప్రమాణ అంతరంలోని సరిగ్గా ``అదే భాగం'' అదే గడిలోకి పంపబడుతుందని కనిపిస్తుంది; కాకపోతే దాన్ని మరింత సాగదీసిన, వంకరటింకర రీతిలో ఆ ప్రాంతంలోకి పంపుతాం.
+
+\end{document}

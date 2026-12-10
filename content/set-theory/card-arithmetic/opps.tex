@@ -1,0 +1,160 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{sth}{card-arithmetic}{opps}
+\olsection{ప్రాథమిక క్రియల నిర్వచనం}
+
+మూలకాల క్రమాన్ని పరిగణించనవసరం లేదు కాబట్టి,
+క్రమసంఖ్యల అంకగణితం కంటే కార్డినల్ అంకగణితాన్ని
+నిర్వచించడం కొంత సులభం. కూడిక, గుణకారం, ఘాతాంకం
+మూడింటినీ కలిపి నిర్వచిస్తాం.
+
+\begin{defn}
+$\cardfont{a}$, $\cardfont{b}$ కార్డినల్ సంఖ్యలు అయితే:
+\begin{align*}
+	\cardfont{a} \cardplus \cardfont{b} &\defis 
+	\card{\cardfont{a} \disjointsum \cardfont{b}}\\
+	\cardfont{a} \cardtimes \cardfont{b} &\defis 
+	\card{\cardfont{a} \times \cardfont{b}}\\
+	\cardexpo{\cardfont{a}}{\cardfont{b}} &\defis 
+	\card{\funfromto{\cardfont{b}}{\cardfont{a}}}
+\end{align*}
+ఇక్కడ $\funfromto{X}{Y} = \Setabs{f}{f \text{ ప్రమేయం } X \to Y}$. ($X$, $Y$ అనే ఏ సమితులకైనా $\funfromto{X}{Y}$ ఉందని చూపడం సులభం. దాన్ని అభ్యాసానికి వదిలేస్తాం.)
+\end{defn}
+
+\begin{prob}
+$X$,~$Y$ అనే ఏ సమితులకైనా $\funfromto{X}{Y}$ ఉందని $\Zminus$లో నిరూపించండి. $\ZF$లో పనిచేస్తూ, \olref[sth][ord-arithmetic][using-addition]{rankcomputation} పద్ధతిలో $\setrank{X}$, $\setrank{Y}$ల నుంచి $\setrank{\funfromto{X}{Y}}$ను లెక్కించండి.
+\end{prob}
+
+ఈ నిర్వచనాన్ని కొంచెం వివరించుకుందాం. కూడికకు
+\olref[ord-arithmetic][add]{defdissum}లో నిర్వచించిన
+విచ్ఛిన్న సమ్మేళనం $\disjointsum$ను వాడతాం. పరిమిత
+సందర్భాల్లో ఈ నిర్వచనం సరైన ఫలితాన్ని ఇస్తుందని సులభంగా చూడవచ్చు.
+గుణకారం విషయానికి వస్తే, $A$లో $n$ మూలకాలు, $B$లో $m$
+మూలకాలు ఉంటే $A \times B$లో $n \cdot m$ మూలకాలు
+ఉంటాయని \olref[sfr][set][pai]{cardnmprod} చెబుతుంది.
+ఈ నిర్వచనం ఆ భావాన్నే అతిపరిమిత గుణకారానికి
+వర్తింపజేస్తుంది. ఘాతాంకంలోనూ పరిమిత సందర్భంలోని
+భావాన్ని అతిపరిమిత సందర్భానికి విస్తరిస్తాం. కొన్ని
+విషయాల్లో అతిపరిమిత కార్డినల్ అంకగణితం, అతిపరిమిత
+క్రమసంఖ్య అంకగణితం కన్నా ``సాధారణ'' అంకగణితానికి దగ్గరగా ఉంటుంది.
+
+\begin{prop}\ollabel{cardplustimescommute}
+$\cardplus$, $\cardtimes$లకు క్రమమార్పిడి, సహచర్య ధర్మాలు ఉన్నాయి.
+\end{prop}
+
+\begin{proof}
+క్రమమార్పిడి కోసం \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} ప్రకారం $\cardeq{(\cardfont{a} \disjointsum
+\cardfont{b})}{(\cardfont{b} \disjointsum \cardfont{a})}$, $\cardeq{(\cardfont{a} \times \cardfont{b})}{(\cardfont{b} \times
+\cardfont{a})}$ అని గమనిస్తే చాలు. సహచర్య ధర్మాన్ని అభ్యాసానికి వదిలేస్తాం.
+\end{proof}
+
+\begin{prob}
+$\cardplus$, $\cardtimes$లకు సహచర్య ధర్మం ఉందని నిరూపించండి.
+\end{prob}
+
+\begin{prop}\ollabel{cardopsmonotone}
+$\cardfont{a}, \cardfont{b}, \cardfont{c}$ కార్డినల్ సంఖ్యలు అనుకుందాం.
+\begin{enumerate}
+	\item\ollabel{cardopsmonotone1} $\cardfont{b} \leq \cardfont{c}$ అయితే,
+	$\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+	\cardplus \cardfont{c}$, అలాగే $\cardfont{a} \cardtimes \cardfont{b}
+	\leq \cardfont{a} \cardtimes \cardfont{c}$.
+	\item\ollabel{cardopsmonotone2} $2 \leq \cardfont{b} \leq
+	\cardfont{a}$ అయితే, $\cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{b}$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+\olref{cardopsmonotone1} కోసం, $\cardfont{b} \leq
+\cardfont{c}$ అనుకుందాం. కార్డినల్ సంఖ్యలు క్రమసంఖ్యలు కాబట్టి $\cardfont{b} \subseteq
+\cardfont{c}$. అందువల్ల $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$, అలాగే $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$.
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} ప్రకారం ఫలితం వస్తుంది.
+
+\olref{cardopsmonotone2} కోసం, $2 \leq \cardfont{b} \leq
+\cardfont{a}$ అనుకుందాం. \olref{cardopsmonotone1} ప్రకారం $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$.
+$2 = \{0, 1\}$ కాబట్టి $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$; అందువల్ల $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$. చివరగా, మళ్లీ \olref{cardopsmonotone1} ప్రకారం $\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$.
+\end{proof}
+
+\begin{prop}
+$A$ అనంతం కావడానికి $\card{A} \cardplus 1 = 1 \cardplus \card{A} = \card{A}$ కావడం అవసరమైన, సరిపడే షరతు.
+\end{prop}
+
+\begin{proof}
+\olref[cardinals][classing]{generalinfinitycharacter}లో వలె, \olref[ord-arithmetic][using-addition]{ordinfinitycharacter}, \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}ల నుంచి వస్తుంది.
+\end{proof}
+
+అందుకే క్రమసంఖ్యల కూడిక, గుణకారాలకు ఒక రకం సంకేతాలూ కార్డినల్ సంఖ్యల కూడిక, గుణకారాలకు మరో రకం సంకేతాలూ అవసరం. అవి నిజంగానే \emph{భిన్నమైన} క్రియలు. తరువాతి రెండు ఫలితాలు క్రమసంఖ్య ఘాతాంకం, కార్డినల్ ఘాతాంకం కూడా వేర్వేరు క్రియలని చూపుతాయి. ($2 = \{0,
+1\}$ అని \olref[z][infinity-again]{defnomega} నుంచి వస్తుందని గుర్తుచేసుకోండి):
+
+\begin{lem}\ollabel{lem:SizePowerset2Exp}
+ఏ $A$కైనా $\card{\Pow{A}} = \cardexpo{2}{\card{A}}$.
+\end{lem}
+
+\begin{proof}
+ప్రతి ఉపసమితి $B \subseteq A$కు $\chi_B \in \funfromto{A}{2}$ను ఇలా నిర్వచిద్దాం:
+\begin{align*}
+	\chi_{B}(x) &\defis
+	\begin{cases}
+		1 & \text{ఒకవేళ }x\in B\\
+		0 & \text{లేకపోతే.}
+	\end{cases}
+\end{align*}
+ఇప్పుడు $f(B) = \chi_B$గా నిర్వచిద్దాం. ఇది $f \colon \Pow{A}
+\to \funfromto{A}{2}$ అనే \tetoken{ద్విగుణ ప్రమేయాన్ని}{!!a{bijection}} నిర్వచిస్తుంది. కనుక $\cardeq{\Pow{A}}{\funfromto{A}{2}}$. అందువల్ల $\cardeq{\Pow{A}}{\funfromto{\card{A}}{2}}$. కాబట్టి $\card{\Pow{A}} = \card{\funfromto{\card{A}}{2}} =
+2^{\card{A}}$.
+\end{proof}
+
+ఈ చిన్న నిరూపణలో \olref[sfr][siz][red-alt]{sec}లోని
+వాదన ఇమిడి ఉంది. అక్కడ $\Pow{\omega}$ లెక్కించలేనిదని
+చూపే సమస్యను, అనంత ద్విమాన సంకేతమాలల సమితి $\Bin^\omega$
+లెక్కించలేనిదని చూపే సమస్యకు ఎలా ``కుదించాలో'' చూశాం.
+నిజానికి $\Bin^{\omega}$ అనేది $\funfromto{\omega}{2}$యే.
+\olref[sfr][siz][red-alt]{sec}లోని వాదన $\omega$ స్థానంలో
+ఏ సమితి~$A$ను తీసుకున్నా వర్తిస్తుందని ముందరి నిరూపణ
+చూపుతుంది. దీని నుంచి కార్డినల్ ఘాతాంకం గురించి
+కింది ఫలితం వెంటనే వస్తుంది:
+
+\begin{cor}\ollabel{cantorcor}
+ఏ కార్డినల్ సంఖ్య~$\cardfont{a}$కైనా $\cardfont{a} < \cardexpo{2}{\cardfont{a}}$.
+\end{cor}
+
+\begin{proof}
+కాంటర్ సిద్ధాంతం (\olref[sfr][siz][car]{thm:cantor}), \olref{lem:SizePowerset2Exp}ల నుంచి వస్తుంది.
+\end{proof}
+\noindent
+అందువల్ల $\omega < \cardexpo{2}{\omega}$. కానీ ఇది \emph{కార్డినల్} ఘాతాంకం గురించి ఫలితం. \emph{క్రమసంఖ్య} ఘాతాంకంలో మాత్రం $\omega =
+\ordexpo{2}{\omega}$ (\olref[ord-arithmetic][expo]{sec} చూడండి).
+
+కార్డినల్ ఘాతాంకాన్ని ఉపయోగించి $\Real$ \tetoken{లెక్కించలేనిది}{!!{nonenumerable}}
+అనే విషయాన్ని మరింత నిర్దిష్టంగా చెప్పవచ్చు.
+
+\begin{thm}\ollabel{continuumis2aleph0}
+$\card{\Real} = \cardexpo{2}{\omega}$
+\end{thm}
+
+\begin{proof}[నిరూపణ రూపరేఖ]
+దీన్ని నిరూపించడానికి ఎన్నో మార్గాలున్నాయి. అన్నిటికన్నా
+సరళమైనది ఇలా సాగుతుంది. ముందుగా $\cardle{\Pow{\omega}}{\Real}$,
+$\cardle{\Real}{\Pow{\omega}}$ అని చూపాలి. అప్పుడు
+ష్రోడర్--బెర్న్‌స్టీన్ సిద్ధాంతం ప్రకారం $\cardeq{\Real}{\Pow{\omega}}$.
+దాని నుంచి \olref[card-arithmetic][opps]{lem:SizePowerset2Exp}
+ప్రకారం $\card{\Real} = \cardexpo{2}{\omega}$ వస్తుంది.
+$f \colon \Pow{\omega} \to \Real$, $g \colon \Real \to \Pow{\omega}$
+అనే ఒకటి-ఒకటి ప్రమేయాలను నిర్వచించడం విషయాన్ని
+స్పష్టం చేసే అభ్యాసం. దాన్ని మీకు వదిలేస్తాం.
+\end{proof}
+
+\begin{prob}
+$\cardle{\Pow{\omega}}{\Real}$, $\cardle{\Real}{\Pow{\omega}}$ అని చూపి \olref[sth][card-arithmetic][opps]{continuumis2aleph0} నిరూపణను పూర్తిచేయండి.
+\end{prob}
+
+\end{document}

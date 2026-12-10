@@ -64,14 +64,14 @@ def main():
  old=json.loads((src/'te/direct-LaTeX-ASSEMBLY.json').read_text());roles={x['unit_id']:x['source_role'] for x in old['units']}
  parts=[pre.encode()];offset=len(parts[0]);entries=[];pending=[]
  for r in rows:
-  rel=r['path below content/'];unit=r['unit'];f=te/'translation/content'/rel
+  rel=r['path below content/'];unit=r['unit'];f=te/'content'/rel
   if not f.exists():
    if not a.allow_pending:raise RuntimeError('Missing revised unit '+unit)
    f=src/'te/translation/content'/rel
   raw=f.read_bytes();m=re.search(rb'\\begin\s*\{document\}',raw);e=re.search(rb'\\end\s*\{document\}',raw)
   reviewpath=out/'records/units'/(unit+'.json')
   review=json.loads(reviewpath.read_text()) if reviewpath.exists() else {}
-  audited=review.get('status')=='revised and checked' and review.get('sentence_comparison_asserted') is True and review.get('sha256')==sha(raw) and f.is_relative_to(te/'translation/content')
+  audited=review.get('status')=='revised and checked' and review.get('sentence_comparison_asserted') is True and review.get('sha256')==sha(raw) and f.is_relative_to(te/'content')
   if not audited:
    if not a.allow_pending:raise RuntimeError('Missing, incomplete, or stale review record for '+unit)
    pending.append(unit)
@@ -82,7 +82,7 @@ def main():
   prefix=f'% BEGIN REVISED UNIT {unit} | content/{rel} | sha256:{sha(raw)}\n\\begin{{filecontents*}}[overwrite]{{olp-units/{rel}}}\n\\OLPUnitBegin{{{unit}}}{{{rel}}}\n'.encode()
   end=f'\\OLPUnitEnd{{{unit}}}\n\\end{{filecontents*}}\n% END REVISED UNIT {unit}\n'.encode()
   block=prefix+body+(b'' if body.endswith(b'\n') else b'\n')+end
-  entries.append(dict(unit_id=unit,path='translation/content/'+rel,source_role=roles[unit],extraction=kind,raw_bytes=len(raw),raw_sha256=sha(raw),inlined_body_offset=offset+len(prefix),inlined_body_bytes=len(body),inlined_body_sha256=sha(body),revision_pending=unit in pending))
+  entries.append(dict(unit_id=unit,path='content/'+rel,source_role=roles[unit],extraction=kind,raw_bytes=len(raw),raw_sha256=sha(raw),inlined_body_offset=offset+len(prefix),inlined_body_bytes=len(body),inlined_body_sha256=sha(body),revision_pending=unit in pending))
   parts.append(block);offset+=len(block)
  if pending:prologue=prologue.replace('\\vfill','\\par\\bigskip{\\large నిర్మాణ పరీక్ష కోసం తాత్కాలిక సంచిక. ఇంకా '+str(len(pending))+' విభాగాల సమీక్ష పూర్తి కాలేదు.\\par}\n\\vfill',1)
  parts.append(('\n\\begin{document}'+prologue+'\n\\subfile{olp-units/open-logic-about.tex}\n\\subfile{olp-units/content.tex}\n\\clearpage\n\\OLPSupplementtrue\n').encode())

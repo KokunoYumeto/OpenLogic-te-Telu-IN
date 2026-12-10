@@ -1,0 +1,165 @@
+% Part: lambda-calculus
+% Chapter: lambda-definability
+% Section: primitive-recursive-functions
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{lam}{ldf}{prf}
+\olsection{ఆదిమ పునరావృత్త ప్రమేయాలు \usetoken{S}{lambda definable}}
+
+ఆదిమ పునరావృత్త ప్రమేయాల నిర్వచనాన్ని గుర్తుచేసుకుందాం.
+ప్రాథమిక ప్రమేయాలైన $\Zero$, $\Succ$, $\Proj{n}{i}$ల నుంచి
+సంయుక్తం, ఆదిమ పునరావృత్తి ద్వారా నిర్వచించగల ప్రమేయాలే ఇవి.
+
+\begin{lem}
+  \ollabel{lem:basic}
+  ప్రాథమిక ఆదిమ పునరావృత్త ప్రమేయాలైన $\Zero$, $\Succ$,
+  ప్రక్షేప ప్రమేయాలు~$\Proj{n}{i}$
+  \tetoken{లాంబ్డాతో నిర్వచించదగినవి}{!!{lambda definable}}.
+\end{lem}
+
+\begin{proof}
+వాటిని కింది పదాలు \tetoken{లాంబ్డాతో నిర్వచిస్తాయి}{!!{lambda define}}:
+\begin{align*}
+  \fn{Zero} & \ident \lambd[a][\lambd[fx][x]]\\
+  \fn{Succ} & \ident \lambd[a][\lambd[fx][f (a f x)]] \\
+  \fn{Proj}^n_i & \ident \lambd[x_0\dots x_{n-1}][x_i]
+\end{align*}
+\end{proof}
+
+\begin{lem}
+  \ollabel{lem:comp} $k$-స్థాన ప్రమేయం~$f$, $n$-స్థాన
+  ప్రమేయాలు $g_0$, \dots,~$g_{k-1}$ వరుసగా $F$, $G_0$,
+  \dots, $G_{k-1}$ పదాల ద్వారా
+  \tetoken{లాంబ్డాతో నిర్వచించదగినవి}{!!{lambda definable}}
+  అనుకుందాం. వాటి సంయుక్తంగా $h$ను నిర్వచించామనుకుందాం.
+  అప్పుడు $h$ \tetoken{లాంబ్డాతో నిర్వచించదగినది}{!!{lambda definable}}.
+\end{lem}
+
+\begin{proof}
+  $h$ను కింది పదం \tetoken{లాంబ్డాతో నిర్వచిస్తుంది}{!!{lambda define}}:
+  \[
+  H \ident \lambd[x_0 \dots x_{n-1}][F\, (G_0 x_0 \dots
+    x_{n-1}) \dots (G_{k-1} x_0 \dots x_{n-1})]
+  \]
+ఈ విషయాన్ని నిర్ధారించడం ఒక అభ్యాసం.
+\end{proof}
+
+\begin{prob}
+  $H\num{n_0}\dots\num{n_{n-1}} \red \num{h(n_0, \dots,
+    n_{n-1})}$ అని చూపి, \olref[lam][ldf][prf]{lem:comp}
+  నిరూపణను పూర్తి చేయండి.
+\end{prob}
+
+\olref{lem:comp}లో $f$, $g_0$, \dots,~$g_{k-1}$లు
+ఆదిమ పునరావృత్త ప్రమేయాలు కావాలనే షరతు లేదని గమనించండి.
+అవి సర్వత్ర నిర్వచిత ప్రమేయాలై, \tetoken{లాంబ్డాతో నిర్వచించదగినవి}{!!{lambda definable}}
+అయితే చాలు.
+
+\begin{lem}\ollabel{lem:prim}
+  $f$ ఒక $n$-స్థాన ప్రమేయం, $g$ ఒక $n+2$-స్థాన ప్రమేయం
+  అనుకుందాం. అవి వరుసగా $F$, $G$ పదాల ద్వారా
+  \tetoken{లాంబ్డాతో నిర్వచించదగినవి}{!!{lambda definable}}
+  అనుకుందాం. $f$, $g$ల నుంచి ఆదిమ పునరావృత్తి ద్వారా
+  $h$ నిర్వచితమైతే, $h$ కూడా
+  \tetoken{లాంబ్డాతో నిర్వచించదగినది}{!!{lambda definable}}.
+\end{lem}
+
+\begin{proof}
+  $h$ నిర్వచనాన్ని గుర్తుచేసుకుందాం:
+  \begin{align*}
+    h(x_1, \dots, x_n, 0) &= f(x_1, \dots, x_n)\\
+    h(x_1, \dots, x_n, y+1) & = g(x_1, \dots, x_n, y, h(x_1, \dots, x_n, y)).
+  \end{align*}
+  స్థూలంగా చెప్పాలంటే, ఈ నిర్వచనంలో $f(x_1,\dots,x_n)$తో
+  మొదలుపెడతాం. ప్రతి దశలో అప్పటి సూచికనూ విలువనూ $g$కు
+  ఇచ్చి కొత్త విలువను పొందుతాం. ఈ దశను $y$ సార్లు
+చేస్తాం. చర్చ్ సంఖ్యాంకాల నిర్వచనంలోనూ ఇలాంటి
+  పునరావర్తనమే ఉంటుంది.
+
+  సౌలభ్యం కోసం అదనంగా~$x$ అనే ఒకే విలువ ఉన్న
+  సందర్భానికి నిర్వచనాన్నీ నిరూపణనూ ఇస్తాం.
+  $h$ను ఇలా \tetoken{లాంబ్డాతో నిర్వచించవచ్చు}{!!{lambda define}}:
+  \begin{align*}
+    H \ident & \lambd[x][\lambd[y][\fn{Snd} (y
+        D \tuple{\num{0}, F x})]]
+    \intertext{ఇక్కడ }
+    D \ident & \lambd[p][\tuple{\fn{Succ} (\fn{Fst}\, p), (G x
+          (\fn{Fst}\, p) (\fn{Snd}\, p))}]
+  \end{align*}
+  పునరావర్తనం సాగుతున్నప్పుడు ఒక క్రమయుగ్మాన్ని ఉంచుతాం.
+  దాని మొదటి అవయవం అప్పటి సూచిక~$y$. రెండోది
+  దానికి సంబంధించిన~$h$ విలువ. ప్రతి దశలో $y$, $h$లకు
+  వచ్చే కొత్త విలువలతో మరో క్రమయుగ్మాన్ని ఏర్పరుస్తాం.
+  పునరావర్తనం పూర్తయ్యాక ఆ క్రమయుగ్మంలోని రెండో అవయవమే
+  చివరి $h$ విలువగా వస్తుంది. ఇది ఆదిమ పునరావృత్తికి ప్రాతినిధ్యమని
+  ఇప్పుడు నిరూపిద్దాం.
+
+  ఏ $n$, $m$లకైనా $H\,\num{n}\,\num{m} \red
+  \num{h(n,m)}$ అని నిరూపించాలి. ముందుగా $D_n \ident
+  \Subst{D}{\num{n}}{x}$ అయితే, $D_n^m \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m}, \num{h(n, m)}}$ అని చూపుతాం.
+  దీన్ని~$m$పై ఆగమనం ద్వారా నిరూపిస్తాం.
+
+  $m=0$ అయితే, $D_n^0 \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{0}, \num{h(n, 0)}}$ అని చూపాలి. అయితే
+  $D_n^0 \tuple{\num{0}, F\, \num{n}}$ అనేది
+  $\tuple{\num{0}, F\, \num{n}}$ మాత్రమే. $F$ అనేది
+  $f$ను \tetoken{లాంబ్డాతో నిర్వచిస్తుంది}{!!{lambda define}s} కాబట్టి
+  ఇది $\tuple{\num{0}, \num{f(n)}}$కు తగ్గుతుంది.
+  $f(n) = h(n, 0)$ కనుక అది
+  $\tuple{\num{0}, \num{h(n,0)}}$ అవుతుంది.
+
+  ఇప్పుడు $D_n^m \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m}, \num{h(n, m)}}$ అని అనుకుందాం.
+  అప్పుడు $D_n^{m+1} \tuple{\num{0}, F\, \num{n}} \red
+  \tuple{\num{m+1}, \num{h(n, m+1)}}$ అని చూపాలి.
+  \begin{align*}
+    D_n^{m+1} \tuple{\num{0}, F\, \num{n}}
+    & \ident D_n(D_n^{m} \tuple{\num{0}, F\, \num{n}})\\
+    & \red D_n\,\tuple{\num{m}, \num{h(n, m)}} \text{\qquad (ఆగమన పరికల్పన వల్ల)}\\
+    & \ident (\lambd[p][
+      \tuple{
+        \fn{Succ} (\fn{Fst}\, p), (G \, \num{n} (\fn{Fst}\, p) (\fn{Snd}\, p))
+    }]) \tuple{\num{m}, \num{h(n,m)}}\\
+    & \redone
+    \tuple{\fn{Succ} (\fn{Fst}\, \tuple{\num{m}, \num{h(n,m)}}),\\
+      & \qquad (G \, \num{n} (\fn{Fst}\, \tuple{\num{m}, \num{h(n,m)}}) (\fn{Snd}\, \tuple{\num{m}, \num{h(n,m)}}))}\\
+    & \red
+    \tuple{\fn{Succ}\, \num{m}, (G \, \num{n} \,\num{m} \, \num{h(n,m)})}\\
+    & \red \tuple{\num{m+1}, \num{g(n, m, h(n, m))}}
+  \end{align*}
+  $g(n, m, h(n, m)) = h(n, m+1)$ కనుక నిరూపణ పూర్తయింది.
+
+చివరగా, కింది తగ్గింపును పరిశీలిద్దాం.
+  \begin{align*}
+    H\,\num n\,\num m &\ident \lambd[x][\lambd[y][\fn{Snd} (y
+        (\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G\, x\,
+          (\fn{Fst}\, p)\, (\fn{Snd}\, p))}) \tuple{\num{0}, F x})]]\\
+    & \qquad\,\num n\, \num m\\
+    & \red \fn{Snd} (\num m \,
+    \underbrace{(\lambd[p].\tuple{\fn{Succ} (\fn{Fst}\, p), (G \,\num n\,
+      (\fn{Fst}\, p) (\fn{Snd}\, p))})}_{D_n} \tuple{\num{0}, F \num n})\\
+    & \ident \fn{Snd} (\num m \, D_n\, \tuple{\num{0}, F \num n})\\
+    & \red \fn{Snd} \,(D_n^m  \tuple{\num{0}, F \num n})\\
+    & \red \fn{Snd} \,\tuple{\num{m}, \num{h(n, m)}} \\
+    & \red \num{h(n,m)}.
+  \end{align*}
+\end{proof}
+
+\begin{prop}
+  ప్రతి ఆదిమ పునరావృత్త ప్రమేయం
+  \tetoken{లాంబ్డాతో నిర్వచించదగినది}{!!{lambda definable}}.
+\end{prop}
+
+\begin{proof}
+  \olref{lem:basic} ప్రకారం అన్ని ప్రాథమిక ప్రమేయాలు
+  \tetoken{లాంబ్డాతో నిర్వచించదగినవి}{!!{lambda definable}};
+  \olref{lem:comp}, \olref{lem:prim} ప్రకారం
+  \tetoken{లాంబ్డాతో నిర్వచించదగిన}{!!{lambda definable}}
+  ప్రమేయాలు సంయుక్తం, ఆదిమ పునరావృత్తి కింద సంవృతమైనవి.
+\end{proof}
+
+\end{document}

@@ -1,0 +1,41 @@
+% Part: lambda-calculus
+% Chapter: introduction
+% Section: fixed-point-combinator
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{lam}{int}{fix}
+\olsection{స్థిరబిందు సంయోజకాలు}
+
+లాంబ్డా పదం~$g$ ఇచ్చారనుకుందాం. మనకు మరో పదం~$k$ కావాలి.
+ఆ $k$ అనేది $gk$కు $\beta$-తుల్యంగా ఉండాలి. కింది నిర్వచనాల్లో
+అమూర్తీకరించే చరం ఇచ్చిన పదంలో స్వేచ్ఛగా రాకుండా ఎంచుకుందాం.
+మన సంకేతన సంప్రదాయాల ప్రకారం
+\[
+\fn{diag}(x) = xx
+\]
+మరియు
+\[
+l(x) = g(\fn{diag}(x))
+\]
+అనే పదాలను నిర్వచిద్దాం. అంటే $l$ అనేది $\lambd[x][g(xx)]$
+అనే పదం. $k$ను $ll$గా తీసుకుందాం. అప్పుడు
+\begin{align*}
+k & = (\lambd[x][g(xx)])(\lambd[x][g(xx)]) \\
+& \red  g((\lambd[x][g(xx)])(\lambd[x][g(xx)])) \\
+& = gk.
+\end{align*}
+\[
+Y = \lambd[g][((\lambd[x][g(xx)])(\lambd[x][g(xx)]))]
+\]
+అని తీసుకుంటే $Yg$, $g(Yg)$ రెండూ ఒకే పదానికి తగ్గుతాయి. కనుక
+$Yg \equiv_\beta g(Yg)$. దీన్ని ``కరీ సంయోజకం'' అంటారు. బదులుగా
+\[
+Y = (\lambd[xg][g(xxg)])(\lambd[xg][g(xxg)])
+\]
+అని తీసుకుంటే, $Yg$ అనేది $g(Yg)$కే తగ్గుతుంది. ఇది మరింత
+బలమైన ఫలితం. $Y$కు ఇచ్చిన ఈ రెండో రూపాన్ని ``ట్యూరింగ్ సంయోజకం'' అంటారు.
+
+\end{document}

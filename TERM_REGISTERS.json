@@ -1,0 +1,54 @@
+{
+  "edition": "te",
+  "count_method": "Number of current content files containing the exact written rendering, after TeX line comments are removed. Token rows separately count exact token syntax, including its article/capital modifiers. No case folding, Unicode normalization or synonym expansion is performed.",
+  "registers": [
+    {
+      "path": "evidence/TERM_ALTERNATIVES_TE.json",
+      "sha256": "60983e533178d0b30a15705e0df9f841fa1dfcb16fc8f95eab076d218a75bf3b",
+      "bytes": 49247,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 135,
+      "term_records": 135,
+      "new_rows": 135,
+      "identifier_joins": 135,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "evidence/TERM_DECISIONS.jsonl",
+      "sha256": "67870388bfa940a43391224d1416074d1258620ca91ce0ae7ef83bc5ae8cf8d0",
+      "bytes": 618075,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 412,
+      "term_records": 412,
+      "new_rows": 412,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "evidence/TERM_RATIONALES_TE.json",
+      "sha256": "be3852a7bc1eef0f9b2da4feaf034b762db4013d733d93e4df8034fad667d131",
+      "bytes": 100050,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 90,
+      "term_records": 90,
+      "new_rows": 0,
+      "identifier_joins": 90,
+      "non_term_records": [],
+      "records_without_pair": []
+    },
+    {
+      "path": "evidence/revision-v1.1.0-20261128/TERMS.tsv",
+      "sha256": "df9b9b71fb4ed5fe0ea34c8cc4122cb45d03d1a6dbc0bb11170cc5824f7d08c9",
+      "bytes": 6987727,
+      "provenance": "fetched; records/FETCHED_TERM_REGISTERS.tsv",
+      "records": 1597,
+      "term_records": 1597,
+      "new_rows": 1538,
+      "identifier_joins": 0,
+      "non_term_records": [],
+      "records_without_pair": []
+    }
+  ]
+}

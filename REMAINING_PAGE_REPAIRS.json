@@ -1,0 +1,56 @@
+{
+  "schema": "olp-bounded-page-repairs/1",
+  "language": "te",
+  "source_witnesses": [
+    {
+      "path": "content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+      "sha256": "1ce00ac36bc6aa6b35b8a6d9187226bae9503ff5054cd20bf749755f178ebea0",
+      "content_bytes_unchanged": true,
+      "origin": "translation/content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+      "proof_counts_per_frame": [
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "frame_sha256": [
+        "a9a419114580462bb5298a2faad7682e9a212cdc86b4063e802ae76ffde3c6a8",
+        "9a1c3d032836df997271a532d9d2bc9d2221dea79fae24b37f18ef52b370908a",
+        "3e9cc864f7989297ac299e78bc73fbd757f53fd9131f2f3facfb6e111ac2e797",
+        "4c02b263f6c94137f02816faac8177dd803af0a989b6282d275691041b44df44",
+        "699cb95c665b163ff57d5b5aed0dcca9feee58d0bb8c4d098c2537757abca1a5",
+        "e32b3d23d13dbe53d1ccb28a1642ccdd92b5966ae9bd3a438aa06e65c73274a9",
+        "5fcb4336262de9ab273d4e1fe07ea82baf327bede7d6b5c6b430447accf14827"
+      ]
+    }
+  ],
+  "repairs": [
+    {
+      "kind": "frame-space-reservation",
+      "path": "content/many-valued-logic/sequent-calculus/propositional-rules.tex",
+      "namespace": [
+        "mvl",
+        "seq",
+        "prl"
+      ],
+      "reserved_space": "16\\baselineskip",
+      "source_change": null,
+      "reason": "Measured split proof frame crosses the text-area bottom",
+      "observed_overflow_pt": 5.52335
+    }
+  ],
+  "generated_files": [
+    {
+      "path": "open-logic-remaining-layout.sty",
+      "sha256": "3251da6b17f7d14cb795f62c59a3baaaf3db83766ec97b3c9ba200c02f12cd90"
+    },
+    {
+      "path": "open-logic-page-layout.sty",
+      "sha256": "8961d584b10e09e649c73435e852b5dfb9ebe267cf1a1e1d43d931ab5ede328c"
+    }
+  ],
+  "scope": "Generation and exact source invariants only. Native execution and rendered-page review have separate reports."
+}

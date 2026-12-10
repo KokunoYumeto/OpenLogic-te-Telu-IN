@@ -1,0 +1,131 @@
+% Part: model-theory
+% Chapter: lindstrom
+% Section: ls-property
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{mod}{lin}{lsp}
+
+\olsection{సంహతత్వ, లొవెన్‌హైమ్--స్కోలెమ్ ధర్మాలు}
+
+ఇప్పుడు సంహతత్వ ధర్మాన్నీ లొవెన్‌హైమ్--స్కోలెమ్ ధర్మాన్నీ
+నైరూప్య తర్కాలకు సహజంగా వర్తింపజేద్దాం.
+
+\begin{defn}
+నైరూప్య తర్కం $\tuple{L,\models_L}$కు \emph{సంహతత్వ ధర్మం} ఉండాలంటే
+కింది షరతు నెరవేరాలి. $L(\Lang{L})$-\tetoken{వాక్యాల}{!!{sentence}s} సమితి
+$\Gamma$లో ప్రతి పరిమిత ఉపసమితి $\Gamma_0\subseteq\Gamma$
+సంతృప్తిపరచదగినదైతే, మొత్తం సమితి కూడా సంతృప్తిపరచదగినదై ఉండాలి.
+\end{defn}
+
+\begin{defn}
+సంతృప్తిపరచదగిన ప్రతి $\Gamma$కు
+\tetoken{లెక్కించదగిన}{!!a{enumerable}} నమూనా ఒకటి ఉంటే,
+$\tuple{L,\models_L}$కు \emph{అధోముఖ లొవెన్‌హైమ్--స్కోలెమ్ ధర్మం}
+ఉంది అంటాం.
+\end{defn}
+
+\olref[bas][pis]{defn:partialisom}లోని పాక్షిక సమరూపత భావన పూర్తిగా
+“బీజగణిత సంబంధమైనది” (అంటే, \tetoken{వాక్యాల}{!!{sentence}s}
+ప్రస్తావన లేకుండా, ఆ \tetoken{నిర్మాణాల}{!!{structure}s}
+\tetoken{భాష}{!!{language}}~$\Lang{L}$లోని విధేయ, స్థిరసంకేతాల అర్థనిర్దేశాల ఆధారంగా
+దాన్ని నిర్వచిస్తాం). అందువల్ల అది
+నైరూప్య తర్కాల సందర్భానికీ వర్తిస్తుంది. మొదటిస్థాయి విధేయ తర్కంలో రెండు
+\tetoken{నిర్మాణాలు}{!!{structure}s} పాక్షికంగా సమరూపమైతే అవి
+మొదటిస్థాయి వాక్యాల విషయంలో తుల్యమని \olref[bas][pis]{thm:p-isom2}
+నుంచి తెలుసు. \tetoken{సూత్రాలపై}{!!{formula}s} ఆగమనాన్ని ఏ $!E\in L(\Lang{L})$కైనా
+వర్తింపజేయగలమని ముందే అనుకోలేం. అందువల్ల ఆ నిరూపణ నైరూప్య తర్కాలకు వర్తించదు. అయినప్పటికీ లొవెన్‌హైమ్--స్కోలెమ్
+ధర్మం ఉంటే సిద్ధాంతం సత్యమే.
+
+\begin{thm}
+\ollabel{thm:abstract-p-isom}
+$\tuple{L,\models_L}$ అనేది లొవెన్‌హైమ్--స్కోలెమ్ ధర్మం గల సాధారణ
+తర్కం అనుకుందాం. అప్పుడు పాక్షికంగా సమరూపమైన ఏ రెండు
+\tetoken{నిర్మాణాలు}{!!{structure}s} అయినా $\tuple{L,\models_L}$లో
+  వాక్య తుల్యాలు.
+\end{thm}
+
+\begin{proof}
+$\Struct{M} \simeq_p \Struct{N}$ అయినప్పటికీ ఏదో $!E$కు $\Struct{M}
+\models_L !E$, $\Struct{N} \not\models_L !E$ అనుకుందాం. సమరూపతా ధర్మం
+వల్ల $\Domain{M}$, $\Domain{N}$లు వియుక్తమని, అలాగే విస్తరణ ధర్మం వల్ల
+ఏదో పరిమిత \tetoken{భాష}{!!{language}}~$\Lang{L}$కు $!E \in
+L(\Lang{L})$ అని అనుకోవచ్చు. $\Struct{M}$, $\Struct{N}$ల మధ్య పాక్షిక
+సమరూపతల సమితి $\mathcal{I}$ అనుకుందాం; సాధారణత్వాన్ని కోల్పోకుండా, $p
+\in \mathcal{I}$, $q \subseteq p$ అయితే $q \in \mathcal{I}$ కూడా
+అవుతుందని అనుకుందాం.
+
+$\Domain{M}^{<\omega}$ అనేది $\Domain{M}$లోని
+\tetoken{మూలకాల}{!!{element}s} పరిమిత క్రమాల సమితి.
+$\Domain{M}^{<\omega}$పై అనుసంధానాన్ని సూచించే త్రిస్థాన సంబంధం $S$
+అనుకుందాం; అంటే, $\mathbf{a}, \mathbf{b}, \mathbf{c} \in
+\Domain{M}^{<\omega}$ అయితే, $\mathbf{a}$, $\mathbf{b}$ల అనుసంధానం
+$\mathbf{c}$ అయినప్పుడే, అప్పుడు మాత్రమే $S(\mathbf{a}, \mathbf{b},
+\mathbf{c})$ నెరవేరుతుంది. అలాగే $b \in M$, $\mathbf{a}, \mathbf{c} \in
+\Domain{M}^{<\omega}$లకు $\mathbf{a} = a_1, \dots a_n$, $\mathbf{c} =
+a_1, \dots a_n, b$ అయినప్పుడే, అప్పుడు మాత్రమే $T(\mathbf{a}, b,
+\mathbf{c})$ నెరవేరే త్రిస్థాన సంబంధం $T$ అనుకుందాం. కొత్త 3-స్థాన
+\tetoken{విధేయాలు}{!!{predicate}s} $P$, $Q$లను తీసుకొని,
+$\Domain{M} \cup \Domain{M}^{<\omega}$ విశ్వం గలదిగా, $\Struct{M}$ను
+ఉపనిర్మాణంగా కలిగి ఉండి, $P$, $Q$లకు అనుసంధాన సంబంధాలు $S$, $T$లను
+అర్థనిర్దేశాలుగా ఇచ్చే \tetoken{నిర్మాణం}{!!{structure}} $\Struct{M}^*$ను
+ఏర్పరచండి (కాబట్టి $\Struct{M}^*$ అనేది $\Lang{L} \cup \{ P, Q\}$
+\tetoken{భాషలో}{!!{language}} ఉంటుంది).
+
+ఇదే విధంగా $\Domain{N}^{<\omega}$, $S'$, $T'$, $P'$, $Q'$,
+$\Struct{N}^*$లను నిర్వచించండి. పరికల్పన ప్రకారం $\Struct{M} \simeq_p
+\Struct{N}$ కాబట్టి, $\Domain{M}^{<\omega}$,
+$\Domain{N}^{<\omega}$ల మధ్య ఒక సంబంధం $I$ ఉండి, $\mathbf{a}$,
+$\mathbf{b}$లు సమరూపమై \olref[bas][pis]{defn:partialisom}లోని
+ముందుకు-వెనుకకు షరతును నెరవేర్చినప్పుడే, అప్పుడు మాత్రమే
+$I(\mathbf{a}, \mathbf{b})$ నెరవేరుతుంది. ఇప్పుడు, $\Struct{M}^*$,
+$\Struct{N}^*$ల \tetoken{వ్యక్తి క్షేత్రాల}{!!{domain}s} సమ్మేళనాన్ని
+\tetoken{వ్యక్తి క్షేత్రంగా}{!!{domain}} కలిగి, $\Struct{M}^*$,
+$\Struct{N}^*$లను \tetoken{ఉపనిర్మాణాలుగా}{sub!!{structure}s} కలిగి
+ఉండి, $I$ సంబంధం అర్థనిర్దేశంగా గల ఒక అదనపు ద్విస్థాన
+\tetoken{విధేయం}{!!{predicate}}~$R$, అలాగే $\Domain{M}^*$,
+$\Domain{N}*$ \tetoken{వ్యక్తి క్షేత్రాలను}{!!{domain}s} సూచించే
+\tetoken{విధేయాలు}{!!{predicate}s} గల \tetoken{భాషలో}{!!{language}}
+ఉండే \tetoken{నిర్మాణం}{!!{structure}} $\Struct{M}$ అనుకుందాం.
+
+\begin{figure}[h]
+  \centering
+  \begin{tikzpicture}[node distance=2cm, auto, thick, >=stealth']
+    \draw [rounded corners] (0,0) -- (8,0) -- (8,4) -- (0,4) --  cycle;
+    \draw (2,2) circle (0.5cm);
+    \draw (2,2) circle (1.25cm);
+    \draw (6,2) circle (0.5cm);
+    \draw (6,2) circle (1.25cm);
+    \path node at (0.75,3.5) {\large $\Struct{M}$};
+    \path node at (2,2) {\large $\Struct{M}$};
+    \path node at (6,2) {\large $\Struct{N}$};
+    \path node at (3.5,1) {\large $\Struct{M}^*$};
+    \path node at (7.5,1) {\large $\Struct{N}^*$};
+    \node (Idom) at (2.8,2) {};
+    \node (Irng) at (5.2,2) {};
+    \draw[<->, bend left] (Idom) to node {\large $I$} (Irng) ;
+  \end{tikzpicture}
+  \caption{అంతర్గత పాక్షిక సమరూపత గల
+    \tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$.}
+\end{figure}
+
+ఇక్కడ కీలక పరిశీలన ఏమిటంటే, \tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$
+\tetoken{భాషలో}{!!{language}}, $\Struct{M} \models_L !E$, $\Struct{N}
+\not\models_L !E$ అని చెప్పే \emph{మొదటిస్థాయి}
+\tetoken{వాక్యం}{!!{sentence}} $!D_1$ అనేది $\Struct{M}$లో సత్యంగా
+ఉంటుంది (దీనికి సాపేక్షీకరణ ధర్మం అవసరం); అలాగే పాక్షిక సమరూపత~$I$
+ద్వారా $\Struct{M} \simeq_p \Struct{N}$ అని చెప్పే \emph{మొదటిస్థాయి}
+\tetoken{వాక్యం}{!!{sentence}} $!D_2$ కూడా $\Struct{M}$లో సత్యంగా
+ఉంటుంది. లొవెన్‌హైమ్--స్కోలెమ్ ధర్మం ప్రకారం, $\Struct{M}_0 \models_L
+!E$, $\Struct{N}_0 \not\models_L !E$ అయ్యే, పాక్షికంగా సమరూపమైన
+ఉపనిర్మాణాలు $\Struct{M}_0$, $\Struct{N}_0$లను కలిగి ఉన్న
+\tetoken{లెక్కించదగిన}{!!a{enumerable}} నమూనా $\Struct{M}_0$లో $!D_1$,
+$!D_2$ రెండూ కలిసి సత్యమవుతాయి. కానీ \olref[bas][pis]{thm:p-isom1}
+ప్రకారం \tetoken{లెక్కించదగిన}{!!{enumerable}}, పాక్షికంగా సమరూపమైన
+\tetoken{నిర్మాణాలు}{!!{structure}s} నిజానికి సమరూపాలే; ఇది సాధారణ
+నైరూప్య తర్కాల సమరూపతా ధర్మానికి విరుద్ధం.
+\end{proof}
+
+\end{document}

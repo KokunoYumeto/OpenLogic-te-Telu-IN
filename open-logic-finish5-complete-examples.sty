@@ -1,0 +1,32 @@
+% Two exact Telugu complete-reader example boundaries; new code MIT.
+\ProvidesFile{open-logic-finish5-complete-examples.sty}[2026/12/07 OLP two finite example boundaries]
+\makeatletter
+\newcommand*\OLPTeExampleBoundaryUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+  test {\ifdefstring{\theolchapter}{#2}} and
+  test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTeExampleBoundaryReserve[3]{%
+ \ifcsname OLPTeExampleBoundaryDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTeExampleBoundaryDone:#1\endcsname{1}%
+  \typeout{OLP-TE-EXAMPLE-BOUNDARY #1 page=\thepage}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTeExampleBoundaryAt[7]{%
+ \OLPTeExampleBoundaryUnitTF{#1}{#2}{#3}{%
+  \ifnum\inputlineno=#4\relax
+   \OLPTeExampleBoundaryReserve{#5}{#6}{#7}%
+  \fi}{}%
+}
+\AddToHook{begindocument/end}[olp-te-f5-complete-examples]{%
+\BeforeBeginEnvironment{ex}{%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeExampleBoundaryAt{nml}{tab}{mru}{160}{F5-TE044}{24}{0}%
+  \OLPTeExampleBoundaryAt{nml}{tab}{s5}{67}{F5-TE045}{24}{0}%
+ }{}%
+}%
+}%
+\makeatother

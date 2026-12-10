@@ -1,0 +1,95 @@
+{
+  "language": "te",
+  "witnesses": [
+    {
+      "path": "open-logic-config.sty",
+      "sha256": "08e9af87b7239744ffd76b870af57baecf6f006a648151ee8a1826875831f0ae",
+      "name_bindings": 36,
+      "caption_keys": [
+        "part",
+        "chapter"
+      ],
+      "conjunction_keys": [
+        "crefpairconjunction",
+        "crefmiddleconjunction",
+        "creflastconjunction",
+        "crefpairgroupconjunction",
+        "crefmiddlegroupconjunction",
+        "creflastgroupconjunction",
+        "crefrangeconjunction"
+      ]
+    },
+    {
+      "path": "open-logic-locale.sty",
+      "sha256": "e086d1b5dfe8bfc92015d5ade15d4eb6eb6937ac6e6e1bc3454aaed2df65b662",
+      "name_bindings": 0,
+      "caption_keys": [
+        "part",
+        "chapter",
+        "figure",
+        "table",
+        "contents",
+        "theorem",
+        "example",
+        "definition",
+        "lemma",
+        "proposition",
+        "corollary",
+        "problem",
+        "problems",
+        "remark",
+        "axiom",
+        "note",
+        "case",
+        "convention",
+        "proof",
+        "bib",
+        "history",
+        "reading",
+        "photocredits",
+        "OLP",
+        "OLT",
+        "license",
+        "instigator",
+        "editorialboard",
+        "contributors",
+        "appendix",
+        "appendices",
+        "OLTlink"
+      ],
+      "conjunction_keys": []
+    }
+  ],
+  "exact_name_bindings": 48,
+  "caption_fallback_keys": [
+    "probd",
+    "axiom",
+    "note",
+    "case",
+    "conv"
+  ],
+  "conjunctions": {
+    "crefpairconjunction": " మరియు\\nobreakspace",
+    "crefmiddleconjunction": ", ",
+    "creflastconjunction": " మరియు\\nobreakspace",
+    "crefpairgroupconjunction": " మరియు\\nobreakspace",
+    "crefmiddlegroupconjunction": ", ",
+    "creflastgroupconjunction": ", మరియు\\nobreakspace",
+    "crefrangeconjunction": "–"
+  },
+  "new_pair_word": null,
+  "derived_forms": {},
+  "structural_reference_decisions": [
+    {
+      "type": "page",
+      "decision": "Use the installed native Babel page caption in the previously English page-reference interface.",
+      "source_path": "babel/locale/te/babel-te.ini",
+      "source_sha256": "029f5a48102951834bb822a7402203198ee48318566be7084fbd6e80ee015856",
+      "exact_source_line": "page = పేజి",
+      "singular": "పేజి",
+      "plural": "పేజి",
+      "plural_scope": "The same supplied page caption precedes one number, a pair, or a range; no new lexical plural is asserted."
+    }
+  ],
+  "scope": "Names, finite source-derived structural formats and conjunction initialization only; labels, counters, target selection and translated source bytes are unchanged. Complete and standalone native fixtures test the emitted interface."
+}

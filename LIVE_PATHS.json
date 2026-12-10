@@ -1,0 +1,54 @@
+{
+  "schema": "olp-live-paths/1",
+  "language": "te",
+  "inventory_rows": 33,
+  "audit_rows": 40,
+  "dispositions": {
+    "archived-modified-documentation": 1,
+    "not-supplied": 29,
+    "live-script": 3,
+    "archived-driver": 2,
+    "archived-original-documentation": 2,
+    "live-documentation": 3
+  },
+  "changed_live_files": [
+    "README-RECONSTRUCTION.md",
+    "README.en.md",
+    "README.md",
+    "scripts/xelatex-v1.1.0/assemble-revised.py",
+    "scripts/xelatex-v1.1.0/build-edition.py"
+  ],
+  "archived_drivers": [
+    {
+      "old_path": "editions/cumulative-279.tex",
+      "new_path": "edition/previous-drivers/editions/cumulative-279.tex",
+      "sha256": "81ff6c90def51949eafed054bd1fc6988497f14d349d41eb5dc200a7a2b32e16"
+    },
+    {
+      "old_path": "editions/sets.tex",
+      "new_path": "edition/previous-drivers/editions/sets.tex",
+      "sha256": "eddc3dd52136b9afe14bcfee408fdc5bf3386f975a06cd81269aa65f63ca76f7"
+    }
+  ],
+  "historical_evidence_changed": [],
+  "unresolved_live_content_references": [],
+  "release_urls_policy": "All HTTP(S) URL bytes retained; local active paths are mapped independently",
+  "execution_scope": "Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool",
+  "archived_documentation": [
+    {
+      "old_path": "README-RECONSTRUCTION.md",
+      "path": "edition/README-RECONSTRUCTION.original.md",
+      "sha256": "1ad1e86a11407fc226f2abcfa190a20cdcfaff8d3621701e18f42f2c58aaeeab",
+      "bytes": 7440,
+      "exact_original_move": true
+    },
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "13f061b71651c1a60f2018bb0f18bf3b9fc78b56f610a8db66f721a562be7cda",
+      "bytes": 6056,
+      "exact_original_move": true
+    }
+  ],
+  "readme_migration": "README_MIGRATION.json"
+}

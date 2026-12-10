@@ -1,0 +1,263 @@
+% Part: turing-machines
+% Chapter: undecidability
+% Section: trakhtenbrot
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{tur}{und}{tra}
+\olsection{ట్రాఖ్టెన్‌బ్రోట్ సిద్ధాంతం}
+
+\begin{explain}
+  \olref[rep]{sec}లో ట్యూరింగ్ యంత్రం~$M$కూ, ఇన్‌పుట్ సంకేతానుక్రమం~$w$కూ
+  \tetoken{వాక్యాలు}{!!{sentence}s} $!T(M,w)$,~$!E(M,w)$లను నిర్వచించాం. తరువాత
+  \olref[ver]{lem:valid-if-halt}, \olref[ver]{lem:halt-if-valid}లలో,
+  ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ చివరకు ఆగితే, అప్పుడే మాత్రమే
+  $!T(M,w) \lif !E(M,w)$ చెల్లుబాటవుతుందని చూపాం. నిలుపు సమస్య
+  అనిర్ణయనీయమైనది కనుక, మొదటిస్థాయి విధేయ తర్కపు \tetoken{వాక్యాల}{!!{sentence}s} చెల్లుబాటునూ,
+  సంతృప్తిపరచదగినతనూ నిర్ణయించలేమని దీని నుంచి తేలుతుంది
+  (\cref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat}).
+
+  వాక్యాల చెల్లుబాటునూ సంతృప్తిపరచదగినతనూ పరిమితమైనా అనంతమైనా అన్ని రకాల
+  \tetoken{నిర్మాణాలను}{!!{structure}s} దృష్టిలో పెట్టుకొని నిర్వచిస్తాం.
+  \tetoken{ఒక వాక్యం}{!!a{sentence}} ఏదైనా పరిమిత \tetoken{నిర్మాణంలో}{!!{structure}}
+  సంతృప్తి చెందుతుందో, లేదా అన్ని పరిమిత \tetoken{నిర్మాణాల్లో}{!!{structure}s}
+  చెల్లుబాటవుతుందో నిర్ణయించడం మరింత తేలికని అనిపించవచ్చు. అలా కాదని
+  చూపడానికి, నిర్ణయ సమస్యను పరిష్కరించలేమని ఇచ్చిన నిరూపణను తగిన విధంగా
+  మార్చవచ్చు.
+
+  మొదట \olref[ver]{lem:halt-if-valid} నిరూపణను మళ్లీ చూడండి. ఇన్‌పుట్~$w$పై
+  ప్రారంభించిన యంత్రం~$M$ చేసే పనిని యథాతథంగా వర్ణించే $!T(M,w)$కు నమూనాగా
+  $\Struct M$ను అక్కడ నిర్మించాం. ఆ నమూనా వ్యక్తి క్షేత్రం
+  $\Nat$, అంటే అనంతం. కానీ $M$ ఇన్‌పుట్~$w$పై నిజంగా ఆగితే, అదే విధంగా
+  పరిమిత నమూనా~$\Struct M'$ను నిర్మించవచ్చు. ఇన్‌పుట్~$w$పై ప్రారంభించిన
+  $M$ అనేది~$k$ దశల తరువాత ఆగుతుందని అనుకుందాం. $k$కూ $w$ పొడవుకూ మధ్య
+  పెద్దదాన్ని $n$గా తీసుకుని, $\{0,\dots,n\}$ సమితిని వ్యక్తి క్షేత్రం~$\Domain{M'}$గా
+  తీసుకోండి;
+  ఇంకా
+  \[
+    \Assign{\prime}{M'}(x) =
+    \begin{cases}
+      x + 1 &\text{$x < n$ అయితే}\\
+      n &\text{లేకపోతే,}
+    \end{cases}
+  \]
+  అని, $\tuple{x,y}\in\Assign{<}{M'}$ అయితే, అప్పుడే మాత్రమే $x<y$ లేదా
+  $x=y=n$ అని ఉంచండి. మిగతా విధంగా $\Struct{M'}$ను $\Struct{M}$లాగే
+  నిర్వచిస్తాం. $\Struct{M'}$ నిర్వచనం వల్ల,
+  \olref[ver]{lem:halt-if-valid} నిరూపణలో మాదిరిగానే,
+  $\Sat{M'}{!T(M,w)}$. అలాగే $M$ ఇన్‌పుట్~$w$పై ఆగుతుందని అనుకున్నాం కనుక,
+  $\Sat{M'}{!E(M,w)}$. అందువల్ల $\Struct{M'}$ అనేది
+  $!T(M,w)\land !E(M,w)$కు ఒక పరిమిత నమూనా (ఇక్కడ $\lif$ను~$\land$తో
+  మార్చామని గమనించండి).
+
+  నిరూపణలో సగం పూర్తయింది. $M$ ఇన్‌పుట్~$w$పై ఆగితే,
+  $!T(M,w)\land !E(M,w)$కు పరిమిత నమూనా ఉంటుందని చూపాం. దురదృష్టవశాత్తూ
+  దీని విపర్యయం నిజం కాదు. అంటే, ఏదైనా ఇన్‌పుట్~$w$పై ఆగని ట్యూరింగ్
+  యంత్రాలు ఉన్నా, $!T(M,w)\land !E(M,w)$కు పరిమిత నమూనా ఉండవచ్చు.
+  ఉదాహరణకు, ఒకే స్థితి $q_0$, ఒకే నిర్దేశం
+  $\delta(q_0,\TMblank)=\tuple{q_0,\TMblank,\TMstay}$ గల యంత్రం~$M$ను
+  పరిశీలించండి. ఖాళీ ఇన్‌పుట్~$w=\emptyseq$పై ప్రారంభించినప్పుడు ఈ యంత్రం
+  ఎప్పటికీ ఆగదు. ఒకే పనిని మళ్లీ మళ్లీ చేస్తుంది. టేపులోని సంకేతాలనూ
+  శీర్షపు స్థానాన్నీ మార్చదు. అన్ని స్థితివిన్యాసాలూ ఒకటే (అదే స్థితి,
+  అదే శీర్ష స్థానం, టేపుపై అవే సంకేతాలు). $!T(M,\emptyseq)\land !E(M,\emptyseq)$ను సంతృప్తిపరిచే
+  పరిమిత \tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M''}$ను నిర్వచించవచ్చు (అభ్యాసం). అయితే,
+  అలాంటి \tetoken{నిర్మాణాలకు}{!!{structure}s} తావు లేకుండా $!T(M,w)$ను తగిన విధంగా మార్చవచ్చు.
+
+  \begin{prob}
+    $M$ ఒకే స్థితి $q_0$, ఒకే నిర్దేశం
+    $\delta(q_0,\TMblank)=\tuple{q,\TMblank,\TMstay}$ గల ట్యూరింగ్ యంత్రం
+    అనుకుందాం. $\Domain{M''}=\{0,1,2\}$,
+    $\Assign{\prime}{M''}(0)=\Assign{\prime}{M'}(1)=1$ మరియు
+    $\Assign{\prime}{M''}(2)=2$ అని, ఇంకా
+    $\Assign{<}{M''}=\{\tuple{0,1},\tuple{1,1},\tuple{2,2}\}$ అని ఉంచండి.
+    $!T(M,\emptyseq)$, $!E(M,\emptyseq)$ సత్యమయ్యేలా
+    $\Assign{\Obj Q_{q_0}}{M''}$, $\Assign{\Obj S_{\TMblank}}{M''}$,
+    $\Assign{\Obj S_{\TMendtape}}{M''}$లను నిర్వచించి, అవి ఎందుకు సత్యమో
+    వివరించండి. సూచన: $\delta(q_0,\TMendtape)$ నిర్వచితం కాదని గమనించండి.
+    కింది రెండూ $\Struct{M''}$లో సత్యమయ్యేలా చూడండి:
+    \begin{align*}
+    & \Obj Q_{q_0}(\num{1}, \num{n}) \land \Obj S_{\TMendtape}(\num{0}, \num{n})
+      \land
+      \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad ప్రతి $n \in \Nat$కు}\\
+    & \lexists[y][(\Obj Q_{q_0}(\num{0}, y) \land \Obj S_{\TMendtape}(\num{0}, y))]
+    \end{align*}
+  \end{prob}
+\end{explain}
+
+ఇన్‌పుట్ $w=\sigma_{i_1}\dots\sigma_{i_k}$పై ట్యూరింగ్ యంత్రం~$M$ ప్రవర్తనను
+వర్ణించే \tetoken{వాక్యాలను}{!!{sentence}s} పరిశీలించండి:
+\begin{enumerate}
+\item సంఖ్యలనూ~$<$నూ వర్ణించే స్వీకృతాలు
+  (\olref[rep]{sec}లోని $!T(M,w)$ నిర్వచనంలో మాదిరిగానే).
+\item ఇన్‌పుట్ స్థితివిన్యాసాన్ని వర్ణించే స్వీకృతాలు: $!T(M,w)$ నిర్వచనంలో
+  ఉన్నట్లే.
+\item ఒక స్థితివిన్యాసం నుండి తరువాతిదానికి సంక్రమణను వర్ణించే స్వీకృతాలు:
+
+కింది వాటి కోసం, $!A(x,y)$ను మునుపటిలాగే ఉంచి, ఇంకా
+\[
+  !B(y) \ident \lforall[x][(x < y \lif \eq/[x][y])]
+\]
+అని ఉంచుదాం.
+\begin{enumerate}
+\item \ollabel{rep-right} ప్రతి నిర్దేశం $\delta(q_i,\sigma)=
+  \tuple{q_j,\sigma',\TMright}$కు కింది \tetoken{వాక్యం}{!!{sentence}}:
+\begin{align*}
+& \lforall[x][\lforall[y][(
+   (\Obj Q_{q_i}(x, y) \land \Obj S_{\sigma}(x, y)) \lif {}]] \\
+&\qquad   (\Obj Q_{q_j}(x', y') \land \Obj S_{\sigma'}(x, y') \land
+!A(x, y) \land !B(y')))
+\end{align*}
+\item \ollabel{rep-left} ప్రతి నిర్దేశం $\delta(q_i,\sigma)=
+  \tuple{q_j,\sigma',\TMleft}$కు కింది \tetoken{వాక్యం}{!!{sentence}}:
+\begin{align*}
+& \lforall[x][\lforall[y][
+    ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
+& \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
+!A(x, y))) \land {}\\
+& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+    y)) \lif {}]\\
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
+  y') \land !A(\num{0}, y) \land !B(y')))
+\end{align*}
+\item \ollabel{rep-stay} ప్రతి నిర్దేశం $\delta(q_i,\sigma)=
+  \tuple{q_j,\sigma',\TMstay}$కు కింది \tetoken{వాక్యం}{!!{sentence}}:
+\begin{align*}
+& \lforall[x][\lforall[y][(
+   (\Obj Q_{q_i}(x, y) \land \Obj S_{\sigma}(x, y)) \lif {}]] \\
+&\qquad (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x, y') \land
+!A(x, y) \land !B(y')))
+\end{align*}
+\end{enumerate}
+చూడగలిగినట్లుగా, $M$ సంక్రమణలను వర్ణించే \tetoken{వాక్యాలు}{!!{sentence}s} $!T(M,w)$లోని
+అనుగుణ \tetoken{వాక్యంతో}{!!{sentence}} ఒకటే; చివర్లో $!B(y')$ను చేర్చడం మాత్రమే తేడా.
+$!B(y')$ అనేది ``తరువాతి'' స్థితివిన్యాసపు సంఖ్య $y'$ ముందరి సంఖ్యలైన
+$\Obj 0$, $\Obj 0'$, \dots{} అన్నింటి నుండీ వేరుగా ఉండేలా చూస్తుంది.
+% \item సంగతత్వ షరతులను వ్యక్తం చేసే వాక్యాలు:
+% \begin{enumerate}
+%   \item\ollabel{rep-con-symb}%
+%   ఏ గడిపైనా ఒకే సమయంలో ఒకటికంటే ఎక్కువ సంకేతాలు ఉండలేవని చెప్పే
+%   \tetoken{ఒక వాక్యం}{!!^a{sentence}}:
+%   \[\lforall[x][\lforall[y][(\Obj S_{\sigma}(x, y) \lif \lnot \Obj
+%   S_{\sigma'}(x, y))]],\]
+%   $T$ యొక్క ప్రతి రెండు వేర్వేరు టేపు సంకేతాలు $\sigma\neq\sigma'$కు.
+%   \item\ollabel{rep-con-state}%
+%   ఏ సమయంలోనూ $M$ ఒకటికంటే ఎక్కువ స్థితుల్లో ఉండలేదని చెప్పే
+%   \tetoken{ఒక వాక్యం}{!!^a{sentence}}:
+%   \[\lforall[x][\lforall[y][(\Obj Q_{q}(x, y) \lif
+%   \lforall[z][\lnot \Obj
+%   Q_{q'}(z, y))]],\]
+%   $T$ యొక్క ప్రతి రెండు వేర్వేరు స్థితులు $q\neq q'$కు.
+%   \item\ollabel{rep-con-tape}%
+%   ఏ సమయంలోనూ $M$ ఒకటికంటే ఎక్కువ టేపు గడులపై ఉండలేదని చెప్పే
+%   \tetoken{ఒక వాక్యం}{!!^a{sentence}}:
+%   \[\lforall[x][\lforall[y][(\Obj Q_{q}(x, y) \lif
+%   \lforall[z][\eq/[z][y]\lif \lnot \Obj
+%   Q_{q'}(z, y))]],\]
+%   $T$ యొక్క ప్రతి స్థితుల యుగ్మం $q$, $q'$కు.
+% \end{enumerate}
+\end{enumerate}
+పై \tetoken{వాక్యాలన్నిటి}{!!{sentence}s} సంయోగాన్ని ట్యూరింగ్ యంత్రం~$M$, ఇన్‌పుట్~$w$లకు
+$!T'(M,w)$గా ఉంచుదాం.
+
+\begin{lem}\ollabel{lem:halts-sat}
+  ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ ఆగితే,
+  $!T'(M,w)\land !E(M,w)$కు పరిమిత నమూనా ఉంటుంది.
+\end{lem}
+
+\begin{proof}
+  $\Struct{M'}$ను \olref[ver]{lem:halt-if-valid} నిరూపణలో ఉన్నట్లే
+  తీసుకుందాం; అయితే
+  \begin{align*}
+    \Domain{M'} & = \{0, \dots, n\},\\
+    \Assign{\prime}{M'}(x) & =
+    \begin{cases}
+      x + 1 &\text{$x < n$ అయితే}\\
+      n &\text{లేకపోతే,}
+    \end{cases} \\
+    \tuple{x,y} \in \Assign{<}{M'} &\text{ అయితే, అప్పుడే మాత్రమే $x < y$ లేదా $x = y = n$,}
+  \end{align*}
+  ఇక్కడ $n = \max(k,\len{w})$, ఇంకా ఇన్‌పుట్~$w$పై ప్రారంభించిన
+  $M$, $k$ దశల తరువాత ఆగి ఉండే అతి చిన్న సంఖ్య~$k$.
+  $\Sat{M'}{!T'(M,w)\land !E(M,w)}$ అని నిర్ధారించడాన్ని అభ్యాసంగా
+  వదిలేస్తాం.
+\end{proof}
+
+\begin{prob}
+  $\Sat{M'}{!T(M,w) \land E(M,w)}$ అని నిరూపించి
+  \olref[tur][und][tra]{lem:halts-sat} నిరూపణను పూర్తి చేయండి.
+\end{prob}
+
+\begin{lem}\ollabel{lem:sat-halts}
+  $!T'(M,w)\land !E(M,w)$కు పరిమిత నమూనా ఉంటే, ఇన్‌పుట్~$w$పై
+  ప్రారంభించిన $M$ ఆగుతుంది.
+\end{lem}
+
+\begin{proof}
+  పర్యవసానం నిజం కాకపోతే పరికల్పన కూడా నిజం కాదని చూపుదాం.
+  ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ ఆగదని అనుకుందాం.
+  $!T'(M,w)\land !E(M,w)$కు అసలు నమూనానే లేకపోతే, మన పని పూర్తయింది.
+  కాబట్టి $\Struct{M}$ అనేది $!T(M,w) \land !E(M, w)$కు ఒక నమూనా
+  అనుకుందాం. దాని వ్యక్తి క్షేత్రం పరిమితం కాదని చూపాలి.
+
+  \olref[ver]{lem:config}లో మాదిరిగానే, ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$,
+  $n$ దశల తరువాత ఆగకపోతే
+  $!T'(M,w) \Entails !C(M, w, n) \land !B(\num{n})$ అని నిరూపించవచ్చు.
+  ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ ఆగదు కనుక, అన్ని $n \in \Nat$లకు
+  $!T'(M,w) \Entails !C(M, w, n) \land !B(\num{n})$.
+  \olref[rep]{prop:mlessk} ప్రకారం, ప్రతి $k<n$కు
+  $!T'(M,w)\Entails \num{k}<\num{n}$ అని గమనించండి. అలాగే
+  $!B(\num{n})\Entails
+  \num{k}<\num{n}\lif\eq/[\num{k}][\num{n}]$. కాబట్టి ప్రతి $k<n$కు
+  $\Sat{M}{\eq/[\num{k}][\num{n}]}$; అంటే అనంతంగా ఉన్న
+  $\num{k}$ పదాలన్నీ $\Struct{M}$లో వేర్వేరు విలువలు కలిగి ఉండాలి. కానీ
+  దీనికి $\Domain{M}$ అనంతంగా ఉండాలి. అందువల్ల $\Struct{M}$ అనేది
+  $!T'(M,w)\land !E(M,w)$కు పరిమిత నమూనా కాలేదు.
+\end{proof}
+
+\begin{prob}
+  ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$, $n$ దశల తరువాత ఆగకపోతే,
+  $!T'(M,w)\Entails !B(\num{n})$ అని నిరూపించి
+  \olref[tur][und][tra]{lem:sat-halts} నిరూపణను పూర్తి చేయండి.
+\end{prob}
+
+\begin{thm}[ట్రాఖ్టెన్‌బ్రోట్ సిద్ధాంతం]
+  \ollabel{thm:trakhtenbrodt}
+  మొదటిస్థాయి విధేయ తర్కంలో ఇచ్చిన ఏ \tetoken{వాక్యానికైనా}{!!{sentence}} పరిమిత నమూనా ఉందో లేదో
+  (అంటే, అది పరిమితంగా సంతృప్తిపరచదగినదో కాదో) నిర్ణయించలేం.
+\end{thm}
+
+\begin{proof}
+  పరిమిత సంతృప్తిపరచదగినత సమస్యను నిర్ణయించే ట్యూరింగ్ యంత్రం~$F$ ఉందని
+  అనుకుందాం. అప్పుడు ఏ ట్యూరింగ్ యంత్రం~$M$, ఇన్‌పుట్~$w$ ఇచ్చినా,
+  $!T'(M,w)\land !E(M,w)$ అనే వాక్యాన్ని గణించి, దానికి పరిమిత నమూనా
+  ఉందో లేదో నిర్ణయించడానికి~$F$ను ఉపయోగించగలిగేవారం.
+  \cref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts} ప్రకారం,
+  ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ ఆగితే, అప్పుడే మాత్రమే దానికి పరిమిత
+  నమూనా ఉంటుంది. కాబట్టి నిలుపు సమస్యను పరిష్కరించడానికి $F$ను ఉపయోగించగలిగేవారం;
+  అది పరిష్కరించలేనిదని మనకు తెలుసు.
+\end{proof}
+
+\begin{cor}\ollabel{cor:fproof-incomp}%
+  \emph{పరిమిత} చెల్లుబాటుతనానికి నిర్దుష్టమైనదీ సంపూర్ణమైనదీ
+  అయిన \tetoken{వ్యుత్పత్తి}{!!{derivation}} వ్యవస్థ ఉండదు; అంటే, ప్రతి పరిమిత \tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$లో
+  $\Sat{M}{!B}$ అయితే, అప్పుడే మాత్రమే $\Proves !B$ అయ్యే
+  \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} వ్యవస్థ ఉండదు.
+\end{cor}
+
+\begin{proof}
+  అభ్యాసం.
+\end{proof}
+
+\begin{prob}
+  \olref[tur][und][tra]{cor:fproof-incomp}ను నిరూపించండి. ప్రతి పరిమిత
+  \tetoken{నిర్మాణంలో}{!!{structure}} $!B$ సంతృప్తి చెందితే, అప్పుడే మాత్రమే $\lnot !B$
+  పరిమితంగా సంతృప్తిపరచదగినది కాదని గమనించండి. పరిమిత
+  సంతృప్తిపరచదగినత \olref[tur][und][uns]{thm:valid-ce}లోని అర్థంలో ఎందుకు
+  అర్ధ-నిర్ణయించదగినదో వివరించండి. పరిమిత చెల్లుబాటుతనానికి
+  \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} వ్యవస్థ ఉంటే, పరిమిత సంతృప్తిపరచదగినత నిర్ణయించదగినది
+  అయ్యేదని వాదించడానికి దీన్ని ఉపయోగించండి.
+\end{prob}
+
+\end{document}

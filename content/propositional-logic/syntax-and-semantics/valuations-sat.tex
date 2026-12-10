@@ -1,0 +1,202 @@
+% Part: propositional-logic
+% Chapter: syntax-and-semantics
+% Section: valuations-sat
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{pl}{syn}{val}
+
+\olsection{\usetoken{P}{valuation} మరియు సంతృప్తి}
+
+\begin{defn}[\tetoken{సత్యమూల్య కేటాయింపులు}{!!^{valuation}s}]
+“సత్యం,” “అసత్యం” అనే రెండు సత్యమూల్యాల సమితి
+$\{\True, \False\}$ అనుకుందాం. $\Lang{L_0}$కు ఒక
+\emph{\tetoken{సత్యమూల్య కేటాయింపు}{!!{valuation}}} అంటే భాషలోని \tetoken{ప్రతిజ్ఞావాక్య చరాలకు}{!!{propositional variable}s}
+$\True$ లేదా $\False$ను కేటాయించే ప్రమేయం~$\pAssign{v}$; అంటే
+$\pAssign{v} \colon \PVar \to \{\True, \False \}$.
+\end{defn}
+
+\begin{defn}
+  ఒక \tetoken{సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$ ఇచ్చినప్పుడు, మూల్యాంకన ప్రమేయం
+  $\pValue{v} \colon \Frm[L_0] \to \{\True, \False \}$ను కింది
+  విధంగా ఆగమనాత్మకంగా నిర్వచిస్తాం:
+  \begin{align*}
+    \iftag{prvFalse}{\pValue{v}(\lfalse) & = \False; \\}{}
+    \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
+    \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
+    \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
+        \True & \text{ఒకవేళ } \pValue{v}(!A) = \False;\\
+        \False & \text{లేకపోతే.}
+      \end{cases} \\ }{}
+    \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
+        \True &
+        \text{ఒకవేళ $\pValue{v}(!A) = \True$ మరియు $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{ఒకవేళ $\pValue{v}(!A) = \False$ లేదా $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvOr}{\pValue{v}(!A \lor !B) & = \begin{cases}
+        \True &
+        \text{ఒకవేళ $\pValue{v}(!A) = \True$ లేదా $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{ఒకవేళ $\pValue{v}(!A) = \False$ మరియు $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIf}{\pValue{v}(!A \lif !B) & = \begin{cases}
+        \True &
+        \text{ఒకవేళ $\pValue{v}(!A) = \False$ లేదా $\pValue{v}(!B) = \True$;}\\
+        \False &
+        \text{ఒకవేళ $\pValue{v}(!A) = \True$ మరియు $\pValue{v}(!B) = \False$}.
+      \end{cases}\\}{}
+    \iftag{prvIff}{\pValue{v}(!A \liff !B) & = \begin{cases}
+        \True &
+        \text{ఒకవేళ $\pValue{v}(!A) = \pValue{v}(!B)$;}\\
+        \False &
+        \text{ఒకవేళ $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
+      \end{cases}}{}
+\end{align*}
+\end{defn}
+
+\begin{explain}
+ఈ నియమాలకు కింది సత్యతా పట్టికలు సరిపోతాయి:
+\begin{center}
+\iftag{prvNot}{
+  \begin{tabular}{|c||c|} \hline
+    $!A$ & $ \lnot !A$ \\
+    \hline \hline
+    $\True$ & $\False$ \\
+    $\False$ & $\True$ \\
+    \hline
+  \end{tabular}
+}{}
+\iftag{prvAnd}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \land !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\False$ \\
+    $\False$ & $\True$ & $\False$ \\
+    $\False$ & $\False$ & $\False$ \\
+    \hline
+  \end{tabular}
+}{}
+\iftag{prvOr}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \lor !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\True$ \\
+    $\False$ & $\True$ & $\True$ \\
+    $\False$ & $\False$ & $\False$ \\
+    \hline
+  \end{tabular}
+}{}%
+\iftag{notprvNot,notprvAnd,notprvOr,notprvIf}{}{\\[1em]}
+\iftag{prvIf}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \lif !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\False$ \\
+    $\False$ & $\True$ & $\True$ \\
+    $\False$ & $\False$ & $\True$ \\
+    \hline
+  \end{tabular}
+}{}
+\iftag{prvIff}{
+  \begin{tabular}{|cc||c|} \hline
+    $!A$ & $!B$ & $!A \liff !B$ \\
+    \hline \hline
+    $\True$ & $\True$ & $\True$ \\
+    $\True$ & $\False$ & $\False$ \\
+    $\False$ & $\True$ & $\False$ \\
+    $\False$ & $\False$ & $\True$ \\
+    \hline
+  \end{tabular}
+}{}
+\end{center}
+\end{explain}
+
+\begin{prob}
+$\Lang{L_0}$కు $\diamondsuit$ అనే త్రిస్థాన సంయోజకాన్ని చేర్చడాన్ని
+పరిశీలించండి. దాని మూల్యాంకనాన్ని ఇలా నిర్వచిద్దాం:
+\begin{gather*}
+  \pValue{v}(\diamondsuit( !A , !B , !C ) ) = \begin{cases}
+    \pValue{v}( !B ) &
+    \text{ఒకవేళ $\pValue{v}(!A) = \True$;}\\
+    \pValue{v}( !C ) &
+    \text{ఒకవేళ $\pValue{v}(!A) = \False $}.
+  \end{cases}
+\end{gather*}
+ఈ సంయోజకానికి సత్యతా పట్టికను రాయండి.
+\end{prob}
+
+\begin{thm}[స్థానిక నిర్ణయితత్వం]
+\ollabel{thm:LocalDetermination} $\pAssign{v_1}$, $\pAssign{v_2}$ అనే
+\tetoken{సత్యమూల్య కేటాయింపులు}{!!{valuation}s}, $!A$లో సంభవించే \tetoken{ప్రతిజ్ఞావాక్య చరాలపై}{!!{propositional
+variable}s}
+ఏకీభవిస్తాయని అనుకుందాం; అంటే, ఆ నిర్దిష్ట
+\tetoken{సూత్రం}{!!{formula}}~$!A$లో $\Obj p_n$ సంభవించినప్పుడల్లా
+$\pAssign{v_1}(\Obj p_n) = \pAssign{v_2}(\Obj p_n)$. అప్పుడు
+$\pValue{v_1}$, $\pValue{v_2}$లు $!A$పై కూడా ఏకీభవిస్తాయి; అంటే
+$\pValue{v_1}(!A) = \pValue{v_2}(!A)$.
+\end{thm}
+
+\begin{proof}
+$!A$పై ఆగమనం ద్వారా.
+\end{proof}
+
+\begin{defn}[సంతృప్తి]
+\ollabel{defn:satisfaction} \emph{ఒక \tetoken{సూత్రం}{!!a{formula}}~$!A$ను
+  \tetoken{ఒక సత్యమూల్య కేటాయింపు}{!!a{valuation}}~$\pAssign{v}$ సంతృప్తిపరచడం} అనే భావన
+  $\pSat{v}{!A}$ను ఆగమనం ద్వారా ఇలా నిర్వచించవచ్చు.
+  (“$\pSat{v}{!A}$ కాదు” అని సూచించడానికి $\pSat/{v}{!A}$ అని
+  రాస్తాం.)
+\begin{enumerate}
+\tagitem{prvFalse}{%
+  \indcase{!A}{\lfalse}{$\pSat/{v}{\indfrm}$.}}{}
+
+\tagitem{prvTrue}{%
+  \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$.}}{}
+
+\item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+  $\pAssign{v}(\Obj p_i) = \True$ కావడం.}
+
+\tagitem{prvNot}{%
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat/{v}{!B}$ కావడం.}}{}
+
+\tagitem{prvAnd}{%
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat{v}{!B}$ మరియు $\pSat{v}{!C}$ కావడం.}}{}
+
+\tagitem{prvOr}{%
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat{v}{!B}$ లేదా $\pSat{v}{!C}$ (లేదా రెండూ) కావడం.}}{}
+
+\tagitem{prvIf}{%
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat/{v}{!B}$ లేదా $\pSat{v}{!C}$ (లేదా రెండూ) కావడం.}}{}
+
+\tagitem{prvIff}{%
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+    $\pSat{v}{!B}$, $\pSat{v}{!C}$ రెండూ వర్తించడం లేదా
+    $\pSat{v}{!B}$, $\pSat{v}{!C}$ రెండూ వర్తించకపోవడం.}}{}
+\end{enumerate}
+$\Gamma$ ఒక \tetoken{సూత్రాల}{!!{formula}s} సమితి అయితే, $\pSat{v}{\Gamma}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు
+ప్రతి~$!A \in \Gamma$కు $\pSat{v}{!A}$ కావడం.
+\end{defn}
+
+\begin{prop}\ollabel{prop:sat-value}
+  $\pSat{v}{!A}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు $\pValue{v}(!A) = \True$ కావడం.
+\end{prop}
+
+\begin{proof}
+  $!A$పై ఆగమనం ద్వారా.
+\end{proof}
+
+\begin{prob}
+  \olref[pl][syn][val]{prop:sat-value}ను నిరూపించండి.
+\end{prob}
+
+\end{document}

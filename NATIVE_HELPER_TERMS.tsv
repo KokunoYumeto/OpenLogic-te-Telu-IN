@@ -1,0 +1,12 @@
+english	translation	forms	token	set_in	uses	decision
+Stages-are-key	దశలు పునాది	"{""macro_body"": ""\\emph{దశలు పునాది}""}"	\stageshier	open-logic-native-helpers.sty	6	NATIVE_HELPERS.json:stageshier; new_editorial_rendering
+Stages-are-ordered	దశలు క్రమబద్ధంగా ఉంటాయి	"{""macro_body"": ""\\emph{దశలు క్రమబద్ధంగా ఉంటాయి}""}"	\stagesord	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:stagesord; new_editorial_rendering
+Stages-accumulate	దశలలో సేకరణ జరుగుతుంది	"{""macro_body"": ""\\emph{దశలలో సేకరణ జరుగుతుంది}""}"	\stagesacc	open-logic-native-helpers.sty	7	NATIVE_HELPERS.json:stagesacc; new_editorial_rendering
+Stages-keep-going	దశలు కొనసాగుతాయి	"{""macro_body"": ""\\emph{దశలు కొనసాగుతాయి}""}"	\stagessucc	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagessucc; new_editorial_rendering
+Stages-hit-infinity	దశలు అనంతత్వాన్ని చేరుతాయి	"{""macro_body"": ""\\emph{దశలు అనంతత్వాన్ని చేరుతాయి}""}"	\stagesinf	open-logic-native-helpers.sty	5	NATIVE_HELPERS.json:stagesinf; new_editorial_rendering
+Limitation-of-size	పరిమాణ పరిమితి	"{""macro_body"": ""\\emph{పరిమాణ పరిమితి}""}"	\limofsize	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:limofsize; exact_native_section_title
+Stages-are-inexhaustible	దశలు తరగనివి	"{""macro_body"": ""\\emph{దశలు తరగనివి}""}"	\stagesinex	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:stagesinex; new_editorial_rendering
+Stages-are-super-cofinal	సమితితో సూచికీకరించిన ప్రతి దశల కుటుంబం తరువాత ఒక దశ ఉంటుంది	"{""macro_body"": ""\\emph{సమితితో సూచికీకరించిన ప్రతి దశల కుటుంబం తరువాత ఒక దశ ఉంటుంది}""}"	\stagescofin	open-logic-native-helpers.sty	1	NATIVE_HELPERS.json:stagescofin; new_editorial_rendering
+is atomic	$#3$ పరమాణువు: 	"{""macro_body"": ""$#3$ పరమాణువు: ""}"	\indcase*	open-logic-native-helpers.sty	2	NATIVE_HELPERS.json:indcase*; exact_source_phrase_parameterized
+exercise.	సమస్య.	"{""macro_body"": ""సమస్య.""}"	\indcase!	open-logic-native-helpers.sty	3	NATIVE_HELPERS.json:indcase!; native_reference_name_with_punctuation
+equation	సమీకరణం	"{""singular"": ""సమీకరణం"", ""plural"": ""సమీకరణాలు"", ""capital_singular"": ""సమీకరణం"", ""capital_plural"": ""సమీకరణాలు""}"	\equation	open-logic-reference-ui.sty	7	NATIVE_HELPERS.json:equation; preserved_active_definition

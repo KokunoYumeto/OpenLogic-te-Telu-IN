@@ -1,0 +1,246 @@
+{
+  "language": "te",
+  "bindings": [
+    {
+      "helper": "stageshier",
+      "english": "Stages-are-key",
+      "translation": "దశలు పునాది",
+      "macro_body": "\\emph{దశలు పునాది}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "f0ed846a7001e101b8e2045ce4619e72c63c32a971f0dd59526cfa929be9e9d6",
+        "line": 13,
+        "excerpt": "\\item[] \\stageshier. ప్రతి సమితీ ఏదో ఒక దశలో ఏర్పడుతుంది.\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "2b280e2442cae1ebb02c892b9dd62fd94bbccba3d1a69cfc84c6468edb975814"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); foundational role in the displayed account of set formation",
+        "native_label": "దశలు పునాది"
+      },
+      "mapping": "The same \\stageshier control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesord",
+      "english": "Stages-are-ordered",
+      "translation": "దశలు క్రమబద్ధంగా ఉంటాయి",
+      "macro_body": "\\emph{దశలు క్రమబద్ధంగా ఉంటాయి}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "f0ed846a7001e101b8e2045ce4619e72c63c32a971f0dd59526cfa929be9e9d6",
+        "line": 14,
+        "excerpt": "\\item[] \\stagesord. దశలు ఒక క్రమంలో ఉంటాయి. కొన్ని దశలు మరికొన్ని దశలకు \\emph{ముందు}\nఉంటాయి.\\footnote{దశలు \\emph{సుక్రమితంగా} ఉన్నాయని\nప్రత్యేకంగా ప్రస్తావించకుండానే అనుకుంటాం.\nదీని అర్థాన్ని \\olref[ordinals][]{chap}లో\nవివరిస్తాం. ఇది ముఖ్యమైన\nఊహ. నిజానికి \\citet{Scott1974}\nకనిపెట్టిన తెలివైన పద్ధతితో\nఈ ఊహను ముందుగా \\emph{చేయకుండానే} పని మొదలుపెట్టి, తరువాత\nదాన్ని \\emph{నిరూపించవచ్చు}.\n(ప్రారంభ దశ ఉందని ఎందుకు\nభావించాలో కూడా దీని ద్వారా\nతెలుస్తుంది.) ఇక్కడ ఆ వివరాల్లోకి\nవెళ్లలేం. మరింత తెలుసుకోవడానికి\n\\citet{ButtonLT1} చూడండి.} \n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "2b280e2442cae1ebb02c892b9dd62fd94bbccba3d1a69cfc84c6468edb975814"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); ordered, with the displayed before/after relation",
+        "native_label": "దశలు క్రమబద్ధంగా ఉంటాయి"
+      },
+      "mapping": "The same \\stagesord control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesacc",
+      "english": "Stages-accumulate",
+      "translation": "దశలలో సేకరణ జరుగుతుంది",
+      "macro_body": "\\emph{దశలలో సేకరణ జరుగుతుంది}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/story.tex",
+        "sha256": "f0ed846a7001e101b8e2045ce4619e72c63c32a971f0dd59526cfa929be9e9d6",
+        "line": 28,
+        "excerpt": "\\item[] \\stagesacc. ఏ దశ $S$కైనా, $S$ దశకు\n\\emph{ముందు} ఏర్పడిన ఏ\nసమితులను తీసుకున్నా,\nసరిగ్గా ఆ సమితులే\nమూలకాలుగా గల ఒక సమితి\n$S$ దశలో ఏర్పడుతుంది.\n$S$ దశలో మరేదీ ఏర్పడదు.\n",
+        "origin": "translation/content/set-theory/z/story.tex",
+        "origin_sha256": "2b280e2442cae1ebb02c892b9dd62fd94bbccba3d1a69cfc84c6468edb975814"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); accumulation of the displayed collections of earlier sets",
+        "native_label": "దశలలో సేకరణ జరుగుతుంది"
+      },
+      "mapping": "The same \\stagesacc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagessucc",
+      "english": "Stages-keep-going",
+      "translation": "దశలు కొనసాగుతాయి",
+      "macro_body": "\\emph{దశలు కొనసాగుతాయి}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/pairs.tex",
+        "sha256": "066454b94e218434d033fd7e21c178d687af790735770684b81e3913cab3c128",
+        "line": 41,
+        "excerpt": "\\item[] \\stagessucc. చివరి దశ లేదు.\n",
+        "origin": "translation/content/set-theory/z/pairs.tex",
+        "origin_sha256": "581a316ee7b31127fc761de6e44bc7a34d595ec73f59496ae71c938fd9850c0a"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); continuation, expressed by the source as absence of a last stage",
+        "native_label": "దశలు కొనసాగుతాయి"
+      },
+      "mapping": "The same \\stagessucc control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinf",
+      "english": "Stages-hit-infinity",
+      "translation": "దశలు అనంతత్వాన్ని చేరుతాయి",
+      "macro_body": "\\emph{దశలు అనంతత్వాన్ని చేరుతాయి}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/z/infinity-again.tex",
+        "sha256": "e33c77724614f1fc219a680a33d4cbf26e8b91bf9b792a345731267bb120b756",
+        "line": 184,
+        "excerpt": "\\item[] \\stagesinf. ఒక అనంత దశ ఉంది. అంటే, (a) మొదటి దశ కాని, (b) తనకు ముందు కొన్ని దశలున్న, కానీ (c) దానికి వెంటనే ముందుండే దశ ఏదీ లేని ఒక దశ ఉంది.\n",
+        "origin": "translation/content/set-theory/z/infinity-again.tex",
+        "origin_sha256": "5dda82ad15d4851e61803932ebeccff8406624cecb38c6b221369aa28890a1e8"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); reaching infinity, with the displayed definition of an infinite stage",
+        "native_label": "దశలు అనంతత్వాన్ని చేరుతాయి"
+      },
+      "mapping": "The same \\stagesinf control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "limofsize",
+      "english": "Limitation-of-size",
+      "translation": "పరిమాణ పరిమితి",
+      "macro_body": "\\emph{పరిమాణ పరిమితి}",
+      "status": "exact_native_section_title",
+      "source": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "edd4c816426787c9e69478d9d18f4525521a47d866e78a1049346b6dd4ddf729",
+        "line": 6,
+        "excerpt": "\\olsection{పరిమాణ పరిమితి}",
+        "origin": "translation/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "da97b1677eb8ead2fd95ac4f2e36f27575c02188e17ef59c7fa82674e3c6ebba"
+      },
+      "definition": {
+        "path": "content/set-theory/replacement/limofsize.tex",
+        "sha256": "edd4c816426787c9e69478d9d18f4525521a47d866e78a1049346b6dd4ddf729",
+        "line": 6,
+        "excerpt": "\\olsection{పరిమాణ పరిమితి}",
+        "origin": "translation/content/set-theory/replacement/limofsize.tex",
+        "origin_sha256": "da97b1677eb8ead2fd95ac4f2e36f27575c02188e17ef59c7fa82674e3c6ebba"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "size; limitation; exact native section heading",
+        "native_label": "పరిమాణ పరిమితి"
+      },
+      "mapping": "The same \\limofsize control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagesinex",
+      "english": "Stages-are-inexhaustible",
+      "translation": "దశలు తరగనివి",
+      "macro_body": "\\emph{దశలు తరగనివి}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "b914d87d5607e7f7f1f604a1a08da42e820068cf0d68f734c3b9501ba3e426b8",
+        "line": 22,
+        "excerpt": "\\item[] \\stagesinex. దశల సంఖ్య సంపూర్ణంగా అనంతం. స్థాయిక్రమం సాధ్యమైనంత ఎత్తుగా ఉంటుంది.\n",
+        "origin": "translation/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "2a457cc5692822c139e73dd7ca9e7f599017410306ab761716beccbcc72392e0"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); inexhaustibility, retaining the source statement about absolute infinity",
+        "native_label": "దశలు తరగనివి"
+      },
+      "mapping": "The same \\stagesinex control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "stagescofin",
+      "english": "Stages-are-super-cofinal",
+      "translation": "సమితితో సూచికీకరించిన ప్రతి దశల కుటుంబం తరువాత ఒక దశ ఉంటుంది",
+      "macro_body": "\\emph{సమితితో సూచికీకరించిన ప్రతి దశల కుటుంబం తరువాత ఒక దశ ఉంటుంది}",
+      "status": "new_editorial_rendering",
+      "source": null,
+      "definition": {
+        "path": "content/set-theory/replacement/absinf.tex",
+        "sha256": "b914d87d5607e7f7f1f604a1a08da42e820068cf0d68f734c3b9501ba3e426b8",
+        "line": 50,
+        "excerpt": "\\item[] \\stagescofin. $A$ సమితి అయి, ప్రతి $x \\in A$కు $\\tau(x)$ ఒక దశ అయితే, ఒక దశ ఉంటుంది. ప్రతి $x \\in A$కూ ఆ ఒక్క దశ $\\tau(x)$ తరువాత వస్తుంది.\n",
+        "origin": "translation/content/set-theory/replacement/absinf.tex",
+        "origin_sha256": "2a457cc5692822c139e73dd7ca9e7f599017410306ab761716beccbcc72392e0"
+      },
+      "components": {
+        "stage_noun": "దశ",
+        "source_phrase_components": "stage(s); beyond every family of stages indexed by a set, retaining the exact displayed A/tau(x) statement",
+        "native_label": "సమితితో సూచికీకరించిన ప్రతి దశల కుటుంబం తరువాత ఒక దశ ఉంటుంది"
+      },
+      "mapping": "The same \\stagescofin control sequence at every existing call site; the displayed definition, arguments and mathematical content retain their exact bytes."
+    },
+    {
+      "helper": "indcase*",
+      "english": "is atomic",
+      "translation": "$#3$ పరమాణువు: ",
+      "status": "exact_source_phrase_parameterized",
+      "source": {
+        "path": "content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+        "sha256": "978a7b5414648af61c9dda173e47cd56c7563a1e5c440cbf83becab911cada79",
+        "line": 18,
+        "excerpt": "\\indcase*{!A}{$!A$ పరమాణువు}",
+        "origin": "translation/content/first-order-logic/syntax-and-semantics/free-vars-sentences.tex",
+        "origin_sha256": "40c9b87477f1a77d5ded0a451b4dc889662ee4c6928103bbf4ff39fc4f1fea1b"
+      },
+      "components": "The one exact !A occurrence in the supplied unused atomic-case argument maps to #3. All other phrase characters are retained; colon and space match the inherited interface."
+    },
+    {
+      "helper": "indcase!",
+      "english": "exercise.",
+      "translation": "సమస్య.",
+      "status": "native_reference_name_with_punctuation",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "48766cb70cb1894d99d5e567052e1fcd2bb3157d04e882ac5b9a891e88a648a5",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact native lowercase prob reference name సమస్య plus punctuation .. The original #2 boolean selects it and #5 remains the ordinary body."
+    },
+    {
+      "helper": "equation",
+      "english": "equation",
+      "translation": "సమీకరణం",
+      "forms": {
+        "singular": "సమీకరణం",
+        "plural": "సమీకరణాలు",
+        "capital_singular": "సమీకరణం",
+        "capital_plural": "సమీకరణాలు"
+      },
+      "status": "preserved_active_definition",
+      "source": {
+        "path": "open-logic-reference-ui.sty",
+        "sha256": "48766cb70cb1894d99d5e567052e1fcd2bb3157d04e882ac5b9a891e88a648a5",
+        "line": 1,
+        "excerpt": "",
+        "origin": "new",
+        "origin_sha256": null
+      },
+      "components": "Exact existing native singular/plural declarations, both reference interfaces.",
+      "mapping": "Only cleveref equation name strings change. Existing equation labels, equation counter values and reference targets retain their exact bytes."
+    }
+  ],
+  "indcase_signature": "s t{!} m m +m",
+  "content_files": 722,
+  "content_hash_mapping_identity": true,
+  "content_manifest_sha256": "d2fc49f6109c3febc665618d5d1f7d5f2543198afafc1587b1bbbce8a4d02f3f",
+  "scope": "Configuration-only bindings. Native labels are preserved where supplied. Newly authored labels are identified individually and map to the exact same displayed source principle and macro. No assertion about a different theorem or about unexecuted native rendering is made.",
+  "validation": "Pending native fixture execution; this report records construction and exact source evidence."
+}

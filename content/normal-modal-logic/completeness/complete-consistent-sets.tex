@@ -1,0 +1,147 @@
+% Part: normal-modal-logic
+% Chapter: completeness
+% Section: complete-consistent-sets
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{nml}{com}{ccs}
+
+\olsection{సంపూర్ణ $\Sigma$-అవిరుద్ధ సమితులు}
+
+$\Sigma$ మోడల్ \tetoken{సూత్రాల}{!!{formula}s} సమితి అనుకుందాం. ఆ సూత్రాలను
+నార్మల్ మోడల్ తర్కపు స్వీకృతాలుగా లేదా దాన్ని నిర్వచించే సూత్రాలుగా భావించండి.
+సమితి~$\Gamma$ $\Sigma$-అవిరుద్ధం కావడం
+$\Gamma \Proves/[\Sigma] \lfalse$ కావడానికి తుల్యం. అంటే, ప్రతి $!A_i \in \Gamma$ అయ్యే
+$!A_1 \lif (!A_2 \lif \cdots (!A_n \lif
+\lfalse)\dots)$కు $\Sigma$ నుంచి
+\tetoken{వ్యుత్పత్తి}{!!{derivation}} లేకపోవడం. ప్రతి లోకాన్ని
+ఒక ప్రత్యేక $\Sigma$-అవిరుద్ధ సమితిగా తీసుకునే ``కానానికల్''
+నమూనాను నిర్మిస్తాం. ఆ సమితి కేవలం $\Sigma$-అవిరుద్ధమేగాక,
+ప్రతి మోడల్ \tetoken{సూత్రపు}{!!{formula}} సత్యమూల్యాన్నీ
+నిర్ణయిస్తుంది. ఈ అర్థంలో అది గరిష్ఠ అవిరుద్ధ సమితి. ప్రతి $!A$కు
+$!A \in \Gamma$ లేదా $\lnot !A \in \Gamma$:
+
+\begin{defn}
+  సమితి~$\Gamma$ అనేది $\Sigma$-అవిరుద్ధమై, ప్రతి~$!A$కు
+$!A \in \Gamma$ లేదా $\lnot !A \in \Gamma$ అయినప్పుడు, అప్పుడే మాత్రమే
+  దాన్ని \emph{సంపూర్ణ $\Sigma$-అవిరుద్ధ} సమితి అంటాం.
+\end{defn}
+
+సంపూర్ణ $\Sigma$-అవిరుద్ధ సమితి~$\Gamma$కు ఉపయోగపడే ధర్మాలు
+అనేకం. మొదటగా అది నిగమనపరంగా సంవృతం. అంటే $\Gamma
+\Proves[\Sigma] !A$ అయితే $!A \in \Gamma$. ముఖ్యంగా,
+\tetoken{ఒక సూత్రం}{!!a{formula}}~$!A \in \Sigma$
+అయితే దాని ప్రతి నిదర్శనమూ $\in \Gamma$ అవుతుందన్నమాట.
+ఒక సూత్రం $\Gamma$లో ఉండే షరతులు ప్రతిజ్ఞావాక్య సంయోజకాల
+సత్య షరతులకు అనురూపంగా ఉంటాయి. ``కానానికల్ నమూనా''ను నిర్వచించేటప్పుడు
+ఇది ముఖ్యమవుతుంది.
+
+\begin{prop}\ollabel{prop:ccs-properties}
+  $\Gamma$ సంపూర్ణ $\Sigma$-అవిరుద్ధ సమితి అనుకుందాం. అప్పుడు:
+  \begin{enumerate}
+  \item \ollabel{prop:ccs-closed}%
+    $\Gamma$,~$\Sigma$లో నిగమనపరంగా సంవృతం.
+  \item \ollabel{prop:ccs-sigma}%
+    $\Sigma \subseteq \Gamma$.
+  \tagitem{prvFalse}{\ollabel{prop:ccs-lfalse}%
+    $\lfalse \notin \Gamma$}{}
+  \tagitem{prvTrue}{\ollabel{prop:ccs-ltrue}%
+    $\ltrue \in \Gamma$}{}
+  \item \ollabel{prop:ccs-lnot}%
+    $\lnot!A \in \Gamma$ అనేది కింది వాక్యానికి తుల్యం: $!A \notin
+    \Gamma$.
+  \tagitem{prvAnd}{\ollabel{prop:ccs-land}%
+    $!A \land !B \in \Gamma$ అనేది కింది షరతుకు తుల్యం: $!A \in \Gamma$
+    మరియు $!B \in \Gamma$}{}
+  \tagitem{prvOr}{\ollabel{prop:ccs-lor}%
+    $!A \lor !B \in \Gamma$ అనేది కింది షరతుకు తుల్యం: $!A \in \Gamma$
+    లేదా $!B \in \Gamma$}{}
+  \tagitem{prvIf}{\ollabel{prop:ccs-lif}%
+    $!A \lif !B \in \Gamma$ అనేది కింది షరతుకు తుల్యం: $!A \notin \Gamma$
+    లేదా $!B \in \Gamma$}{}
+  \tagitem{prvIff}{\ollabel{prop:ccs-liff}%
+    $!A \liff !B \in \Gamma$ అనేది కింది షరతుకు తుల్యం: $!A \in \Gamma$
+    మరియు $!B \in \Gamma$ రెండూ, లేదా $!A \notin \Gamma$ మరియు
+    $!B \notin \Gamma$ రెండూ}{}
+  \end{enumerate}
+\end{prop}
+
+\begin{proof}
+  \begin{enumerate}
+  \item $\Gamma \Proves[\Sigma] !A$ అయినా $!A \notin
+    \Gamma$ అనుకుందాం. $\Gamma$ సంపూర్ణ $\Sigma$-అవిరుద్ధం
+    కనుక $\lnot!A \in \Gamma$. అప్పుడు $\Gamma$ విరుద్ధమవుతుంది;
+    ఎందుకంటే $!A, \lnot !A \Proves[\Sigma] \lfalse$.
+
+  \item $!A \in \Sigma$ అయితే $\Gamma \Proves[\Sigma] !A$;
+    నిగమన సంవృతత వల్ల, అంటే \olref{prop:ccs-closed} అంశం వల్ల,
+    $!A \in \Gamma$.
+
+  \tagitem{prvFalse}{$\lfalse \in \Gamma$ అయితే $\Gamma
+    \Proves[\Sigma] \lfalse$; కాబట్టి $\Gamma$
+    $\Sigma$-విరుద్ధమవుతుంది.}{}
+
+  \tagitem{prvTrue}{$\Gamma \Proves[\Sigma] \ltrue$ కనుక
+    నిగమన సంవృతత, అంటే \olref{prop:ccs-closed} అంశం వల్ల,
+    $\ltrue \in \Gamma$.}{}
+
+\item $\lnot!A \in \Gamma$ అయితే, అవైరుధ్యం వల్ల $!A \notin
+    \Gamma$; అలాగే $!A \notin \Gamma$ అయితే, $\Gamma$
+    సంపూర్ణ $\Sigma$-అవిరుద్ధం కనుక $\lnot!A \in \Gamma$.
+
+  \tagitem{prvAnd}{\iftag{probAnd}{అభ్యాసం.}{
+      $!A \land !B \in \Gamma$ అనుకుందాం. $(!A \land !B) \lif !A$
+      సర్వసత్య నిదర్శనం కనుక నిగమన సంవృతత, అంటే
+      \olref{prop:ccs-closed} వల్ల $!A \in \Gamma$. అలాగే
+      $!B \in \Gamma$. మరోవైపు $!A \in \Gamma$, $!B \in
+      \Gamma$ రెండూ అనుకుందాం. $!A \lif (!B \lif (!A \land !B))$
+      సర్వసత్య నిదర్శనం కనుక నిగమన సంవృతతతో
+      $(!A \land !B) \in \Gamma$.}}{}
+
+  \tagitem{prvOr}{\iftag{probOr}{అభ్యాసం.}{
+      $!A \lor !B \in \Gamma$ కాగా $!A \notin \Gamma$,
+      $!B \notin \Gamma$ అనుకుందాం. $\Gamma$ సంపూర్ణ
+      $\Sigma$-అవిరుద్ధం కనుక $\lnot!A \in \Gamma$ మరియు
+      $\lnot !B \in \Gamma$. $\lnot !A \lif (\lnot !B \lif
+      \lnot (!A \lor !B))$ సర్వసత్య నిదర్శనం కనుక
+      $\lnot(!A \lor !B) \in \Gamma$. అప్పుడు $\Gamma$
+      $\Sigma$-విరుద్ధమవుతుంది---ఇది విరోధం.}}{}
+
+  \tagitem{prvIf}{\iftag{probIf}{అభ్యాసం.}{
+      $!A \lif !B \in \Gamma$, $!A \in \Gamma$ అనుకుందాం;
+      అప్పుడు $\Gamma \Proves[\Sigma] !B$, కనుక నిగమన సంవృతత
+      వల్ల $!B \in \Gamma$. విలోమ దిశకు, $!A \lif !B \notin
+      \Gamma$ అయితే $\Gamma$ సంపూర్ణ $\Sigma$-అవిరుద్ధం కనుక
+      $\lnot (!A \lif !B) \in \Gamma$. $\lnot(!A \lif !B) \lif !A$
+      సర్వసత్య నిదర్శనం కనుక నిగమన సంవృతత వల్ల $!A \in
+      \Gamma$. అలాగే $\lnot(!A \lif !B) \lif \lnot !B$
+      సర్వసత్య నిదర్శనం కనుక $\lnot !B \in \Gamma$.
+      $\Gamma$ $\Sigma$-అవిరుద్ధం కనుక $!B \notin \Gamma$.}}{}
+
+  \tagitem{prvIff}{\iftag{probIff}{అభ్యాసం.}{
+      $!A \liff !B \in \Gamma$ అనుకుందాం. $!A \in \Gamma$
+      అయితే $!B \in \Gamma$; ఎందుకంటే $(!A \liff !B) \lif
+      (!A \lif !B)$ సర్వసత్య నిదర్శనం. అలాగే $!B \in
+      \Gamma$ అయితే $!A \in \Gamma$. కనుక $!A \in \Gamma$,
+      $!B \in \Gamma$ రెండూ జరుగుతాయి, లేదా $!A \in \Gamma$ గానీ
+      $!B \in \Gamma$ గానీ జరగదు.
+
+      విలోమ దిశకు, $!A \lif !B \notin \Gamma$ అనుకుందాం.
+      $\Gamma$ సంపూర్ణ $\Sigma$-అవిరుద్ధం కనుక
+      $\lnot (!A \liff !B) \in \Gamma$. $\lnot(!A \liff !B) \lif
+      (!A \lif \lnot !B)$ సర్వసత్య నిదర్శనం కనుక $!A \in
+      \Gamma$ అయితే $\lnot !B \in \Gamma$; $\Gamma$
+      $\Sigma$-అవిరుద్ధం కనుక $!B \notin \Gamma$. అలాగే
+      $!B \in \Gamma$ అయితే $!A \notin \Gamma$.
+      కనుక $!A \in \Gamma$, $!B \in \Gamma$ రెండూ ఒకేసారి ఉండవు.
+      $!A \notin \Gamma$, $!B \notin \Gamma$ కూడా రెండూ ఒకేసారి ఉండవు.}}{}
+  \end{enumerate}
+\end{proof}
+
+\begin{probtag}{probAnd,probOr,probIf,probIff}
+  \olref[nml][com][ccs]{prop:ccs-properties} నిరూపణను పూర్తిచేయండి.
+\end{probtag}
+
+\end{document}

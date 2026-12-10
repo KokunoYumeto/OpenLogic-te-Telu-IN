@@ -1,0 +1,85 @@
+{
+  "schema": "olp-readme-migration/1",
+  "language": "te",
+  "identity": "GPT-6 Astra, ChatGPT Pro mode, OLP_WHOLE_FINISH",
+  "guide_source": "CONTRIBUTING.md",
+  "guide_sha256": "1f5d5bd2954376f9b5ce19f32ea5bd34de48586c29de6e5e13a7aca734a91989",
+  "primary_original_name": "README.md",
+  "originals": [
+    {
+      "old_path": "README-RECONSTRUCTION.md",
+      "path": "edition/README-RECONSTRUCTION.original.md",
+      "sha256": "1ad1e86a11407fc226f2abcfa190a20cdcfaff8d3621701e18f42f2c58aaeeab",
+      "bytes": 7440,
+      "exact_original_move": true
+    },
+    {
+      "old_path": "README.md",
+      "path": "edition/README.original.md",
+      "sha256": "13f061b71651c1a60f2018bb0f18bf3b9fc78b56f610a8db66f721a562be7cda",
+      "bytes": 6056,
+      "exact_original_move": true
+    }
+  ],
+  "prior_delivered": [
+    {
+      "former_path": "README.en.md",
+      "path": "edition/README.en.before-instruction-migration.md",
+      "sha256": "22c8072731782f61d4e8a459654286b7dff58479d333932082551b74156d5fbd",
+      "bytes": 1238,
+      "original_move_claimed": false
+    },
+    {
+      "former_path": "README.md",
+      "path": "edition/README.before-instruction-migration.md",
+      "sha256": "b981de8f7415150288b6f1ba823a60c2934d8dff5ce4638733f3bcfb14710474",
+      "bytes": 6858,
+      "original_move_claimed": false
+    }
+  ],
+  "current": [
+    {
+      "path": "README-RECONSTRUCTION.md",
+      "sha256": "0ccb01931f95a23bc4f5744733f6a5a92917b547f4542d93edd9932187421023",
+      "bytes": 479
+    },
+    {
+      "path": "README.en.md",
+      "sha256": "2e6d913bcf56a5f8d667f78af498c266f7dc294740312bd71899cd21dcf992f6",
+      "bytes": 2057
+    },
+    {
+      "path": "README.md",
+      "sha256": "0db1afa48f42c5a63a5db82c183e2b0c0fae0fe5cd75135cd34907e1b24b8fc1",
+      "bytes": 2908
+    }
+  ],
+  "prior_live_path_files": {
+    "LIVE_PATHS.tsv": {
+      "sha256": "58b73a5acb306b7f6434f266869143ed7a6a36a75dcb5948b3e2944d51b21b93",
+      "utf8": "inventory\told_path\tnew_path\tdisposition\tsha256_before\tsha256_after\tedits\tdetail\nPATH_MENTIONS.tsv\tREADME.md\tREADME.md\tlive-documentation\t13f061b71651c1a60f2018bb0f18bf3b9fc78b56f610a8db66f721a562be7cda\tb981de8f7415150288b6f1ba823a60c2934d8dff5ce4638733f3bcfb14710474\t1\tCurrent build/source instructions; prose and release URLs are preserved\nPATH_MENTIONS.tsv\tdocs/review/full-01.html\tdocs/review/full-01.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-02.html\tdocs/review/full-02.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-03.html\tdocs/review/full-03.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-04.html\tdocs/review/full-04.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-05.html\tdocs/review/full-05.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-06.html\tdocs/review/full-06.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-07.html\tdocs/review/full-07.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-08.html\tdocs/review/full-08.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-09.html\tdocs/review/full-09.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-10.html\tdocs/review/full-10.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-11.html\tdocs/review/full-11.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-12.html\tdocs/review/full-12.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-13.html\tdocs/review/full-13.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-14.html\tdocs/review/full-14.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-15.html\tdocs/review/full-15.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-16.html\tdocs/review/full-16.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-17.html\tdocs/review/full-17.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-18.html\tdocs/review/full-18.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-19.html\tdocs/review/full-19.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-20.html\tdocs/review/full-20.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-21.html\tdocs/review/full-21.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-22.html\tdocs/review/full-22.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/full-23.html\tdocs/review/full-23.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/priority-01.html\tdocs/review/priority-01.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tdocs/review/priority-02.html\tdocs/review/priority-02.html\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tscripts/audit-v040-source-repair.py\tscripts/audit-v040-source-repair.py\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tscripts/check-batch077-standard-translation.mjs\tscripts/check-batch077-standard-translation.mjs\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tscripts/package-v040-source-repair.py\tscripts/package-v040-source-repair.py\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tscripts/prepare-sets.mjs\tscripts/prepare-sets.mjs\tnot-supplied\t\t\t0\tListed in PATH_MENTIONS/REPO_FILES; bytes omitted from attachment, so checkout file is left untouched\nPATH_MENTIONS.tsv\tscripts/xelatex-v1.1.0/assemble-revised.py\tscripts/xelatex-v1.1.0/assemble-revised.py\tlive-script\te677fcfe494c6de42d465d5b592138db6cf4a21bf2e4942771a21fb22df0781d\t419e38930c50d221bb145153e1ceec74f892b086edcf1e2b6e631fcb3a62ff2d\t3\tExecutable build, package, conversion or verification tool\nPATH_MENTIONS.tsv\tscripts/xelatex-v1.1.0/build-edition.py\tscripts/xelatex-v1.1.0/build-edition.py\tlive-script\t5649186fd0b48f7519ee223338856e23f2065e8789bd713377e35ddc8a93edf8\tf6a60f620d118fe57c5e6fd690602f5cc31cc3f8420eee49d0b0cf15f833285e\t1\tExecutable build, package, conversion or verification tool\nPATH_MENTIONS.tsv\tscripts/xelatex-v1.1.0/preflight.py\tscripts/xelatex-v1.1.0/preflight.py\tlive-script\t17515e87a3f3617fcd0ca78ee0d28b88b2cbe689b277497de80b97a91e9c9fe6\t17515e87a3f3617fcd0ca78ee0d28b88b2cbe689b277497de80b97a91e9c9fe6\t0\tExecutable build, package, conversion or verification tool\nadditional-live-reference-or-driver\teditions/cumulative-279.tex\tedition/previous-drivers/editions/cumulative-279.tex\tarchived-driver\t81ff6c90def51949eafed054bd1fc6988497f14d349d41eb5dc200a7a2b32e16\t81ff6c90def51949eafed054bd1fc6988497f14d349d41eb5dc200a7a2b32e16\t1\tReplaced native driver/preamble retained byte for byte\nadditional-live-reference-or-driver\teditions/sets.tex\tedition/previous-drivers/editions/sets.tex\tarchived-driver\teddc3dd52136b9afe14bcfee408fdc5bf3386f975a06cd81269aa65f63ca76f7\teddc3dd52136b9afe14bcfee408fdc5bf3386f975a06cd81269aa65f63ca76f7\t1\tReplaced native driver/preamble retained byte for byte\n"
+    },
+    "LIVE_PATH_EDITS.tsv": {
+      "sha256": "f07647b424c1b2e4feb5c91391a50e64e1661ba0066190b4ced9951934fe16fb",
+      "utf8": "file\tline\tkind\tbefore\tafter\treason\nedition/previous-drivers/editions/cumulative-279.tex\t0\tarchive\teditions/cumulative-279.tex\tedition/previous-drivers/editions/cumulative-279.tex\tCommon complete/debug/standalone drivers replace this reader or preamble\nedition/previous-drivers/editions/sets.tex\t0\tarchive\teditions/sets.tex\tedition/previous-drivers/editions/sets.tex\tCommon complete/debug/standalone drivers replace this reader or preamble\nREADME.md\t21\tpath\ttranslation/content\tcontent\tExact origin map or verified uniform directory move\nscripts/xelatex-v1.1.0/build-edition.py\t76\tpath\ttranslation/content\tcontent\tExact origin map or verified uniform directory move\nscripts/xelatex-v1.1.0/assemble-revised.py\t67\tpath\ttranslation/content\tcontent\tExact origin map or verified uniform directory move\nscripts/xelatex-v1.1.0/assemble-revised.py\t74\tpath\ttranslation/content\tcontent\tExact origin map or verified uniform directory move\nscripts/xelatex-v1.1.0/assemble-revised.py\t85\tpath\ttranslation/content\tcontent\tExact origin map or verified uniform directory move\n"
+    },
+    "LIVE_PATHS.json": {
+      "sha256": "d354f214695c2125d55b3f72a3fbe7668a2fbb4bcc3e9662261bf4b6bbbfab4b",
+      "utf8": "{\n  \"schema\": \"olp-live-paths/1\",\n  \"language\": \"te\",\n  \"inventory_rows\": 33,\n  \"audit_rows\": 35,\n  \"dispositions\": {\n    \"live-documentation\": 1,\n    \"not-supplied\": 29,\n    \"live-script\": 3,\n    \"archived-driver\": 2\n  },\n  \"changed_live_files\": [\n    \"README.md\",\n    \"scripts/xelatex-v1.1.0/assemble-revised.py\",\n    \"scripts/xelatex-v1.1.0/build-edition.py\"\n  ],\n  \"archived_drivers\": [\n    {\n      \"old_path\": \"editions/cumulative-279.tex\",\n      \"new_path\": \"edition/previous-drivers/editions/cumulative-279.tex\",\n      \"sha256\": \"81ff6c90def51949eafed054bd1fc6988497f14d349d41eb5dc200a7a2b32e16\"\n    },\n    {\n      \"old_path\": \"editions/sets.tex\",\n      \"new_path\": \"edition/previous-drivers/editions/sets.tex\",\n      \"sha256\": \"eddc3dd52136b9afe14bcfee408fdc5bf3386f975a06cd81269aa65f63ca76f7\"\n    }\n  ],\n  \"historical_evidence_changed\": [],\n  \"unresolved_live_content_references\": [],\n  \"release_urls_policy\": \"All HTTP(S) URL bytes retained; local active paths are mapped independently\",\n  \"execution_scope\": \"Path/hash/source preservation checks only; these records do not claim execution of every legacy packaging tool\"\n}\n"
+    }
+  },
+  "scope": "Exact attached originals move separately from exact snapshots of earlier modified guidance. Current native and English command blocks are preserved from CONTRIBUTING.md. No native source/runtime input is edited.",
+  "changed_paths_before_receipt": [
+    "LIVE_PATHS.json",
+    "LIVE_PATHS.tsv",
+    "LIVE_PATH_EDITS.tsv",
+    "README-RECONSTRUCTION.md",
+    "README.en.md",
+    "README.md",
+    "edition/README-RECONSTRUCTION.original.md",
+    "edition/README.before-instruction-migration.md",
+    "edition/README.en.before-instruction-migration.md",
+    "edition/README.original.md"
+  ],
+  "all_other_bytes_exact": true
+}

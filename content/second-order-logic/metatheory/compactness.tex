@@ -1,0 +1,71 @@
+% Part: second-order-logic
+% Chapter: metatheory
+% Section: compactness
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{sol}{met}{com}
+
+\olsection{ద్వితీయ-స్థాయి తర్కం సంహతమైనది కాదు}
+
+\begin{explain}
+వాక్యాల సమితి~$\Gamma$లోని ప్రతి పరిమిత ఉపసమితి
+సంతృప్తిపరచదగినదైతే, దాన్ని \emph{పరిమితంగా సంతృప్తిపరచదగినది}
+అందాం. ఒక \tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$ పరిమితంగా
+సంతృప్తిపరచదగినదైతే, అది సంతృప్తిపరచదగినదే అనే ధర్మం మొదటిస్థాయి
+తర్కానికి ఉంది. ఈ ధర్మాన్ని \emph{సంహతత్వం} అంటారు. అర్థపర అనుగమనం రూపంలో
+ఇదే ధర్మాన్ని ఇలా చెప్పవచ్చు. $\Gamma \Entails !A$ అయితే, ఏదో పరిమిత
+ఉపసమితి~$\Gamma_0 \subseteq \Gamma$కు $\Gamma_0 \Entails !A$.
+ఈ రూపం సంపూర్ణతా సిద్ధాంతం నుంచి నేరుగా వస్తుంది.
+$\Gamma \Entails !A$ అయితే సంపూర్ణత వల్ల $\Gamma \Proves !A$.
+కానీ ఒక \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} వాడే~$\Gamma$లోని \tetoken{వాక్యాలు}{!!{sentence}s}
+పరిమిత సంఖ్యలోనే ఉంటాయి.
+
+ద్వితీయ-స్థాయి తర్కం సంహతమైనది కాదు. ప్రతి పరిమిత ఉపసమితినీ
+సంతృప్తిపరచగలిగినా, మొత్తంగా సంతృప్తిపరచలేని ద్వితీయ-స్థాయి
+\tetoken{వాక్యాల}{!!{sentence}s} సమితులు ఉన్నాయి. అలాగే, ఏ పరిమిత ఉపసమితి నుంచీ
+$!A$ అనుగమించకపోయినా, మొత్తం సమితి నుంచి $!A$ అనుగమించే సందర్భాలు ఉన్నాయి.
+\end{explain}
+
+
+\begin{thm}
+\ollabel{thm:sol-undecidable}
+ద్వితీయ-స్థాయి తర్కం సంహతమైనది కాదు.
+\end{thm}
+
+\begin{proof}
+ఈ సూత్రాన్ని గుర్తుచేసుకోండి:
+\[
+\fn{Inf} \ident \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)]
+      \lif \eq[x][y])]] \land \lexists[y][\lforall[x][\eq/[y][u(x)]]])]
+\]
+ఒక \tetoken{నిర్మాణపు}{!!a{structure}} వ్యక్తి క్షేత్రం అనంతమైనప్పుడు, అప్పుడే మాత్రమే ఈ సూత్రం
+సంతృప్తమవుతుంది. వ్యక్తి క్షేత్రంలో కనీసం $n$ \tetoken{మూలకాలు}{!!{element}s} ఉన్నాయని
+చెప్పే వాక్యం $!A^{\ge n}$ అనుకుందాం. ఉదాహరణకు,
+\[
+!A^{\ge n} \ident \lexists[x_1][\dots\lexists[x_n][(\eq/[x_1][x_2]
+    \land \eq/[x_1][x_3] \land \dots \land \eq/[x_{n-1}][x_n])]].
+\]
+ఈ \tetoken{వాక్యాల}{!!{sentence}s} సమితిని పరిశీలించండి:
+\[
+\Gamma = \{\lnot \fn{Inf}, !A^{\ge 1}, !A^{\ge 2}, !A^{\ge 3}, \dots\}.
+\]
+ఇది పరిమితంగా సంతృప్తిపరచదగినది. ఎందుకంటే ఏ పరిమిత ఉపసమితి~$\Gamma_0
+\subseteq \Gamma$కు అయినా, $!A^{\ge k} \in \Gamma$ అయి, కానీ $n>k$కు
+ఏ $!A^{\ge n} \in \Gamma$ లేని విధంగా ఏదో~$k$ ఉంటుంది. $\Domain{M}$లో $k$
+\tetoken{మూలకాలు}{!!{element}s} ఉంటే, $\Sat{M}{\Gamma_0}$. కానీ $\Gamma$
+సంతృప్తిపరచదగినది కాదు: $\Sat{M}{\lnot \fn{Inf}}$ అయితే
+$\Domain{M}$ పరిమితంగా ఉండాలి. దాని పరిమాణం~$k$ అనుకుందాం. అప్పుడు
+$\Sat/{M}{!A^{\ge k+1}}$.
+\end{proof}
+
+\begin{prob}
+$\Gamma \Entails !A$ అయ్యే, కానీ ప్రతి పరిమిత ఉపసమితి~$\Gamma_0
+\subseteq \Gamma$కు $\Gamma_0 \Entails/ !A$ అయ్యే సమితి~$\Gamma$,
+\tetoken{వాక్యం}{!!a{sentence}}~$!A$లకు ఒక ఉదాహరణ ఇవ్వండి.
+\end{prob}
+
+
+\end{document}

@@ -1,0 +1,131 @@
+% Part: model-theory
+% Chapter: lindstrom
+% Section: lindstrom-proof
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{mod}{lin}{prf}
+
+\olsection{లిండ్‌స్ట్రోమ్ సిద్ధాంతం}
+
+\begin{lem}
+\ollabel{lem:lindstrom}
+$!E \in L(\Lang{L})$ అనుకుందాం; $\Lang{L}$ పరిమిత భాష. ఇంకా, ఏ రెండు
+\tetoken{నిర్మాణాలు}{!!{structure}s} $\Struct{M}$, $\Struct{N}$లకు
+$\Struct{M} \equiv_n \Struct{N}$, $\Struct{M} \models_L !E$ అయితే
+$\Struct{N} \models_L !E$ అయ్యే $n \in \Nat$ ఉందనుకుందాం. అప్పుడు $!E$
+మొదటిస్థాయి \tetoken{వాక్యానికి}{!!{sentence}} తుల్యం; అంటే,
+మొదటిస్థాయి $!D$ ఉండి $\Mod(L){!E} = \Mod(L){!D}$.
+\end{lem}
+
+\begin{proof}
+ఏ రెండు $n$-తుల్య \tetoken{నిర్మాణాలైనా}{!!{structure}s}
+$\Struct{M}$, $\Struct{N}$, $!E$ సత్యమా కాదా అనే విషయంలో
+ఏకీభవించేలా $n$ను ఎంచుకోండి. \olref[bas][pis]{prop:qr-finite}ను
+గుర్తుచేసుకుంటే, పరిమిత \tetoken{భాషలో}{!!{language}} పరిమాణీకరణిక
+ర్యాంకు $n$కు మించని మొదటిస్థాయి \tetoken{వాక్యాలు}{!!{sentence}s},
+తార్కిక తుల్యత వరకు, పరిమిత సంఖ్యలోనే ఉంటాయి. ఇప్పుడు, ప్రతి స్థిర
+\tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$కు, $\Struct{M}$లో
+సత్యమయ్యే, $\QuantRank{!E} \le n$ గల అన్ని మొదటిస్థాయి
+\tetoken{వాక్యాలు}{!!{sentence}s}~$!E$ల సంయోగాన్ని $!D_{\Struct{M}}$గా
+ఉంచండి (ఈ సంయోగం పరిమితమే); అప్పుడు $\Struct{N} \models !D_{\Struct{M}}$
+అవుతుంది అప్పుడే, అప్పుడు మాత్రమే $\Struct{N} \equiv_n \Struct{M}$.
+అప్పుడు $!D = \textstyle\bigvee
+\Setabs{!D_{\Struct{M}}}{\Struct{M} \models_L !E}$ అని ఉంచండి; ఈ
+వికల్పం కూడా (తార్కిక తుల్యత వరకు) పరిమితమే.
+
+ఈ విధంగా $\Mod(L){!E} = \Mod(L){!D}$ వస్తుంది. నిజానికి,
+$\Struct{N} \models_L !D$ అయితే, ఏదో $\Struct{M} \models_L !E$కు
+$\Struct{N} \models !D_{\Struct{M}}$; అందువల్ల
+ఉపసిద్ధాంతపు పరికల్పన వల్ల $\Struct{N} \models_L !E$. మరోవైపు
+$\Struct{N} \models_L !E$ అయితే
+$!D_\Struct{N}$ అనేది $!D$లోని ఒక వికల్పకం; అలాగే
+$\Struct{N} \models !D_\Struct{N}$, కాబట్టి
+$\Struct{N} \models_L !D$.
+\end{proof}
+
+\begin{thm}[లిండ్‌స్ట్రోమ్ సిద్ధాంతం]
+  \ollabel{thm:lindstrom} $\tuple{L, \models_L}$కు సంహతత్వ,
+  లొవెన్‌హైమ్--స్కోలెమ్ ధర్మాలు ఉన్నాయని అనుకుందాం. అప్పుడు
+  $\tuple{L, \models_L} \le \tuple{F, \models}$ (అందువల్ల
+  $\tuple{L, \models_L}$ మొదటిస్థాయి విధేయ తర్కానికి తుల్యం).
+\end{thm}
+
+\begin{proof}
+\olref{lem:lindstrom} ప్రకారం, పరిమిత $\Lang{L}$కు ఏ $!E \in L(\Lang{L})$
+కైనా కింది విధంగా ఉండే $n \in \Nat$ ఉందని చూపితే చాలు: ఏ రెండు
+\tetoken{నిర్మాణాలు}{!!{structure}s} $\Struct{M}$, $\Struct{N}$లకు
+$\Struct{M} \equiv_n \Struct{N}$ అయితే, $\Struct{M}$, $\Struct{N}$లు
+$!E$పై ఏకీభవిస్తాయి. అప్పుడు $!E$ మొదటిస్థాయి
+\tetoken{వాక్యానికి}{!!{sentence}} తుల్యమవుతుంది; దాని నుంచి
+$\tuple{L, \models_L} \le \tuple{F, \models}$ వస్తుంది. మనం పరిమితమైన,
+కేవలం సంబంధాత్మకమైన \tetoken{భాషలో}{!!{language}} పని చేస్తున్నాం
+కాబట్టి, \olref[bas][pis]{thm:b-n-f} ప్రకారం $\Struct{M} \equiv_n
+\Struct{N}$ అనే ప్రవచనాన్ని దానికి అనురూపమైన బీజగణిత ప్రవచనం
+$I_n(\emptyset,\emptyset)$తో మార్చవచ్చు.
+
+$!E$ ఇవ్వబడిందనుకుందాం. విరోధం కోసం, ప్రతి $n$కు $I_n(\emptyset,
+\emptyset)$ అయినప్పటికీ (ఉదాహరణకు) $\Struct{M}_n \models_L !E$,
+$\Struct{N}_n \not\models_L !E$ అయ్యే
+\tetoken{నిర్మాణాలు}{!!{structure}s} $\Struct{M}_n$, $\Struct{N}_n$
+ఉన్నాయని అనుకుందాం. సమరూపతా ధర్మం వల్ల, అన్ని $\Struct{M}_n$లూ భాషలోని
+స్థిరసంకేతాలకు అవే వస్తువులను అర్థనిర్దేశాలుగా ఇస్తాయని అనుకోవచ్చు;
+అంతేకాక, భాషలో పరమాణు \tetoken{వాక్యాలు}{!!{sentence}s} పరిమిత
+సంఖ్యలోనే ఉన్నాయి కాబట్టి, అవన్నీ అవే పరమాణు
+\tetoken{వాక్యాలను}{!!{sentence}s} సంతృప్తిపరుస్తాయని కూడా అనుకోవచ్చు
+(లేకపోతే $\Struct{M}_n$ల ఉపక్రమాన్ని తీసుకోవచ్చు). అన్ని
+$\Struct{M}_n$ల సమ్మేళనాన్ని, అంటే ప్రతి $\Struct{M}_n$ను
+ఉపనిర్మాణంగా కలిగి ఉండే ఏకైక కనిష్ఠ \tetoken{నిర్మాణాన్ని}{!!{structure}},
+$\Struct{M}$ అనుకుందాం. \olref[lsp]{thm:abstract-p-isom} నిరూపణలో
+మాదిరిగానే, అనుసంధాన విధేయాలు $P$, $Q$లను కలిగి ఉన్న విస్తృత
+\tetoken{భాషలో}{!!{language}}, $\Domain{M} \cup \Domain{M}^{<\omega}$
+\tetoken{వ్యక్తి క్షేత్రంతో}{!!{domain}} $\Struct{M}$కు విస్తరణ అయిన
+నిర్మాణాన్ని $\Struct{M}^*$ అనుకుందాం.
+
+ఇదే విధంగా $\Struct{N}_n$, $\Struct{N}$, $\Struct{N}^*$లను
+నిర్వచించండి. ఇప్పుడు $\Struct{M}^*$, $\Struct{N}^*$ల
+\tetoken{వ్యక్తి క్షేత్రాలతో}{!!{domain}s} పాటు సహజ సంఖ్యలు~$\Nat$,
+వాటి సహజ క్రమం~$\le$లను కలిగి ఉన్న \tetoken{వ్యక్తి క్షేత్రంతో}{!!{domain}}
+$\Struct{M}$ అనే \tetoken{నిర్మాణాన్ని}{!!{structure}} తీసుకోండి; దీని
+\tetoken{భాషలో}{!!{language}} $\Domain{M}$, $\Domain{N}$,
+$\Domain{M}^{<\omega}$, $\Domain{N}^{<\omega}$
+\tetoken{వ్యక్తి క్షేత్రాలను}{!!{domain}s} సూచించే అదనపు విధేయాలతో పాటు,
+కింది అర్థంలో $\Struct{M}_n$, $\Struct{N}_n$ల క్షేత్రాలను సంకేతీకరించే
+విధేయాలు ఉంటాయి:
+\begin{align*}
+  \Domain{M_n} & = \Setabs{a \in \Domain{M}}{R(a, n)}; &
+  \Domain{N_n} & = \Setabs{a \in \Domain{N}}{S(a,n)}; \\
+  \Domain{M}^{<\omega}_n & = \Setabs{a \in \Domain{M}^{<\omega}}{R(a,n)}; &
+  \Domain{N}^{<\omega}_n & = \Setabs{a \in \Domain{N}^{<\omega}}{S(a,n)}.
+\end{align*}
+\tetoken{నిర్మాణం}{!!{structure}}~$\Struct{M}$లో, $I_n(\mathbf{a},
+\mathbf{b})$ నెరవేరినప్పుడే, అప్పుడు మాత్రమే $J(n, \mathbf{a},
+\mathbf{b})$ నెరవేరేలా ఒక త్రిస్థాన సంబంధం $J$ కూడా ఉంటుంది.
+
+ఇప్పుడు $R$, $S$, $J$ మొదలైన వాటితో విస్తరించిన
+\tetoken{భాష}{!!{language}}~$\Lang{L}$లో
+\tetoken{ఒక వాక్యం}{!!a{sentence}}~$!D$ ఉంటుంది; అది $\le$ అనేది మొదటి
+మూలకం ఉండి చివరి మూలకం లేని వివిక్త రేఖీయ క్రమమనీ, $\Struct{M}_n
+\models !E$, $\Struct{N}_n \not\models !E$ అనీ, అలాగే ఆ క్రమంలోని ప్రతి
+$n$కు $I_n(\mathbf{a}, \mathbf{b})$ నెరవేరినప్పుడే, అప్పుడు మాత్రమే
+$J(n, \mathbf{a}, \mathbf{b})$ నెరవేరుతుందనీ చెబుతుంది.
+
+సంహతత్వ ధర్మాన్ని ఉపయోగించి, క్రమంలో ఒక అప్రామాణిక మూలకం~$n^*$ ఉండేలా
+$!D$కు ఒక నమూనా $\Struct{M}^*$ను కనుగొనవచ్చు. అప్పుడు ముఖ్యంగా
+$\Struct{M^*}$లో, $\Struct{M_{n^*}} \models_L !E$, $\Struct{N_{n^*}}
+\not\models_L !E$ అయ్యే \tetoken{ఉపనిర్మాణాలు}{sub!!{structure}s}
+$\Struct{M_{n^*}}$, $\Struct{N_{n^*}}$ ఉంటాయి. కానీ ఇప్పుడు
+$\Domain{M_{n^*}}$, $\Domain{N_{n^*}}$లలోని $k$-జోడుల జతల సమితి
+$\mathcal{I}$ను, $\mathbf{a}$, $\mathbf{b}$ల పొడవు $k$ అయినప్పుడు,
+$J(n^*-k, \mathbf{a}, \mathbf{b})$ నెరవేరినప్పుడే, అప్పుడు మాత్రమే
+$\tuple{\mathbf{a}, \mathbf{b}} \in \mathcal{I}$ అని ఉంచి
+నిర్వచించవచ్చు. $n^*$ అప్రామాణికం కాబట్టి, ప్రతి ప్రామాణిక $k$కు
+$n^* - k >0$ అవుతుంది; పైగా $\Struct{M_{n^*}} \simeq_p \Struct{N_{n^*}}$
+అనే విషయానికి $\mathcal{I}$ సమితి సాక్ష్యమిస్తుంది. కానీ
+\olref[lsp]{thm:abstract-p-isom} ప్రకారం $\Struct{M_{n^*}}$ అనేది
+$\Struct{N_{n^*}}$కు $L$-తుల్యం; ఇది విరోధం.
+\end{proof}
+
+\end{document}

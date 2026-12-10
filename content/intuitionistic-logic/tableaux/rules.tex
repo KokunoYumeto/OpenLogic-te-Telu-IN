@@ -1,0 +1,179 @@
+% Part: intuitionistic-logic
+% Chapter: tableaux
+% Section: rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{int}{tab}{rul}
+
+\olsection{అంతఃప్రజ్ఞావాద తర్క నియమాలు}
+
+$\land$, $\lor$ సంయోజకాల నియమాలు సాధారణ
+ప్రతిజ్ఞావాక్య చిహ్నిత \tetoken{టాబ్లోల}{!!{tableau}s}
+నియమాలే. పూర్వసూచికలు మాత్రమే అదనంగా
+ఉంటాయి. ప్రతి సందర్భంలో, చిహ్నిత
+\tetoken{సూత్రం}{!!{formula}}
+$\sFmla{S}{!A}[\sigma]$కు వర్తింపజేసిన నియమం,
+అదే~$\sigma$ పూర్వసూచిక గల కొత్త
+\tetoken{సూత్రాలను}{!!{formula}s}
+ఇస్తుంది. ఉదాహరణకు $!A
+\land !B$ అనేది~$\sigma$ పేరుగల లోకంలో సత్యమైతే,
+$!A$, $!B$ రెండూ~$\sigma$ వద్ద సత్యమని
+చూస్తే ఈ నియమం ఎందుకు అలా ఉందో తెలుస్తుంది.
+ఈ నియమం ఆ రెండు సూత్రాలనూ అదే పూర్వసూచికతో
+శాఖకు చేరుస్తుంది.
+$\land$, $\lor$ నియమాలను
+\olref{tab:prop-rules}లో ఇచ్చాం.
+
+\begin{table}
+  \[\def\arraystretch{3}\begin{array}{|c|c|}
+    \hline
+    \AxiomC{\sFmla{\True}{!A \land !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\land}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\True}{!B}[\sigma]}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \land !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\land}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\False}{!B}[\sigma]$}
+    \DisplayProof
+    \\[2ex]
+    \hline
+    \AxiomC{\sFmla{\True}{!A \lor !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\lor}}
+    \UnaryInfC{$\sFmla{\True}{!A}[\sigma] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \lor !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\lor}}
+    \UnaryInfC{\sFmla{\False}{!A}[\sigma]}
+    \noLine
+    \UnaryInfC{\sFmla{\False}{!B}[\sigma]}
+    \DisplayProof
+    \\[2ex]
+    \hline
+  \end{array}\]
+  \caption{$\land$, $\lor$లకు పూర్వసూచిక గల \tetoken{టాబ్లో}{!!{tableau}} నియమాలు}
+  \ollabel{tab:prop-rules}
+\end{table}
+
+శాఖ సంవృతమయ్యే షరతు సాధారణ
+\tetoken{టాబ్లోల}{!!{tableau}s} షరతును పోలి ఉంటుంది.
+ఇక్కడ \tetoken{సూత్రాలు}{!!{formula}s} ఒకటే కావాలి.
+వాటి పూర్వసూచికలకూ ఒక షరతు ఉంది. ఆ షరతును
+కొంత సడలించవచ్చు.
+అంతఃప్రజ్ఞావాద నమూనాల్లో
+\tetoken{సూత్రాలు}{!!{formula}s}
+ఒకసారి సత్యమైతే సత్యంగానే ఉంటాయి.
+అందువల్ల~$\sigma$ వద్ద $!A$
+సత్యమై, ప్రాప్యమైన ఏ
+పూర్వసూచిక~$\sigma.{*}$ వద్దైనా
+అసత్యమవడం అసాధ్యం. కాబట్టి ఒక శాఖలో
+ఈ రెండూ ఉంటే అది సంవృతం:
+\[
+\sFmla{\True}{!A}[\sigma] \quad\text{మరియు}\quad \sFmla{\False}{!A}[\sigma.{*}]
+\]
+ఇక్కడ $\sigma$ ఒక పూర్వసూచిక,
+~$!A$ ఒక \tetoken{సూత్రం}{!!{formula}}.
+చిహ్నాలు తారుమారై కిందివి ఉంటే,
+\[
+\sFmla{\False}{!A}[\sigma] \quad\text{మరియు}\quad \sFmla{\True}{!A}[\sigma.{*}]
+\]
+$*$ శూన్య క్రమమైనప్పుడు మాత్రమే ఈ జత వల్ల శాఖ సంవృతమవుతుంది.
+
+అదనంగా, శాఖలో~$\sFmla{\True}{\bot}[\sigma]$
+ఉన్నా అది సంవృతం.
+
+ప్రారంభ పరికల్పనలను రాసే నియమాలూ సాధారణ
+\tetoken{టాబ్లోల}{!!{tableau}s} నియమాలే.
+పరికల్పనలకు ఎల్లప్పుడూ~$1$ పూర్వసూచికను వాడుతాం.
+(ఒకే సంఖ్యతో కూడిన పూర్వసూచికను ఎంచుకుని
+అన్ని పరికల్పనలకూ అదే వాడితే చాలు.)
+అందువల్ల, ఉదాహరణకు,
+\[
+!B_1, \dots, !B_n \Proves !A
+\]
+నెరవేరేది కింది పరికల్పనలతో మొదలయ్యే సంవృత
+టాబ్లో ఉన్నప్పుడు, అప్పుడే మాత్రమే.
+\[
+\sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
+\sFmla{\False}{!A}[1].
+\]
+
+సోపాధికం~$\lif$ నియమాలు సాంప్రదాయిక తర్కంలోనూ
+మోడల్ తర్కంలోనూ వాడే నియమాల కంటే వేరు.
+$\TRule{\lif}{\True}$ నియమం
+$\sFmla{\True}{!A \lif !B}[\sigma]$
+గల శాఖను రెండుగా విడదీస్తుంది. ఆ రెండు శాఖలకు వరుసగా
+$\sFmla{\True}{!A}[\sigma.{*}]$,
+$\sFmla{\False}{!B}[\sigma.{*}]$
+చేరుస్తుంది.
+ఈ నియమాన్ని ఆ శాఖలో \emph{ఇప్పటికే} ఉన్న
+పూర్వసూచిక~$\sigma.{*}$కే వర్తింపజేయవచ్చు.
+అలాంటి పూర్వసూచికను ఆ శాఖలో ``వాడినది''
+అందాం. ($\sigma.{*}$లో $\sigma$
+కూడా ఉంటుంది కాబట్టి,
+$\sFmla{\True}{!A}[\sigma]$,
+$\sFmla{\False}{!B}[\sigma]$ అనే
+పూర్వసూచిక గల చిహ్నిత సూత్రాలను
+వేర్వేరు శాఖల్లో చేర్చి ఈ నియమాన్ని
+ఎప్పుడూ వర్తింపజేయవచ్చు.)
+
+$\TRule{\lif}{\False}$ నియమం
+$\sFmla{\False}{!A \lif !B}[\sigma]$
+ఉన్న శాఖకు
+$\sFmla{\True}{!A}[\sigma.n]$,
+$\sFmla{\False}{!B}[\sigma.n]$
+రెండింటినీ చేరుస్తుంది.
+ఇక్కడ $\sigma.n$ ఆ శాఖకు కొత్త
+పూర్వసూచిక.
+
+$\lnot$ నియమాలను కూడా
+ఇదే విధంగా నిర్వచిస్తాం
+($\lnot !A$ను $!A \lif \lfalse$గా
+నిర్వచించడాన్ని ఉపయోగించి).
+
+నియమాలు \olref{tab:rules-lif-lnot}లో ఉన్నాయి.
+
+\begin{table}
+  \[\def\arraystretch{3}\begin{array}{|c|c|}
+    \hline
+    \AxiomC{\sFmla{\True}{\lnot !A}[\sigma]}
+    \RightLabel{\TRule{\True}{\lnot}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma.{*}]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{\lnot !A}[\sigma]}
+    \RightLabel{\TRule{\False}{\lnot}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma.n]}
+    \DisplayProof
+    \\[1ex]
+    \text{$\sigma.{*}$ వాడినది} & \text{$\sigma.n$ కొత్తది}\\
+    \hline
+    \AxiomC{\sFmla{\True}{!A \lif !B}[\sigma]}
+    \RightLabel{\TRule{\True}{\lif}}
+    \UnaryInfC{$\sFmla{\False}{!A}[\sigma.{*}] \quad \mid \quad
+      \sFmla{\True}{!B}[\sigma.{*}]$}
+    \DisplayProof
+    &
+    \AxiomC{\sFmla{\False}{!A \lif !B}[\sigma]}
+    \RightLabel{\TRule{\False}{\lif}}
+    \UnaryInfC{\sFmla{\True}{!A}[\sigma.n]}
+    \noLine
+    \UnaryInfC{\sFmla{\False}{!B}[\sigma.n]}
+    \DisplayProof
+    \\[1ex]
+    \text{$\sigma.{*}$ వాడినది} & \text{$\sigma.n$ కొత్తది}\\
+    \hline
+  \end{array}\]
+  \caption{$\lnot$, $\lif$లకు పూర్వసూచిక గల \tetoken{టాబ్లో}{!!{tableau}} నియమాలు}
+  \ollabel{tab:rules-lif-lnot}
+\end{table}
+
+\end{document}

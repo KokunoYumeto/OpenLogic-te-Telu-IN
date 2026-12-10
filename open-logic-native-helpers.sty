@@ -1,0 +1,20 @@
+% Native helper names; new adapter code MIT. Existing native words retain their source licence.
+\providecommand*\OLPNativeHelperNames{}
+\renewcommand*\OLPNativeHelperNames{%
+\renewcommand*\stageshier{\emph{దశలు పునాది}}%
+\renewcommand*\stagesord{\emph{దశలు క్రమబద్ధంగా ఉంటాయి}}%
+\renewcommand*\stagesacc{\emph{దశలలో సేకరణ జరుగుతుంది}}%
+\renewcommand*\stagessucc{\emph{దశలు కొనసాగుతాయి}}%
+\renewcommand*\stagesinf{\emph{దశలు అనంతత్వాన్ని చేరుతాయి}}%
+\renewcommand*\limofsize{\emph{పరిమాణ పరిమితి}}%
+\renewcommand*\stagesinex{\emph{దశలు తరగనివి}}%
+\renewcommand*\stagescofin{\emph{సమితితో సూచికీకరించిన ప్రతి దశల కుటుంబం తరువాత ఒక దశ ఉంటుంది}}%
+}
+\RenewDocumentCommand\indcase{s t{!} m m +m}{%
+ \DeclareDocumentMacro\indfrm{#3}%
+ \DeclareDocumentMacro\indfrmp{#3}%
+ \DeclareDocumentMacro\indcomplex{#4}%
+ \IfBooleanTF{#1}{$#3$ పరమాణువు: }{$#3 \ident #4$: }%
+ \IfBooleanTF{#2}{సమస్య.}{#5}}
+\AddToHook{begindocument/end}[olp-native-helper-names]{\OLPNativeHelperNames}
+\expandafter\addto\csname extrastelugu\endcsname{\OLPNativeHelperNames}

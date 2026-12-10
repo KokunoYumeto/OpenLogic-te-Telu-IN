@@ -1,0 +1,40 @@
+% Part: incompleteness
+% Chapter: theories-computability
+% Section: computably-axiomatizable
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{inc}{tcp}{cax}
+
+\olsection{\printtoken{S}{axiomatizable} సిద్ధాంతాలు}
+
+ఒక సిద్ధాంతం~$\Th{T}$కు గణనీయమైన స్వీకృతాల సమితి~$A$ ఉంటే, దాన్ని
+\emph{\tetoken{స్వీకృతీకరించదగినది}{!!{axiomatizable}}} అంటాం. ($A$ అనేది $\Th{T}$కు స్వీకృతాల సమితి
+అంటే $T = \Setabs{!A}{A \Proves !A}$.) సహజ సంఖ్యలకు సంబంధించిన ఏ
+``సమంజసమైన'' స్వీకృతీకరణకైనా ఈ లక్షణం ఉంటుంది. ముఖ్యంగా, పరిమిత స్వీకృతాల
+సమితి గల ప్రతి సిద్ధాంతమూ \tetoken{స్వీకృతీకరించదగినది}{!!{axiomatizable}}.
+
+\begin{lem}
+$\Th{T}$ \tetoken{స్వీకృతీకరించదగినది}{!!{axiomatizable}} అనుకుందాం. అప్పుడు $\Th{T}$
+\tetoken{గణనీయంగా లెక్కించదగినది}{!!{computably
+enumerable}}.
+\end{lem}
+
+\begin{proof}
+$A$ అనేది $\Th{T}$కు గణనీయమైన స్వీకృతాల సమితి అనుకుందాం. ఆ
+స్వీకృతాల నుంచి $!A$కు \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} కోసం వెతకండి.
+వ్యుత్పత్తి దొరికితే $!A \in T$ అని నిర్ధారించవచ్చు. వ్యుత్పత్తి లేకపోతే
+అన్వేషణ ఆగకపోవచ్చు.
+
+ఇదే విషయాన్ని మరోలా చెప్పవచ్చు. $A$లో $!B_1$, \dots, $!B_k$ అనే పరిమిత
+స్వీకృతాల జాబితా ఉండి, మొదటిస్థాయి విధేయ తర్కంలో $(!B_1 \land \dots \land !B_k) \lif
+!A$కు \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} ఉన్నప్పుడు, అప్పుడు మాత్రమే
+$!A$ అనేది $\Th{T}$లో ఉంటుంది.
+``ఏదో \dots{} ఉంది, దానికి \dots{} నెరవేరుతుంది'' అనే రూపంలో సమితిని
+నిర్వచిస్తే, రెండో ``\dots'' గణనీయమైనప్పుడు ఆ సమితి
+\tetoken{గణనీయంగా లెక్కించదగినదే}{!!{c.e.}} అని మనకు ఇప్పటికే తెలుసు.
+\end{proof}
+
+\end{document}

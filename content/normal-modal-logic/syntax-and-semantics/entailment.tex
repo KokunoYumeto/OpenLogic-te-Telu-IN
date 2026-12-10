@@ -1,0 +1,101 @@
+% Part: normal-modal-logic
+% Chapter: syntax-and-semantics
+% Section: entailment
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{nml}{syn}{ent}
+
+\olsection{అర్థపర అనుగమనం}
+
+\begin{explain}
+  లోకంలో సత్యానికి ఇచ్చిన నిర్వచనంతో \tetoken{సూత్రాల}{!!{formula}s}
+  మధ్య అనుగమన సంబంధాన్ని నిర్వచించవచ్చు. \tetoken{సూత్రం}{!!^a{formula}}~$!B$
+  నుంచి $!A$ అనుగమిస్తుందంటే, $!B$ సత్యమైనప్పుడల్లా $!A$ కూడా
+  సత్యమని అర్థం. “అప్పుడల్లా” అనే మాట ఏ నమూనాకైనా,
+  ఆ నమూనాలో ఏ లోకానికైనా వర్తిస్తుంది.
+\end{explain}
+
+\begin{defn}
+  $\Gamma$ అనేది \tetoken{సూత్రాల}{!!{formula}s} సమితి,
+  $!A$ ఒక \tetoken{సూత్రం}{!!a{formula}} అనుకుందాం.
+  $\Gamma$ నుంచి $!A$ \emph{అర్థపరంగా అనుగమిస్తుందని}
+  $\Gamma \Entails !A$గా రాస్తాం. ఈ అనుగమనానికి అవసరమైన,
+  సరిపడే షరతు ఇది. ఏ నమూనా $\mModel{M} = \tuple{W, R, V}$
+  తీసుకున్నా, అందులో ఏ లోకం $w \in W$ తీసుకున్నా, ప్రతి $!B \in \Gamma$కు
+  $\mSat{M}{!B}[w]$ అయితే $\mSat{M}{!A}[w]$ కూడా కావాలి.
+  $\Gamma$లో ఒకే \tetoken{సూత్రం}{!!{formula}}~$!B$
+  ఉంటే $!B \Entails !A$ అని రాస్తాం.
+\end{defn}
+
+\begin{ex}
+  ఒక \tetoken{సూత్రం}{!!a{formula}} నుంచి మరొకటి
+  అనుగమిస్తుందని చూపడానికి, $\mSat{M}{}[w]$ నిర్వచనం
+  వాడి అన్ని నమూనాల గురించి వాదించాలి. ఉదాహరణకు,
+  $p \lif \Diamond p \Entails \Box\lnot p \lif \lnot p$
+  చూపడానికి ఇలా వాదించవచ్చు. ఒక నమూనా
+  $\mModel{M} = \tuple{W, R, V}$ను, $w \in W$ను తీసుకుని,
+  $\mSat{M}{p \lif \Diamond p}[w]$ అనుకుందాం.
+  $\mSat{M}{\Box\lnot p \lif \lnot p}[w]$ చూపాలి.
+  అది నెరవేరదనుకుందాం. అప్పుడు $\mSat{M}{\Box\lnot p}[w]$,
+  $\mSat/{M}{\lnot p}[w]$. $\mSat/{M}{\lnot p}[w]$
+  కాబట్టి $\mSat{M}{p}[w]$. పరికల్పన ప్రకారం
+  $\mSat{M}{p \lif \Diamond p}[w]$ కాబట్టి
+  $\mSat{M}{\Diamond p}[w]$. $\mSat{M}{\Diamond p}[w]$
+  నిర్వచనం ప్రకారం $Rww'$ ఉండి $\mSat{M}{p}[w']$
+  అయ్యే లోకం $w'$ ఒకటి ఉంది. అయితే
+  $\mSat{M}{\Box \lnot p}[w]$ కూడా కాబట్టి
+  $\mSat{M}{\lnot p}[w']$. ఇది వైరుధ్యం.
+
+  \tetoken{సూత్రం}{!!a{formula}}~$!B$ నుంచి సూత్రం~$!A$
+  అనుగమించదని చూపడానికి ఒక ప్రతిదృష్టాంతం కావాలి.
+  అంటే, నమూనా $\mModel{M} = \tuple{W, R, V}$లో
+  ఏదో ఒక లోకం~$w \in W$లో $\mSat{M}{!B}[w]$ ఉండాలి.
+  అదే లోకంలో $\mSat/{M}{!A}[w]$ ఉండాలి.
+  $p \lif \Diamond p \Entails/
+  \Box p \lif p$ అని చూపుదాం.
+  \olref{fig:counterex}లోని నమూనాను తీసుకుందాం.
+  అక్కడ $\mSat{M}{\Diamond p}[w_1]$;
+  కాబట్టి $\mSat{M}{p \lif
+    \Diamond p}[w_1]$. కానీ $\mSat{M}{\Box p}[w_1]$
+  అయి, $\mSat/{M}{p}[w_1]$ కాబట్టి
+  $\mSat/{M}{\Box p \lif p}[w_1]$.
+  \begin{figure}
+  \begin{center}
+    \begin{tikzpicture}[modal]
+      \node[world] (w1) [label=right:\mFalse{p}]{$w_1$};
+      \node[world] (w2) [label=right:\mTrue{p}, above left=of w1]{$w_2$};
+      \node[world] (w3) [label=right:\mTrue{p}, above right=of w1] {$w_3$};
+      \draw[->] (w1) to (w2);
+      \draw[->] (w1) to (w3);
+    \end{tikzpicture}
+  \end{center}
+  \caption{$p \lif \Diamond p
+  \Entails \Box p \lif p$కు ప్రతిదృష్టాంతం.}
+  \ollabel{fig:counterex}
+  \end{figure}
+
+  తరచుగా చాలా సరళమైన ప్రతిదృష్టాంతాలు సరిపోతాయి.
+  $W' = \{w\}$, $R' = \emptyset$, $V'(p) =
+  \emptyset$ అయ్యే నమూనా $\mModel{M'} =
+  \{W', R', V'\}$ కూడా ఒక ప్రతిదృష్టాంతమే.
+  $\mSat/{M'}{p}[w]$ కాబట్టి
+  $\mSat{M'}{p \lif \Diamond p}[w]$.
+  $w$ నుండి ప్రాప్యమైన లోకాలు ఏవీ లేవు కాబట్టి
+  $\mSat{M'}{\Box p}[w]$; అందువల్ల
+  $\mSat/{M'}{\Box p
+    \lif p}[w]$.
+\end{ex}
+
+\begin{prob}
+  $\Box (!A \land !B) \Entails \Box !A$ అని చూపండి.
+\end{prob}
+
+\begin{prob}
+  $\Box (p \lif q) \Entails/ p \lif \Box q$ మరియు
+  $p \lif \Box q \Entails/\Box (p \lif q)$ అని చూపండి.
+\end{prob}
+
+\end{document}

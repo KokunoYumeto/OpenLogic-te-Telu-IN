@@ -1,0 +1,216 @@
+% Part: many-valued-logic
+% Chapter: three-valued-logics
+% Section: kleene
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{mvl}{thr}{skl}
+
+\olsection{క్లీని తర్కాలు}
+
+సత్యమూల్యాలను గణన ప్రక్రియల ఫలితాలుగా తీసుకుని,
+స్టీఫెన్ క్లీని రెండు మూడు-విలువల తర్కాలను ప్రవేశపెట్టాడు.
+ఒక ప్రక్రియ $\True$ లేదా $\False$ ఇవ్వవచ్చు.
+ఆ ప్రక్రియ ముగియకపోతే, దానికి సంబంధించిన సత్యమూల్యం
+నిర్వచితం కాదు. దాన్ని $\Undef$తో సూచిస్తాం.
+
+ప్రతిజ్ఞావాక్యం~$!A$కు నిషేధాన్ని గణించాలంటే, ముందుగా
+$!A$ విలువను గణించి, దానికి వ్యతిరేకమైన విలువను ఫలితంగా ఇవ్వాలి.
+$!A$ గణన ముగియకపోతే మొత్తం ప్రక్రియ కూడా ముగియదు.
+కాబట్టి $\Undef$ నిషేధం $\Undef$.
+
+సంయోగం $!A \land !B$ను గణించడానికి రెండు
+మార్గాలు ఉన్నాయి. ఒక పద్ధతిలో మొదట~$!A$ను, తరువాత $!B$ను
+గణించి, రెండింటి ఫలితాలూ~$\True$ అయితే
+$\True$ను, లేకపోతే $\False$ను ఇవ్వవచ్చు.
+రెండు గణనల్లో ఏ ఒక్కటి ముగియకపోయినా మొత్తం
+ప్రక్రియ ముగియదు. ఈ పద్ధతిలో సంయోగంలోని ఒక భాగం
+నిర్వచితం కాకపోతే సంయోగమూ నిర్వచితం కాదు.
+వికల్పానికీ ఇదే వర్తిస్తుంది.
+
+అయితే $!A$, $!B$లను సమాంతరంగా గణించగలిగితే
+ఫలితం ముందే తెలియవచ్చు. ఆ రెండు గణనల్లో ఒకటి ముగిసి
+$\False$ ఇవ్వగానే సంయోగం అసత్యమని తెలుస్తుంది.
+అప్పుడే గణనను ఆపవచ్చు. అందువల్ల ఒక భాగం
+నిర్వచితం కాకపోయినా, మరొక భాగం అసత్యమైతే
+సంయోగం అసత్యమే. అలాగే వికల్పాన్ని సమాంతరంగా
+గణించేటప్పుడు వికల్పంలో ఒక భాగం సత్యమని తేలగానే,
+వికల్పమూ సత్యమని తెలిసి గణనను ఆపవచ్చు. ఈ పద్ధతిలో
+ఒక భాగం నిర్వచితం కాకపోయినా మొత్తం వాక్యపు
+ఫలితం తెలియవచ్చు. ఈ వ్యాఖ్యానంలో $\Undef$ను
+“నిర్వచితం కానిది” కన్నా “తెలియనిది”గా
+చదవవచ్చు.
+
+ఈ రెండు వ్యాఖ్యానాల నుంచి బలమైన క్లీని తర్కం,
+బలహీనమైన క్లీని తర్కం వస్తాయి. సోపాధిక సూత్రాన్ని
+$\lnot !A \lor !B$కు సమానార్థకంగా నిర్వచిస్తాం.
+
+\begin{defn}
+\emph{బలమైన క్లీని తర్కం}~$\LogKs$ను కింది మాత్రికతో
+నిర్వచిస్తాం:
+\begin{enumerate}
+  \item చరాల నుంచి $\lnot$, $\land$, $\lor$, $\lif$
+  సంయోజకాలతో మాత్రమే నిర్మించిన ప్రామాణిక
+  ప్రతిజ్ఞావాక్య భాష $\Lang L_0$ యొక్క ఉపభాష.
+  \item సత్యమూల్యాల సమితి $V = \{\True, \Undef, \False\}$.
+  \item $\True$ మాత్రమే నిర్దేశిత విలువ; అంటే
+  $V^+ = \{\True\}$.
+  \item సత్యమూల్య ప్రమేయాలను కింది పట్టికలు ఇస్తాయి:
+  \begin{center}
+    \begin{tabular}{c|c}
+      $\tf{\lnot}$ & \\
+      \hline
+      $\True$ & $\False$ \\
+      $\Undef$ & $\Undef$ \\
+      $\False$ & $\True$
+    \end{tabular}
+    \quad
+    \begin{tabular}{c|ccc}
+      $\tf{\land}[\LogKs]$ & $\True$ & $\Undef$ & $\False$ \\
+      \hline
+      $\True$ & $\True$ & $\Undef$ & $\False$ \\
+      $\Undef$ & $\Undef$ & $\Undef$ & $\False$\\
+      $\False$ & $\False$ & $\False$ & $\False$
+    \end{tabular}
+    \\[2ex]
+    \begin{tabular}{c|ccc}
+      $\tf{\lor}[\LogKs]$ & $\True$ & $\Undef$ & $\False$ \\
+      \hline
+      $\True$ & $\True$ & $\True$ & $\True$ \\
+      $\Undef$ & $\True$ & $\Undef$ & $\Undef$ \\
+      $\False$ & $\True$ & $\Undef$ & $\False$
+    \end{tabular}
+    \quad
+    \begin{tabular}{c|ccc}
+      $\tf{\lif}[\LogKs]$ & $\True$ & $\Undef$ & $\False$ \\
+      \hline
+      $\True$ & $\True$ & $\Undef$ & $\False$ \\
+      $\Undef$ & $\True$ & $\Undef$ & $\Undef$  \\
+      $\False$ & $\True$ & $\True$ & $\True$
+    \end{tabular}
+  \end{center}
+\end{enumerate}
+\end{defn}
+
+\begin{defn}
+\emph{బలహీనమైన క్లీని తర్కం}~$\LogKw$ను కింది మాత్రికతో
+నిర్వచిస్తాం:
+\begin{enumerate}
+  \item చరాల నుంచి $\lnot$, $\land$, $\lor$, $\lif$
+  సంయోజకాలతో మాత్రమే నిర్మించిన ప్రామాణిక
+  ప్రతిజ్ఞావాక్య భాష $\Lang L_0$ యొక్క ఉపభాష.
+  \item సత్యమూల్యాల సమితి $V = \{\True, \Undef, \False\}$.
+  \item $\True$ మాత్రమే నిర్దేశిత విలువ; అంటే
+  $V^+ = \{\True\}$.
+  \item సత్యమూల్య ప్రమేయాలను కింది పట్టికలు ఇస్తాయి:
+  \begin{center}
+    \begin{tabular}{c|c}
+      $\tf{\lnot}$ & \\
+      \hline
+      $\True$ & $\False$ \\
+      $\Undef$ & $\Undef$ \\
+      $\False$ & $\True$
+    \end{tabular}
+    \quad
+    \begin{tabular}{c|ccc}
+      $\tf{\land}[\LogKw]$ & $\True$ & $\Undef$ & $\False$ \\
+      \hline
+      $\True$ & $\True$ & $\Undef$ & $\False$ \\
+      $\Undef$ & $\Undef$ & $\Undef$ & $\Undef$\\
+      $\False$ & $\False$ & $\Undef$ & $\False$
+    \end{tabular}
+    \\[2ex]
+    \begin{tabular}{c|ccc}
+      $\tf{\lor}[\LogKw]$ & $\True$ & $\Undef$ & $\False$ \\
+      \hline
+      $\True$ & $\True$ & $\Undef$ & $\True$ \\
+      $\Undef$ & $\Undef$ & $\Undef$ & $\Undef$ \\
+      $\False$ & $\True$ & $\Undef$ & $\False$
+    \end{tabular}
+    \quad
+    \begin{tabular}{c|ccc}
+      $\tf{\lif}[\LogKw]$ & $\True$ & $\Undef$ & $\False$ \\
+      \hline
+      $\True$ & $\True$ & $\Undef$ & $\False$ \\
+      $\Undef$ & $\Undef$ & $\Undef$ & $\Undef$  \\
+      $\False$ & $\True$ & $\Undef$ & $\True$
+    \end{tabular}
+  \end{center}
+\end{enumerate}
+\end{defn}
+
+\begin{prop}
+  $\LogKs$, $\LogKw$లలో సర్వసత్యాలు లేవు.
+\end{prop}
+
+\begin{proof}
+  ప్రతి \tetoken{ప్రతిజ్ఞావాక్య చరానికీ}{!!{propositional variable}s}~$p$
+  $\pAssign v(p) = \Undef$ అయితే, ఏ సూత్రం~$!A$కైనా
+  దాని సత్యమూల్యం~$\pValue v(!A) =
+  \Undef$ అవుతుంది. ఎందుకంటే రెండు తర్కాల్లోనూ
+  \[
+    \tf{\lnot}(\Undef) = \tf{\lor}(\Undef, \Undef) = \tf{\land}(\Undef,
+  \Undef) = \tf{\lif}(\Undef, \Undef) = \Undef
+  \]
+  అవుతుంది. $\LogKs$, $\LogKw$లలోనూ
+  $\Undef \notin V^+$ కనుక, ఈ
+  \tetoken{సత్యమూల్య కేటాయింపులో}{!!{valuation}}
+  $!A$ నిర్దేశిత విలువను పొందదు.
+\end{proof}
+
+బలహీనమైన, బలమైన క్లీని తర్కాల్లో సర్వసత్యాలు
+లేకపోయినా, వాటికి అల్పేతర అనుగమన సంబంధాలు ఉన్నాయి.
+
+\begin{prob}
+  కింది సంబంధాల్లో ఏవి (a) బలమైన,
+  (b) బలహీనమైన క్లీని తర్కంలో చెల్లుతాయి?
+  ప్రతిదానికీ సత్య పట్టిక ఇవ్వండి.
+  \begin{enumerate}
+    \item $p, p \lif q \Entails q$
+    \item $p \lor q, \lnot p \Entails q$
+    \item $p \land q \Entails p$
+    \item $p \Entails p \land p$
+    \item $p \Entails p \lor q$
+  \end{enumerate}
+\end{prob}
+
+ద్మిత్రి బోచ్వార్ $\Undef$ను “అర్థరహితం”గా
+అర్థం చేసుకున్నాడు. వైరుధ్యాభాసం ఉన్న వాక్యాలకు
+$\Undef$ విలువను నిర్దేశించడం ద్వారా
+అసత్యవాది వైరుధ్యాభాసం వంటి సమస్యలను
+పరిష్కరించడానికి ప్రయత్నించాడు. అతడు ప్రవేశపెట్టిన తర్కం
+ప్రధానంగా బలహీన క్లీని తర్కానికి కొన్ని సంయోజకాలను చేర్చిన విస్తరణ.
+వాటిలో రెండు “బాహ్య నిషేధం”, “నిర్వచితం
+కానిది” అనే సంచాలకాలు:
+\begin{center}
+  \begin{tabular}{c|c}
+    $\tf{\sim}$ & \\
+    \hline
+    $\True$ & $\False$ \\
+    $\Undef$ & $\True$ \\
+    $\False$ & $\True$
+  \end{tabular}
+\quad
+  \begin{tabular}{c|c}
+    $\tf{+}$ & \\
+    \hline
+    $\True$ & $\False$ \\
+    $\Undef$ & $\True$ \\
+    $\False$ & $\False$
+  \end{tabular}
+\end{center}
+
+\begin{prob}
+  బోచ్వార్ తర్కంలో $\sim$ను $\lnot$,
+  $+$లతో నిర్వచించగలరా? అంటే $\sim$ లేకుండా,
+  \tetoken{ప్రతిజ్ఞావాక్య చరం}{!!{propositional
+  variable}}~$p$ మాత్రమే కలిగి, ఎప్పుడూ
+  $\mathord{\sim}p$తో సమాన సత్యమూల్యాన్ని
+  పొందే \tetoken{సూత్రాన్ని}{!!a{formula}}
+  కనుగొనండి. మీ సమాధానాన్ని సమర్థించే
+  సత్య పట్టిక ఇవ్వండి.
+\end{prob}
+
+\end{document}

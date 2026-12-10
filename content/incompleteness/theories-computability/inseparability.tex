@@ -1,0 +1,49 @@
+% Part: incompleteness
+% Chapter: theories-computability
+% Section: inseparability
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{inc}{tcp}{ins}
+
+\olsection{$\Th{Q}$లో నిరూపించదగిన, ఖండించదగిన వాక్యాలు గణనీయంగా
+  వేరుపరచలేనివి}
+
+
+ఏ వాక్యాల {\em నిషేధాలు} $\Th{Q}$లో నిరూపించదగినవో ఆ వాక్యాల సమితిని
+$\Th{\bar Q}$గా తీసుకుందాం. అంటే $\Th{\bar Q} = \Setabs{!A}{\Th{Q} \Proves
+  \lnot !A}$. వియుక్త సమితులు $A$,~$B$లను తీసుకోండి. $A \subseteq C$, $B \subseteq
+\Complement{C}$ అయ్యే గణనీయ సమితి~$C$ ఏదీ లేకపోతే, ఆ సమితులు రెండూ
+గణనీయంగా వేరుపరచలేనివని గుర్తుంచుకోండి.
+
+\begin{lem}
+$\Th{Q}$, $\Th{\bar Q}$ గణనీయంగా వేరుపరచలేనివి.
+\end{lem}
+
+\begin{proof}
+$\Th{Q} \subseteq C$, $\Th{\bar Q} \subseteq \Complement{C}$ అయ్యే గణనీయ
+సమితి~$C$ ఉందని అనుకుందాం. $R(x,y)$ను కింది షరతుతో నిర్వచిద్దాం.
+\begin{quote}
+$x$ అనేది $!D(u)$ అనే సూత్రపు సంకేతసంఖ్య. $!D(\num y)$ అనేది
+$C$లో ఉంటుంది.
+\end{quote}
+$R(x,y)$ ఒక సార్వత్రిక గణనీయ సంబంధమని చూపి వైరుధ్యాన్ని రాబడతాం.
+
+$S(y)$ గణనీయమనీ, దానికి $\Th{Q}$లో $!D_S(u)$ ప్రాతినిధ్యం వహిస్తుందనీ
+అనుకుందాం. అప్పుడు
+\begin{eqnarray*}
+S(\num n) & \lif & \Th{Q} \Proves !D_S(\num n) \\
+& \lif & !D_S(\num n) \in C
+\end{eqnarray*}
+మరియు
+\begin{eqnarray*}
+\lnot S(\num n) & \lif & \Th{Q} \Proves \lnot !D_S(\num n) \\
+& \lif & !D_S(\num n) \in \Th{\bar Q} \\
+& \lif & !D_S(\num n) \not\in C
+\end{eqnarray*}
+కాబట్టి $S(y)$ అనేది $R(\#(!D_S(\num u)),y)$తో సమానార్థకం.
+\end{proof}
+
+\end{document}

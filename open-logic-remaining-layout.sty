@@ -1,0 +1,8 @@
+% Bounded reader page remedies; new code MIT.
+
+% Reserve room only in the measured many-valued rule unit.
+\AtBeginEnvironment{defish}{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{mvl}} and test {\ifdefstring{\theolchapter}{seq}} and test {\ifdefstring{\theolsection}{prl}}}{%
+  \typeout{OLP-REMAINING-FRAME te mvl/seq/prl; reserve=\the\dimexpr16\baselineskip\relax}%
+  \Needspace{16\baselineskip}}{}%
+}

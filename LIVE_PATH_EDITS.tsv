@@ -1,0 +1,10 @@
+file	line	kind	before	after	reason
+edition/previous-drivers/editions/cumulative-279.tex	0	archive	editions/cumulative-279.tex	edition/previous-drivers/editions/cumulative-279.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/previous-drivers/editions/sets.tex	0	archive	editions/sets.tex	edition/previous-drivers/editions/sets.tex	Common complete/debug/standalone drivers replace this reader or preamble
+edition/README.before-instruction-migration.md	21	path	translation/content	content	Exact origin map or verified uniform directory move
+scripts/xelatex-v1.1.0/build-edition.py	76	path	translation/content	content	Exact origin map or verified uniform directory move
+scripts/xelatex-v1.1.0/assemble-revised.py	67	path	translation/content	content	Exact origin map or verified uniform directory move
+scripts/xelatex-v1.1.0/assemble-revised.py	74	path	translation/content	content	Exact origin map or verified uniform directory move
+scripts/xelatex-v1.1.0/assemble-revised.py	85	path	translation/content	content	Exact origin map or verified uniform directory move
+edition/README-RECONSTRUCTION.original.md	0	readme-original-archive	README-RECONSTRUCTION.md	edition/README-RECONSTRUCTION.original.md	Exact original SHA256 1ad1e86a11407fc226f2abcfa190a20cdcfaff8d3621701e18f42f2c58aaeeab
+edition/README.original.md	0	readme-original-archive	README.md	edition/README.original.md	Exact original SHA256 13f061b71651c1a60f2018bb0f18bf3b9fc78b56f610a8db66f721a562be7cda

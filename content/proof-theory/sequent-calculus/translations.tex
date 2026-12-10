@@ -1,0 +1,70 @@
+% Part: proof-theory
+% Chapter: sequent-calculus
+% Section: translations
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{pt}{seq}{tr}
+
+\olsection{\Log{G1c}, \Log{G3c} మధ్య నిరూపణల అనువాదం}
+
+సాంప్రదాయిక తర్కానికి \Log{G1c}, \Log{G3c} రెండూ నిర్దుష్టమైనవీ సంపూర్ణమైనవీ అని ఇంతకు ముందు చెప్పాం. అంటే, ప్రతి \tetoken{నిర్మాణంలోనూ}{!!{structure}} సత్యమైన సీక్వెంట్లన్నింటినీ, వాటిని మాత్రమే, ఒక్కో వ్యవస్థా నిరూపిస్తుంది. అందువల్ల రెండూ ఒకే సీక్వెంట్లను నిరూపిస్తాయి. నిర్దుష్టత, సంపూర్ణత సిద్ధాంతాలను వాడకుండానే, కేవలం నిరూపణ సిద్ధాంత పద్ధతులతోనే ఈ విషయాన్ని ఇప్పుడు నిరూపించవచ్చు. ఈ నిరూపణ \Log{G1c}లోని \tetoken{నిరూపణలను}{!!{proof}s} \Log{G3c}లోని \tetoken{నిరూపణలుగా}{!!{proof}s} \emph{మార్చే} పద్ధతినీ, విలోమ దిశలో అనువదించే పద్ధతినీ ఇస్తుంది.
+
+\begin{prop}
+$\Log{G1c} \Proves S$ అయితే $\Log{G3c} \Proves S$.
+\end{prop}
+
+\begin{proof}
+$\pi$ అనేది \Log{G1c}లో ఒక \tetoken{నిరూపణ}{!!a{proof}} అయితే, \Log{G3c}లో~$S$కు ఒక \tetoken{నిరూపణ}{!!a{proof}}~$\pi'$ ఉంటుందని చూపుదాం. ఇందుకు $n = \pheight{\pi}$పై ఆగమనం చేస్తాం.
+
+$n = 0$ అయితే, $\pi$ ఒక స్వీకృతం. $\lfalse \Sequent \quad$ అనే సీక్వెంట్~\Log{G3c}లో కూడా స్వీకృతమే (సందర్భం $\Gamma, \Delta$ను ఖాళీగా తీసుకోండి). \Log{G3c}లో $!A \Sequent !A$ స్వీకృతాలకు పరమాణు~$!A$ మాత్రమే కాక ఏ సూత్రం అయినా అనుమతించబడుతుంది. అటువంటి సీక్వెంట్లన్నీ~\Log{G3c}లో \tetoken{నిరూపించదగినవని}{!!{provable}} \olref[ex]{prop:G3c-axioms}లో నిరూపించాం.
+
+$n>0$ అయితే, $\pi$ ఒక నియమం~$R$తో ముగుస్తుంది. ఆగమన పరికల్పన ప్రకారం ఆ నియమపు పూర్వాధారాలకు~\Log{G3c}లో \tetoken{నిరూపణలు}{!!{proof}s} ఉంటాయి. అంటే తక్షణ \tetoken{ఉపనిరూపణలకు}{!!{proof}s}~\Log{G3c}లో అనువాదాలు ఉంటాయి. నియమం~$R$ \Log{G3c}లోనూ ఉంటే, పూర్వాధారాలకు అనువాదంలో వచ్చిన \tetoken{నిరూపణలకు}{!!{proof}s} ఆ నియమాన్ని వర్తింపజేస్తాం. \Log{G3c}లో నియమాలుగా లేని వాటి విషయంలో, అవి కనీసం అనుమతించదగినవని మనం ఇప్పటికే చూపాం. కాబట్టి నియమం~$R$ అనేది $\LeftR{\land}$ లేదా $\RightR{\lor}$ అయితే \olref[adm]{prop:lor-G3-adm}ను వర్తింపజేయండి. అది బలహీనీకరణ నియమమైతే \olref[adm]{prop:weak-G3c-adm}ను వర్తింపజేయండి. అది సంకోచన నియమమైతే \olref[inv]{prop:G3c-cont-adm}ను వర్తింపజేయండి.
+\end{proof}
+
+\begin{prop}
+$\Log{G3c} \Proves S$ అయితే $\Log{G1c} \Proves S$.
+\end{prop}
+
+\begin{proof}
+ఈసారి కూడా $S$కు గల \tetoken{నిరూపణ}{!!a{proof}}~$\pi$ \tetoken{ఎత్తుపై}{!!{height}} ఆగమనంతో నిరూపిస్తాం. \Log{G3c}లోని ఏ స్వీకృతాన్నైనా~\Log{G1c}లో ఒక స్వీకృతం నుంచి \LeftR{\Weakening}, \RightR{\Weakening} నియమాలను పలుమార్లు వర్తింపజేసి \tetoken{నిరూపించవచ్చు}{!!{prove}d}.
+\[
+  \Axiom$!C \fCenter !C$
+  \RightLabel{\LeftR{\Weakening}}
+  \Deduce$!C, \Gamma \fCenter !C$
+  \RightLabel{\RightR{\Weakening}}
+  \Deduce$!C, \Gamma \fCenter \Delta, !C$
+  \DisplayProof
+\qquad
+  \Axiom$\lfalse \fCenter$
+  \RightLabel{\LeftR{\Weakening}}
+  \Deduce$\lfalse, \Gamma \fCenter$
+  \RightLabel{\RightR{\Weakening}}
+  \Deduce$\lfalse, \Gamma \fCenter \Delta$
+  \DisplayProof
+  \]
+$\pi$ ఒక నియమం~$R$తో ముగిస్తే, ఆగమన పరికల్పన ప్రకారం పూర్వాధారాలకు \Log{G1c}లో \tetoken{నిరూపణలు}{!!{proof}s} ఉంటాయి; ఆ \tetoken{నిరూపణలకు}{!!{proof}s} అదే నియమం~$R$ను వర్తింపజేయవచ్చు. \Log{G1c},~\Log{G3c}ల మధ్య భిన్నంగా ఉండే \LeftR{\land}, \RightR{\lor} నియమాలు దీనికి మినహాయింపులు. \Log{G3c}లోని ఆ నియమాలను \Log{G1c}లో కింది విధంగా వ్యుత్పాదించవచ్చు:
+\[
+  \Axiom$!A, !B, \Gamma \fCenter \Delta$
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$!A \land !B, !B, \Gamma \fCenter \Delta$
+  \RightLabel{\LeftR{\land}}
+  \UnaryInf$!A \land !B, !A \land !B, \Gamma \fCenter \Delta$
+  \RightLabel{\LeftR{\Contraction}}
+  \UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
+    \DisplayProof
+\qquad
+  \Axiom$\Gamma \fCenter \Delta, !A, !B$
+  \RightLabel{\RightR{\lor}}
+  \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !B$
+  \RightLabel{\RightR{\lor}}
+  \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B, !A \lor !B$
+  \RightLabel{\RightR{\Contraction}}
+  \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
+    \DisplayProof
+  \]
+\end{proof}
+
+\end{document}

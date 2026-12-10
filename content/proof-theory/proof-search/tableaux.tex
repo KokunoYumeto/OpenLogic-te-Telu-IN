@@ -1,0 +1,130 @@
+% భాగం: నిరూపణ సిద్ధాంతం
+% అధ్యాయం: నిరూపణ అన్వేషణ
+% విభాగం: టాబ్లోలు
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{pt}{ps}{tab}
+
+\olsection{టాబ్లోలు}
+
+టాబ్లో పద్ధతులు సీక్వెంట్ కలనాలకు దగ్గర సంబంధమున్న \tetoken{నిరూపణ}{!!{proof}} పద్ధతులు. చేతితోనూ సాఫ్ట్‌వేర్‌తోనూ నిరూపణలను వెతకడానికి అవి బాగా అనువైనవి. సీక్వెంట్ల వృక్షం స్థానంలో, టాబ్లో పద్ధతిలో \tetoken{ఒక నిరూపణ}{!!a{proof}}ను \tetoken{సూత్రాల}{!!{formula}s} వృక్షంగా నిర్మిస్తాం. సహజ నిగమనంలోలా కాకుండా, టాబ్లో నియమాలు సీక్వెంట్ కలన నియమాలను పోలి ఉంటాయి. టాబ్లో \tetoken{నిరూపణ}{!!{proof}}లో ప్రధానంగా ఒక నమూనా కోసం నేరుగా వెతుకుతాం. అందువల్ల వీటిని \emph{అర్థవిచార టాబ్లోలు} అని, \emph{సత్య వృక్షాలు} అని కూడా అంటారు.
+
+\emph{చిహ్నిత} టాబ్లో అంటే $\sFmla{\True}{!A}$ లేదా $\sFmla{\False}{!A}$ రూపంలో ఉండే చిహ్నిత \tetoken{సూత్రాల}{!!{formula}s} వృక్షం. ఈ వృక్షాలు పై నుంచి కిందికి పెరుగుతాయి. దేన్ని \tetoken{నిరూపించాలనుకుంటున్నామో}{!!{prove}} తెలిపే \tetoken{సూత్రాలతో}{!!{formula}s} మొదలవుతాయి. ఉదాహరణకు, $!A, !B \Sequent !C, !D$ సీక్వెంట్‌ను \tetoken{నిరూపించడానికి}{!!{prove}} $\sFmla{\True}{!A}, \sFmla{\True}{!B},
+\sFmla{\False}{!C}, \sFmla{\False}{!D}$తో మొదలవుతుంది. $!A$, $!B$లు సత్యమూ $!C$, $!D$లు అసత్యమూ అయ్యే \tetoken{నిర్మాణం}{!!^a{structure}} ఏదైనా $!A, !B \Sequent !C, !D$ చెల్లుబాటు కాదని చూపే \tetoken{నిర్మాణం}{!!a{structure}} అవుతుంది.
+
+టాబ్లోలో ఒక శాఖ చివర ఉన్న శీర్షాన్ని ఆకు అంటాం. శాఖ విస్తరణ నియమాలతో దాన్ని విస్తరించవచ్చు. ఆ నియమాలు అదే శాఖలో మరికొన్ని శీర్షాలను చేర్చవచ్చు, లేదా ఆకుకు కింద ఒకే స్థాయిలో రెండు శీర్షాలను చేర్చి శాఖను రెండుగా విడగొట్టవచ్చు. అదే శాఖలో ఆకుకు పైన ఉన్న ఏ చిహ్నిత \tetoken{సూత్రానికైనా}{!!{formula}} ఈ నియమాలను వర్తింపజేయవచ్చు. సాంప్రదాయిక టాబ్లో పద్ధతి~\Log{Tc} శాఖ విస్తరణ నియమాలు \olref{tab:Tc}లో ఉన్నాయి.
+
+\subfile{rules-Tc}
+
+ఇవి \Log{G3c} నియమాలను తలకిందులుగా రాస్తే వచ్చేవే. $\True$, $\False$ చిహ్నాలు ఒక \tetoken{సూత్రం}{!!a{formula}} సీక్వెంట్‌లో వరుసగా ఎడమవైపు, కుడివైపు ప్రధాన సూత్రంగా ఉందని సూచిస్తాయి.
+
+ఒక టాబ్లో శాఖలో $\sFmla{\True}{!A}$, $\sFmla{\False}{!A}$ రెండూ ఉంటే, లేదా $\sFmla{\True}{\lfalse}$ ఉంటే, ఆ శాఖ \emph{సంవృతమైంది} అంటాం. ప్రతి శాఖా సంవృతమైతే టాబ్లో అంతా సంవృతమైందని అంటాం. ఉదాహరణకు, $!A \lor (!B \land !C) \Sequent (!A \lor !B) \land
+(!A \lor !C)$కు ఒక సంవృత టాబ్లో ఇది. అంటే $\sFmla{\True}{!A \lor (!B \land
+!C)}$, $\sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}$తో మొదలుపెడతాం:
+\begin{maxwidth}
+  \begin{tableau}{}
+  [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
+    just=\TAss, checked
+    [\sFmla{\False}{(\formula{A} \lor \formula{B}) \land
+        (\formula{A} \lor \formula{C})}, just=\TAss, checked
+      [\sFmla{\True}{\formula{A}}, just={\TRule{\True}{\lor}[1]}
+        [\sFmla{\False}{\formula{A} \lor \formula{B}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\False}{\formula{A}},
+            just={\TRule{\False}{\lor}[4]}
+            [\sFmla{\False}{\formula{B}},
+              just={\TRule{\False}{\lor}[4]}, close]
+          ]
+        ]
+        [\sFmla{\False}{\formula{A} \lor \formula{C}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\False}{\formula{A}},
+            just={\TRule{\False}{\lor}[4]}
+            [\sFmla{\False}{\formula{C}},
+              just={\TRule{\False}{\lor}[4]}, close]
+          ]
+        ]
+      ]
+      [\sFmla{\True}{\formula{B} \land \formula{C}},
+        just={\TRule{\True}{\lor}[1]}, checked
+        [\sFmla{\False}{\formula{A} \lor \formula{B}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\True}{\formula{B}},
+            just={\TRule{\True}{\land}[3]}, move by=2
+            [\sFmla{\True}{\formula{C}},
+              just={\TRule{\True}{\land}[3]}
+              [\sFmla{\False}{\formula{A}},
+                just={\TRule{\False}{\lor}[4]}
+                [\sFmla{\False}{\formula{B}},
+                  just={\TRule{\False}{\lor}[4]},close
+                ]
+              ]
+            ]
+          ]
+        ]
+        [\sFmla{\False}{\formula{A} \lor \formula{C}},
+          just={\TRule{\False}{\land}[2]}, checked
+          [\sFmla{\True}{\formula{B}},
+            just={\TRule{\True}{\land}[3]}, move by=2
+              [\sFmla{\True}{\formula{C}},
+                just={\TRule{\True}{\land}[3]}
+                [\sFmla{\False}{\formula{A}},
+                  just={\TRule{\False}{\lor}[4]}
+                  [\sFmla{\False}{\formula{C}},
+                  just={\TRule{\False}{\lor}[4]},close
+                ]
+              ]
+            ]
+          ]
+        ]
+      ]
+    ]
+  ]
+\end{tableau}
+\end{maxwidth}
+
+చిహ్నిత \tetoken{సూత్రం}{!!a{formula}} పక్కన తనిఖీ గుర్తు ఉంటే, దాని కింద ఉన్న అన్ని శాఖల్లోనూ దానికి సంబంధించిన నియమాన్ని వర్తింపజేశామని అర్థం. $\otimes$ చిహ్నం ఆ శాఖ సంవృతమైందని తెలుపుతుంది. నియమాల పక్కన ఇచ్చిన పంక్తి సంఖ్యలు వాటిని ఏ చిహ్నిత \tetoken{సూత్రాలకు}{!!{formula}s} వర్తింపజేశామో తెలుపుతాయి. అంటే నియమాన్ని అదే శాఖలో సూచించిన పంక్తిలోని \tetoken{సూత్రానికి}{!!{formula}} వర్తింపజేశాం.
+
+టాబ్లోల్లో నిరూపణ అన్వేషణ సులభం. టాబ్లోను దశలవారీగా నిర్మిస్తాం. $0$ దశలో ప్రారంభ \tetoken{సూత్రాలను}{!!{formula}s} పైభాగంలో రాస్తాం. $n+1$ దశలో ప్రతి ఆకు శీర్షం వద్ద ఇలా చేయాలి: $\sFmla{\True}{\lforall}$ లేదా $\sFmla{\False}{\lexists}$ రూపంలో లేని, ఇంకా తనిఖీ గుర్తు పెట్టని మొదటి (అత్యుపరి) అణుకాని చిహ్నిత సూత్రాన్ని ఎంచుకోవాలి. ఆ సూత్రానికి శాఖ విస్తరణ నియమాన్ని వర్తింపజేయాలి. ఆ చిహ్నిత సూత్రం ఉన్న ప్రతి శాఖలోనూ నియమాన్ని వర్తింపజేశాక దానికి తనిఖీ గుర్తు పెట్టాలి. (పై ఉదాహరణను ఈ అల్గోరిథంతో నిర్మించాం.)
+
+$\sFmla{\True}{\lforall}$, $\sFmla{\False}{\lexists}$ రూపాల్లో ఉన్న చిహ్నిత \tetoken{సూత్రాలకు}{!!{formula}s} ఎప్పుడూ తనిఖీ గుర్తు పెట్టం. అందువల్ల వాటిని ప్రత్యేకంగా పరిగణించాలి. అవి ఉంటే $\TRule{\True}{\forall}$, $\TRule{\False}{\lexists}$ నియమాలను వర్తించగల పదాలన్నిటికీ ఏదో ఒక దశలో వర్తింపజేయాలి. ఉదాహరణకు, ఈ రూపాల్లో లేని అత్యుపరి చిహ్నిత \tetoken{సూత్రాన్ని}{!!{formula}} విస్తరించిన తరువాత ప్రతి దశలోనూ, ప్రతి శాఖలోనూ, ఈ రూపాల్లో ఉన్న సూత్రాలన్నింటికీ ఆయా నియమాలను వర్తింపజేయవచ్చు. వాడవలసిన పదం~$t$ను ఇలా ఎంచుకోవాలి: శాఖలో అప్పటికే కనిపించే \tetoken{స్థిరసంకేతాల}{!!{constant}s} నుంచి (ఏ \tetoken{స్థిరసంకేతం}{!!{constant}} కనిపించకపోతే $\Obj
+c_0$ నుంచి), ప్రారంభ \tetoken{సూత్రాల్లో}{!!{formula}s} కనిపించే \tetoken{ప్రమేయ సంకేతాలను}{!!{function}s} వాడి ఏర్పరచగల పదాల్లో, దానికి సంబంధించిన చిహ్నిత \tetoken{సూత్రం}{!!{formula}} $\sFmla{\True}{!B(t)}$ లేదా~$\sFmla{\False}{!B(t)}$ అప్పటికే శాఖలో లేని మొదటి పదమే~$t$.
+
+ఈ అన్వేషణలో సంవృత టాబ్లో రాకపోతే, అది $\sFmla{\True}{\lforall}$, $\sFmla{\False}{\lexists}$ రూపాల్లో ఉన్నవి తప్ప మిగిలిన అణుకాని \tetoken{సూత్రాలన్నింటికీ}{!!{formula}s} తనిఖీ గుర్తులు ఉండి, ఆ రెండింటినీ అందుబాటులో ఉన్న ప్రతి పదానికీ వర్తింపజేసిన పరిమిత వివృత శాఖను కలిగి ఉంటుంది; లేదా ఒక్కో శీర్షం నుంచి పరిమిత సంఖ్యలోనే శాఖలు బయలుదేరే అనంత వృక్షాన్ని ఏర్పరుస్తుంది, ఆ వృక్షానికి తప్పకుండా ఒక అనంత శాఖ ఉంటుంది. \olref[cpl]{sec}లోలాగే, $\sFmla{\True}{!A}$ శాఖలో ఉంటే $\Sat{M}{!A}$ అయ్యేలా, $\sFmla{\False}{!A}$ ఉంటే $\Sat/{M}{!A}$ అయ్యేలా \tetoken{ఒక నిర్మాణాన్ని}{!!a{structure}}~$\Struct{M}$ నిర్వచించవచ్చు. ($\Theta =
+\Setabs{!A}{\sFmla{\True}{!A} \text{ శాఖలో ఉంది}}$, $\Xi =
+\Setabs{!A}{\sFmla{\False}{!A} \text{ శాఖలో ఉంది}}$గా తీసుకోండి.)
+
+ప్రతి శీర్షానికీ ఒక సీక్వెంట్‌ను కేటాయించడం ద్వారా ఈ నిరూపణ అన్వేషణ పద్ధతిలో వచ్చిన టాబ్లోలను సులువుగా \Log{G3c} నిరూపణలుగా అనువదించవచ్చు. ప్రారంభ సూత్రాలు సీక్వెంట్ $\Gamma \Sequent \Delta$కు అనుగుణంగా ఉంటే, ప్రతి ప్రారంభ సూత్రానికీ $\Gamma \Sequent \Delta$ను గుర్తుగా పెట్టండి. చిహ్నిత \tetoken{సూత్రం}{!!{formula}} $\sFmla{\True}{!A}$కు శాఖ విస్తరణ నియమాన్ని వర్తింపజేసి శాఖను విస్తరిస్తే, ఆకుకు $!A, \Pi \Sequent \Lambda$ అని గుర్తు పెడతాం; చిహ్నిత \tetoken{సూత్రం}{!!{formula}} $\sFmla{\False}{!A}$కు వర్తింపజేస్తే, ఆకుకు $\Pi \Sequent \Lambda, !A$ అని గుర్తు పెడతాం. టాబ్లోలో \TRule{\True}{\star} నియమాన్ని వర్తింపజేసిన చోట సీక్వెంట్‌కు ($!A$ ప్రధానంగా) \LeftR{\star} నియమాన్ని వర్తింపజేయండి; \TRule{\False}{\star} నియమాన్ని వర్తింపజేసిన చోట \RightR{\star} నియమాన్ని వర్తింపజేయండి. టాబ్లోకు చేర్చిన అనురూప శీర్షాలకు గుర్తులుగా ఉన్న సీక్వెంట్‌లే ఆ నియమపు పూర్వాధారాలు. $\sFmla{\True}{!A}$, $\sFmla{\False}{!A}$లతో టాబ్లో సంవృతమైనప్పుడు, చివరి ఆకు శీర్షం గుర్తు $!A, \Pi \Sequent \Lambda, !A$ రూపంలోని సీక్వెంట్ అవుతుంది. టాబ్లోలోని కొన్ని వరుస శీర్షాలకు ఒకే సీక్వెంట్ కేటాయించబడవచ్చు; పునరుక్తులను తొలగించండి. ఉదాహరణకు, పై టాబ్లో కింది \tetoken{నిరూపణగా}{!!{proof}} అనువదించబడుతుంది:
+\begin{maxwidth}
+$
+\Axiom$!A \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !B$
+\Axiom$!A \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!A \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!A \fCenter (!A \lor !B) \land (!A \lor !C)$
+\Axiom$!B, !C \fCenter !A, !B$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !B$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !B$
+\Axiom$!B, !C \fCenter !A, !C$
+\RightLabel{\RightR{\lor}}
+\UnaryInf$!B, !C \fCenter !A \lor !C$
+\RightLabel{\LeftR{\land}}
+\UnaryInf$!B \land !C \fCenter !A \lor !C$
+\RightLabel{\RightR{\land}}
+\BinaryInf$!B \land !C \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!A \lor (!B \land !C) \fCenter (!A \lor !B) \land
+(!A \lor !C)$
+\DisplayProof$
+\end{maxwidth}
+
+\end{document}

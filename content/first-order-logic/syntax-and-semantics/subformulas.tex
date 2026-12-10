@@ -1,0 +1,107 @@
+% Part: first-order-logic
+% Chapter: syntax-and-semantics
+% Section: subformulas
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{fol}{syn}{sbf}
+
+\olsection{\printtoken{P}{subformula}}
+
+\begin{explain}
+ఇచ్చిన \tetoken{సూత్రాన్ని}{!!{formula}} ``ఏర్పరచే'' \tetoken{సూత్రాల}{!!{formula}s} గురించి మాట్లాడడం
+తరచుగా ఉపయోగకరం. వాటిని దాని \emph{\tetoken{ఉపసూత్రాలు}{!!{subformula}s}} అంటాం. ప్రతి
+\tetoken{సూత్రం}{!!{formula}} దానికదే \tetoken{ఉపసూత్రం}{!!a{subformula}} అవుతుంది. $!A$కు ఉపసూత్రమై, $!A$కు
+భిన్నమైన సూత్రాన్ని \emph{నిజ \tetoken{ఉపసూత్రం}{!!{subformula}}} అంటాం.
+\end{explain}
+
+\begin{defn}[తక్షణ \tetoken{ఉపసూత్రం}{!!^{subformula}}]
+$!A$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయితే, $!A$కు గల \emph{తక్షణ \tetoken{ఉపసూత్రాలను}{!!{subformula}s}}
+కింది విధంగా ఆగమనాత్మకంగా నిర్వచిస్తాం:
+\begin{enumerate}
+\item పరమాణు \tetoken{సూత్రాలకు}{!!{formula}s} తక్షణ \tetoken{ఉపసూత్రాలు}{!!{subformula}s} ఉండవు.
+
+\tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\indfrm$కు ఉన్న ఏకైక తక్షణ
+    \tetoken{ఉపసూత్రం}{!!{subformula}}~$!B$.}}{}
+
+\item \indcase{!A}{(!B \ast !C)}{$\indfrm$ యొక్క తక్షణ
+  \tetoken{ఉపసూత్రాలు}{!!{subformula}s} $!B$, $!C$ ($\ast$ ద్విస్థానిక సంయోజకాల్లో ఏదైనా).}
+
+\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{$\indfrm$కు ఉన్న
+    ఏకైక తక్షణ \tetoken{ఉపసూత్రం}{!!{subformula}}~$!B$.}}{}
+
+\tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{$\indfrm$కు ఉన్న
+    ఏకైక తక్షణ \tetoken{ఉపసూత్రం}{!!{subformula}}~$!B$.}}{}
+\end{enumerate}
+\end{defn}
+
+\begin{defn}[నిజ \tetoken{ఉపసూత్రం}{!!^{subformula}}]
+$!A$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయితే, $!A$కు గల \emph{నిజ \tetoken{ఉపసూత్రాలను}{!!{subformula}s}}
+కింది విధంగా పునరావృత్తంగా నిర్వచిస్తాం:
+\begin{enumerate}
+\item పరమాణు \tetoken{సూత్రాలకు}{!!{formula}s} నిజ \tetoken{ఉపసూత్రాలు}{!!{subformula}s} ఉండవు.
+
+\tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\indfrm$ యొక్క నిజ
+    \tetoken{ఉపసూత్రాలు}{!!{subformula}s}: $!B$, దానితో పాటు $!B$ యొక్క అన్ని నిజ
+    \tetoken{ఉపసూత్రాలు}{!!{subformula}s}.}}{}
+
+\item \indcase{!A}{(!B \ast !C)}{$\indfrm$ యొక్క నిజ
+  \tetoken{ఉపసూత్రాలు}{!!{subformula}s}: $!B$, $!C$, వాటితో పాటు $!B$, $!C$ యొక్క అన్ని నిజ
+  \tetoken{ఉపసూత్రాలు}{!!{subformula}s}.}
+
+\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{$\indfrm$ యొక్క నిజ
+    \tetoken{ఉపసూత్రాలు}{!!{subformula}s}: $!B$, దానితో పాటు $!B$ యొక్క అన్ని నిజ
+    \tetoken{ఉపసూత్రాలు}{!!{subformula}s}.}}{}
+
+\tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{$\indfrm$ యొక్క నిజ
+    \tetoken{ఉపసూత్రాలు}{!!{subformula}s}: $!B$, దానితో పాటు $!B$ యొక్క అన్ని నిజ
+    \tetoken{ఉపసూత్రాలు}{!!{subformula}s}.}}{}
+\end{enumerate}
+\end{defn}
+
+\begin{defn}[\tetoken{ఉపసూత్రం}{!!^{subformula}}]
+$!A$కు గల \tetoken{ఉపసూత్రాలు}{!!{subformula}s}: $!A$ స్వయంగా, దానితో పాటు దాని నిజ
+\tetoken{ఉపసూత్రాలన్నీ}{!!{subformula}s}.
+\end{defn}
+
+\begin{explain}
+తక్షణ \tetoken{ఉపసూత్రాలను}{!!{subformula}s}, నిజ \tetoken{ఉపసూత్రాలను}{!!{subformula}s} నిర్వచించిన తీరులోని
+సూక్ష్మ భేదాన్ని గమనించండి. మొదటి నిర్వచనంలో $!A$ ఉండగల ప్రతి
+రూపానికీ, $!A$కు ఉన్న తక్షణ \tetoken{ఉపసూత్రాలను}{!!{subformula}s} నేరుగా నిర్వచించాం. ఇది
+సందర్భాలవారీగా ఇచ్చిన స్పష్టమైన నిర్వచనం. ఈ సందర్భాలు \tetoken{సూత్రాల}{!!{formula}s} సమితికి ఇచ్చిన
+ఆగమనాత్మక నిర్వచనాన్ని ప్రతిబింబిస్తాయి. రెండవ నిర్వచనంలో కూడా అన్ని
+\tetoken{సూత్రాల}{!!{formula}s} సమితిని నిర్వచించిన తీరునే ప్రతిబింబించాం. అయితే ప్రతి
+సందర్భంలో చిన్న \tetoken{సూత్రాలు}{!!{formula}s} $!B$, $!C$లను చేర్చడంతోపాటు,
+ఆ \tetoken{సూత్రాల}{!!{formula}s} నిజ \tetoken{ఉపసూత్రాలను}{!!{subformula}s} కూడా చేర్చాం. దీనివల్ల నిర్వచనం \emph{పునరావృత్తం}
+అవుతుంది. సాధారణంగా ఆగమనాత్మకంగా నిర్వచించిన సమితిపై (మన సందర్భంలో
+\tetoken{సూత్రాలపై}{!!{formula}s}) ఒక ప్రమేయపు నిర్వచనం, దాని సందర్భాల్లో అదే ప్రమేయాన్ని
+తిరిగి ఉపయోగిస్తే పునరావృత్తమవుతుంది. అయితే అది సునిర్వచితం కావాలంటే,
+మనం నిర్వచిస్తున్న విలువకు సంబంధించిన ఆర్గ్యుమెంటు కంటే ``ముందు'' వచ్చే ఆర్గ్యుమెంట్లకు
+ప్రమేయపు విలువలను మాత్రమే వాడుతున్నామని నిర్ధారించాలి---మన సందర్భంలో
+``నిజ \tetoken{ఉపసూత్రం}{!!{subformula}}''ను $(!B \ast !C)$కు నిర్వచించేటప్పుడు, ``ముందు'' వచ్చే
+\tetoken{సూత్రాలు}{!!{formula}s} $!B$, $!C$ల నిజ \tetoken{ఉపసూత్రాలను}{!!{subformula}s} మాత్రమే వాడుతున్నాం.
+\end{explain}
+
+\begin{prop}
+\ollabel{prop:subfrm-trans}
+$!B$ అనేది $!A$కు ఉపసూత్రమనీ, $!C$ అనేది $!B$కు ఉపసూత్రమనీ అనుకుందాం. అప్పుడు
+$!C$ అనేది $!A$కు ఉపసూత్రం. మరో మాటలో, ఉపసూత్ర సంబంధం సంక్రామకం.
+\end{prop}
+
+\begin{prob}
+\olref[fol][syn][sbf]{prop:subfrm-trans}ను నిరూపించండి.
+\end{prob}
+
+\begin{prop}
+\ollabel{prop:count-subfrms}
+$!A$ అనేది $n$ సంయోజక, పరిమాణీకరణిక సంభవాలు మొత్తం గల సూత్రం అనుకుందాం.
+అప్పుడు $!A$కు అత్యధికంగా $2n+1$ ఉపసూత్రాలు ఉంటాయి.
+\end{prop}
+
+\begin{prob}
+\olref[fol][syn][sbf]{prop:count-subfrms}ను నిరూపించండి.
+\end{prob}
+
+\end{document}

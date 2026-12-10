@@ -1,0 +1,73 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{sth}{ordinals}{idea}	
+\olsection{క్రమసంఖ్య అనే సాధారణ భావన}
+
+సహజ సంఖ్యలను వాటి సాధారణ క్రమంలో చూడండి:
+\begin{center}
+	\begin{tikzpicture}
+	\foreach \x/\xtext in {0, 1, 2, 3, 4, 5}
+	{
+		\node (\x a) at (\x, 1) {\small{$\x$}};
+		\node (\x a) at (\x.5, 1) {\small{$<$}};
+	}
+	\node (ldots) at (6, 1) {\small{$\ldots$}};
+	\end{tikzpicture}
+\end{center}
+సాంకేతిక భాషలో దీనిని
+$\omega$-క్రమం అంటాం.
+సమితుల స్థాయిక్రమాన్ని మనం మొదట నిర్మించినప్పుడు
+ఏర్పడే దశలూ ఇదే క్రమంలో ఉంటాయి. ఇప్పుడు
+$0$ను ఈ
+క్రమం చివరికి
+మార్చి, మిగతా సంఖ్యలన్నింటి
+తరువాత ఉంచుదాం:
+\begin{center}
+	\begin{tikzpicture}
+	\foreach \x/\xtext in {1, 2, 3, 4, 5}
+	{
+		\node (\x a) at (\x, 1) {\small{$\x$}};
+		\node (\x a) at (\x.5, 1) {\small{$<$}};
+	}
+	\node (ldots) at (6, 1) {\small{$\ldots$}};
+	\node (bea) at (6.5, 1) {\small{$<$}};
+	\node (noa) at (7, 1) {\small{$0$}};
+	\end{tikzpicture}
+\end{center}
+ఇక్కడ సంఖ్యలు అవే. కానీ వాటి క్రమంలో ఒక
+ముఖ్యమైన తేడా ఉంది. మొదటి క్రమానికి చివరి మూలకం లేదు; కొత్త క్రమానికి ఉంది.
+కొత్త క్రమంలో $\omega$-క్రమం ($1, 2, 3, 4, 5, \ldots$)
+తరువాత మరో మూలకం ఉంది. అందువల్ల ఇది $\omega+1$-క్రమం.
+
+ఇవే వస్తువులను వాడి
+ఇంకా అనేక రకాల
+క్రమాలను రూపొందించవచ్చు.
+ఉదాహరణకు, మొదట సరి సంఖ్యలన్నింటినీ వాటి సహజ క్రమంలో
+అమర్చండి. ఆ తరువాత బేసి సంఖ్యలన్నింటినీ వాటి సహజ క్రమంలో అమర్చండి.
+\begin{center}
+	\begin{tikzpicture}
+	\node(a1) at (1,1) {\small{$0$}};
+	\node(a2) at (1.5,1) {\small{$<$}};
+	\node(a3) at (2,1) {\small{$2$}};
+	\node(a4) at (2.5,1) {\small{$<$}};
+	\node(a5) at (3,1) {\small{$4$}};
+	\node(a6) at (3.5,1) {\small{$<$}};
+	\node(dots) at (4,1) {\small{$\ldots$}};
+	\node(aaoe) at (4.5,1) {\small{$<$}};
+	\node(b1) at (5,1) {\small{$1$}};
+	\node(b2) at (5.5,1) {\small{$<$}};
+	\node(b3) at (6,1) {\small{$3$}};
+	\node(b4) at (6.5,1) {\small{$<$}};
+	\node(b5) at (7,1) {\small{$\ldots$}};
+	\end{tikzpicture}
+\end{center}
+ఇది ఒక $\omega$-క్రమం
+తరువాత మరో $\omega$-క్రమం.
+అంటే $\omega+\omega$-క్రమం.
+
+ఇలాగే ఇంకా అనేక ఉదాహరణలు ఇవ్వవచ్చు. అయితే ఈ \emph{క్రమాలను}
+అర్థం చేసుకోవడానికి ఒక సాధారణ పద్ధతి కావాలి.
+
+\end{document}

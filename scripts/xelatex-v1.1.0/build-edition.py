@@ -73,7 +73,7 @@ def main():
   elif link.exists():raise RuntimeError('Refusing to replace non-symlink '+str(link))
   link.symlink_to(target,target_is_directory=target.is_dir())
  for unit in json.loads((te/'direct-LaTeX-ASSEMBLY.json').read_text())['units']:
-  (run/'olp-units'/unit['path'].removeprefix('translation/content/')).parent.mkdir(parents=True,exist_ok=True)
+  (run/'olp-units'/unit['path'].removeprefix('content/')).parent.mkdir(parents=True,exist_ok=True)
  cmd=['xelatex','-halt-on-error','-interaction=nonstopmode','-file-line-error',NAME+'.tex']
  invoke(cmd,run,env,records/'xelatex-pass-1.stdout')
  invoke(['bibtex',NAME],run,env,records/'bibtex.stdout')

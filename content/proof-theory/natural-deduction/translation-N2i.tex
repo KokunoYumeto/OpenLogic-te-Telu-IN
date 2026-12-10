@@ -1,0 +1,103 @@
+% భాగం: నిరూపణ సిద్ధాంతం
+% అధ్యాయం: సహజ నిగమనం
+% విభాగం: N2 నుంచి G2కి అనువాదం
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{pt}{nat}{tni}
+
+\olsection{\Log{N2} నుంచి \Log{G2}కి అనువాదం}
+
+\begin{prop}\ollabel{prop:N2-to-G2} $\Log{N2c}\ (\Log{N2i}) \Proves
+\Gamma \Sequent !A$ అయితే $\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
+\Sequent \Delta$. ఇక్కడ~$\Gamma'$ అనేది~$\Gamma$లోని గుర్తులను తొలగిస్తే వచ్చే \tetoken{సూత్రాల}{!!{formula}s} బహుసమితి.~$!A$ అనేది~$\lfalse$ కాకపోతే $\Delta = \{!A\}$, అది అసత్య సూత్రమైతే $\Delta = \emptyset$.
+\end{prop}
+
+\begin{proof}
+~$\Gamma \Sequent !A$కు గల \tetoken{నిరూపణ}{!!{proof}}~$\delta$ ఎత్తుపై మళ్లీ ఆగమనం వాడదాం. $\delta$ అనేది $x:!A \Sequent !A$ స్వీకృతం అయితే,~$\pi$ అనేది దానికి అనురూపమైన $!A \Sequent !A$ స్వీకృతం. $!A \ident \lfalse$ అయితే మాత్రం అది $\lfalse \Sequent \ $ స్వీకృతం.
+
+$\delta$ నిగమన నియమంతో ముగిస్తే, సందర్భాలను విడివిడిగా పరిశీలిద్దాం:
+\begin{enumerate}
+  \item $R$ అనేది \Intro{\lif} అయి, దాని ప్రధాన సూత్రం $!B \lif !C$ అయి, పూర్వాధారం సందర్భంలో $x:!B$ ఉండి ముగింపు సందర్భంలో లేకపోతే,~$\delta$ ఇలా ముగుస్తుంది:
+  \[
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \Deduce$x:!B, \Gamma \fCenter !C$
+  \RightLabel{\Intro{\lif}}
+  \UnaryInf$\Gamma \fCenter !B \lif !C$
+  \DisplayProof
+  \]
+  ఆగమన పరికల్పన ప్రకారం $!B, \Gamma'
+  \Sequent !C$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1$ వస్తుంది ($!C \ident \lfalse$ అయితే $!B, \Gamma'
+  \Sequent \ $కు). $!C \ident \lfalse$ అయితే ముందుగా \RightR{\Weakening}ను వర్తింపజేస్తాం. తరువాత~\RightR{\lif}ను వర్తింపజేసి~$\pi$ను పొందుతాం.
+  \item $R$ అనేది \Intro{\lif} అయినా పూర్వాధారం సందర్భంలో $x:!B$ లేకపోతే,~$\delta$ ఇలా ముగుస్తుంది:
+  \[
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \Deduce$\Gamma \fCenter !C$
+  \RightLabel{\Intro{\lif}}
+  \UnaryInf$\Gamma \fCenter !B \lif !C$
+  \DisplayProof
+  \]
+  ఆగమన పరికల్పన ప్రకారం $\Gamma'
+  \Sequent !C$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1$ వస్తుంది. దానికి~$!B$తో \LeftR{\Weakening}ను, తరువాత~\RightR{\lif}ను వర్తింపజేసి~$\pi$ పొందుతాం.
+  \item $R$ అనేది \Elim{\lif} అయితే~$\delta$ ఇలా ముగుస్తుంది:
+  \[
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \Deduce$\Gamma_1 \fCenter !B \lif !A$
+  \AxiomC{}
+  \RightLabel{$\delta_2$}
+  \Deduce$\Gamma_2 \fCenter !B$
+  \RightLabel{\Elim{\lif}}
+  \BinaryInf$\Gamma_1, \Gamma_2 \fCenter !A$
+  \DisplayProof
+  \]
+  ఇక్కడ $\Gamma = \Gamma_1 \cup \Gamma_2$. ఆగమన పరికల్పన ప్రకారం $\Gamma_1' \Sequent !B \lif !A$కు~$\pi_1$, $\Gamma_2' \Sequent !B$కు~$\pi_2$ అనే \tetoken{నిరూపణలు}{!!{proof}s} వస్తాయి. \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను ఇలా పొందుతాం:
+  \[
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$\Gamma_1' \fCenter !B \lif !A$
+  \AxiomC{}
+  \RightLabel{$\pi_2$}
+  \Deduce$\Gamma_2' \fCenter !B$
+  \Axiom$!A \fCenter !A$
+  \RightLabel{\LeftR{\lif}}
+  \BinaryInf$!B \lif !A, \Gamma_2' \fCenter !A$
+  \RightLabel{\Cut}
+  \BinaryInf$\Gamma_1', \Gamma_2' \fCenter !A$
+  \DisplayProof
+  \]
+  బహుసమితి $\Gamma_1' \cup \Gamma_2'$ $\Gamma' =
+  (\Gamma_1 \cup \Gamma_2)'$కు సమానం కాకపోవచ్చు. ఉదాహరణకు, $\Gamma_1$, $\Gamma_2$ రెండింటిలోనూ $x:!C$ ఉంటే~$\Gamma_1' \cup \Gamma_2'$లో~$!C$ రెండు ప్రతులు ఉంటాయి. అయితే $(\Gamma_1 \cup \Gamma_2)'$లో ఒక్క ప్రతే ఉంటుంది. కావలసిన బహుసమితిని పొందడానికి తగిన \LeftR{\Contraction} నిగమనాలు చేర్చవచ్చు.
+
+  $!A \ident \lfalse$ అయిన సందర్భంలో,~$\delta_2$కు ఆగమన పరికల్పనను వర్తింపజేస్తే $\Gamma_2' \Sequent \ $కు \tetoken{ఒక నిరూపణ}{!!a{proof}} వస్తుంది; దానికి తగిన \LeftR{\Weakening} నిగమనాలనూ~$!A$తో ఒక \RightR{\Weakening}నూ చేర్చి \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను పొందవచ్చు.
+\item $R$ అనేది \FalseCl{} అయితే~$\delta$ ఇలా ముగుస్తుంది:
+  \[
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \Deduce$x: \lnot !A, \Gamma \fCenter \lfalse$
+  \RightLabel{\FalseCl}
+  \UnaryInf$\Gamma \fCenter !A$
+  \DisplayProof
+  \]
+  ఆగమన పరికల్పన ప్రకారం $\lnot !A,
+  \Gamma' \Sequent \ $కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1$ ఉంటుంది. \tetoken{నిరూపణ}{!!{proof}}~$\pi$ను ఇలా తీసుకుందాం:
+  \[
+  \Axiom$!A \fCenter !A$
+  \RightLabel{\RightR{\lnot}}
+  \UnaryInf$\fCenter !A, \lnot !A$
+  \AxiomC{}
+  \RightLabel{$\pi_1$}
+  \Deduce$x: \lnot !A, \Gamma' \fCenter $
+  \RightLabel{\Cut}
+  \BinaryInf$\Gamma' \fCenter !A$
+  \DisplayProof
+  \]
+\end{enumerate}
+\FalseCl{}ను అనువదించినప్పుడే ఉత్తరాంగంలో ఒకటి కంటే ఎక్కువ \tetoken{సూత్రాలు}{!!{formula}} గల \tetoken{నిరూపణ}{!!a{proof}}~$\pi$ వస్తుందని గమనించండి. అంటే~\Log{N2i} \tetoken{నిరూపణ}{!!{proof}} అనువాదం \Log{G2i}-\tetoken{నిరూపణ}{!!{proof}} అవుతుంది.
+\end{proof}
+
+\end{document}

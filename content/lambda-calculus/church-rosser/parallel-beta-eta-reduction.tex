@@ -1,0 +1,108 @@
+% Part: lambda-calculus
+% Chapter: church-rosser
+% Section: parallel-beta-eta-reduction
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{lam}{cr}{pbe}
+
+\olsection{సమాంతర $\beta\eta$-తగ్గింపు}
+
+సాధారణ $\beta\eta$-తగ్గింపుకు అనుగుణమైన సమాంతర
+$\beta\eta$-తగ్గింపుకు చర్చ్--రోసర్
+లక్షణం ఉందని ఇక్కడ నిరూపిస్తాం.
+
+\begin{defn}[సమాంతర $\beta\eta$-తగ్గింపు, $\beredpar$] \ollabel{defn:beredpar}
+  పదాలపై \emph{సమాంతర $\beta\eta$-తగ్గింపు}
+  ($\beredpar$)ను ఆగమన పద్ధతిలో ఇలా నిర్వచిస్తాం:
+  \begin{enumerate}
+    \item \ollabel{defn:beredpar1} $x \beredpar x$.
+    \item \ollabel{defn:beredpar2} $N \xrightarrow{\beta} N'$ అయితే $\lambd[x][N] \beredpar
+      \lambd[x][N']$.
+    \item \ollabel{defn:beredpar3} $P \beredpar P'$, $Q \beredpar Q'$ అయితే $PQ \beredpar
+      P'Q'$.
+    \item \ollabel{defn:beredpar4} $N \beredpar N'$, $Q \beredpar Q'$ అయితే
+      $(\lambd[x][N])Q \beredpar \Subst{N'}{Q'}{x}$.
+    \item \ollabel{defn:beredpar5} $N \beredpar N'$ అయితే $\lambd[x][Nx]
+      \beredpar N'$, అయితే $x \notin FV(N)$ కావాలి.
+  \end{enumerate}
+\end{defn}
+
+\begin{thm}\ollabel{thm:refl}
+  $M \beredpar M$.
+\end{thm}
+
+\begin{proof}
+  సాధన.
+\end{proof}
+
+\begin{prob}
+  \olref[lam][cr][pbe]{thm:refl}ను నిరూపించండి.
+\end{prob}
+
+\begin{defn}[$\beta\eta$-సంపూర్ణ వికాసం]\ollabel{defn:becd}
+  పదం $M$కు \emph{$\beta\eta$-సంపూర్ణ వికాసం}~$\becd{M}$ను
+  ఇలా నిర్వచిస్తాం:
+  \begin{align}
+    \becd{x} &= x \ollabel{defn:becd1} \\
+    \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
+    \becd{(PQ)} &= \becd{P}\becd{Q} && \text{$P$ ఒక $\lambd$-అమూర్తీకరణ కాకపోతే}
+    \ollabel{defn:becd3} \\
+    \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x}
+                             \ollabel{defn:becd4} \\
+    \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} & \text{$x
+                                                      \notin FV(N)$ అయితే}
+  \end{align}
+  %
+\end{defn}
+
+\begin{lem}\ollabel{lem:comp}
+  $M \beredpar M'$, $R \beredpar R'$ అయితే,
+  $\Subst{M}{R}{y} \beredpar \Subst{M'}{R'}{y}$.
+\end{lem}
+
+\begin{proof}
+  $M \beredpar M'$కు సంబంధించిన \tetoken{వ్యుత్పత్తి}{!!{derivation}}పై
+  ఆగమన పద్ధతిలో నిరూపిస్తాం.
+
+  మొదటి నాలుగు సందర్భాలూ \olref[pb]{lem:comp}లో చూపినవే. చివరి నియమం
+  \olref{defn:beredpar5} అయితే, $M$ అనేది
+  $\lambd[x][Nx]$, $M'$ అనేది $N'$. ఇక్కడ $x$ ఒక చరం,
+  $N'$ ఒక పదం. ఇంకా $x \notin FV(N)$, $N \beredpar N'$.
+  చూపవలసింది
+  $\Subst{(\lambd[x][Nx])}{R}{y} \beredpar
+  \Subst{N'}{R'}{y}$, అంటే
+  $\lambd[x][\Subst{N}{R}{y} x] \beredpar \Subst{N'}{R'}{y}$.
+  ఇది \olref{defn:beredpar}\olref{defn:beredpar5},
+  ఆగమన పరికల్పనల నుంచి వస్తుంది.
+\end{proof}
+
+\begin{lem}\ollabel{lem:cont}
+  $M \beredpar M'$ అయితే $M' \beredpar \becd{M}$.
+\end{lem}
+
+\begin{proof}
+  $M \beredpar M'$కు సంబంధించిన \tetoken{వ్యుత్పత్తి}{!!{derivation}}పై
+  ఆగమన పద్ధతిలో నిరూపిస్తాం.
+
+  మొదటి నాలుగు సందర్భాలూ \olref[pb]{lem:cont}లోని వాటిలాగే ఉంటాయి.
+  చివరిగా వర్తింపజేసిన నియమం \olref{defn:beredpar5} అయితే,
+  $M$ అనేది $\lambd[x][Nx]$, $M'$ అనేది $N'$; ఇక్కడ $x$ ఒక చరం,
+  $N$, $N'$ పదాలు, ఇంకా $x \notin FV(N)$, $N \beredpar N'$.
+  మనం చూపవలసింది $N' \beredpar \becd{(\lambd[x][Nx])}$,
+  అంటే $N' \beredpar \becd{N}$; ఇది ఆగమన పరికల్పన నుంచి
+  వెంటనే వస్తుంది.
+\end{proof}
+
+\begin{thm}\ollabel{thm:cr}
+  $\beredpar$కు చర్చ్--రోసర్ లక్షణం ఉంది.
+\end{thm}
+
+\begin{proof}
+  \olref{lem:cont} నుంచి నేరుగా వస్తుంది.
+  %
+\end{proof}
+
+\end{document}

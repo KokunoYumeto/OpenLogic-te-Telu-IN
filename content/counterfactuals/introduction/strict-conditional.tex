@@ -1,0 +1,115 @@
+% Part: counterfactuals
+% Chapter: introduction
+% Section: strict-conditional
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{cnt}{int}{str}
+
+\olsection{కఠిన సోపాధికం}
+
+లూయిస్ \emph{కఠిన సోపాధికం}~$\strictif$ను ప్రవేశపెట్టారు.
+అనుగమన భావానికి సరిపడేది భౌతిక సోపాధికం కాదనీ, కఠిన
+సోపాధికమేననీ వాదించారు. సత్యానికి సంబంధించిన మోడల్ తర్కంలో
+$!A \strictif !B$ను $\Box(!A \lif !B)$గా నిర్వచించవచ్చు.
+అందువల్ల ఒక లోకంలో కఠిన సోపాధికం సత్యమయ్యేది దానికి అనుగుణమైన భౌతిక
+సోపాధికం అక్కడ అవశ్యకమైనప్పుడు, అప్పుడే మాత్రమే.
+
+భౌతిక సోపాధికపు వైరుధ్యాభాసాల విషయంలో కఠిన సోపాధికం
+ఎలా ప్రవర్తిస్తుంది? పూర్వాంగం అసత్యమైన కఠిన సోపాధికమూ, ఉత్తరాంగం
+సత్యమైన కఠిన సోపాధికమూ సత్యం కావచ్చు, అసత్యం కావచ్చు.
+అంతేకాక, $(!A \strictif !B) \lor
+(!B \strictif !A)$ చెల్లుబాటు కాదు. కఠిన సోపాధికమైన $!A \strictif !B$ అనేది
+$\lnot !A \lor !B$కు తుల్యం కాదు. కాబట్టి అది సత్యమూల్య-ప్రమేయాత్మకం కాదు.
+
+మనకు ఇవి లభిస్తాయి:
+\begin{align}
+  !A \strictif !B & \Entails \lnot !A \lor !B
+  \text{ కానీ:}\\
+  \lnot !A \lor !B & \Entails/ !A \strictif !B\\
+  !B & \Entails/ !A \strictif !B\\
+  \lnot !A & \Entails/ !A \strictif !B\\
+  \lnot(!A \lif !B) & \Entails/ !A \land \lnot !B
+  \text{ కానీ:}\\
+  !A \land \lnot !B & \Entails \lnot(!A \strictif !B)
+  \intertext{అయినా కఠిన సోపాధికానికి
+    మోడస్ పోనెన్స్ వర్తిస్తుంది:}
+  !A, !A \strictif !B & \Entails !B
+  \intertext{ఒకే పూర్వాంగం గల కఠిన సోపాధికాల ఉత్తరాంగాలను సంయోగంతో కలపవచ్చు:}
+  !A \strictif !B,  !A \strictif !C & \Entails !A \strictif (!B \land !C)
+  \intertext{కఠిన సోపాధికపు పూర్వాంగాన్ని బలపరచవచ్చు:}
+  !A \strictif !B & \Entails (!A \land !C) \strictif !B
+  \intertext{కఠిన సోపాధికం కూడా సంక్రామకం:}
+  !A \strictif !B, !B \strictif !C & \Entails !A \strictif !C
+  \intertext{చివరగా, కఠిన సోపాధికం తన
+    ప్రతివిపర్యయానికి తుల్యం:}
+  !A \strictif !B & \Entails \lnot !B \strictif \lnot !A\\
+  \lnot !B \strictif \lnot !A & \Entails !A \strictif !B
+\end{align}
+
+\begin{prob}
+కింది సందర్భాల్లో కఠిన సోపాధికపు
+అనుగమన సంబంధాలు చెల్లవని చూపడానికి
+  \Log{S5}లో ప్రతిదృష్టాంతాలు ఇవ్వండి:
+  \begin{enumerate}
+  \item $\lnot p \Entails/ \Box(p \lif q)$
+  \item $q \Entails/ \Box(p \lif q)$
+  \item $\lnot\Box(p \lif q) \Entails/ p \land \lnot q$
+  \item $\Entails/ \Box(p \lif q) \lor \Box(q \lif p)$
+  \end{enumerate}
+\end{prob}
+
+\begin{prob}
+  కఠిన సోపాధికానికి కింది అనుగమనాలు
+  వర్తిస్తాయని \Log{S5}లో నిరూపించండి:
+  \begin{enumerate}
+  \item  $\Box(!A \lif !B) \Entails \lnot !A \lor !B$
+  \item $!A \land \lnot !B \Entails \lnot\Box(!A \lif !B)$
+  \item $!A, \Box(!A \lif !B) \Entails !B$
+  \item $\Box(!A \lif !B), \Box(!A \lif !C) \Entails \Box(!A \lif (!B
+    \land !C))$
+  \item $\Box(!A \lif !B) \Entails \Box((!A \land !C) \lif !B)$
+  \item $\Box(!A \lif !B), \Box(!B \lif !C) \Entails \Box(!A
+    \lif !C)$
+  \item $\Box(!A \lif !B) \Entails \Box(\lnot !B \lif \lnot !A)$
+  \item $\Box(\lnot !B \lif \lnot !A) \Entails \Box(!A \lif !B)$
+  \end{enumerate}
+  \end{prob}
+
+అయితే కఠిన సోపాధికానికీ కొన్ని
+``వైరుధ్యాభాసాలు'' ఉన్నాయి.
+అసత్య పూర్వాంగం లేదా సత్య ఉత్తరాంగం
+గల భౌతిక సోపాధికం సత్యమైనట్టే,
+\emph{అవశ్యకంగా} అసత్య పూర్వాంగం
+లేదా అవశ్యకంగా సత్య ఉత్తరాంగం గల
+కఠిన సోపాధికం సత్యం. అంతేకాకుండా,
+ఏ సత్యమైన కఠిన సోపాధికమైనా అవశ్యకంగా సత్యమే,
+ఏ అసత్యమైన కఠిన సోపాధికమైనా అవశ్యకంగా అసత్యమే. అంటే,
+\begin{align}
+  \Box \lnot !A & \Entails !A \strictif !B\\
+  \Box !B & \Entails !A \strictif !B\\
+  !A \strictif !B& \Entails \Box(!A \strictif !B)\\
+  \lnot(!A \strictif !B) & \Entails \Box\lnot(!A \strictif !B)
+\end{align}
+$\strictif$ అంటే ``అనుగమిస్తుంది'' అని తీసుకుంటే ఇవి సమస్యలు కావు.
+తార్కిక అనుగమన సంబంధాలు గణిత వాస్తవాలు కనుక అవి
+పరిస్థితులపై ఆధారపడవు. కానీ ``ఒకవేళ \dots{} అయితే \dots'' అనే
+మాటల అర్థాన్ని తెలిపే తార్కిక సంయోజకంగా $\strictif$ను వాడితే,
+ముఖ్యంగా చివరి రెండు అనుగమనాలతో సమస్య వస్తుంది. ఎందుకంటే
+అవశ్యకంగా సత్యమో అసత్యమో కాని ``ఒకవేళ \dots{} అయితే \dots''
+వాక్యాలు ఉన్నాయి. నిజానికి అలాంటి వాక్యాలు సాధారణంగా
+అవశ్యకమైనవీ కావు, అసంభవాలూ కావు.
+
+\begin{prob}
+  \Log{S5}లో కింది వాటికి నిరూపణలు ఇవ్వండి:
+  \begin{enumerate}
+    \item  $\Box \lnot !A \Entails !A \strictif !B$
+    \item $!A \strictif !B \Entails \Box(!A \strictif !B)$
+    \item $\lnot(!A \strictif !B)  \Entails \Box\lnot(!A \strictif !B)$
+  \end{enumerate}
+  అందుకు $\strictif$ నిర్వచనాన్ని వాడండి.
+\end{prob}
+
+\end{document}

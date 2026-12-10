@@ -1,0 +1,29 @@
+% Part: lambda-calculus
+% Chapter: introduction
+% Section: composition
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[te]{lam}{int}{com}
+\olsection{\usetoken{S}{lambda definable} ప్రమేయాలు సంయుక్తం కింద సంవృతమైనవి}
+
+\begin{lem}
+\tetoken{లాంబ్డాతో నిర్వచించదగిన}{!!{lambda definable}} ప్రమేయాలు సంయుక్తం కింద సంవృతమైనవి.
+\end{lem}
+
+\begin{proof}
+$f$ను $h$, $g_0,$ \dots,~$g_{k-1}$ల సంయుక్తంగా
+నిర్వచించామని అనుకుందాం. $h$, $g_0$, \dots,~$g_{k-1}$లను వరుసగా
+$H$, $G_0$, \dots,~$G_{k-1}$ \tetoken{లాంబ్డాతో నిర్వచిస్తాయని}{!!{lambda defined}} అనుకుందాం.
+ఇప్పుడు $f$ను \tetoken{లాంబ్డాతో నిర్వచించే}{!!{lambda define}s} పదం~$F$ కావాలి. ఇందుకు $F$ను
+\[
+F(x_0, \dots, x_{l-1}) = H(G_0(x_0, \dots, x_{l-1}),
+\dots, G_{k-1}(x_0, \dots, x_{l-1}))
+\]
+ద్వారా సులభంగా నిర్వచించవచ్చు. అంటే, సంయుక్తాన్ని వ్యక్తం చేయడానికి
+లాంబ్డా కలనశాస్త్ర సంకేతనం అనువైనది.
+\end{proof}
+
+\end{document}

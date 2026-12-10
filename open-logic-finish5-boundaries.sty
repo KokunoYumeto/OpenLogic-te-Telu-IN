@@ -1,0 +1,195 @@
+% Forty-three exact Telugu reader source boundaries; new code MIT.
+\ProvidesFile{open-logic-finish5-boundaries.sty}[2026/12/07 OLP finite Telugu boundaries]
+\makeatletter
+\newcommand*\OLPTeBoundaryUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+  test {\ifdefstring{\theolchapter}{#2}} and
+  test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPTeBoundaryReserve[3]{%
+ \ifcsname OLPTeBoundaryDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPTeBoundaryDone:#1\endcsname{1}%
+  \typeout{OLP-TE-BOUNDARY #1 page=\thepage}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPTeBoundaryAt[7]{%
+ \OLPTeBoundaryUnitTF{#1}{#2}{#3}{%
+  \ifnum\inputlineno=#4\relax
+   \OLPTeBoundaryReserve{#5}{#6}{#7}%
+  \fi}{}%
+}
+\AddToHook{begindocument/end}[olp-te-f5-boundaries]{%
+\BeforeBeginEnvironment{prop}{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{pl}{ntd}{ppr}{56}{F5-TE001}{12}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{fol}{ntd}{ppr}{25}{F5-TE004}{12}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{mvl}{syn}{sub}{24}{F5-TE014}{14}{0}%
+ }{}%
+}%
+\AddToHook{cmd/olsection/before}[olp-te-f5-olsection]{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{fol}{prf}{tab}{13}{F5-TE003}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{cmp}{rec}{hlt}{10}{F5-TE006}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{tur}{mac}{rep}{10}{F5-TE007}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{sth}{replacement}{refproofs}{6}{F5-TE022}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{pt}{seq}{rp}{11}{F5-TE025}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{his}{bio}{noe}{11}{F5-TE028}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{his}{bio}{rus}{11}{F5-TE029}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{int}{tab}{prf}{11}{F5-TE043}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{prob}{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{fol}{tab}{prq}{320}{F5-TE009}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{inc}{inp}{lob}{144}{F5-TE010}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{nml}{syn}{tru}{83}{F5-TE019}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{defn}{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{inc}{art}{cod}{32}{F5-TE011}{18}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{fol}{syn}{str}{28}{F5-TE012}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{mvl}{thr}{luk}{81}{F5-TE016}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{nml}{tab}{cpl}{30}{F5-TE020}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{pt}{nat}{rp}{131}{F5-TE026}{16}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{cmp}{tur}{con}{23}{F5-TE034}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{tur}{mac}{dis}{25}{F5-TE035}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{sol}{syn}{sat}{43}{F5-TE036}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{lam}{syn}{sub}{21}{F5-TE037}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{mvl}{thr}{skl}{97}{F5-TE038}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{nml}{axs}{int}{79}{F5-TE041}{14}{0}%
+ }{}%
+}%
+\AddToHook{cmd/subsection/before}[olp-te-f5-subsection]{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{mvl}{seq}{prl}{63}{F5-TE017}{24}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{mth}{prf}{res}{17}{F5-TE027}{14}{0}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{mvl}{seq}{prl}{63}{F5-TE039}{24}{0}%
+ }{}%
+}%
+\AddToHook{para/begin}[olp-te-f5-paragraphs]{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{mvl}{seq}{prl}{146}{F5-TE018}{24}{1}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{fol}{int}{sat}{67}{F5-TE031}{18}{1}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{mvl}{seq}{prl}{146}{F5-TE040}{24}{1}%
+ }{}%
+}%
+\BeforeBeginEnvironment{lem}{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \OLPTeBoundaryAt{sth}{ord-arithmetic}{add}{125}{F5-TE023}{14}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{thm}{%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{cmp}{thy}{eqc}{18}{F5-TE033}{14}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{ex}{%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryAt{nml}{tab}{prk}{84}{F5-TE042}{24}{0}%
+ }{}%
+}%
+\BeforeBeginEnvironment{probd}{%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryUnitTF{pl}{ntd}{pro}{%
+   \ifnum\probch=10\relax
+    \ifnum\value{probd}=1\relax
+     \OLPTeBoundaryReserve{F5-TE030}{14}{0}%
+    \fi
+   \fi}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{complete}{%
+  \OLPTeBoundaryUnitTF{fol}{mat}{exr}{%
+   \ifnum\probch=17\relax
+    \ifnum\value{probd}=1\relax
+     \OLPTeBoundaryReserve{F5-TE032}{16}{0}%
+    \fi
+   \fi}{}%
+ }{}%
+}%
+\NewCommandCopy\OLPTeBoundaryOriginalChapter\olchapter
+\RenewDocumentCommand\olchapter{o m m m}{%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{pl}} and test {\ifstrequal{#3}{com}}}%
+   {\OLPTeBoundaryReserve{F5-TE002}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{fol}} and test {\ifstrequal{#3}{com}}}%
+   {\OLPTeBoundaryReserve{F5-TE005}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{inc}} and test {\ifstrequal{#3}{tcp}}}%
+   {\OLPTeBoundaryReserve{F5-TE008}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{lam}} and test {\ifstrequal{#3}{cr}}}%
+   {\OLPTeBoundaryReserve{F5-TE013}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{mvl}} and test {\ifstrequal{#3}{thr}}}%
+   {\OLPTeBoundaryReserve{F5-TE015}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{ordinals}}}%
+   {\OLPTeBoundaryReserve{F5-TE021}{24}{0}}{}%
+ }{}%
+ \ifdefstring{\OLPTeBoundaryMode}{debug}{%
+  \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{choice}}}%
+   {\OLPTeBoundaryReserve{F5-TE024}{24}{0}}{}%
+ }{}%
+ \IfNoValueTF{#1}{\OLPTeBoundaryOriginalChapter{#2}{#3}{#4}}{\OLPTeBoundaryOriginalChapter[#1]{#2}{#3}{#4}}}%
+}%
+\makeatother
