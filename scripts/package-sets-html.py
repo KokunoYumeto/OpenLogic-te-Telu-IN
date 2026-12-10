@@ -124,8 +124,8 @@ manifest = {
     "lineage": {
         "github_repository": "https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN",
         "github_pages": "https://kokunoyumeto.github.io/OpenLogic-te-Telu-IN/sets/",
-        "zenodo_concept_doi": "10.5281/zenodo.22307937",
-        "prior_zenodo_version_doi": "10.5281/zenodo.22307938",
+        "zenodo_concept_doi": "",
+        "prior_zenodo_version_doi": "",
     },
     "artifacts": [
         {

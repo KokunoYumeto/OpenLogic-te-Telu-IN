@@ -64,7 +64,7 @@ class PreviewOrderTests(unittest.TestCase):
             "id": 22726675,
             "conceptrecid": "22307937",
             "submitted": False,
-            "links": {"self": "https://zenodo.org/api/deposit/depositions/22726675"},
+            "links": {"self": ""},
             "files": [file_item(OLD), file_item(PDF)],
         }
         self.inherited = {OLD: (5, OLD_CHECKSUM)}

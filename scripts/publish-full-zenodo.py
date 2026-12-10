@@ -23,10 +23,10 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "output" / "release"
 TAG = "v1.0.1-full-olp0722"
-CONCEPT = "10.5281/zenodo.22307937"
+CONCEPT = ""
 OLD_ID = 22726674
-OLD_DOI = "10.5281/zenodo.22726674"
-API = "https://zenodo.org/api"
+OLD_DOI = ""
+API = ""
 MANIFEST = OUT / f"release-manifest-{TAG}.json"
 CHECKSUMS = OUT / f"SHA256SUMS-{TAG}.txt"
 RECEIPT = ROOT / "evidence" / "ZENODO-FULL-V101-READBACK.json"
@@ -314,7 +314,7 @@ def anonymous_readback(record_id: int, inherited: dict[str, tuple[int, str]], as
     require("all 722 tracked" in metadata.get("description", "")
             and "not received independent human expert review" in metadata.get("description", ""),
             "Published description omits the complete scope or review boundary")
-    landing = anonymous.get(f"https://zenodo.org/records/{record_id}", timeout=60)
+    landing = anonymous.get("", timeout=60)
     landing.raise_for_status()
     preview_match = re.search(r'<span id="preview-file-title">([^<]+)</span>', landing.text)
     preview_filename = html.unescape(preview_match.group(1)) if preview_match else None

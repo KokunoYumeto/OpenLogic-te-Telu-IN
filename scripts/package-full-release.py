@@ -157,7 +157,7 @@ def main() -> None:
         "source_revision": REVISION,
         "language": "te-Telu-IN",
         "scope": {"source_units": 722, "translated_editable_units": 722, "html_reader_units": 722, "epub_reader_units": 722, "pdf_reader_units": 722, "complete_edition": True},
-        "lineage": {"prior_github_release": "v1.0.0-full-olp0722", "zenodo_concept_doi": "10.5281/zenodo.22307937", "prior_zenodo_version_doi": "10.5281/zenodo.22726674", "new_zenodo_version_doi": None},
+        "lineage": {"prior_github_release": "v1.0.0-full-olp0722", "zenodo_concept_doi": "", "prior_zenodo_version_doi": "", "new_zenodo_version_doi": None},
         "review_boundary": "Machine-assisted translation with source-alignment and structural QA; not independently human-reviewed. Frozen-source proof gaps and four unresolved frozen-source cross-reference occurrences are disclosed in the reader and evidence.",
         "qa_receipts": [{"path": name, "sha256": digest(ROOT / name)} for name in qa_names],
         "artifacts": artifacts,

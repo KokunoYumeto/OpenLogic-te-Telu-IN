@@ -370,7 +370,7 @@ const scopeNotice=scope==='full'
 const reviewNotice='ఈ తెలుగు పాఠ్యాన్ని కృత్రిమ మేధ అనువదించింది. అనువాదాన్ని స్థిర ఆంగ్ల మూలంతో విభాగాలవారీగా పోల్చారు. స్వతంత్ర మానవ నిపుణ సమీక్ష జరగలేదు.';
 // The existing DOI identifies an earlier bounded tranche, not the full
 // edition. A complete-edition archive link belongs here only after readback.
-const archiveLink=scope==='full'?'':' · <a href="https://doi.org/10.5281/zenodo.22307937">సంచిక సంరక్షణ</a>';
+const archiveLink='';
 // Reloads must not combine new proof markup with a cached earlier stylesheet.
 const stylesheetSha=sha(fs.readFileSync(path.join(root,'editions/reader.css')));
 const html=('<!doctype html>\n<html lang="te-Telu-IN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="OpenLogic తెలుగు: '+escapeHtml(profile.lead)+'; 722లో '+unitCount+' మూల విభాగాలు."><title>'+escapeHtml(profile.title)+' · OpenLogic తెలుగు</title><link rel="stylesheet" href="reader.css?v='+stylesheetSha+'"></head><body>'+
