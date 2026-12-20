@@ -13,19 +13,19 @@
 \begin{defn}
 మౌలిక మోడల్ తర్కపు భాషలో ఇవి ఉంటాయి:
 \begin{enumerate}
-  \tagitem{prvFalse}{\tetoken{అసత్యాన్ని}{!!{falsity}} సూచించే ప్రతిజ్ఞావాక్య
+  \tagitem{prvFalse}{అసత్యాన్ని సూచించే ప్రతిజ్ఞావాక్య
     స్థిరాంకం~$\lfalse$.}{}
-  \tagitem{prvTrue}{\tetoken{సత్యాన్ని}{!!{truth}} సూచించే ప్రతిజ్ఞావాక్య
+  \tagitem{prvTrue}{సత్యాన్ని సూచించే ప్రతిజ్ఞావాక్య
     స్థిరాంకం~$\ltrue$.}{}
-  \item \tetoken{అనంతంగా లెక్కించదగిన}{!!{denumerable}s}
-    \tetoken{ప్రతిజ్ఞావాక్య చరాల}{!!{propositional variable}s}
+  \item !!{denumerable}
+    ప్రతిజ్ఞావాక్య చరాల
     సమితి: $\Obj p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item ప్రతిజ్ఞావాక్య సంయోజకాలు: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (నిషేధం)}{}%
   \iftag{prvAnd}{\ycomma $\land$ (సంయోగం)}{}%
   \iftag{prvOr}{\ycomma $\lor$ (వికల్పం)}{}%
-  \iftag{prvIf}{\ycomma $\lif$ (\tetoken{సోపాధికం}{!!{conditional}})}{}%
-  \iftag{prvIff}{\ycomma $\liff$ (\tetoken{ద్విసోపాధికం}{!!{biconditional}})}{}.
+  \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
+  \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}.
   \tagitem{prvBox}{మోడల్ సంచాలకం $\Box$.}{}
   \tagitem{prvDiamond}{మోడల్ సంచాలకం $\Diamond$.}{}
 \end{enumerate}
@@ -33,55 +33,55 @@
 
 \begin{defn}
 మౌలిక మోడల్ భాషలోని
-\emph{\tetoken{సూత్రాలను}{!!^{formula}s}}
+\emph{సూత్రాలను}
 ఆగమన పద్ధతిలో కింది విధంగా నిర్వచిస్తాం:
 \begin{enumerate}
 \tagitem{prvFalse}{$\lfalse$ ఒక పరమాణు
-  \tetoken{సూత్రం}{!!{formula}}.}{}
+  !!{formula}.}{}
 
 \tagitem{prvTrue}{$\ltrue$ ఒక పరమాణు
-  \tetoken{సూత్రం}{!!{formula}}.}{}
+  !!{formula}.}{}
 
-\item ప్రతి \tetoken{ప్రతిజ్ఞావాక్య చరం}{!!{propositional variable}}
+\item ప్రతి !!{propositional variable}
   $\Obj p_i$ ఒక (పరమాణు)
-  \tetoken{సూత్రం}{!!{formula}}.
+  !!{formula}.
 
 \tagitem{prvNot}{$!A$ ఒక
-  \tetoken{సూత్రమైతే}{!!a{formula}}, $\lnot !A$
-  కూడా \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమైతే, $\lnot !A$
+  కూడా సూత్రమే.}{}
 
 \tagitem{prvAnd}{$!A$, $!B$లు
-  \tetoken{సూత్రాలైతే}{!!{formula}s},
+  సూత్రాలైతే,
   $(!A \land !B)$ కూడా
-  \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమే.}{}
 
 \tagitem{prvOr}{$!A$, $!B$లు
-  \tetoken{సూత్రాలైతే}{!!{formula}s},
+  సూత్రాలైతే,
   $(!A \lor !B)$ కూడా
-  \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమే.}{}
 
 \tagitem{prvIf}{$!A$, $!B$లు
-  \tetoken{సూత్రాలైతే}{!!{formula}s},
+  సూత్రాలైతే,
   $(!A \lif !B)$ కూడా
-  \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమే.}{}
 
 \tagitem{prvIff}{$!A$, $!B$లు
-  \tetoken{సూత్రాలైతే}{!!{formula}s},
+  సూత్రాలైతే,
   $(!A \liff !B)$ కూడా
-  \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమే.}{}
 
 \tagitem{prvBox}{$!A$ ఒక
-  \tetoken{సూత్రమైతే}{!!a{formula}},
+  సూత్రమైతే,
   $\Box !A$ కూడా
-  \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమే.}{}
 
 \tagitem{prvDiamond}{$!A$ ఒక
-  \tetoken{సూత్రమైతే}{!!a{formula}},
+  సూత్రమైతే,
   $\Diamond !A$ కూడా
-  \tetoken{సూత్రమే}{!!a{formula}}.}{}
+  సూత్రమే.}{}
 
 \tagitem{limitClause}{ఇవి తప్ప మరేదీ
-  \tetoken{సూత్రం}{!!a{formula}} కాదు.}{}
+  !!{formula} కాదు.}{}
 \end{enumerate}
 \end{defn}
 
@@ -95,12 +95,12 @@
 \tagitem{defTrue}{$\ltrue$ అనేది
   \iftag{prvFalse}{$\lnot\lfalse$కు సంక్షిప్త రూపం.}{%
     $(!A \lor \lnot !A)$కు సంక్షిప్త రూపం. ఇక్కడ $!A$ ఒక నిర్దిష్ట
-    పరమాణు \tetoken{సూత్రం}{!!{formula}}.}}{}
+    పరమాణు !!{formula}.}}{}
 
 \tagitem{defFalse}{$\lfalse$ అనేది
   \iftag{prvTrue}{$\lnot\ltrue$కు సంక్షిప్త రూపం.}{%
     $(!A \land \lnot !A)$కు సంక్షిప్త రూపం. ఇక్కడ $!A$ ఒక నిర్దిష్ట
-    పరమాణు \tetoken{సూత్రం}{!!{formula}}.}}{}
+    పరమాణు !!{formula}.}}{}
 
 \tagitem{defNot}{$\lnot !A$ అనేది
   $!A \lif \lfalse$కు సంక్షిప్త రూపం.}{}
@@ -131,7 +131,7 @@
 \end{defn}
 \end{tagblock}
 
-\tetoken{సూత్రం}{!!a{formula}}~$!A$లో
+!!{formula}~$!A$లో
 $\Box$ గానీ $\Diamond$ గానీ లేకపోతే,
 దాన్ని \emph{మోడల్-రహిత సూత్రం} అంటాం.
 

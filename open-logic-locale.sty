@@ -1,4 +1,5 @@
-% Active locale adapter for upstream drivers. Original edition definitions retain CC BY 4.0.
+% తెలుగు అనువాదంలోని స్థిర పాఠాలు
+
 \setlocalecaption{telugu}{part}{భాగం}
 \setlocalecaption{telugu}{chapter}{అధ్యాయం}
 \setlocalecaption{telugu}{figure}{పటం}
@@ -22,7 +23,6 @@
 \setlocalecaption{telugu}{history}{చారిత్రక గమనికలు}
 \setlocalecaption{telugu}{reading}{అదనపు పఠనం}
 \setlocalecaption{telugu}{photocredits}{ఛాయాచిత్రాల మూలాలు}
-
 \setlocalecaption{telugu}{OLP}{\mbox{ఓపెన్} లాజిక్ ప్రాజెక్ట్}
 \setlocalecaption{telugu}{OLT}{ఓపెన్ లాజిక్ పాఠ్యం}
 \setlocalecaption{telugu}{license}{క్రియేటివ్ కామన్స్ అట్రిబ్యూషన్ 4.0 అంతర్జాతీయ అనుమతి}
@@ -33,7 +33,287 @@
 \setlocalecaption{telugu}{appendices}{అనుబంధాలు}
 \setlocalecaption{telugu}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
 
-% Keep the repository URL directly expandable in footer hyperlinks.
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrastelugu\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{telugu}
+
+% Names for cross-references. The texts use \zcref and \zcpageref.
+\ifdefined\zcsetup
+% sty/open-logic.sty loads zref-clever.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section}}}
+\zcDeclareLanguage[gender={m,f,n},variants={nom,acc,dat,gen,loc,abl,ins,voc}]{telugu}
+\zcsetup{cap=false,lang=telugu}
+\zcLanguageSetup{telugu}{
+  namesep={\nobreakspace},
+  pairsep={ మరియు\nobreakspace},
+  listsep={, },
+  lastsep={ మరియు\nobreakspace},
+  tpairsep={ మరియు\nobreakspace},
+  tlistsep={, },
+  tlastsep={, మరియు\nobreakspace},
+  rangesep={–},
+  type=appendix,
+    gender=n,
+    variant=nom,
+    name-sg={అనుబంధం},
+    name-pl={అనుబంధాలు},
+    Name-sg={అనుబంధం},
+    Name-pl={అనుబంధాలు},
+  type=axiom,
+    gender=n,
+    variant=nom,
+    name-sg={స్వీకృతం},
+    name-pl={స్వీకృతం},
+    Name-sg={స్వీకృతం},
+    Name-pl={స్వీకృతం},
+  type=case,
+    gender=n,
+    variant=nom,
+    name-sg={సందర్భం},
+    name-pl={సందర్భం},
+    Name-sg={సందర్భం},
+    Name-pl={సందర్భం},
+  type=chapter,
+    gender=n,
+    variant=nom,
+    name-sg={అధ్యాయం},
+    name-pl={అధ్యాయాలు},
+    Name-sg={అధ్యాయం},
+    Name-pl={అధ్యాయాలు},
+  type=conv,
+    gender=n,
+    variant=nom,
+    name-sg={సంప్రదాయం},
+    name-pl={సంప్రదాయం},
+    Name-sg={సంప్రదాయం},
+    Name-pl={సంప్రదాయం},
+  type=corollary,
+    gender=n,
+    variant=nom,
+    name-sg={అనుబంధ ఫలితం},
+    name-pl={అనుబంధ ఫలితాలు},
+    Name-sg={అనుబంధ ఫలితం},
+    Name-pl={అనుబంధ ఫలితాలు},
+  type=definition,
+    gender=n,
+    variant=nom,
+    name-sg={నిర్వచనం},
+    name-pl={నిర్వచనాలు},
+    Name-sg={నిర్వచనం},
+    Name-pl={నిర్వచనాలు},
+  type=equation,
+    gender=n,
+    variant=nom,
+    name-sg={సమీకరణం},
+    name-pl={సమీకరణాలు},
+    Name-sg={సమీకరణం},
+    Name-pl={సమీకరణాలు},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    gender=n,
+    variant=nom,
+    name-sg={ఉదాహరణ},
+    name-pl={ఉదాహరణలు},
+    Name-sg={ఉదాహరణ},
+    Name-pl={ఉదాహరణలు},
+  type=figure,
+    gender=n,
+    variant=nom,
+    name-sg={పటం},
+    name-pl={పటాలు},
+    Name-sg={పటం},
+    Name-pl={పటాలు},
+  type=item,
+    gender=n,
+    variant=nom,
+    name-sg={అంశం},
+    name-pl={అంశాలు},
+    Name-sg={అంశం},
+    Name-pl={అంశాలు},
+  type=lemma,
+    gender=n,
+    variant=nom,
+    name-sg={ఉపసిద్ధాంతం},
+    name-pl={ఉపసిద్ధాంతాలు},
+    Name-sg={ఉపసిద్ధాంతం},
+    Name-pl={ఉపసిద్ధాంతాలు},
+  type=note,
+    gender=n,
+    variant=nom,
+    name-sg={గమనిక},
+    name-pl={గమనిక},
+    Name-sg={గమనిక},
+    Name-pl={గమనిక},
+  type=page,
+    gender=n,
+    variant=nom,
+    name-sg={పేజి},
+    name-pl={పేజి},
+    Name-sg={పేజి},
+    Name-pl={పేజి},
+  type=part,
+    gender=n,
+    variant=nom,
+    name-sg={భాగం},
+    name-pl={భాగాలు},
+    Name-sg={భాగం},
+    Name-pl={భాగాలు},
+  type=problem,
+    gender=n,
+    variant=nom,
+    name-sg={సమస్య},
+    name-pl={సమస్యలు},
+    Name-sg={సమస్య},
+    Name-pl={సమస్యలు},
+  type=proposition,
+    gender=n,
+    variant=nom,
+    name-sg={ప్రతిపాదన},
+    name-pl={ప్రతిపాదనలు},
+    Name-sg={ప్రతిపాదన},
+    Name-pl={ప్రతిపాదనలు},
+  type=remark,
+    gender=n,
+    variant=nom,
+    name-sg={వ్యాఖ్య},
+    name-pl={వ్యాఖ్యలు},
+    Name-sg={వ్యాఖ్య},
+    Name-pl={వ్యాఖ్యలు},
+  type=section,
+    gender=n,
+    variant=nom,
+    name-sg={విభాగం},
+    name-pl={విభాగాలు},
+    Name-sg={విభాగం},
+    Name-pl={విభాగాలు},
+  type=table,
+    gender=n,
+    variant=nom,
+    name-sg={పట్టిక},
+    name-pl={పట్టికలు},
+    Name-sg={పట్టిక},
+    Name-pl={పట్టికలు},
+  type=theorem,
+    gender=n,
+    variant=nom,
+    name-sg={సిద్ధాంతం},
+    name-pl={సిద్ధాంతాలు},
+    Name-sg={సిద్ధాంతం},
+    Name-pl={సిద్ధాంతాలు},
+}
+% keep the names declared here for the types that the style files set up without a name
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\else
+% sty/open-logic.sty loads cleveref: pass \zcref on to it.
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\newcommand*\olreferencenames{%
+  \Crefname{axiom}{స్వీకృతం}{స్వీకృతం}%
+  \Crefname{case}{సందర్భం}{సందర్భం}%
+  \Crefname{chapter}{అధ్యాయం}{అధ్యాయాలు}%
+  \Crefname{conv}{సంప్రదాయం}{సంప్రదాయం}%
+  \Crefname{cor}{అనుబంధ ఫలితం}{అనుబంధ ఫలితాలు}%
+  \Crefname{defn}{నిర్వచనం}{నిర్వచనాలు}%
+  \Crefname{enumi}{అంశం}{అంశాలు}%
+  \Crefname{enumii}{అంశం}{అంశాలు}%
+  \Crefname{enumiii}{అంశం}{అంశాలు}%
+  \Crefname{enumiv}{అంశం}{అంశాలు}%
+  \Crefname{equation}{సమీకరణం}{సమీకరణాలు}%
+  \Crefname{ex}{ఉదాహరణ}{ఉదాహరణలు}%
+  \Crefname{figure}{పటం}{పటాలు}%
+  \Crefname{lem}{ఉపసిద్ధాంతం}{ఉపసిద్ధాంతాలు}%
+  \Crefname{note}{గమనిక}{గమనిక}%
+  \Crefname{page}{పేజి}{పేజి}%
+  \Crefname{part}{భాగం}{భాగాలు}%
+  \Crefname{prob}{సమస్య}{సమస్యలు}%
+  \Crefname{probd}{సమస్య}{సమస్య}%
+  \Crefname{prop}{ప్రతిపాదన}{ప్రతిపాదనలు}%
+  \Crefname{rem}{వ్యాఖ్య}{వ్యాఖ్యలు}%
+  \Crefname{section}{విభాగం}{విభాగాలు}%
+  \Crefname{table}{పట్టిక}{పట్టికలు}%
+  \Crefname{thm}{సిద్ధాంతం}{సిద్ధాంతాలు}%
+  \crefname{axiom}{స్వీకృతం}{స్వీకృతం}%
+  \crefname{case}{సందర్భం}{సందర్భం}%
+  \crefname{chapter}{అధ్యాయం}{అధ్యాయాలు}%
+  \crefname{conv}{సంప్రదాయం}{సంప్రదాయం}%
+  \crefname{cor}{అనుబంధ ఫలితం}{అనుబంధ ఫలితాలు}%
+  \crefname{defn}{నిర్వచనం}{నిర్వచనాలు}%
+  \crefname{enumi}{అంశం}{అంశాలు}%
+  \crefname{enumii}{అంశం}{అంశాలు}%
+  \crefname{enumiii}{అంశం}{అంశాలు}%
+  \crefname{enumiv}{అంశం}{అంశాలు}%
+  \crefname{equation}{సమీకరణం}{సమీకరణాలు}%
+  \crefname{ex}{ఉదాహరణ}{ఉదాహరణలు}%
+  \crefname{figure}{పటం}{పటాలు}%
+  \crefname{lem}{ఉపసిద్ధాంతం}{ఉపసిద్ధాంతాలు}%
+  \crefname{note}{గమనిక}{గమనిక}%
+  \crefname{page}{పేజి}{పేజి}%
+  \crefname{part}{భాగం}{భాగాలు}%
+  \crefname{prob}{సమస్య}{సమస్యలు}%
+  \crefname{probd}{సమస్య}{సమస్య}%
+  \crefname{prop}{ప్రతిపాదన}{ప్రతిపాదనలు}%
+  \crefname{rem}{వ్యాఖ్య}{వ్యాఖ్యలు}%
+  \crefname{section}{విభాగం}{విభాగాలు}%
+  \crefname{table}{పట్టిక}{పట్టికలు}%
+  \crefname{thm}{సిద్ధాంతం}{సిద్ధాంతాలు}%
+  \def\crefpairconjunction{ మరియు\nobreakspace}%
+  \def\crefmiddleconjunction{, }%
+  \def\creflastconjunction{ మరియు\nobreakspace}%
+  \def\crefpairgroupconjunction{ మరియు\nobreakspace}%
+  \def\crefmiddlegroupconjunction{, }%
+  \def\creflastgroupconjunction{, మరియు\nobreakspace}%
+  \def\crefrangeconjunction{–}%
+  \crefformat{enumi}{##2(##1)##3}%
+  \crefformat{enumii}{##2(##1)##3}%
+  \Crefformat{enumi}{##2(##1)##3}%
+  \Crefformat{enumii}{##2(##1)##3}%
+  \crefname{appendix}{అనుబంధం}{అనుబంధాలు}\Crefname{appendix}{అనుబంధం}{అనుబంధాలు}%
+  \crefname{subappendix}{అనుబంధం}{అనుబంధాలు}\Crefname{subappendix}{అనుబంధం}{అనుబంధాలు}%
+}
+% here, so that cleveref prepares its formats for lists, and again after babel
+% has switched the language
+\olreferencenames
+\AddToHook{begindocument/end}{\olreferencenames}
+\fi
+
+% అనుమతి, అట్ట మరియు ముందు పేజీల పాఠాలు
+\renewcommand*{\ollicensetext}[3]
+  {\textit{#1}, రచన: #2. అనుమతి: #3.}
+\renewcommand*{\olshortlicensetext}[1]
+  {\textit{\href{\OLTlinkname}{\jobname}}, #1 /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+\renewcommand*{\oluselicensetext}
+  {ఈ రచనకు ఆధారం \href{http://openlogicproject.org/}{\OLPname} రూపొందించిన
+  \textit{\href{\OLTlinkname}{\OLTname}}; దానిని
+  \href{http://creativecommons.org/licenses/by/4.0/}{\licensename} కింద
+  ఉపయోగించాము.}
+\renewcommand*{\olshortuselicensetext}[2]
+  {\textit{#1}, #2; ఆధారం:
+  \href{http://openlogicproject.org/}{OLP} /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+\renewcommand*{\olremixedby}{పునర్వ్యవస్థీకరణ: \OLPauthor}
+\renewcommand*{\olcolophon}{\LaTeX{}తో కూర్చబడింది.}
+\renewcommand*{\olbookrevision}
+  {\emph{\OLPbooktitle} యొక్క ఈ రూపం తెలుగు అనువాదపు
+  \gitAbbrevHash{} (\gitAuthorDate) సవరణ నుండి తయారైంది. ఉచిత
+  డౌన్‌లోడ్:\\[.5ex]
+  \url{\OLPsourcelink}}

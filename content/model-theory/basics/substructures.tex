@@ -9,8 +9,8 @@
 \olfileid[te]{mod}{bas}{sub}
 \olsection{ఉప\printtoken{p}{structure}}
 
-ఒక \tetoken{నిర్మాణం}{!!a{structure}}~$\Struct{M}$కు చెందిన
-\tetoken{వ్యక్తి క్షేత్రం}{!!{domain}} మరో నిర్మాణం~$\Struct{M'}$కు చెందిన
+ఒక !!{structure}~$\Struct{M}$కు చెందిన
+!!{domain} మరో నిర్మాణం~$\Struct{M'}$కు చెందిన
 వ్యక్తి క్షేత్రానికి ఉపసమితి కావచ్చు. $\Domain{M} \subseteq
 \Domain{M'}$ అయి, కనీసం వాటి ఉమ్మడి భాగం~$\Domain{M}$పై భాషా
 సంకేతాలకు $\Struct{M}$, $\Struct{M'}$ ఒకే అర్థనిర్దేశాలు
@@ -19,19 +19,19 @@
 
 \begin{defn}
 \ollabel{defn:substructure}
-ఒకే భాష~$\Lang L$కు చెందిన \tetoken{నిర్మాణాలు}{!!{structure}s}
+ఒకే భాష~$\Lang L$కు చెందిన !!{structure}s
 $\Struct M$, $\Struct M'$ ఇచ్చారనుకుందాం. కింది షరతులన్నీ నెరవేరినప్పుడే $\Struct M$ను $\Struct M'$కు
-\emph{ఉప\tetoken{నిర్మాణం}{!!{structure}}} అని,
+\emph{ఉప!!{structure}} అని,
 $\Struct M'$ను $\Struct M$కు \emph{విస్తృత నిర్మాణం} అని అంటాం.
 దీన్ని $\Struct M \substruct \Struct M'$ అని రాస్తాం:
 \begin{enumerate}
 \item $\Domain{M} \subseteq \Domain{M'}$;
 \item ప్రతి స్థిరసంకేతం $c \in \Lang L$కు, $\Assign{c}{M} =
     \Assign{c}{M'}$;
-\item ప్రతి $n$-స్థాన \tetoken{ప్రమేయ సంకేతం}{!!{function}} $f \in \Lang L$కు,
+\item ప్రతి $n$-స్థాన !!{function} $f \in \Lang L$కు,
   ప్రతి $a_1$, \dots, $a_n \in \Domain{M}$కూ
   $\Assign{f}{M}(a_1, \dots, a_n) = \Assign{f}{M'}(a_1, \dots, a_n)$;
-\item ప్రతి $n$-స్థాన \tetoken{విధేయ సంకేతం}{!!{predicate}} $R \in \Lang L$కు,
+\item ప్రతి $n$-స్థాన !!{predicate} $R \in \Lang L$కు,
   ప్రతి $a_1$, \dots, $a_n \in \Domain{M}$కూ $\langle
   a_1, \dots, a_n\rangle \in \Assign{R}{M}$ నెరవేరడానికి అవసరమైన, సరిపడే షరతు
   $\langle a_1, \dots, a_n\rangle \in \Assign{R}{M'}$ నెరవేరడం.
@@ -40,10 +40,10 @@ $\Struct M'$ను $\Struct M$కు \emph{విస్తృత నిర్మ
 
 \begin{rem}
 \ollabel{rem:substructure}
-భాషలో స్థిరసంకేతాలూ \tetoken{ప్రమేయ సంకేతాలూ}{!!{function}s} రెండూ లేకపోతే,
+భాషలో స్థిరసంకేతాలూ ప్రమేయ సంకేతాలూ రెండూ లేకపోతే,
 $N \subseteq \Domain{M}$ అయ్యే ప్రతి సమితీ,
-\tetoken{వ్యక్తి క్షేత్రం}{!!{domain}}~$\Domain{N}=N$ గల $\Struct M$కు చెందిన
-ఉప\-\tetoken{నిర్మాణం}{!!{structure}}~$\Struct{N}$ను నిర్ణయిస్తుంది. ఇందుకు
+!!{domain}~$\Domain{N}=N$ గల $\Struct M$కు చెందిన
+ఉప\-!!{structure}~$\Struct{N}$ను నిర్ణయిస్తుంది. ఇందుకు
 $\Assign{R}{N} = \Assign{R}{M} \cap N^n$గా ఉంచుతాం.
 \end{rem}
 

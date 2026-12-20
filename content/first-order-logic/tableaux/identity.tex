@@ -8,9 +8,9 @@
 
 \olfileid[te]{fol}{tab}{ide}
 
-\olsection{\tetoken{తాదాత్మ్య విధేయంతో}{\usetoken{S}{identity}} \usetoken{P}{tableau}}
+\olsection{తాదాత్మ్య విధేయంతో \usetoken{P}{tableau}}
 
-\tetoken{తాదాత్మ్య విధేయం}{!!{identity}} ఉన్న \tetoken{టాబ్లోలకు}{!!^{tableau}s} అదనపు నిగమన నియమాలు అవసరం.
+!!{identity} ఉన్న టాబ్లోలకు అదనపు నిగమన నియమాలు అవసరం.
 $\eq$కు కింది నియమాలు వర్తిస్తాయి ($t$, $t_1$, $t_2$లు సంవృత పదాలు):
 
 \begin{defish}
@@ -35,7 +35,7 @@ $\eq$కు కింది నియమాలు వర్తిస్తాయ
 \end{defish}
 మిగతా అన్ని నియమాలకు భిన్నంగా, $\TRule{\True}{\eq}$,
 $\TRule{\False}{\eq}$లకు శాఖలో ఇప్పటికే \emph{రెండు} చిహ్నిత
-\tetoken{సూత్రాలు}{!!{formula}s} కనిపించాలి. అవి $\sFmla{\True}{\eq[t_1][t_2]}$,
+!!{formula}s కనిపించాలి. అవి $\sFmla{\True}{\eq[t_1][t_2]}$,
 $\sFmla{S}{!A(t_1)}$ రెండూ.
 
 \begin{ex}
@@ -52,7 +52,7 @@ $s$, $t$లు సంవృత పదాలైతే $\eq[s][t], !A(s) \Proves !
 ఒకే వస్తువును సూచించే పదాల్లో ఒకదాని స్థానంలో మరొకదాన్ని పెట్టవచ్చనే
 సూత్రంగా, లేదా లైబ్నిట్స్ నియమంగా, ఇది మీకు తెలిసి ఉండవచ్చు.
 
-\tetoken{టాబ్లోలు}{!!^{tableau}s}, $\eq$ సౌష్ఠవమైనదని కూడా నిరూపిస్తాయి. అంటే
+!!{tableau}s, $\eq$ సౌష్ఠవమైనదని కూడా నిరూపిస్తాయి. అంటే
 $\eq[s_1][s_2] \Proves \eq[s_2][s_1]$:
 \begin{oltableau}
   [\sFmla{\False}{\eq[s_2][s_1]}, just = \TAss
@@ -64,7 +64,7 @@ $\eq[s_1][s_2] \Proves \eq[s_2][s_1]$:
   ]
 \end{oltableau}
 ఇక్కడ వరుస $2$, $\TRule{\True}{\eq}$కు మొదటి పూర్వాధార
-\tetoken{సూత్రం}{!!{formula}}~$\sFmla{\True}{\eq[s_1][s_2]}$. వరుస~$3$,
+!!{formula}~$\sFmla{\True}{\eq[s_1][s_2]}$. వరుస~$3$,
 $\sFmla{\True}{!A(s_2)}$ రూపంలోని రెండవది---$!A(x)$ను
 $\eq[x][s_1]$గా తీసుకోండి. అప్పుడు $!A(s_1)$ అనేది
 $\eq[s_1][s_1]$, $!A(s_2)$ అనేది $\eq[s_2][s_1]$.
@@ -80,17 +80,17 @@ $\eq[s_1][s_2], \eq[s_2][s_3] \Proves \eq[s_1][s_3]$:
     ]
   ]
 \end{oltableau}
-ఈ \tetoken{టాబ్లోలో}{!!{tableau}} $\TRule{\True}{\eq}$కు మొదటి పూర్వాధార
-\tetoken{సూత్రం}{!!{formula}}, వరుస~$3$లోని $\sFmla{\True}{\eq[s_2][s_3]}$
+ఈ టాబ్లోలో $\TRule{\True}{\eq}$కు మొదటి పూర్వాధార
+!!{formula}, వరుస~$3$లోని $\sFmla{\True}{\eq[s_2][s_3]}$
 ($s_2$ అనేది~$t_1$ స్థానంలో, $s_3$ అనేది~$t_2$ స్థానంలో ఉంటాయి). రెండవ
 పూర్వాధార, $\sFmla{\True}{!A(s_2)}$ రూపంలో, వరుస~$2$. ఇక్కడ
 $!A(x)$ను $\eq[s_1][x]$గా తీసుకోండి. అప్పుడు $!A(s_2)$ అనేది
 $\eq[t_1][t_2]$గా (అంటే వరుస~$2$గా), $!A(s_3)$ అనేది నిష్కర్షలోని
-\tetoken{సూత్రం}{!!{formula}}~$\eq[s_1][s_3]$గా మారుతుంది.
+!!{formula}~$\eq[s_1][s_3]$గా మారుతుంది.
 \end{ex}
 
 \begin{prob}
-కిందివాటికి సంవృత \tetoken{టాబ్లోలు}{!!{tableau}s} ఇవ్వండి:
+కిందివాటికి సంవృత !!{tableau}s ఇవ్వండి:
 \begin{enumerate}
 \item $\sFmla{\False}{\lforall[x][\lforall[y][((x = y \land !A(x))
       \lif !A(y))]]}$

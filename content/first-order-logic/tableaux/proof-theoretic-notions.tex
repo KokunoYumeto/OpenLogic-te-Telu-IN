@@ -20,25 +20,25 @@
 \begin{explain}
 అనేక ముఖ్యమైన అర్థపర భావనలను (చెల్లుబాటు, అనుగమనం, సంతృప్తిపరచదగినతనం)
 నిర్వచించినట్లే, ఇప్పుడు వాటికి అనుగుణమైన \emph{నిరూపణ-సిద్ధాంత
-భావనలను} నిర్వచిస్తాం. వీటిని \tetoken{నిర్మాణాలు}{!!{structure}s} \tetoken{వాక్యాలను}{!!{sentence}s}
+భావనలను} నిర్వచిస్తాం. వీటిని !!{structure}s వాక్యాలను
 సంతృప్తిపరచడం ఆధారంగా నిర్వచించం. కొన్ని సంవృత
-\tetoken{టాబ్లోలు}{!!{tableau}} ఉండడాన్ని బట్టి నిర్వచిస్తాం. ఈ భావనలు ఏకీభవిస్తాయని
+!!{tableau}s ఉండడాన్ని బట్టి నిర్వచిస్తాం. ఈ భావనలు ఏకీభవిస్తాయని
 కనుగొనడం ఒక ముఖ్యమైన ఆవిష్కరణ. ఆ ఏకీభావాన్నే \emph{నిర్దుష్టత},
 \emph{సంపూర్ణత} సిద్ధాంతాలు చెబుతాయి.
 \end{explain}
 
 
 \begin{defn}[సిద్ధాంతాలు]
-$\sFmla{\False}{!A}$ కోసం ఒక సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉంటే
-\tetoken{వాక్యం}{!!{sentence}}~$!A$ను \emph{సిద్ధాంతం} అంటాం. $!A$ ఒక సిద్ధాంతమైతే
+$\sFmla{\False}{!A}$ కోసం ఒక సంవృత !!{tableau} ఉంటే
+!!{sentence}~$!A$ను \emph{సిద్ధాంతం} అంటాం. $!A$ ఒక సిద్ధాంతమైతే
 $\Proves !A$ అని, కాకపోతే $\Proves/ !A$ అని రాస్తాం.
 \end{defn}
 
-\begin{defn}[\tetoken{వ్యుత్పాద్యత}{!!^{derivability}}]
-\tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$ నుంచి \tetoken{ఒక వాక్యం}{!!^a{sentence}}~$!A$
-\emph{\tetoken{వ్యుత్పాదించదగినది}{!!{derivable}}} ($\Gamma \Proves !A$) అంటే,
+\begin{defn}[!!{derivability}]
+వాక్యాల సమితి~$\Gamma$ నుంచి !!a{sentence}~$!A$
+\emph{వ్యుత్పాదించదగినది} ($\Gamma \Proves !A$) అంటే,
 $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ అనే పరిమిత సమితి ఒకటి ఉండి,
-దానికి అనుగుణమైన కింది సమితికి సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉండడం:
+దానికి అనుగుణమైన కింది సమితికి సంవృత !!{tableau} ఉండడం:
 \[
 \{
   \sFmla{\False}{!A},
@@ -46,14 +46,14 @@ $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ అనే పరిమిత సమి�
   \sFmla{\True}{!B_n}
   \}.
 \]
-$\Gamma$ నుంచి $!A$ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} కాకపోతే $\Gamma \Proves/ !A$
+$\Gamma$ నుంచి $!A$ వ్యుత్పాదించదగినది కాకపోతే $\Gamma \Proves/ !A$
 అని రాస్తాం.
 \end{defn}
 
 \begin{defn}[అవైరుధ్యం]
-\tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$ \emph{వైరుధ్యభరితమైనది} అంటే,
+వాక్యాల సమితి~$\Gamma$ \emph{వైరుధ్యభరితమైనది} అంటే,
 $\{!B_1, \dots, !B_n\} \subseteq \Gamma$ అనే పరిమిత సమితి ఒకటి ఉండి,
-దానికి అనుగుణమైన కింది సమితికి సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉండడం:
+దానికి అనుగుణమైన కింది సమితికి సంవృత !!{tableau} ఉండడం:
 \[
 \{
   \sFmla{\True}{!B_1}, \dots,
@@ -70,7 +70,7 @@ $!A \in \Gamma$ అయితే $\Gamma \Proves !A$.
 
 \begin{proof}
 $!A \in \Gamma$ అయితే $\{!A\}$ అనేది $\Gamma$లోని పరిమిత
-ఉపసమితి. కింది \tetoken{టాబ్లో}{!!{tableau}} సంవృతమైనది:
+ఉపసమితి. కింది !!{tableau} సంవృతమైనది:
 \begin{oltableau}
   [\sFmla{\False}{\formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A}}, just = \TAss,close]
@@ -101,14 +101,14 @@ $\{!A\} \cup \Delta \Proves !B$ అయితే, $\Delta_0 =
 \begin{align*}
 \{\sFmla{\False}{!B}, & \sFmla{\True}{!A}, \sFmla{\True}{!C_1},
 \dots, \sFmla{\True}{!C_n}\}
-\intertext{కు ఒక సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉంటుంది. $\Gamma \Proves !A$
+\intertext{కు ఒక సంవృత !!{tableau} ఉంటుంది. $\Gamma \Proves !A$
   అయితే, $!D_1$, \dots, $!D_m \subseteq \Gamma$ అయ్యేలా}
 \{\sFmla{\False}{!A}, & \sFmla{\True}{!D_1},
 \dots, \sFmla{\True}{!D_m}\}
 \end{align*}
-కు ఒక సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉంటుంది.
+కు ఒక సంవృత !!{tableau} ఉంటుంది.
 
-ఇప్పుడు కింది పరికల్పనలు గల \tetoken{టాబ్లోను}{!!{tableau}} పరిశీలించండి:
+ఇప్పుడు కింది పరికల్పనలు గల టాబ్లోను పరిశీలించండి:
 \[
 \sFmla{\False}{!B},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n},
@@ -121,14 +121,14 @@ $\sFmla{\False}{!A}$ ఉంటాయి. అప్పుడు ఒక శాఖ�
 \{\sFmla{\False}{!B}, \sFmla{\True}{!A},
 \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_n}\}
 \]
-ఈ పరికల్పనలకు సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉంది కనుక దాన్ని ఆ శాఖకు
+ఈ పరికల్పనలకు సంవృత !!{tableau} ఉంది కనుక దాన్ని ఆ శాఖకు
 జోడించవచ్చు; $\sFmla{\True}{!A}$ గుండా వెళ్లే ప్రతి శాఖా
 సంవృతమవుతుంది. మరొక శాఖలో కిందివన్నీ లభిస్తాయి:
 \[
 \{\sFmla{\False}{!A}, \sFmla{\True}{!D_1}, \dots,
 \sFmla{\True}{!D_m}\}
 \]
-కనుక మరొక వైపునూ పూర్తిచేసి ఒక సంవృత \tetoken{టాబ్లోను}{!!{tableau}} పొందవచ్చు. ఇది
+కనుక మరొక వైపునూ పూర్తిచేసి ఒక సంవృత టాబ్లోను పొందవచ్చు. ఇది
 $\Gamma \cup \Delta \Proves !B$ అని చూపుతుంది.
 \end{proof}
 
@@ -140,7 +140,7 @@ $\Gamma \cup \Delta \Proves !B$ అని చూపుతుంది.
 \begin{prop}
 \ollabel{prop:incons}
 $\Gamma$ వైరుధ్యభరితంగా ఉండడానికి అవసరమైన మరియు సరిపడే షరతు ప్రతి
-\tetoken{వాక్యం}{!!{sentence}}~$!A$కు $\Gamma \Proves !A$ నెరవేరడం.
+!!{sentence}~$!A$కు $\Gamma \Proves !A$ నెరవేరడం.
 \end{prop}
 
 \begin{proof}
@@ -174,18 +174,18 @@ $\Gamma$ వైరుధ్యభరితంగా ఉండడానికి 
     \item $\Gamma \Proves !A$ అయితే, పరిమిత ఉపసమితి
       $\Gamma_0 = \{!B_1, \dots, !B_n\}$ ఒకటి ఉంటుంది. దానికి అనుగుణమైన
       కింది సమితికి ఒక సంవృత
-      \tetoken{టాబ్లో}{!!{tableau}} ఉంటుంది:
+      !!{tableau} ఉంటుంది:
       \[
       \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]
-      ఇదే \tetoken{టాబ్లో}{!!{tableau}} $\Gamma_0 \Proves !A$ అని కూడా చూపుతుంది.
+      ఇదే !!{tableau} $\Gamma_0 \Proves !A$ అని కూడా చూపుతుంది.
     \item $\Gamma$ వైరుధ్యభరితమైతే, ఏదో పరిమిత ఉపసమితి
       $\Gamma_0 = \{!B_1, \dots, !B_n\}$ ఉండి, దానికి అనుగుణమైన కింది సమితికి ఒక
-      సంవృత \tetoken{టాబ్లో}{!!{tableau}} ఉంటుంది:
+      సంవృత !!{tableau} ఉంటుంది:
       \[
       \{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
       \]
-      ఈ సంవృత \tetoken{టాబ్లో}{!!{tableau}} $\Gamma_0$ వైరుధ్యభరితమని చూపుతుంది.
+      ఈ సంవృత !!{tableau} $\Gamma_0$ వైరుధ్యభరితమని చూపుతుంది.
   \end{enumerate}
 \end{proof}
 

@@ -21,11 +21,11 @@
 \DisplayProof
 \]
 అనే నియమం ఒక వ్యవస్థలో \emph{విలోమ్యమైనది} కావాలంటే, $\Proves S$ ఉన్నప్పుడల్లా $i = 1$, \dots,~$n$లకు $\Proves[h_i] S_i$ ఉండాలి. $\Proves_n S$ ఉన్నప్పుడల్లా $i =
-1$, \dots,~$n$లకు $\Proves[n] S_i$ ఉంటే, ఆ నియమం \emph{\tetoken{ఎత్తును}{!!{height}} సంరక్షిస్తూ విలోమ్యమైనది} (లేదా \emph{\tetoken{ఎత్తు-సంరక్షక}{!!{hp}} విలోమ్యమైనది}) అంటాం.
+1$, \dots,~$n$లకు $\Proves[n] S_i$ ఉంటే, ఆ నియమం \emph{ఎత్తును సంరక్షిస్తూ విలోమ్యమైనది} (లేదా \emph{!!{hp} విలోమ్యమైనది}) అంటాం.
 \end{defn}
 
 \begin{lem}\ollabel{lem:G3c-invert}
-$\lnot$, $\land$, $\lor$, $\lif$లకు \Log{G3c} నియమాలు \tetoken{ఎత్తును}{!!{height}} సంరక్షిస్తూ విలోమ్యమైనవి; అంటే:
+$\lnot$, $\land$, $\lor$, $\lif$లకు \Log{G3c} నియమాలు ఎత్తును సంరక్షిస్తూ విలోమ్యమైనవి; అంటే:
 \begin{enumerate}
   \item \RightR{\lnot}: ఒకవేళ $\Log{G3c} \Proves[n] \Gamma \Sequent
   \Delta, \lnot !A$, అయితే $\Log{G3c} \Proves[n] !A, \Gamma \Sequent
@@ -57,23 +57,23 @@ $\lnot$, $\land$, $\lor$, $\lif$లకు \Log{G3c} నియమాలు \tetok
 \end{lem}
 
 \begin{proof}
-\Log{G3c}లోని ఏ నియమం~$R$కైనా, $R$ నిష్కర్ష~$S$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi$ ఉంటే, $R$ పూర్వాధారాలు $S_i$ ఒక్కొక్కదానికీ \tetoken{నిరూపణలు}{!!{proof}s}~$\pi_i$ ఉంటాయనీ, $\pheight{\pi_i}
+\Log{G3c}లోని ఏ నియమం~$R$కైనా, $R$ నిష్కర్ష~$S$కు !!a{proof}~$\pi$ ఉంటే, $R$ పూర్వాధారాలు $S_i$ ఒక్కొక్కదానికీ !!{proof}s~$\pi_i$ ఉంటాయనీ, $\pheight{\pi_i}
 \le \pheight{\pi}$ అనీ చూపాలి. \LeftR{\land}ను ఉదాహరణగా తీసుకుందాం. $!A \land !B, \Gamma
-\Sequent \Delta$ రూపం గల అంత్య సీక్వెంట్‌కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi$ ఉందని అనుకుందాం. $!A, !B, \Gamma \Sequent \Delta$కు \tetoken{ఒక నిరూపణ}{!!a{proof}} $\pi'$ ఉండి $\pheight{\pi'} \le
+\Sequent \Delta$ రూపం గల అంత్య సీక్వెంట్‌కు !!a{proof}~$\pi$ ఉందని అనుకుందాం. $!A, !B, \Gamma \Sequent \Delta$కు !!a{proof} $\pi'$ ఉండి $\pheight{\pi'} \le
 \pheight{\pi}$ అని చూపాలి. $n = \pheight{\pi}$పై ఆగమనంతో నిరూపిద్దాం.
 
 $n = 0$ అయితే, $\pi$ స్వీకృతం $!A \land !B, \Gamma
 \Sequent \Delta$ మాత్రమే. \Log{G3c}లో స్వీకృతాల రూపం $!C, \Gamma
-\Sequent \Delta, !C$. ఇక్కడ $!C$ పరమాణు సూత్రం. కాబట్టి $!C$ అనేది $!A \land !B$ కాలేదు. $!A \land !B, \Gamma \Sequent \Delta$ స్వీకృతమైతే, ఒక పరమాణు సూత్రం $!C$ అనేది $\Gamma$, $\Delta$ రెండింటిలోనూ \tetoken{ఒక మూలకం}{!!a{element}} అయి ఉండాలి. అప్పుడు $!A, !B, \Gamma \Sequent \Delta$ కూడా స్వీకృతమే. అదే మనకు కావాల్సిన \tetoken{నిరూపణ}{!!{proof}}~$\pi'$ (దాని \tetoken{ఎత్తు}{!!{height}} కూడా~$0$).
+\Sequent \Delta, !C$. ఇక్కడ $!C$ పరమాణు సూత్రం. కాబట్టి $!C$ అనేది $!A \land !B$ కాలేదు. $!A \land !B, \Gamma \Sequent \Delta$ స్వీకృతమైతే, ఒక పరమాణు సూత్రం $!C$ అనేది $\Gamma$, $\Delta$ రెండింటిలోనూ !!a{element} అయి ఉండాలి. అప్పుడు $!A, !B, \Gamma \Sequent \Delta$ కూడా స్వీకృతమే. అదే మనకు కావాల్సిన !!{proof}~$\pi'$ (దాని !!{height} కూడా~$0$).
 
 
-$n>0$ అయితే నిరూపణ చివర ఒక నిగమనం ఉంటుంది. $n$కు ఫలితం సిద్ధిస్తుందని చూపాలి. సందర్భం వేరైనా $<n$ ఎత్తు ఉన్న ఏ \tetoken{నిరూపణకైనా}{!!{proof}} వాదన వర్తిస్తుందని అనుకోవచ్చు. అంటే, ఏ $k<n$కైనా, ఏ $\Pi$, $\Lambda$లకైనా, $!A \land !B, \Pi \Sequent \Lambda$కు \tetoken{ఎత్తు}{!!{height}}~$k$ గల \tetoken{ఒక నిరూపణ}{!!a{proof}} ఉంటే, $!A, !B, \Pi \Sequent \Lambda$కు \tetoken{ఎత్తు}{!!{height}}~$\le k$ గల \tetoken{ఒక నిరూపణ}{!!a{proof}} ఉంటుంది.
+$n>0$ అయితే నిరూపణ చివర ఒక నిగమనం ఉంటుంది. $n$కు ఫలితం సిద్ధిస్తుందని చూపాలి. సందర్భం వేరైనా $<n$ ఎత్తు ఉన్న ఏ నిరూపణకైనా వాదన వర్తిస్తుందని అనుకోవచ్చు. అంటే, ఏ $k<n$కైనా, ఏ $\Pi$, $\Lambda$లకైనా, $!A \land !B, \Pi \Sequent \Lambda$కు !!{height}~$k$ గల !!a{proof} ఉంటే, $!A, !B, \Pi \Sequent \Lambda$కు !!{height}~$\le k$ గల !!a{proof} ఉంటుంది.
 
 రెండు సందర్భాలు ఉన్నాయి: ఎడమవైపు $!A \land
-!B$ ప్రధాన సూత్రం కావచ్చు లేదా కాకపోవచ్చు. అదే ప్రధాన సూత్రమైతే చివరి నియమం \LeftR{\land}. తక్షణ ఉప\tetoken{నిరూపణ}{!!{proof}}~$\pi_1$ ముగిసే సీక్వెంట్ $!A, !B, \Gamma \Sequent \Delta$. $\pheight{\pi_1} < \pheight{\pi}$ కనుక ఫలితం వస్తుంది.
+!B$ ప్రధాన సూత్రం కావచ్చు లేదా కాకపోవచ్చు. అదే ప్రధాన సూత్రమైతే చివరి నియమం \LeftR{\land}. తక్షణ ఉప!!{proof}~$\pi_1$ ముగిసే సీక్వెంట్ $!A, !B, \Gamma \Sequent \Delta$. $\pheight{\pi_1} < \pheight{\pi}$ కనుక ఫలితం వస్తుంది.
 
-$!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మరో \tetoken{సూత్రం}{!!{formula}} ప్రధానమవుతుంది; $!A
-\land !B$ చివరి నిగమన సందర్భంలో భాగం. చివరి నియమం~$R$ పూర్వాధారాలను ఇచ్చే తక్షణ ఉప\tetoken{నిరూపణలకు}{!!{proof}s} ఆగమన పరికల్పన వర్తిస్తుంది. దానివల్ల \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1'$ లేదా రెండు \tetoken{నిరూపణలు}{!!{proof}s}~$\pi_1'$, $\pi_2'$ వస్తాయి; వాటి \tetoken{ఎత్తు}{!!{height}} $\pi$లో వాటికి అనురూపమైన తక్షణ ఉప\tetoken{నిరూపణల}{!!{proof}s} ఎత్తు కంటే ఎక్కువ కాదు. $\pi_1'$, $\pi_2'$ అంత్య సీక్వెంట్ల ఎడమ సందర్భంలో $!A \land !B$కు బదులు $!A, !B$ ఉంటాయి. $R$ను వర్తింపజేసి నిరూపణ~$\pi'$ను పొందండి. ఉదాహరణకు $\pi$ అనేది \LeftR{\lif}తో ముగుస్తుందని అనుకుందాం:
+$!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మరో !!{formula} ప్రధానమవుతుంది; $!A
+\land !B$ చివరి నిగమన సందర్భంలో భాగం. చివరి నియమం~$R$ పూర్వాధారాలను ఇచ్చే తక్షణ ఉపనిరూపణలకు ఆగమన పరికల్పన వర్తిస్తుంది. దానివల్ల !!a{proof}~$\pi_1'$ లేదా రెండు !!{proof}s~$\pi_1'$, $\pi_2'$ వస్తాయి; వాటి !!{height} $\pi$లో వాటికి అనురూపమైన తక్షణ ఉపనిరూపణల ఎత్తు కంటే ఎక్కువ కాదు. $\pi_1'$, $\pi_2'$ అంత్య సీక్వెంట్ల ఎడమ సందర్భంలో $!A \land !B$కు బదులు $!A, !B$ ఉంటాయి. $R$ను వర్తింపజేసి నిరూపణ~$\pi'$ను పొందండి. ఉదాహరణకు $\pi$ అనేది \LeftR{\lif}తో ముగుస్తుందని అనుకుందాం:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -86,7 +86,7 @@ $!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మ�
 \DisplayProof
 \]
 ఇక్కడ ఎడమవైపు $!C \lif !D$ ప్రధాన సూత్రం; ఎడమ సందర్భం $!A \land !B, \Gamma'$ (అంటే $\Gamma = \Gamma', !C \lif !D$). ఆగమన పరికల్పన వరుసగా $!A \land !B, \Gamma' \Sequent \Delta, !C$, $!A \land !B, \Gamma',
-!D \Sequent \Delta$లకు \tetoken{నిరూపణలు}{!!{proof}s} $\pi_1'$, $\pi_2'$ను ఇస్తుంది. మళ్లీ ఈ రెండు సీక్వెంట్లను \LeftR{\lif}కు పూర్వాధారాలుగా తీసుకుని~$\pi'$ను పొందవచ్చు.
+!D \Sequent \Delta$లకు !!{proof}s $\pi_1'$, $\pi_2'$ను ఇస్తుంది. మళ్లీ ఈ రెండు సీక్వెంట్లను \LeftR{\lif}కు పూర్వాధారాలుగా తీసుకుని~$\pi'$ను పొందవచ్చు.
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -115,7 +115,7 @@ $!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మ�
 \end{prob}
 
 \begin{lem}\ollabel{lem:invert-quant}
-\RightR{\lforall}, \LeftR{\lexists} నియమాలు కింది అర్థంలో \tetoken{ఎత్తును}{!!{height}} సంరక్షిస్తూ విలోమ్యమైనవి:
+\RightR{\lforall}, \LeftR{\lexists} నియమాలు కింది అర్థంలో ఎత్తును సంరక్షిస్తూ విలోమ్యమైనవి:
 \begin{enumerate}
   \item ఒకవేళ $\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
   \lforall[x][!A(x)]$ అయితే $\Log{G3c} \Proves[n] \Gamma \Sequent
@@ -128,10 +128,10 @@ $!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మ�
 
 \begin{proof}
   (1) చూపి, (2)ను అభ్యాసంగా వదిలేస్తాం. వాదన \olref{lem:G3c-invert} నిరూపణ వంటిదే. ఆగమన దశలో మళ్లీ రెండు సందర్భాలు ఉన్నాయి. $\lforall[x][!A(x)]$ ప్రధాన సూత్రం అయ్యే సందర్భం సులభమైనది: చివరి $\RightR{\lforall}$ పూర్వాధారం కోరిన రూపం $\Gamma
-  \Sequent \Delta, !A(a)$లో ఉంటుంది; దానితో ముగిసే తక్షణ ఉప\tetoken{నిరూపణ}{!!{proof}}~$\pi_1$కు $\pheight{\pi_1} < \pheight{\pi}$. ఐగెన్ చర షరతు వల్ల $a$ అనేది $\Gamma$, $\Delta$, $\lforall[x][!A(x)]$లలో రాదు. $\pi_1$ క్రమబద్ధమైనదని అనుకోవచ్చు కాబట్టి, \olref[qua]{lem:subst-regular} ప్రకారం $\Subst{\pi_1}{c}{a}$ అనేది $\Gamma \Sequent \Delta, !A(c)$కు అదే \tetoken{ఎత్తు}{!!{height}} గల \tetoken{ఒక నిరూపణ}{!!a{proof}}.
+  \Sequent \Delta, !A(a)$లో ఉంటుంది; దానితో ముగిసే తక్షణ ఉప!!{proof}~$\pi_1$కు $\pheight{\pi_1} < \pheight{\pi}$. ఐగెన్ చర షరతు వల్ల $a$ అనేది $\Gamma$, $\Delta$, $\lforall[x][!A(x)]$లలో రాదు. $\pi_1$ క్రమబద్ధమైనదని అనుకోవచ్చు కాబట్టి, \olref[qua]{lem:subst-regular} ప్రకారం $\Subst{\pi_1}{c}{a}$ అనేది $\Gamma \Sequent \Delta, !A(c)$కు అదే !!{height} గల !!a{proof}.
 
 
-  రెండవ సందర్భంలో $\lforall[x][!A(x)]$ చివరి నిగమనంలో ప్రధాన సూత్రం కాదు; మరో సూత్రం ప్రధానమవుతుంది. మళ్లీ ఉదాహరణగా ఒక సందర్భాన్ని తీసుకుందాం. చివరి నియమం \RightR{\land} అని అనుకుందాం. $\Delta$లో~$!B \land !C$ రూపం గల \tetoken{సూత్రం}{!!{formula}} ప్రధానమవుతుంది. \tetoken{నిరూపణ}{!!{proof}}~$\pi$ ఇలా ముగుస్తుంది:
+  రెండవ సందర్భంలో $\lforall[x][!A(x)]$ చివరి నిగమనంలో ప్రధాన సూత్రం కాదు; మరో సూత్రం ప్రధానమవుతుంది. మళ్లీ ఉదాహరణగా ఒక సందర్భాన్ని తీసుకుందాం. చివరి నియమం \RightR{\land} అని అనుకుందాం. $\Delta$లో~$!B \land !C$ రూపం గల !!{formula} ప్రధానమవుతుంది. !!{proof}~$\pi$ ఇలా ముగుస్తుంది:
   \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -143,9 +143,9 @@ $!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మ�
 \BinaryInf$\Gamma \fCenter \Delta', \lforall[x][!A(x)], !B \land !C$
 \DisplayProof
 \]
-ఇక్కడ $\Delta = \Delta', !B \land !C$. $\Delta$లో రాని \tetoken{ఒక స్థిరసంకేతం}{!!a{constant}} $c$ను తీసుకోండి; అప్పుడు అది $\Delta', !B$, $\Delta', !C$లలోనూ రాదు. కాబట్టి $\pi_1$, $\pi_2$లకు ఆగమన పరికల్పన వర్తిస్తుంది; $\pheight{\pi_1'} \le \pheight{\pi_1}$, $\pheight{\pi_2'} \le
-\pheight{\pi_2}$ అయ్యే \tetoken{నిరూపణలు}{!!{proof}s}~$\pi_1'$, $\pi_2'$ ఉన్నాయి. $\Gamma \Sequent
-\Delta, !A(c)$కు కోరిన \tetoken{నిరూపణ}{!!{proof}}~$\pi'$:
+ఇక్కడ $\Delta = \Delta', !B \land !C$. $\Delta$లో రాని !!a{constant} $c$ను తీసుకోండి; అప్పుడు అది $\Delta', !B$, $\Delta', !C$లలోనూ రాదు. కాబట్టి $\pi_1$, $\pi_2$లకు ఆగమన పరికల్పన వర్తిస్తుంది; $\pheight{\pi_1'} \le \pheight{\pi_1}$, $\pheight{\pi_2'} \le
+\pheight{\pi_2}$ అయ్యే !!{proof}s~$\pi_1'$, $\pi_2'$ ఉన్నాయి. $\Gamma \Sequent
+\Delta, !A(c)$కు కోరిన !!{proof}~$\pi'$:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -164,22 +164,22 @@ $!A \land !B$ ప్రధాన సూత్రం కాకపోతే, మ�
 కట్ తొలగింపు సిద్ధాంత నిరూపణలో \Olref{lem:G3c-invert} ముఖ్య పాత్ర పోషిస్తుంది. దానితో కిందిదీ చూపవచ్చు:
 
 \begin{prop}\ollabel{prop:G3c-cont-adm}
-\Log{G1c}లోని \LeftR{\Contraction}, \RightR{\Contraction} సంకోచన నియమాలు \Log{G3c}లో \tetoken{ఎత్తును}{!!{height}} సంరక్షిస్తూ అనుమతించదగినవి.
+\Log{G1c}లోని \LeftR{\Contraction}, \RightR{\Contraction} సంకోచన నియమాలు \Log{G3c}లో ఎత్తును సంరక్షిస్తూ అనుమతించదగినవి.
 \end{prop}
 
 \begin{proof}
 \RightR{\Contraction}, \LeftR{\Contraction}లకు ఒకే వాదనతో ఫలితాన్ని నిరూపిద్దాం. \Log{G3c}లో $\Gamma \Sequent \Delta, !A, !A$కు లేదా $!A, !A, \Gamma \Sequent
-\Delta$కు $\pi$ \tetoken{ఒక నిరూపణ}{!!a{proof}} అని అనుకుందాం. వరుసగా $\Gamma \Sequent \Delta, !A$కు లేదా $!A,
-\Gamma \Sequent \Delta$కు \Log{G3c}-\tetoken{నిరూపణ}{!!{proof}}~$\pi'$ ఉండి $\pheight{\pi'} \le
+\Delta$కు $\pi$ !!a{proof} అని అనుకుందాం. వరుసగా $\Gamma \Sequent \Delta, !A$కు లేదా $!A,
+\Gamma \Sequent \Delta$కు \Log{G3c}-!!{proof}~$\pi'$ ఉండి $\pheight{\pi'} \le
 \pheight{\pi}$ అని చూపాలి. $n = \pheight{\pi}$పై ఆగమనంతో నిరూపిద్దాం.
 
 $n=0$ అయితే $\pi$ స్వీకృతం మాత్రమే. కానీ $\Gamma \Sequent \Delta, !A,
-!A$ \Log{G3c} స్వీకృతం అయితే $\Gamma \Sequent \Delta, !A$ కూడా స్వీకృతమే: ఏదో పరమాణువు~$!C$, $\Gamma$, $\Delta$ రెండింటిలోనూ \tetoken{ఒక మూలకం}{!!a{element}}; లేదా $!A$ పరమాణువై, $\Gamma$లో \tetoken{ఒక మూలకం}{!!a{element}}. అంత్య సీక్వెంట్ $!A, !A, \Gamma \Sequent
+!A$ \Log{G3c} స్వీకృతం అయితే $\Gamma \Sequent \Delta, !A$ కూడా స్వీకృతమే: ఏదో పరమాణువు~$!C$, $\Gamma$, $\Delta$ రెండింటిలోనూ !!a{element}; లేదా $!A$ పరమాణువై, $\Gamma$లో !!a{element}. అంత్య సీక్వెంట్ $!A, !A, \Gamma \Sequent
 \Delta$ అయినప్పుడూ ఇదే వాదన వర్తిస్తుంది.
 
-$n>0$ అయితే $\pi$ ఏదో నియమం~$R$తో ముగుస్తుంది. చివరి నిగమనంలో $!A$ ప్రధాన సూత్రం కాకపోతే, \olref{lem:G3c-invert} నిరూపణలోలాగే, $\pi$ తక్షణ ఉప-\tetoken{నిరూపణలకు}{!!{proof}s} ఆగమన పరికల్పనను వర్తింపజేసి, వచ్చిన \tetoken{నిరూపణ}{!!{proof}}(ల)కు అదే $R$ను వర్తింపజేసి \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi'$ను పొందవచ్చు. ఆగమన పరికల్పన: $\Pi \Sequent \Lambda, !D,
-!D$కు లేదా $!D, !D, \Pi \Sequent \Lambda$కు \tetoken{ఎత్తు}{!!{height}}~$k<n$ గల \tetoken{ఒక నిరూపణ}{!!a{proof}} ఉంటే, వరుసగా $\Pi \Sequent \Lambda, !D$కు లేదా $!D, \Pi \Sequent
-\Lambda$కు \tetoken{ఎత్తు}{!!{height}}~$\le k$ గల \tetoken{ఒక నిరూపణ}{!!a{proof}} ఉంటుంది. (సందర్భాలు లేదా సంకోచించే \tetoken{సూత్రం}{!!{formula}}, $\Gamma$, $\Delta$, $!A$ల నుంచి వేరైనా పరికల్పన వర్తిస్తుందని గమనించండి!)
+$n>0$ అయితే $\pi$ ఏదో నియమం~$R$తో ముగుస్తుంది. చివరి నిగమనంలో $!A$ ప్రధాన సూత్రం కాకపోతే, \olref{lem:G3c-invert} నిరూపణలోలాగే, $\pi$ తక్షణ ఉప-నిరూపణలకు ఆగమన పరికల్పనను వర్తింపజేసి, వచ్చిన !!{proof}(ల)కు అదే $R$ను వర్తింపజేసి !!a{proof}~$\pi'$ను పొందవచ్చు. ఆగమన పరికల్పన: $\Pi \Sequent \Lambda, !D,
+!D$కు లేదా $!D, !D, \Pi \Sequent \Lambda$కు !!{height}~$k<n$ గల !!a{proof} ఉంటే, వరుసగా $\Pi \Sequent \Lambda, !D$కు లేదా $!D, \Pi \Sequent
+\Lambda$కు !!{height}~$\le k$ గల !!a{proof} ఉంటుంది. (సందర్భాలు లేదా సంకోచించే !!{formula}, $\Gamma$, $\Delta$, $!A$ల నుంచి వేరైనా పరికల్పన వర్తిస్తుందని గమనించండి!)
 
 ఉదాహరణకు $R$ అనేది $\RightR{\land}$ అయి, $\pi$ ముగింపు ఇలా ఉందని అనుకుందాం:
 \[
@@ -193,8 +193,8 @@ $n>0$ అయితే $\pi$ ఏదో నియమం~$R$తో ముగుస�
 \BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !A, !A$
 \DisplayProof
 \]
-ఇక్కడ $\Delta = \Delta', !B \land !C$. ఆగమన పరికల్పన వరుసగా $\Gamma \fCenter \Delta', !B, !A$, $\Gamma \fCenter \Delta', !C, !A$లకు \tetoken{నిరూపణలు}{!!{proof}s} $\pi_1'$, $\pi_2'$ను ఇస్తుంది; వాటికి $\pheight{\pi_1'} \le  \pheight{\pi_1}$, $\pheight{\pi_2'} \le
-\pheight{\pi_2}$. \tetoken{నిరూపణ}{!!{proof}}~$\pi'$:
+ఇక్కడ $\Delta = \Delta', !B \land !C$. ఆగమన పరికల్పన వరుసగా $\Gamma \fCenter \Delta', !B, !A$, $\Gamma \fCenter \Delta', !C, !A$లకు !!{proof}s $\pi_1'$, $\pi_2'$ను ఇస్తుంది; వాటికి $\pheight{\pi_1'} \le  \pheight{\pi_1}$, $\pheight{\pi_2'} \le
+\pheight{\pi_2}$. !!{proof}~$\pi'$:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}
@@ -207,7 +207,7 @@ $n>0$ అయితే $\pi$ ఏదో నియమం~$R$తో ముగుస�
 \DisplayProof
 \]
 
-చివరి నిగమనంలో $!A$ ప్రధాన సూత్రం అయితే, $\pi$ తక్షణ ఉప\tetoken{నిరూపణలకు}{!!{proof}s} విలోమ్యత ఉపసిద్ధాంతంను (\olref{lem:G3c-invert}), తరువాత ఆగమన పరికల్పనను, తరువాత మళ్లీ నియమం~$R$ను వర్తింపజేస్తాం. ఉదాహరణకు $\pi$ అనేది $\Gamma \Sequent \Delta, !A, !A$ను నిరూపించి, $!A
+చివరి నిగమనంలో $!A$ ప్రధాన సూత్రం అయితే, $\pi$ తక్షణ ఉపనిరూపణలకు విలోమ్యత ఉపసిద్ధాంతంను (\olref{lem:G3c-invert}), తరువాత ఆగమన పరికల్పనను, తరువాత మళ్లీ నియమం~$R$ను వర్తింపజేస్తాం. ఉదాహరణకు $\pi$ అనేది $\Gamma \Sequent \Delta, !A, !A$ను నిరూపించి, $!A
 \ident (!B \land !C)$ చివరి నిగమనంలో ప్రధాన సూత్రమని అనుకుందాం. అప్పుడు $\pi$:
 \[
 \AxiomC{}
@@ -220,9 +220,9 @@ $n>0$ అయితే $\pi$ ఏదో నియమం~$R$తో ముగుస�
 \BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
-$\pi_1$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\Gamma \Sequent \Delta, !B, !B$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1'$ను పొందండి. (అది $\Gamma \Sequent \Delta, !C, !B$కు కూడా \tetoken{ఒక నిరూపణ}{!!a{proof}} ఇస్తుంది; కానీ అది అవసరం లేదు.) అలాగే $\pi_2$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\Gamma \Sequent \Delta, !C, !C$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_2'$ను పొందుతాం. \RightR{\land} విలోమం \tetoken{ఎత్తును}{!!{height}} సంరక్షిస్తుంది కనుక $\pheight{\pi_1'} \le  \pheight{\pi_1} < \pheight{\pi}$, $\pheight{\pi_2'} \le  \pheight{\pi_2} < \pheight{\pi}$. కాబట్టి $\pi_1'$, $\pi_2'$లకు ఆగమన పరికల్పన వర్తిస్తుంది: వరుసగా $\Gamma \Sequent \Delta, !B$, $\Gamma \Sequent \Delta, !C$లకు \tetoken{నిరూపణలు}{!!{proof}s}~$\pi_1''$, $\pi_2''$ ఉండి, $\pheight{\pi_1''}
+$\pi_1$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\Gamma \Sequent \Delta, !B, !B$కు !!a{proof}~$\pi_1'$ను పొందండి. (అది $\Gamma \Sequent \Delta, !C, !B$కు కూడా !!a{proof} ఇస్తుంది; కానీ అది అవసరం లేదు.) అలాగే $\pi_2$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\Gamma \Sequent \Delta, !C, !C$కు !!a{proof}~$\pi_2'$ను పొందుతాం. \RightR{\land} విలోమం ఎత్తును సంరక్షిస్తుంది కనుక $\pheight{\pi_1'} \le  \pheight{\pi_1} < \pheight{\pi}$, $\pheight{\pi_2'} \le  \pheight{\pi_2} < \pheight{\pi}$. కాబట్టి $\pi_1'$, $\pi_2'$లకు ఆగమన పరికల్పన వర్తిస్తుంది: వరుసగా $\Gamma \Sequent \Delta, !B$, $\Gamma \Sequent \Delta, !C$లకు !!{proof}s~$\pi_1''$, $\pi_2''$ ఉండి, $\pheight{\pi_1''}
 \le \pheight{\pi_1'} \le \pheight{\pi_1}$, $\pheight{\pi_2''} \le
-\pheight{\pi_2'} \le \pheight{\pi_2}$. అప్పుడు \tetoken{నిరూపణ}{!!{proof}}~$\pi'$:
+\pheight{\pi_2'} \le \pheight{\pi_2}$. అప్పుడు !!{proof}~$\pi'$:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -236,7 +236,7 @@ $\pi_1$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\G
 \]
 దానికి $\pheight{\pi'} \le \pheight{\pi}$.
 
-\tetoken{సూత్రం}{!!{formula}} ప్రధానమయ్యే సందర్భాల్లో పరిమాణీకరణ నియమాలకు ప్రత్యేక జాగ్రత్త అవసరం.
+!!{formula} ప్రధానమయ్యే సందర్భాల్లో పరిమాణీకరణ నియమాలకు ప్రత్యేక జాగ్రత్త అవసరం.
 
 కుడివైపు $!A \ident \lforall[x][!B(x)]$ ప్రధాన సూత్రమని అనుకుందాం. అప్పుడు $\pi$ ముగింపు:
 \[
@@ -249,9 +249,9 @@ $\pi_1$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\G
 \]
 \olref{lem:invert-quant} ప్రకారం, $\Gamma \fCenter \Delta,
 \lforall[x][!B(x)], !B(a)$లో రాని ఏ~$c$కైనా $\Gamma \fCenter \Delta, !B(c),
-!B(a)$కు \tetoken{ఎత్తు}{!!{height}} $\le \pheight{\pi_1}$ గల \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1'$ ఉంటుంది. $\pi_1'$ క్రమబద్ధమైనదని అనుకోవచ్చు; కాబట్టి \olref[qua]{lem:subst-regular} ప్రకారం \tetoken{నిరూపణ}{!!{proof}} $\Subst{\pi_1'}{a}{c}$ అనేది $\Gamma \fCenter \Delta, !B(a),
-!B(a)$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}; దాని \tetoken{ఎత్తు}{!!{height}} కూడా $\le \pheight{\pi_1}$. ఇప్పుడు ఆగమన పరికల్పన వర్తించి, $\Gamma
-\fCenter \Delta, !B(a)$కు \tetoken{ఒక నిరూపణ}{!!a{proof}}~$\pi_1''$ను ఇస్తుంది. \RightR{\lforall}ను వర్తింపజేసి~$\pi'$ను పొందండి:
+!B(a)$కు !!{height} $\le \pheight{\pi_1}$ గల !!a{proof}~$\pi_1'$ ఉంటుంది. $\pi_1'$ క్రమబద్ధమైనదని అనుకోవచ్చు; కాబట్టి \olref[qua]{lem:subst-regular} ప్రకారం !!{proof} $\Subst{\pi_1'}{a}{c}$ అనేది $\Gamma \fCenter \Delta, !B(a),
+!B(a)$కు !!a{proof}; దాని !!{height} కూడా $\le \pheight{\pi_1}$. ఇప్పుడు ఆగమన పరికల్పన వర్తించి, $\Gamma
+\fCenter \Delta, !B(a)$కు !!a{proof}~$\pi_1''$ను ఇస్తుంది. \RightR{\lforall}ను వర్తింపజేసి~$\pi'$ను పొందండి:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -272,7 +272,7 @@ $\pi_1$కు \olref{lem:G3c-invert}ను వర్తింపజేసి $\G
 \DisplayProof
 \]
 $\pi_1$కు ఆగమన పరికల్పన వర్తిస్తుంది; $\Gamma \Sequent \Delta, \lexists[x][!B(x)],
-!B(t)$కు \tetoken{ఒక నిరూపణ}{!!a{proof}s}~$\pi_1'$ ఉంది. (ఇక్కడ విలోమ్యత ఉపసిద్ధాంతం అవసరం లేదని గమనించండి!) అప్పుడు \tetoken{నిరూపణ}{!!{proof}}~$\pi'$:
+!B(t)$కు !!a{proof}~$\pi_1'$ ఉంది. (ఇక్కడ విలోమ్యత ఉపసిద్ధాంతం అవసరం లేదని గమనించండి!) అప్పుడు !!{proof}~$\pi'$:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}

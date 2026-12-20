@@ -15,16 +15,16 @@
 ఉల్లంఘించకుండా చూసుకోవాలి. దానికోసం కొన్ని నిగమనాలను వర్తింపజేసే క్రమాన్ని
 కొన్నిసార్లు మార్చి చూడాలి. సాధారణంగా ఐగెన్ చర షరతుకు
 లోబడే నియమాలను ముందుగా వర్తింపజేయడం ఉపయోగకరం (పూర్తయిన
-\tetoken{టాబ్లోలో}{!!{tableau}} అవి పై భాగంలో ఉంటాయి).
+టాబ్లోలో అవి పై భాగంలో ఉంటాయి).
 
-\tetoken{వాక్యం}{!!{sentence}} $\lexists[x][\lnot !A(x)] \lif \lnot
-\lforall[x][!A(x)]$ కోసం ఒక \tetoken{టాబ్లోను}{!!a{tableau}} ఎలా నిర్మించవచ్చో చూద్దాం.
+!!{sentence} $\lexists[x][\lnot !A(x)] \lif \lnot
+\lforall[x][!A(x)]$ కోసం ఒక టాబ్లోను ఎలా నిర్మించవచ్చో చూద్దాం.
 ఎప్పటిలాగే పరికల్పనను నమోదు చేస్తూ మొదలుపెడతాం:
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss]
 \end{oltableau}
-\tetoken{ప్రధాన తార్కిక సంకేతం}{!!{main operator}} $\lif$ కనుక $\TRule{\False}{\lif}$ను
+!!{main operator} $\lif$ కనుక $\TRule{\False}{\lif}$ను
 వర్తింపజేస్తాం:
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
@@ -37,8 +37,8 @@
 ]
 \end{oltableau}
 తర్వాత పరిశీలించాల్సింది వరుస~$2$. $\TRule{\True}{\lexists}$ను
-ఉపయోగిస్తాం. దీనికి కొత్త \tetoken{స్థిరసంకేతం}{!!{constant}} కావాలి. పరికల్పనలలోని
-సూత్రాల్లో ఉన్న \tetoken{స్థిరసంకేతాలన్నిటినీ}{!!{constant}s} పరిగణించి, వాటిలో కనిపించనిదాన్ని,
+ఉపయోగిస్తాం. దీనికి కొత్త !!{constant} కావాలి. పరికల్పనలలోని
+సూత్రాల్లో ఉన్న స్థిరసంకేతాలన్నిటినీ పరిగణించి, వాటిలో కనిపించనిదాన్ని,
 ఉదాహరణకు~$a$ను, ఎంచుకుంటాం.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
@@ -70,7 +70,7 @@
 ]
 \end{oltableau}
 వరుస~$4$కు $\TRule{\True}{\lnot}$ను, ఆ తర్వాత వరుస~$5$కు
-$\TRule{\True}{\lforall}$ను వర్తింపజేసి సంవృత \tetoken{టాబ్లోను}{!!{tableau}}
+$\TRule{\True}{\lforall}$ను వర్తింపజేసి సంవృత టాబ్లోను
 పొందుతాం.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
@@ -96,7 +96,7 @@ $\TRule{\True}{\lforall}$ను వర్తింపజేసి సంవృ�
 \end{ex}
 
 \begin{ex}
-కింది సమితికి ఒక \tetoken{టాబ్లోను}{!!a{tableau}} ఎలా ఇస్తామో చూద్దాం:
+కింది సమితికి ఒక టాబ్లోను ఎలా ఇస్తామో చూద్దాం:
 \[
 \sFmla{\False}{\lexists[x][!C(x,b)]},
 \sFmla{\True}{\lexists[x][(!A(x) \land !B(x))]},
@@ -114,7 +114,7 @@ $\TRule{\True}{\lforall}$ను వర్తింపజేసి సంవృ�
 \end{oltableau}
 ఐగెన్ చర షరతు గల నియమాన్ని ఎప్పుడూ ముందుగా
 వర్తింపజేయాలి. ఇక్కడ వరుస~$2$కు $\TRule{\True}{\lexists}$ను
-వర్తింపజేయాలి. పరికల్పనల్లో \tetoken{స్థిరసంకేతం}{!!{constant}}~$b$ ఉంది కనుక మరొకదాన్ని
+వర్తింపజేయాలి. పరికల్పనల్లో !!{constant}~$b$ ఉంది కనుక మరొకదాన్ని
 వాడాలి. పరికల్పనలలోని ఇతర స్థిరసంకేతాలకూ భిన్నమైన~$a$ను మళ్లీ ఎంచుకుందాం.
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
@@ -132,7 +132,7 @@ $\TRule{\True}{\lforall}$ను వర్తింపజేసి సంవృ�
 $\TRule{\True}{\lforall}$ను వర్తింపజేస్తే, $x$ స్థానంలో ఏ పదం~$t$ను
 ప్రతిస్థాపించాలో నిర్ణయించాలి. ఈ నియమాలకు ఐగెన్ చర షరతు లేదు
 కనుక మనకు నచ్చిన సంవృత పదాన్ని ఎంచుకోవచ్చు. కొన్ని సందర్భాల్లో వేర్వేరు
-$t$లతో నియమాన్ని అనేకసార్లు వర్తింపజేయాల్సి రావచ్చు. అయితే సాధారణంగా, \tetoken{టాబ్లోలో}{!!{tableau}} ఇప్పటికే కనిపించే సంవృత పదాల్లో ఒకదాన్ని---ఇక్కడ
+$t$లతో నియమాన్ని అనేకసార్లు వర్తింపజేయాల్సి రావచ్చు. అయితే సాధారణంగా, టాబ్లోలో ఇప్పటికే కనిపించే సంవృత పదాల్లో ఒకదాన్ని---ఇక్కడ
 $a$ లేదా~$b$ను---ఎంచుకోవడం ప్రయోజనకరం; ఈ సందర్భంలో $a$ సంవృత శాఖను
 ఇచ్చే అవకాశం ఎక్కువని ఊహించవచ్చు.
 \begin{oltableau}
@@ -151,7 +151,7 @@ $a$ లేదా~$b$ను---ఎంచుకోవడం ప్రయోజన�
     ]
   ]
 \end{oltableau}
-వరుసలు $1$, $3$లోని \tetoken{చిహ్నిత సూత్రాలకు}{!!{signed formula}s} తనిఖీ గుర్తు పెట్టం.
+వరుసలు $1$, $3$లోని చిహ్నిత సూత్రాలకు తనిఖీ గుర్తు పెట్టం.
 వాటిని మళ్లీ ఉపయోగించాల్సి రావచ్చు. ఇప్పుడు వరుస~$4$కు
 $\TRule{\True}{\land}$ను వర్తింపజేద్దాం:
 \begin{oltableau}
@@ -176,7 +176,7 @@ $\TRule{\True}{\land}$ను వర్తింపజేద్దాం:
   ]
 \end{oltableau}
 ఇప్పుడు వరుస~$6$కు $\TRule{\True}{\lif}$ను వర్తింపజేస్తే
-\tetoken{టాబ్లో}{!!{tableau}} సంవృతమవుతుంది:
+!!{tableau} సంవృతమవుతుంది:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -213,7 +213,7 @@ $\TRule{\True}{\land}$ను వర్తింపజేద్దాం:
 \end{ex}
 
 \begin{ex}
-కింది సమితికి ఒక \tetoken{టాబ్లోను}{!!a{tableau}} నిర్మిస్తాం:
+కింది సమితికి ఒక టాబ్లోను నిర్మిస్తాం:
 \[
 \sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)]
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
@@ -260,7 +260,7 @@ $\TRule{\False}{\lexists}$ అవసరం. కనుక దాన్ని వ�
     ]
   ]
 \end{oltableau}
-రెండు కొత్త \tetoken{చిహ్నిత సూత్రాలకూ}{!!{signed formula}s} ఐగెన్ చర షరతులు గల నియమాలు
+రెండు కొత్త చిహ్నిత సూత్రాలకూ ఐగెన్ చర షరతులు గల నియమాలు
 అవసరం. కాబట్టి తర్వాత వాటినే వర్తింపజేయాలి:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
@@ -280,7 +280,7 @@ $\TRule{\False}{\lexists}$ అవసరం. కనుక దాన్ని వ�
     ]
   ]
 \end{oltableau}
-శాఖలను సంవృతం చేయడానికి వరుసలు $1$,~$3$లోని \tetoken{చిహ్నిత సూత్రాలను}{!!{signed formula}s}
+శాఖలను సంవృతం చేయడానికి వరుసలు $1$,~$3$లోని చిహ్నిత సూత్రాలను
 ఉపయోగించాలి. వాటికి సంబంధించిన నియమాలకు
 (\TRule{\True}{\lforall}, \TRule{\False}{\lexists}) ఐగెన్ చరం
 షరతులు లేవు. కనుక తగిన పదాలను స్వేచ్ఛగా ఎంచుకోవచ్చు. ఇక్కడ అవి
@@ -318,7 +318,7 @@ $\TRule{\False}{\lexists}$ అవసరం. కనుక దాన్ని వ�
 \end{ex}
 
 \begin{prob}
-కిందివాటికి సంవృత \tetoken{టాబ్లోలు}{!!{tableau}s} ఇవ్వండి:
+కిందివాటికి సంవృత !!{tableau}s ఇవ్వండి:
 \begin{enumerate}
 \item $\sFmla{\False}{(\lforall[x][!A(x)] \land \lforall[y][!B(y)])
 \lif \lforall[z][(!A(z) \land !B(z))]}$.
@@ -336,7 +336,7 @@ $\TRule{\False}{\lexists}$ అవసరం. కనుక దాన్ని వ�
 \end{prob}
 
 \begin{prob}
-కిందివాటికి సంవృత \tetoken{టాబ్లోలు}{!!{tableau}s} ఇవ్వండి:
+కిందివాటికి సంవృత !!{tableau}s ఇవ్వండి:
 \begin{enumerate}
 \item $\sFmla{\False}{\lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]}$.
 \item $\sFmla{\True}{(\lforall[x][!A(x)] \lif !B)}, \sFmla{\False}{\lexists[y][(!A(y) \lif !B)]}$.

@@ -1,14 +1,40 @@
-# AI-produced locale build interface; MIT.
-LATEXMK ?= latexmk
-ENGINE = -xelatex
-ALLTEXFILES = open-logic-complete.tex open-logic-debug.tex $(shell find content -name '*.tex' -exec grep -l '^\\documentclass' {} +)
-.PHONY: all everything clean clean-all
-all: open-logic-complete.pdf
-everything:
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $(ALLTEXFILES)
-%.pdf: %.tex
-	$(LATEXMK) $(ENGINE) -interaction=nonstopmode -cd $<
+# Open Logic Project, Telugu localization (clone it as locale/te of an OpenLogic checkout)
+# Makefile
+
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk on whichever tex file you want to compile
+# The job of this makefile is to compile *everything*
+
+# Requires latexmk https://www.ctan.org/pkg/latexmk/ and XeLaTeX.
+# The file latexmkrc chooses XeLaTeX and adds -te to the names of the PDFs.
+# The index page also requires pandoc http://pandoc.org/
+
+.PHONY : FORCE_MAKE all everything clean clean-all
+
+ALLTEXFILES = open-logic-debug.tex open-logic-complete.tex \
+	$(shell grep 'INPUT content/.*/.*\.tex' open-logic-debug-te.fls | uniq | sed 's/INPUT //g' )
+
+ALLPDFFILES = $(ALLTEXFILES:.tex=-te.pdf)
+
+all: open-logic-debug-te.pdf open-logic-complete-te.pdf index.html
+
+everything: $(ALLPDFFILES) index.html
+
+%-te.pdf : %.tex FORCE_MAKE
+	latexmk -r latexmkrc -cd $<
+
 clean:
-	$(LATEXMK) -c -cd $(ALLTEXFILES)
+	latexmk -r latexmkrc -cd -c $(ALLTEXFILES)
+
 clean-all:
-	$(LATEXMK) -C -cd $(ALLTEXFILES)
+	latexmk -r latexmkrc -cd -C $(ALLTEXFILES)
+
+index.html: FORCE_MAKE
+	cp INDEX.md index-te.md
+	echo "<h2>భాగాలు, అధ్యాయాలు, విభాగాలు</h2>" >> index-te.md
+	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-te.pdf>/g' >> index-te.md
+	echo "<p>Git సవరణ <code>" >> index-te.md
+	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index-te.md
+	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index-te.md
+	echo "</code></p>" >> index-te.md
+	pandoc index-te.md --template ../../misc/index-template.html -o index.html

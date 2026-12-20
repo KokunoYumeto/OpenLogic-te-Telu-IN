@@ -6,8 +6,8 @@
 \olsection{పరిమిత, \usetoken{S}{enumerable}, \usetoken{S}{nonenumerable}}
 
 కార్డినల్ సంఖ్యలను పరిచయం చేసుకున్నాం. ఇప్పుడు వాటి రకాలను
-కొద్దిగా చూద్దాం. ముఖ్యంగా పరిమిత, \tetoken{లెక్కించదగిన}{!!{enumerable}},
-\tetoken{లెక్కించలేని}{!!{nonenumerable}} కార్డినల్ సంఖ్యల గురించి చర్చిద్దాం.
+కొద్దిగా చూద్దాం. ముఖ్యంగా పరిమిత, !!{enumerable},
+!!{nonenumerable} కార్డినల్ సంఖ్యల గురించి చర్చిద్దాం.
 
 మొదటి రెండు ఫలితాలు పరిమిత కార్డినల్ సంఖ్యలూ పరిమిత
 క్రమసంఖ్యలూ ఒకటేనని చూపుతాయి. వీటినే
@@ -18,7 +18,7 @@ $n, m \in \omega$ అనుకుందాం. అప్పుడు $n = m$ అ
 \end{prop}
 
 \begin{proof}
-\emph{ఎడమ నుంచి కుడికి} తుల్యత స్పష్టం. \emph{కుడి నుంచి ఎడమకు} నిరూపించడానికి $n \neq m$ అయినా $\cardeq{n}{m}$ అని అనుకుందాం. త్రివిధత ప్రకారం $n \in m$ లేదా $m \in n$. సాధారణత్వానికి భంగం లేకుండా $n \in m$ అనుకుందాం. అప్పుడు $n \subsetneq m$, అలాగే $f \colon m \to n$ అనే \tetoken{ద్విగుణ ప్రమేయం}{!!a{bijection}} ఉంది. అందువల్ల $m$ డెడెకిండ్ అనంత సమితి. ఇది \olref[z][infinity-again]{naturalnumbersarentinfinite}కు విరుద్ధం.
+\emph{ఎడమ నుంచి కుడికి} తుల్యత స్పష్టం. \emph{కుడి నుంచి ఎడమకు} నిరూపించడానికి $n \neq m$ అయినా $\cardeq{n}{m}$ అని అనుకుందాం. త్రివిధత ప్రకారం $n \in m$ లేదా $m \in n$. సాధారణత్వానికి భంగం లేకుండా $n \in m$ అనుకుందాం. అప్పుడు $n \subsetneq m$, అలాగే $f \colon m \to n$ అనే !!{bijection} ఉంది. అందువల్ల $m$ డెడెకిండ్ అనంత సమితి. ఇది \olref[z][infinity-again]{naturalnumbersarentinfinite}కు విరుద్ధం.
 \end{proof}
 
 \begin{cor}\ollabel{naturalsarecardinals}
@@ -76,14 +76,14 @@ $\alpha$ అనంత ఉత్తరవర్తి క్రమసంఖ్య
 \ordplus 1$. \olref[z][infinity-again]{defnomega} ప్రకారం $\beta$ కూడా అనంతం. కాబట్టి \olref[ord-arithmetic][using-addition]{ordinfinitycharacter} ప్రకారం $\cardeq{\beta}{\beta \ordplus 1}$. ఇప్పుడు \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} ప్రకారం $\card{\beta} = \card{\beta\ordplus 1} = \card{\alpha}$. అందువల్ల $\alpha \neq \card{\alpha}$.
 \end{proof}
 
-\olref[sfr][siz][enm-alt]{defn:enumerable}లోనే \tetoken{లెక్కించదగిన}{!!{enumerable}}, \tetoken{లెక్కించలేని}{!!{nonenumerable}} అనంత సమితులను వేరు చేయవచ్చని సూచించాం. ఆ నిర్వచనం సహజంగానే ఈ ఫలితానికి దారి తీస్తుంది:
+\olref[sfr][siz][enm-alt]{defn:enumerable}లోనే !!{enumerable}, !!{nonenumerable} అనంత సమితులను వేరు చేయవచ్చని సూచించాం. ఆ నిర్వచనం సహజంగానే ఈ ఫలితానికి దారి తీస్తుంది:
 
 \begin{prop}
-$A$ \tetoken{లెక్కించదగినది}{!!{enumerable}} అప్పుడూ అప్పుడే $\card{A} \leq \omega$; $A$ \tetoken{లెక్కించలేనిది}{!!{nonenumerable}} అప్పుడూ అప్పుడే $\omega < \card{A}$.
+$A$ లెక్కించదగినది అప్పుడూ అప్పుడే $\card{A} \leq \omega$; $A$ లెక్కించలేనిది అప్పుడూ అప్పుడే $\omega < \card{A}$.
 \end{prop}
 
 \begin{proof}
-త్రివిధత వల్ల రెండు వాదనలు తుల్యాలు. అందువల్ల $A$ \tetoken{లెక్కించదగినది}{!!{enumerable}} కావడానికి $\card{A} \leq \omega$ కావడం అవసరమైన, సరిపడే షరతు అని నిరూపిస్తే చాలు. \emph{కుడి నుంచి ఎడమకు}: $\card{A} \leq \omega$ అయితే \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}, \olref{omegaisacardinal} ప్రకారం $\cardle{A}{\omega}$. \emph{ఎడమ నుంచి కుడికి}: $A$ \tetoken{లెక్కించదగినది}{!!{enumerable}} అనుకుందాం; అప్పుడు \olref[sfr][siz][enm-alt]{defn:enumerable} ప్రకారం మూడు అవకాశాలు ఉన్నాయి:
+త్రివిధత వల్ల రెండు వాదనలు తుల్యాలు. అందువల్ల $A$ లెక్కించదగినది కావడానికి $\card{A} \leq \omega$ కావడం అవసరమైన, సరిపడే షరతు అని నిరూపిస్తే చాలు. \emph{కుడి నుంచి ఎడమకు}: $\card{A} \leq \omega$ అయితే \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}, \olref{omegaisacardinal} ప్రకారం $\cardle{A}{\omega}$. \emph{ఎడమ నుంచి కుడికి}: $A$ లెక్కించదగినది అనుకుందాం; అప్పుడు \olref[sfr][siz][enm-alt]{defn:enumerable} ప్రకారం మూడు అవకాశాలు ఉన్నాయి:
 \begin{enumerate}
 	\item $A = \emptyset$ అయితే \olref{naturalsarecardinals}, \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} ప్రకారం $\card{A} = 0 \in \omega$.
 	\item $\cardeq{n}{A}$ అయితే \olref{naturalsarecardinals}, \olref[cardinals][cardsasords]{lem:CardinalsBehaveRight} ప్రకారం $\card{A} = n \in \omega$.
@@ -95,11 +95,11 @@ $A$ \tetoken{లెక్కించదగినది}{!!{enumerable}} అప�
 నిజానికి $\omega$కు ప్రత్యేక స్థానం ఉంది. లెక్కించదగిన క్రమసంఖ్యలు ఎన్నో ఉన్నప్పటికీ, కింది ఫలితం వర్తిస్తుంది.
 
 \begin{cor}
-$\omega$ మాత్రమే \tetoken{లెక్కించదగిన}{!!{enumerable}} అనంత కార్డినల్ సంఖ్య.
+$\omega$ మాత్రమే !!{enumerable} అనంత కార్డినల్ సంఖ్య.
 \end{cor}
 
 \begin{proof}
-$\cardfont{a}$ \tetoken{లెక్కించదగిన}{!!a{enumerable}} అనంత కార్డినల్ సంఖ్య అనుకుందాం. $\cardfont{a}$ అనంతం కాబట్టి $\omega \leq \cardfont{a}$. $\cardfont{a}$ \tetoken{లెక్కించదగిన}{!!a{enumerable}} కార్డినల్ సంఖ్య కాబట్టి $\cardfont{a} =
+$\cardfont{a}$ !!{enumerable} అనంత కార్డినల్ సంఖ్య అనుకుందాం. $\cardfont{a}$ అనంతం కాబట్టి $\omega \leq \cardfont{a}$. $\cardfont{a}$ !!{enumerable} కార్డినల్ సంఖ్య కాబట్టి $\cardfont{a} =
 \card{\cardfont{a}} \leq \omega$. త్రివిధత ప్రకారం $\cardfont{a} = \omega$. \end{proof}
 
 వాస్తవానికి అనంత సంఖ్యలో కార్డినల్ సంఖ్యలు ఉన్నాయి. కాబట్టి \emph{కార్డినల్ సంఖ్యలు ఎన్ని?} అని అడగవచ్చు. తరువాతి ఫలితాలను చూశాక ఆ ప్రశ్ననే మళ్లీ ఆలోచించాల్సి వస్తుంది.

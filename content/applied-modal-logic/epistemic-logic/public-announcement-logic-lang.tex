@@ -24,18 +24,18 @@ $G$ అనేది కర్తలను సూచించే సంకేత�
 బహిరంగ ప్రకటనలతో కూడిన బహుకర్త జ్ఞానసంబంధ తర్కపు
 ప్రాథమిక భాషలో ఇవి ఉంటాయి:
 \begin{enumerate}
-  \tagitem{prvFalse}{\tetoken{అసత్యం}{!!{falsity}} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\lfalse$.}{}
-  \tagitem{prvTrue}{\tetoken{సత్యం}{!!{truth}} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\ltrue$.}{}
-  \item \tetoken{ప్రతిజ్ఞావాక్య చరాల}{!!{propositional variable}s}
-    \tetoken{అనంతంగా లెక్కించదగిన}{!!{denumerable}} సమితి: $\Obj
+  \tagitem{prvFalse}{!!{falsity} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\lfalse$.}{}
+  \tagitem{prvTrue}{!!{truth} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\ltrue$.}{}
+  \item ప్రతిజ్ఞావాక్య చరాల
+    !!{denumerable} సమితి: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item ప్రతిజ్ఞావాక్య సంయోజకాలు: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (నిషేధం)}{}%
   \iftag{prvAnd}{\ycomma $\land$ (సంయోగం)}{}%
   \iftag{prvOr}{\ycomma $\lor$ (వికల్పం)}{}%
-  \iftag{prvIf}{\ycomma $\lif$ (\tetoken{సోపాధికం}{!!{conditional}})}{}%
+  \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
   \item ప్రతి $a \in G$కు జ్ఞాన సంచాలకం $\Knows_a$.
-  \item $!B$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయినప్పుడు బహిరంగ ప్రకటన సంచాలకం $[!B]$.
+  \item $!B$ !!a{formula} అయినప్పుడు బహిరంగ ప్రకటన సంచాలకం $[!B]$.
 \end{enumerate}
 \end{defn}
 
@@ -43,42 +43,42 @@ $G$ అనేది కర్తలను సూచించే సంకేత�
 దానికి అనుగుణంగా భాషను ఆగమనం ద్వారా నిర్వచిస్తాం.
 
 \begin{defn}
-  జ్ఞానసంబంధ భాషలోని \emph{\tetoken{సూత్రాలను}{!!^{formula}s}}
+  జ్ఞానసంబంధ భాషలోని \emph{సూత్రాలను}
   ఇలా ఆగమనం ద్వారా నిర్వచిస్తాం.
   \begin{enumerate}
-  \tagitem{prvFalse}{$\lfalse$ ఒక పరమాణు \tetoken{సూత్రం}{!!{formula}}.}{}
+  \tagitem{prvFalse}{$\lfalse$ ఒక పరమాణు !!{formula}.}{}
 
-  \tagitem{prvTrue}{$\ltrue$ ఒక పరమాణు \tetoken{సూత్రం}{!!{formula}}.}{}
+  \tagitem{prvTrue}{$\ltrue$ ఒక పరమాణు !!{formula}.}{}
 
   \item ప్రతి ప్రతిజ్ఞావాక్య చరం $\Obj p_i$ ఒక (పరమాణు)
-  \tetoken{సూత్రం}{!!{formula}}.
+  !!{formula}.
 
-  \tagitem{prvNot}{$!A$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయితే, $\lnot !A$
-  \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+  \tagitem{prvNot}{$!A$ !!a{formula} అయితే, $\lnot !A$
+  !!a{formula}.}{}
 
-  \tagitem{prvAnd}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s} అయితే, $(!A \land
-  !B)$ \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+  \tagitem{prvAnd}{$!A$, $!B$ !!{formula}s అయితే, $(!A \land
+  !B)$ !!a{formula}.}{}
 
-  \tagitem{prvOr}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s} అయితే, $(!A \lor !B)$
-  \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+  \tagitem{prvOr}{$!A$, $!B$ !!{formula}s అయితే, $(!A \lor !B)$
+  !!a{formula}.}{}
 
-  \tagitem{prvIf}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s} అయితే, $(!A \lif !B)$
-  \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+  \tagitem{prvIf}{$!A$, $!B$ !!{formula}s అయితే, $(!A \lif !B)$
+  !!a{formula}.}{}
 
-  \tagitem{prvIff}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s} అయితే, $(!A \liff !B)$
-  \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+  \tagitem{prvIff}{$!A$, $!B$ !!{formula}s అయితే, $(!A \liff !B)$
+  !!a{formula}.}{}
 
-  \item $!A$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయి, $a \in G$ అయితే, $\Knows_a !A$
-  \tetoken{ఒక సూత్రం}{!!a{formula}}.
+  \item $!A$ !!a{formula} అయి, $a \in G$ అయితే, $\Knows_a !A$
+  !!a{formula}.
 
-  \item $!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s} అయితే, $[!A] !B$
-  \tetoken{ఒక సూత్రం}{!!a{formula}}.
+  \item $!A$, $!B$ !!{formula}s అయితే, $[!A] !B$
+  !!a{formula}.
 
-  \tagitem{limitClause}{ఇవి తప్ప మరేదీ \tetoken{సూత్రం}{!!a{formula}} కాదు.}{}
+  \tagitem{limitClause}{ఇవి తప్ప మరేదీ !!{formula} కాదు.}{}
 \end{enumerate}
 \end{defn}
 
-\tetoken{సూత్రం}{!!{formula}} $[!A] !B$కు ఉద్దేశించిన
+!!{formula} $[!A] !B$కు ఉద్దేశించిన
 భావం ఇలా ఉంటుంది. ``$!A$ సత్యమైనప్పుడు దాన్ని ప్రకటిస్తే, ఆ తరువాత
 $!B$ సత్యం.'' బహిరంగ ప్రకటనల సందర్భంలో
 సామాన్య జ్ఞానం గురించీ మాట్లాడాల్సి రావచ్చు.

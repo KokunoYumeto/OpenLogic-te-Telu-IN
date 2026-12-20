@@ -11,11 +11,11 @@
 
 \begin{prop}
   \ollabel{prop:succ-ld}
-ఉత్తరవర్తి ప్రమేయం~$\Succ$ \tetoken{లాంబ్డాతో నిర్వచించదగిన}{!!{lambda definable}}ది.
+ఉత్తరవర్తి ప్రమేయం~$\Succ$ !!{lambda definable}ది.
 \end{prop}
 
 \begin{proof}
-ఉత్తరవర్తి ప్రమేయాన్ని \tetoken{లాంబ్డాతో నిర్వచించే}{!!{lambda define}s}
+ఉత్తరవర్తి ప్రమేయాన్ని !!{lambda define}
 పదం ఇది:
 \begin{align*}
   \fn{Succ} & \ident \lambd[a][\lambd[fx][f ({a} f x)]].
@@ -52,17 +52,17 @@
   \begin{align*}
     \fn{Succ}' & \ident \lambd[{n}][\lambd[fx][{n} f (f x)]]
   \end{align*}
-  ఉత్తరవర్తి ప్రమేయాన్ని \tetoken{లాంబ్డాతో నిర్వచిస్తుంది}{!!{lambda define}s}.
+  ఉత్తరవర్తి ప్రమేయాన్ని !!{lambda define}s.
   ఎందుకో వివరించండి.
 \end{prob}
 
 \begin{prop}
   \ollabel{prop:add-ld}
-  కూడిక ప్రమేయం~$\Add$ \tetoken{లాంబ్డాతో నిర్వచించదగిన}{!!{lambda definable}}ది.
+  కూడిక ప్రమేయం~$\Add$ !!{lambda definable}ది.
 \end{prop}
 
 \begin{proof}
-కూడికను \tetoken{లాంబ్డాతో నిర్వచించే}{!!{lambda define}} పదాలు ఇవి:
+కూడికను !!{lambda define} పదాలు ఇవి:
 \begin{align*}
   \fn{Add} & \ident \lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]]
 \intertext{లేదా,}
@@ -86,14 +86,14 @@
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
 $\fn{Succ}$ ఉత్తరవర్తి ప్రమేయాన్ని
-\tetoken{లాంబ్డాతో నిర్వచిస్తుంది}{!!{lambda define}s}.
+!!{lambda define}s.
 దాన్ని $m$కు $n$ సార్లు ప్రయోగిస్తే $n+m$ వస్తుంది.
 కనుక ఈ పదం కూడా $\num{n+m}$కు తగ్గుతుంది.
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:mult-ld}
-  గుణకారం ఈ పదం ద్వారా \tetoken{లాంబ్డాతో నిర్వచించదగిన}{!!{lambda definable}}ది:
+  గుణకారం ఈ పదం ద్వారా !!{lambda definable}ది:
   \[
   \fn{Mult} \ident \lambd[ab][\lambd[fx][a (b f) x]]
   \]
@@ -124,7 +124,7 @@ $\fn{Succ}$ ఉత్తరవర్తి ప్రమేయాన్ని
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
 గుణకారాన్నీ ఘాతాంకనాన్నీ కింది పదాలతో
-\tetoken{లాంబ్డాతో నిర్వచించవచ్చు}{!!{lambda define}}:
+లాంబ్డాతో నిర్వచించవచ్చు:
 \begin{align*}
   \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ మరియు}\\
   \fn{Exp}'  & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].

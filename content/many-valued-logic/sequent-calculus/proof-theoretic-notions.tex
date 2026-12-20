@@ -13,34 +13,34 @@
 \begin{explain}
 కొన్ని ముఖ్యమైన అర్థపర భావనలను (చెల్లుబాటుతనం, అర్థపర అనుగమనం,
 సంతృప్తిపరచదగినతనం) నిర్వచించినట్లే, ఇప్పుడు వాటికి అనురూపమైన
-\emph{నిరూపణ-సిద్ధాంత భావనలను} నిర్వచిస్తాం. వీటిని నిర్వచించడానికి \tetoken{నిర్మాణాలలో}{!!{structure}s}
-\tetoken{వాక్యాలు}{!!{sentence}s} సంతృప్తమవుతాయా అన్నది చూడం. కొన్ని
-సీక్వెంట్ల \tetoken{వ్యుత్పాద్యతను}{!!{derivability}} లేదా \tetoken{అవ్యుత్పాద్యతను}{!!{nonderivability}} ఆధారంగా
+\emph{నిరూపణ-సిద్ధాంత భావనలను} నిర్వచిస్తాం. వీటిని నిర్వచించడానికి నిర్మాణాలలో
+!!{sentence}s సంతృప్తమవుతాయా అన్నది చూడం. కొన్ని
+సీక్వెంట్ల వ్యుత్పాద్యతను లేదా అవ్యుత్పాద్యతను ఆధారంగా
 తీసుకుంటాం. ఈ రెండు రకాల భావనలు ఒకటేనని తెలుసుకోవడం ఒక ముఖ్యమైన ఆవిష్కరణ. అవి ఒకటేనన్నదే \emph{నిర్దుష్టత}, \emph{సంపూర్ణత} సిద్ధాంతం చెప్పే విషయం.
 \end{explain}
 
 \begin{defn}[సిద్ధాంతాలు]
-$\quad \Sequent !A$ అనే సీక్వెంట్‌కు $\Log{LK}$లో \tetoken{వ్యుత్పత్తి}{!!a{derivation}} ఉంటే, \tetoken{వాక్యం}{!!^a{sentence}}~$!A$ను \emph{సిద్ధాంతం} అంటాం.
+$\quad \Sequent !A$ అనే సీక్వెంట్‌కు $\Log{LK}$లో !!{derivation} ఉంటే, !!{sentence}~$!A$ను \emph{సిద్ధాంతం} అంటాం.
 $!A$ సిద్ధాంతమైతే $\Proves !A$ అనీ, కాకపోతే $\Proves/ !A$ అనీ రాస్తాం.
 \end{defn}
 
-\begin{defn}[\tetoken{వ్యుత్పాద్యత}{!!^{derivability}}]
-\tetoken{వాక్యాల}{!!{sentence}s} సమితి~$\Gamma$ నుంచి \tetoken{ఒక వాక్యం}{!!^a{sentence}}~$!A$
-\emph{\tetoken{వ్యుత్పాదించదగినది}{!!{derivable}}} అనడానికి ($\Gamma \Proves !A$) కింది షరతు అవసరం, సరిపోతుంది.
+\begin{defn}[!!{derivability}]
+వాక్యాల సమితి~$\Gamma$ నుంచి !!a{sentence}~$!A$
+\emph{వ్యుత్పాదించదగినది} అనడానికి ($\Gamma \Proves !A$) కింది షరతు అవసరం, సరిపోతుంది.
 $\Gamma_0 \subseteq \Gamma$ అనే ఒక పరిమిత ఉపసమితి, $\Gamma_0$లోని
-\tetoken{వాక్యాలతో}{!!{sentence}s} కూడిన $\Gamma_0'$ అనే ఒక క్రమం ఉండి, ఆ క్రమాన్ని పూర్వాంగంగా తీసుకుంటే $\Log{LK}$
-$\Gamma_0' \Sequent !A$ను \tetoken{వ్యుత్పాదిస్తుంది}{!!{derive}s}. $\Gamma$ నుంచి $!A$
-\tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} కాకపోతే $\Gamma \Proves/ !A$ అని రాస్తాం.
+వాక్యాలతో కూడిన $\Gamma_0'$ అనే ఒక క్రమం ఉండి, ఆ క్రమాన్ని పూర్వాంగంగా తీసుకుంటే $\Log{LK}$
+$\Gamma_0' \Sequent !A$ను వ్యుత్పాదిస్తుంది. $\Gamma$ నుంచి $!A$
+వ్యుత్పాదించదగినది కాకపోతే $\Gamma \Proves/ !A$ అని రాస్తాం.
 \end{defn}
 
 సంకోచనం, బలహీనీకరణ, మార్పిడి నియమాల వల్ల $\Gamma_0'$లోని
-\tetoken{వాక్యాల}{!!{sentence}s} క్రమం గానీ, ఒక్కో వాక్యం ఎన్నిసార్లు వస్తుందన్నది గానీ ఫలితాన్ని మార్చవు. $\Gamma_0' \Sequent !A$
-సీక్వెంట్ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే, $\Gamma_0'$లో ఉన్న \tetoken{వాక్యాలే}{!!{sentence}s}
+వాక్యాల క్రమం గానీ, ఒక్కో వాక్యం ఎన్నిసార్లు వస్తుందన్నది గానీ ఫలితాన్ని మార్చవు. $\Gamma_0' \Sequent !A$
+సీక్వెంట్ వ్యుత్పాదించదగినది అయితే, $\Gamma_0'$లో ఉన్న వాక్యాలే
 కలిగిన ఏ $\Gamma_0''$కైనా $\Gamma_0'' \Sequent !A$ కూడా
 వ్యుత్పాదించదగినది. ఉదాహరణకు $\Gamma_0 = \{!B, !C\}$ అయితే,
 $\Gamma_0' = \tuple{!B, !B, !C}$, $\Gamma_0'' =
-\tuple{!C, !C, !B}$ రెండూ $\Gamma_0$లోని \tetoken{వాక్యాలే}{!!{sentence}s} కలిగిన
-క్రమాలు. వీటిలో ఒకదాన్ని పూర్వాంగంగా తీసుకున్న సీక్వెంట్ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}} అయితే
+\tuple{!C, !C, !B}$ రెండూ $\Gamma_0$లోని వాక్యాలే కలిగిన
+క్రమాలు. వీటిలో ఒకదాన్ని పూర్వాంగంగా తీసుకున్న సీక్వెంట్ వ్యుత్పాదించదగినది అయితే
 మరొకదాన్ని పూర్వాంగంగా తీసుకున్న సీక్వెంట్ కూడా వ్యుత్పాదించదగినదే. ఉదాహరణకు
 \begin{prooftree}
   \AxiomC{}
@@ -52,16 +52,16 @@ $\Gamma_0' = \tuple{!B, !B, !C}$, $\Gamma_0'' =
   \RightLabel{\LeftR{\Weakening}}
   \UnaryInf$!C, !C, !B \fCenter !A$
 \end{prooftree}
-ఇకపై $\Gamma_0$ ఒక పరిమిత \tetoken{వాక్యాల}{!!{sentence}s} సమితి అయితే,
-$\Gamma_0 \Sequent !A$ అనేది $\Gamma_0$లోని \tetoken{వాక్యాల}{!!{sentence}s} క్రమాన్ని
+ఇకపై $\Gamma_0$ ఒక పరిమిత వాక్యాల సమితి అయితే,
+$\Gamma_0 \Sequent !A$ అనేది $\Gamma_0$లోని వాక్యాల క్రమాన్ని
 పూర్వాంగంగా కలిగిన ఏ సీక్వెంట్‌నైనా సూచిస్తుంది. అవసరమైనప్పుడు
 సంకోచనం, మార్పిడి, బలహీనీకరణ నియమాలను ప్రత్యేకంగా పేర్కొనకుండానే వర్తింపజేస్తాం.
 
 \begin{defn}[అవైరుధ్యం]
 $\Gamma_0 \subseteq \Gamma$ అనే ఏదో పరిమిత ఉపసమితికి
-$\Gamma_0 \Sequent \quad$ను $\Log{LK}$ \tetoken{వ్యుత్పాదిస్తే}{!!{derive}s}, అప్పుడే, అప్పుడు మాత్రమే వాక్యాల సమితి~$\Gamma$ \emph{వైరుధ్యభరితం}. $\Gamma$
+$\Gamma_0 \Sequent \quad$ను $\Log{LK}$ వ్యుత్పాదిస్తే, అప్పుడే, అప్పుడు మాత్రమే వాక్యాల సమితి~$\Gamma$ \emph{వైరుధ్యభరితం}. $\Gamma$
 వైరుధ్యభరితం కాకపోతే, అంటే ప్రతి పరిమిత $\Gamma_0 \subseteq \Gamma$కు
-$\Log{LK}$ అనేది $\Gamma_0 \Sequent \quad$ను \tetoken{వ్యుత్పాదించకపోతే}{!!{derive}},
+$\Log{LK}$ అనేది $\Gamma_0 \Sequent \quad$ను వ్యుత్పాదించకపోతే,
 దాన్ని \emph{అవిరుద్ధమైనది} అంటాం.
 \end{defn}
 
@@ -71,7 +71,7 @@ $!A \in \Gamma$ అయితే $\Gamma \Proves !A$.
 \end{prop}
 
 \begin{proof}
-ప్రారంభ సీక్వెంట్ $!A \Sequent !A$ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}}. అంతేకాక
+ప్రారంభ సీక్వెంట్ $!A \Sequent !A$ వ్యుత్పాదించదగినది. అంతేకాక
 $\{!A\} \subseteq \Gamma$.
 \end{proof}
 
@@ -83,9 +83,9 @@ $\Delta \Proves !A$.
 
 \begin{proof}
 $\Gamma \Proves !A$ అనుకుందాం. అంటే $\Gamma_0 \subseteq \Gamma$ అనే
-ఒక పరిమిత ఉపసమితికి $\Gamma_0 \Sequent !A$ \tetoken{వ్యుత్పాదించదగినది}{!!{derivable}}.
+ఒక పరిమిత ఉపసమితికి $\Gamma_0 \Sequent !A$ వ్యుత్పాదించదగినది.
 $\Gamma \subseteq \Delta$ కనుక $\Gamma_0$ అనేది $\Delta$కు కూడా
-పరిమిత ఉపసమితి. కాబట్టి $\Gamma_0 \Sequent !A$కు ఉన్న \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+పరిమిత ఉపసమితి. కాబట్టి $\Gamma_0 \Sequent !A$కు ఉన్న !!{derivation}
 $\Delta \Proves !A$ అని కూడా చూపుతుంది.
 \end{proof}
 
@@ -97,10 +97,10 @@ $\Gamma \cup \Delta \Proves !B$.
 
 \begin{proof}
 $\Gamma \Proves !A$ అయితే $\Gamma_0 \subseteq \Gamma$ అనే ఒక పరిమిత
-ఉపసమితి, $\Gamma_0 \Sequent !A$కు \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}}~$\pi_0$ ఉంటాయి.
+ఉపసమితి, $\Gamma_0 \Sequent !A$కు !!a{derivation}~$\pi_0$ ఉంటాయి.
 $\{!A\} \cup \Delta \Proves !B$ అయితే ఏదో పరిమిత ఉపసమితి
 $\Delta_0 \subseteq \Delta$కు $!A, \Delta_0 \Sequent !B$ను ఇచ్చే
-\tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}}~$\pi_1$ ఉంటుంది. కింది \tetoken{వ్యుత్పత్తిని}{!!{derivation}} పరిశీలించండి:
+!!a{derivation}~$\pi_1$ ఉంటుంది. కింది వ్యుత్పత్తిని పరిశీలించండి:
 \begin{prooftree}
   \AxiomC{}
   \RightLabel{$\pi_0$}
@@ -148,10 +148,10 @@ $\Gamma$ వైరుధ్యభరితం కావడానికి అవ
   \begin{enumerate}
     \item $\Gamma \Proves !A$ అయితే $\Gamma_0 \subseteq \Gamma$ అనే
       ఒక పరిమిత ఉపసమితికి $\Gamma_0 \Sequent !A$ సీక్వెంట్‌కు
-      \tetoken{ఒక వ్యుత్పత్తి}{!!a{derivation}} ఉంటుంది. కాబట్టి $\Gamma_0 \Proves !A$.
+      !!a{derivation} ఉంటుంది. కాబట్టి $\Gamma_0 \Proves !A$.
     \item $\Gamma$ వైరుధ్యభరితమైతే, $\Gamma_0 \subseteq \Gamma$ అనే
       ఒక పరిమిత ఉపసమితికి $\Gamma_0 \Sequent \quad$ను $\Log{LK}$
-      \tetoken{వ్యుత్పాదిస్తుంది}{!!{derive}s}. అప్పుడు $\Gamma_0$ అనేది $\Gamma$లోని వైరుధ్యభరిత పరిమిత ఉపసమితి.
+      వ్యుత్పాదిస్తుంది. అప్పుడు $\Gamma_0$ అనేది $\Gamma$లోని వైరుధ్యభరిత పరిమిత ఉపసమితి.
   \end{enumerate}
 \end{proof}
 

@@ -17,7 +17,7 @@
 
 \begin{prop}[ఏకదిశత] $\Gamma \subseteq \Delta$, $\Gamma \Proves !A$ అయితే $\Delta \Proves !A$ కూడా. \end{prop}
 
-\begin{proof} $\Gamma_0 \subseteq \Gamma$ అయిన ప్రతి పరిమిత ఉపసమితీ $\Delta$కు కూడా పరిమిత ఉపసమితి. కాబట్టి $\Gamma_0 \Proves !A$కు \tetoken{వ్యుత్పత్తి}{!!a{derivation}}, $\Delta \Proves !A$ అని కూడా చూపుతుంది. \end{proof}
+\begin{proof} $\Gamma_0 \subseteq \Gamma$ అయిన ప్రతి పరిమిత ఉపసమితీ $\Delta$కు కూడా పరిమిత ఉపసమితి. కాబట్టి $\Gamma_0 \Proves !A$కు !!{derivation}, $\Delta \Proves !A$ అని కూడా చూపుతుంది. \end{proof}
 
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ కావడానికి $\Gamma\cup \{\lnot!A \}$ వైరుధ్యపూరితంగా ఉండడం అవసరం, సరిపోతుంది. \end{prop}
 
@@ -116,7 +116,7 @@ $\Gamma_0 \Proves !A \land !B$ అని అనుకుందాం.
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
-కాబట్టి $\Gamma \Proves !A$. ఇదే పద్ధతిలో మరో \tetoken{వ్యుత్పత్తితో}{!!{derivation}} $\Gamma \Proves !B$ అని చూపవచ్చు.}}
+కాబట్టి $\Gamma \Proves !A$. ఇదే పద్ధతిలో మరో వ్యుత్పత్తితో $\Gamma \Proves !B$ అని చూపవచ్చు.}}
 
 % prop:provability-land-right
 \tagitem{defAnd}{}{\iftag{probAnd}{అభ్యాసం.}{అభ్యాసం.}}
@@ -133,7 +133,7 @@ $\Gamma_0 \Proves !A \land !B$ అని అనుకుందాం.
 $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$ కాబట్టి $\Gamma \Proves !B$.}}
 
 % prop:provability-lif
-\tagitem{defIf}{}{\iftag{probIf}{అభ్యాసం.\unskip\nobreak\hfill\nobreak\openbox\NoEndMark}{మొదట $\Gamma \Proves \lnot !A$ అని అనుకుందాం.
+\tagitem{defIf}{}{\iftag{probIf}{అభ్యాసం.}{మొదట $\Gamma \Proves \lnot !A$ అని అనుకుందాం.
 
 \begin{derivation}
 1. & $\Gamma_0 \Proves \lnot !A$ & పరికల్పన \\
@@ -156,7 +156,7 @@ $\Gamma \Proves !B$ అనే సందర్భాన్నీ ఇదే వి
 \end{probtag}
 
 \begin{thm}[సామాన్యీకరణ] \ollabel{thm:Generalization} $\Gamma \Proves
-!A$ కాగా, $\Gamma$లోని ఏ \tetoken{సూత్రంలోనూ}{!!{formula}} $x$ స్వేచ్ఛగా లేకపోతే, $\Gamma
+!A$ కాగా, $\Gamma$లోని ఏ సూత్రంలోనూ $x$ స్వేచ్ఛగా లేకపోతే, $\Gamma
 \Proves \lforall[x][!A]$.
 \end{thm}
 
@@ -168,36 +168,36 @@ $\Gamma \Proves !B$ అనే సందర్భాన్నీ ఇదే వి
 MPను రెండుసార్లు వర్తింపజేస్తే కావలసినట్లు $\Gamma \Proves \lforall[x][!A]$ వస్తుంది. \end{proof}
 
 \begin{thm}[స్థిరసంకేతాలపై బలహీన సామాన్యీకరణ]\ollabel{thm:WeakGen}
-$\Gamma \Proves !A$ కాగా $c$ అనేది $\Gamma$లో కనిపించని \tetoken{స్థిరసంకేతం}{!!a{constant}} అయితే, $!A$లో కనిపించని చరం $x$ ఒకటి ఉంటుంది. ఆ చరానికి $\Gamma
+$\Gamma \Proves !A$ కాగా $c$ అనేది $\Gamma$లో కనిపించని !!{constant} అయితే, $!A$లో కనిపించని చరం $x$ ఒకటి ఉంటుంది. ఆ చరానికి $\Gamma
 \Proves \lforall[x][\Subst{!A}{x}{c}]$, అలాగే ఆ నిరూపణలో $c$ ఉండదు.
 \end{thm}
 
 \begin{proof} $\Gamma$ నుంచి $!A$ను నిరూపించే క్రమం $!A_1,\ldots,!A_n$ అనుకుందాం. అప్పుడు $!A=!A_n$. $!A_1,\ldots,!A_n$లో ఎక్కడా కనిపించని చరం $x$ను ఎంచుకుని, ఈ కొత్త క్రమాన్ని పరిశీలిద్దాం. $\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ ఇది $\Gamma$ నుంచి $\Subst{!A}{x}{c}$కు నిరూపణ. నిజానికి ప్రతి $i=1,\ldots,n$కు: \begin{itemize} \item $!A$ స్వీకృతమైతే $\Subst{!A_i}{x}{c}$ కూడా స్వీకృతమే; \item $!A_i \in \Gamma$ అయితే, $c$ అనేది $\Gamma$లో లేదు కనుక $\Subst{!A_i}{x}{c} = !A_i \in \Gamma$; \item $!A_j$, $!A_j \lif !A_i$ నుంచి $!A_i$ వస్తే, $\Subst{!A_j}{x}{c}$, $\Subst{(!A_j \lif !A_i)}{x}{c}
-= \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ల నుంచి MP ద్వారా $\Subst{!A_i}{x}{c}$ వస్తుంది. \end{itemize} కొత్త క్రమంలో \tetoken{స్థిరసంకేతం}{!!{constant}} $c$ ఇక కనిపించదని స్పష్టమే. ఇప్పుడు $\Subst{!A}{x}{c}$ కోసం చేసిన \tetoken{వ్యుత్పత్తిలో}{!!{derivation}} కనిపించే $\Gamma$లోని \tetoken{సూత్రాల}{!!{formula}s} సమితిని $\Gamma'$ అనుకుందాం. అప్పుడు $\Gamma'$లోని ఏ \tetoken{సూత్రంలోనూ}{!!{formula}} $x$ స్వేచ్ఛగా లేదు; $\Gamma' \Proves \Subst{!A}{x}{c}$. సామాన్యీకరణ (\olref{thm:Generalization}) ద్వారా $\Gamma'
+= \Subst{!A_j}{x}{c} \lif \Subst{!A_i}{x}{c}$ల నుంచి MP ద్వారా $\Subst{!A_i}{x}{c}$ వస్తుంది. \end{itemize} కొత్త క్రమంలో !!{constant} $c$ ఇక కనిపించదని స్పష్టమే. ఇప్పుడు $\Subst{!A}{x}{c}$ కోసం చేసిన వ్యుత్పత్తిలో కనిపించే $\Gamma$లోని సూత్రాల సమితిని $\Gamma'$ అనుకుందాం. అప్పుడు $\Gamma'$లోని ఏ సూత్రంలోనూ $x$ స్వేచ్ఛగా లేదు; $\Gamma' \Proves \Subst{!A}{x}{c}$. సామాన్యీకరణ (\olref{thm:Generalization}) ద్వారా $\Gamma'
 \Proves \lforall[x][\Subst{!A}{x}{c}]$; ఏకదిశత వల్ల కావలసినట్లు $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$.
 \end{proof}
 
 \begin{explain}
-\olref{thm:WeakGen}లో $x$ అనేది $!A$లో అసలే కనిపించకూడదనే షరతు ఉంది. అంతకంటే బలహీనమైన ఈ రెండు షరతులతో సరిపెట్టాలనుకుంటున్నాం. $x$, $!A$లో స్వేచ్ఛగా ఉండకూడదు; $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉండాలి. బద్ధ \tetoken{చరాన్ని}{!!{variable}} మార్చితే ఇది సాధ్యమని స్పష్టమే. అందువల్ల ముందుగా అదే నిరూపిద్దాం.
+\olref{thm:WeakGen}లో $x$ అనేది $!A$లో అసలే కనిపించకూడదనే షరతు ఉంది. అంతకంటే బలహీనమైన ఈ రెండు షరతులతో సరిపెట్టాలనుకుంటున్నాం. $x$, $!A$లో స్వేచ్ఛగా ఉండకూడదు; $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి స్వేచ్ఛ ఉండాలి. బద్ధ చరాన్ని మార్చితే ఇది సాధ్యమని స్పష్టమే. అందువల్ల ముందుగా అదే నిరూపిద్దాం.
 \end{explain}
 
 \begin{lem}
 \ollabel{lem:free-for}
-$!A$లో $c$ స్థానంలో $x$ను పెట్టడానికి స్వేచ్ఛ ఉండి, $!A$లో $y$ స్వేచ్ఛగా లేకపోతే, $\Subst{!A}{y}{c}$లో $y$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంటుంది.
+$!A$లో $c$ స్థానంలో $x$ను పెట్టడానికి స్వేచ్ఛ ఉండి, $!A$లో $y$ స్వేచ్ఛగా లేకపోతే, $\Subst{!A}{y}{c}$లో $y$ స్థానంలో $x$ను పెట్టడానికి స్వేచ్ఛ ఉంటుంది.
 \end{lem}
 
-\begin{proof} $\Subst{!A}{y}{x}$లో $y$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} లేదనుకుందాం. అప్పుడు $\Subst{!A}{y}{c}$లో $y$ స్వేచ్ఛగా కనిపించే స్థానాల్లో కనీసం ఒకటి $\lforall[x]$ పరిమాణీకరణికం పరిధిలో పడుతుంది. కానీ పరికల్పన ప్రకారం $!A$లో $y$ స్వేచ్ఛగా లేదు; కాబట్టి అలా కనిపించే స్థానాలన్నీ $\Subst{}{y}{c}$ ప్రతిస్థాపన వల్లనే వచ్చాయి. అందుచేత $c$ కనిపించే స్థానాల్లో కనీసం ఒకటి $\lforall[x]$ పరిధిలో ఉంది; $!A$లో $c$ స్థానంలో $x$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} లేదు.
+\begin{proof} $\Subst{!A}{y}{x}$లో $y$ స్థానంలో $x$ను పెట్టడానికి స్వేచ్ఛ లేదనుకుందాం. అప్పుడు $\Subst{!A}{y}{c}$లో $y$ స్వేచ్ఛగా కనిపించే స్థానాల్లో కనీసం ఒకటి $\lforall[x]$ పరిమాణీకరణికం పరిధిలో పడుతుంది. కానీ పరికల్పన ప్రకారం $!A$లో $y$ స్వేచ్ఛగా లేదు; కాబట్టి అలా కనిపించే స్థానాలన్నీ $\Subst{}{y}{c}$ ప్రతిస్థాపన వల్లనే వచ్చాయి. అందుచేత $c$ కనిపించే స్థానాల్లో కనీసం ఒకటి $\lforall[x]$ పరిధిలో ఉంది; $!A$లో $c$ స్థానంలో $x$ను పెట్టడానికి స్వేచ్ఛ లేదు.
 \end{proof}
 
 \begin{lem}[బద్ధ చరం పేరు మార్చడం]
 \ollabel{lem:ChangeBdVar}
-$!A$లో $x$, $y$ రెండూ స్వేచ్ఛగా లేకపోయి, $!A$లో $c$ స్థానంలో వాటిలో దేన్నైనా పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంటే, $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
+$!A$లో $x$, $y$ రెండూ స్వేచ్ఛగా లేకపోయి, $!A$లో $c$ స్థానంలో వాటిలో దేన్నైనా పెట్టడానికి స్వేచ్ఛ ఉంటే, $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$ (ఈ నిరూపణలో $c$ ఉండదు).
 \end{lem}
 
 \begin{proof}
-పరికల్పనల ప్రకారం $!A$లో $c$ స్థానంలో $y$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంది; $!A$లో $x$ స్వేచ్ఛగా లేదు. కనుక మునుపటి \olref{lem:free-for} ప్రకారం $\Subst{!A}{x}{c}$లో $x$ స్థానంలో $y$ను పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంది. అందువల్ల $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$ ఒక స్వీకృతం (\textbf{Ax1}). $!A$లో $x$ స్వేచ్ఛగా లేదు కనుక $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; అందుచేత
+పరికల్పనల ప్రకారం $!A$లో $c$ స్థానంలో $y$ను పెట్టడానికి స్వేచ్ఛ ఉంది; $!A$లో $x$ స్వేచ్ఛగా లేదు. కనుక మునుపటి \olref{lem:free-for} ప్రకారం $\Subst{!A}{x}{c}$లో $x$ స్థానంలో $y$ను పెట్టడానికి స్వేచ్ఛ ఉంది. అందువల్ల $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$ ఒక స్వీకృతం (\textbf{Ax1}). $!A$లో $x$ స్వేచ్ఛగా లేదు కనుక $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$; అందుచేత
 \[
 \Proves \lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{y}{c},
 \]
@@ -209,11 +209,11 @@ $!A$లో $x$, $y$ రెండూ స్వేచ్ఛగా లేకపో�
 
 \begin{thm}[స్థిరసంకేతాలపై బలమైన సామాన్యీకరణ]
 \ollabel{thm:StrongGen}
-$\Gamma \Proves !A$ కాగా \tetoken{స్థిరసంకేతం}{!!{constant}} $c$, $\Gamma$లో కనిపించకపోయి, $!A$లో $x$ స్వేచ్ఛగా లేక, $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంటే, $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
+$\Gamma \Proves !A$ కాగా !!{constant} $c$, $\Gamma$లో కనిపించకపోయి, $!A$లో $x$ స్వేచ్ఛగా లేక, $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి స్వేచ్ఛ ఉంటే, $\Gamma \Proves \lforall[x][\Subst{!A}{x}{c}]$.
 \end{thm}
 
 \begin{proof}
-$\Gamma \Proves !A$ కాగా $c$, $\Gamma$లో లేదు కనుక బలహీన సామాన్యీకరణ ప్రకారం $!A$లో కనిపించని \tetoken{చరం}{!!a{variable}} $y$ ఒకటి ఉంటుంది; దానికి $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$. $!A$లో $y$ అసలే కనిపించదు కాబట్టి అది $!A$లో స్వేచ్ఛగా లేదు. అలాగే $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంది. పరికల్పన ప్రకారం $!A$లో $x$ కూడా స్వేచ్ఛగా లేదు; $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి \tetoken{స్వేచ్ఛ}{!!{free for}} ఉంది. కాబట్టి బద్ధ \tetoken{చరాన్ని}{!!{variable}} మార్చడానికి షరతులు నెరవేరాయి. అందువల్ల $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
+$\Gamma \Proves !A$ కాగా $c$, $\Gamma$లో లేదు కనుక బలహీన సామాన్యీకరణ ప్రకారం $!A$లో కనిపించని !!{variable} $y$ ఒకటి ఉంటుంది; దానికి $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$. $!A$లో $y$ అసలే కనిపించదు కాబట్టి అది $!A$లో స్వేచ్ఛగా లేదు. అలాగే $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి స్వేచ్ఛ ఉంది. పరికల్పన ప్రకారం $!A$లో $x$ కూడా స్వేచ్ఛగా లేదు; $!A$లో $c$ స్థానంలో దాన్ని పెట్టడానికి స్వేచ్ఛ ఉంది. కాబట్టి బద్ధ చరాన్ని మార్చడానికి షరతులు నెరవేరాయి. అందువల్ల $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \lforall[y][\Subst{!A}{y}{c}]$; దాంతో $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$.
 \end{proof}

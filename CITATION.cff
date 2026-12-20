@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "ఈ అనువాదాన్ని ఉదహరించేటప్పుడు రచయితగా Open Logic Projectను, ఉపయోగించిన సంచికను పేర్కొనండి."
+title: "Open Logic Text: తెలుగు అనువాదం"
+type: software
+authors:
+  - name: "Open Logic Project"
+repository-code: "https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN"
+license: CC-BY-4.0
+abstract: >-
+  Open Logic Text తెలుగు అనువాదం, OpenLogic స్థానికీకరణల అమరికలో. అనువాదం, పునఃపరిశీలన, అక్షరకూర్పు కృత్రిమ మేధ చేసినవి; ఏ మనిషీ సమీక్షించలేదు.
+preferred-citation:
+  type: book
+  title: "Open Logic Text: తెలుగు అనువాదం"
+  authors:
+    - name: "Open Logic Project"
+  translators:
+    - name: "OpenAI Codex, GPT-5.6 Sol, GPT-6 Sol and GPT-6.1 Sol (Ultra)"
+  year: 2026
+  url: "https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN"
+references:
+  - type: book
+    title: "Open Logic Text"
+    authors:
+      - name: "Open Logic Project"
+    url: "https://openlogicproject.org/"

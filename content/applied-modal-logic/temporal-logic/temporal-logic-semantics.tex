@@ -13,17 +13,17 @@
 \begin{defn}
 కాలిక తర్కపు ప్రాథమిక భాషలో ఇవి ఉంటాయి:
 \begin{enumerate}
-  \tagitem{prvFalse}{\tetoken{అసత్యం}{!!{falsity}} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\lfalse$.}{}
-  \tagitem{prvTrue}{\tetoken{సత్యం}{!!{truth}} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\ltrue$.}{}
-  \item \tetoken{ప్రతిజ్ఞావాక్య చరాల}{!!{propositional variable}s}
-    \tetoken{అనంతంగా లెక్కించదగిన}{!!{denumerable}s} సమితి: $\Obj
+  \tagitem{prvFalse}{!!{falsity} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\lfalse$.}{}
+  \tagitem{prvTrue}{!!{truth} కోసం ప్రతిజ్ఞావాక్య స్థిరాంకం~$\ltrue$.}{}
+  \item ప్రతిజ్ఞావాక్య చరాల
+    !!{denumerable} సమితి: $\Obj
     p_0$, $\Obj p_1$, $\Obj p_2$, \dots
   \item ప్రతిజ్ఞావాక్య సంయోజకాలు: \startycommalist
   \iftag{prvNot}{\ycomma $\lnot$ (నిషేధం)}{}%
   \iftag{prvAnd}{\ycomma $\land$ (సంయోగం)}{}%
   \iftag{prvOr}{\ycomma $\lor$ (వికల్పం)}{}%
-  \iftag{prvIf}{\ycomma $\lif$ (\tetoken{సోపాధికం}{!!{conditional}})}{}%
-  \iftag{prvIff}{\ycomma $\liff$ (\tetoken{ద్విసోపాధికం}{!!{biconditional}})}{}.
+  \iftag{prvIf}{\ycomma $\lif$ (!!{conditional})}{}%
+  \iftag{prvIff}{\ycomma $\liff$ (!!{biconditional})}{}.
   \item గతకాల సంచాలకాలు $\Ptemp$, $\Htemp$.
   \item భవిష్యత్ సంచాలకాలు $\Ftemp$, $\Gtemp$.
 \end{enumerate}
@@ -32,37 +32,37 @@
 ఇతర రకాల మోడల్ సంచాలకాలను చేర్చే అవకాశాన్ని తరువాత చర్చిస్తాం.
 
 \begin{defn}
-కాలిక భాషలోని \emph{\tetoken{సూత్రాలను}{!!^{formula}s}} ఇలా
+కాలిక భాషలోని \emph{సూత్రాలను} ఇలా
 ఆగమనం ద్వారా నిర్వచిస్తాం.
 \begin{enumerate}
-\tagitem{prvFalse}{$\lfalse$ ఒక పరమాణు \tetoken{సూత్రం}{!!{formula}}.}{}
+\tagitem{prvFalse}{$\lfalse$ ఒక పరమాణు !!{formula}.}{}
 
-\tagitem{prvTrue}{$\ltrue$ ఒక పరమాణు \tetoken{సూత్రం}{!!{formula}}.}{}
+\tagitem{prvTrue}{$\ltrue$ ఒక పరమాణు !!{formula}.}{}
 
 \item ప్రతి ప్రతిజ్ఞావాక్య చరం $\Obj p_i$ ఒక (పరమాణు)
-  \tetoken{సూత్రం}{!!{formula}}.
+  !!{formula}.
 
-\tagitem{prvNot}{$!A$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయితే,
-  $\lnot !A$ కూడా \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+\tagitem{prvNot}{$!A$ !!a{formula} అయితే,
+  $\lnot !A$ కూడా !!a{formula}.}{}
 
-\tagitem{prvAnd}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s}
-  అయితే, $(!A \land !B)$ \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+\tagitem{prvAnd}{$!A$, $!B$ !!{formula}s
+  అయితే, $(!A \land !B)$ !!a{formula}.}{}
 
-\tagitem{prvOr}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s}
-  అయితే, $(!A \lor !B)$ \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+\tagitem{prvOr}{$!A$, $!B$ !!{formula}s
+  అయితే, $(!A \lor !B)$ !!a{formula}.}{}
 
-\tagitem{prvIf}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s}
-  అయితే, $(!A \lif !B)$ \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+\tagitem{prvIf}{$!A$, $!B$ !!{formula}s
+  అయితే, $(!A \lif !B)$ !!a{formula}.}{}
 
-\tagitem{prvIff}{$!A$, $!B$ \tetoken{సూత్రాలు}{!!{formula}s}
-  అయితే, $(!A \liff !B)$ \tetoken{ఒక సూత్రం}{!!a{formula}}.}{}
+\tagitem{prvIff}{$!A$, $!B$ !!{formula}s
+  అయితే, $(!A \liff !B)$ !!a{formula}.}{}
 
-\item $!A$ \tetoken{ఒక సూత్రం}{!!a{formula}} అయితే,
+\item $!A$ !!a{formula} అయితే,
   $\Ptemp !A$, $\Htemp !A$, $\Ftemp !A$, $\Gtemp !A$
-  అన్నీ \tetoken{సూత్రాలు}{!!{formula}s}.
+  అన్నీ !!{formula}s.
 
 \tagitem{limitClause}{ఇవి తప్ప మరేదీ
-  \tetoken{సూత్రం}{!!a{formula}} కాదు.}{}
+  !!{formula} కాదు.}{}
 \end{enumerate}
 \end{defn}
 
@@ -76,9 +76,8 @@
   \item $T$ శూన్యం కాని సమితి. దాని మూలకాలను కాల
     బిందువులుగా తీసుకుంటాం.
   \item $\prec$ అనేది $T$పై ద్విస్థాన సంబంధం.
-  \item $V$ అనేది ప్రతి \tetoken{ప్రతిజ్ఞావాక్య
-    చరానికి}{!!{propositional
-    variable}}~$p$ కాల బిందువుల
+  \item $V$ అనేది ప్రతి ప్రతిజ్ఞావాక్య
+    చరానికి~$p$ కాల బిందువుల
     సమితి $V(p)$ను కేటాయించే ప్రమేయం.
   \end{enumerate}
   $t \prec t'$ అయితే, $t$ అనేది~$t'$ కంటే
@@ -93,17 +92,17 @@
 విడిపోవచ్చు, చక్రీయంగా ఉండవచ్చు. మరే నిర్మాణమైనా సాధ్యమే.
 
 నార్మల్ మోడల్ తర్కంలో మాదిరిగానే, ప్రతి కాలిక నమూనా ఏ
-\tetoken{సూత్రాలు}{!!{formula}s} ఏ కాల బిందువుల వద్ద సత్యమో
+!!{formula}s ఏ కాల బిందువుల వద్ద సత్యమో
 నిర్ణయిస్తుంది. సంబంధ నమూనాల అర్థవిచారంలోని ఈ ప్రాథమిక
 భావనను, అంటే ``నమూనా~$\mModel{M}$లో
-\tetoken{సూత్రం}{!!{formula}}~$!A$ బిందువు~$t$ వద్ద
+!!{formula}~$!A$ బిందువు~$t$ వద్ద
 సత్యం'' అనే విషయాన్ని, అదే సంకేతంతో సూచిస్తాం. ఆ సంబంధాన్ని
 ఆగమనం ద్వారా నిర్వచిస్తాం. మోడల్ కాని సంయోజకాలన్నింటికీ
 నార్మల్ మోడల్ తర్కంలో ఇచ్చిన నిర్వచనమే వర్తిస్తుంది.
 
 \begin{defn}\ollabel{defn:tmodels}
   నమూనా~$\mModel M$లో \emph{$t$ వద్ద
-  \tetoken{ఒక సూత్రం}{!!a{formula}}~$!A$ సత్యం}
+  !!a{formula}~$!A$ సత్యం}
   అనే భావనను $\mSat{M}{!A}[t]$తో సూచిస్తాం.
   దాన్ని ఆగమన పద్ధతిలో ఇలా నిర్వచిస్తాం.
   \begin{enumerate}

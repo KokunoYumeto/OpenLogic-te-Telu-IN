@@ -16,14 +16,16 @@
 % babel language name of your translation
 \newcommand*{\ollangid}{te}
 \newcommand*{\ollanguage}{telugu}
+% cleveref has no names for Telugu. They are in open-logic-locale.sty.
+\newcommand*{\olreferencelanguage}{english}
+
+\input{\olpath/locale/\ollangid/open-logic-fonts.tex}
+
+\newcommand*{\oljobname}{open-logic-debug}
 
 \usepackage{gitinfo2}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\providecommand*{\oljobname}{open-logic-debug}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 % all sections have filename & link to GitHub printed
@@ -41,29 +43,6 @@
 \pagestyle{openlogic}
 
 \begin{document}
-% F4-033: the observed PL chapter title and its own framed introduction.
-\NewCommandCopy\OLPTEFThirtyThreeOriginalChapter\olchapter
-\RenewDocumentCommand\olchapter{o m m m}{%
-  \ifboolexpr{test {\ifstrequal{#2}{pl}} and
-    test {\ifstrequal{#3}{axd}}}{%
-    \typeout{OLP-TE-F4-033 pl:axd chapter source-heading=10}%
-    \Needspace{18\baselineskip}%
-  }{}%
-  \IfNoValueTF{#1}
-    {\OLPTEFThirtyThreeOriginalChapter{#2}{#3}{#4}}
-    {\OLPTEFThirtyThreeOriginalChapter[#1]{#2}{#3}{#4}}%
-}
-
-% F4-027: the observed PL natural-deduction section title and first panel.
-\gpreto\sechook{%
-  \ifboolexpr{test {\ifdefstring{\theolpart}{pl}} and
-    test {\ifdefstring{\theolchapter}{ntd}} and
-    test {\ifdefstring{\theolsection}{prl}}}{%
-    \typeout{OLP-TE-F4-027 pl:ntd:prl source-heading=13 runtime-line=\the\inputlineno}%
-    \Needspace{14\baselineskip}%
-  }{}%
-}
-
 
 \begin{titlingpage}
 \begin{raggedleft}
@@ -72,15 +51,17 @@
 \MakeUppercase{\OLTname}
 \vskip 3ex
 \normalfont\huge
-తెలుగు — డీబగ్ సంచిక
+డీబగ్ సంచిక
 \ifdefined\ollangid
-  \quad (\texttt{\ollangid})
+  \quad (తెలుగు~/ \ollangid)
 \fi
 \vskip 4ex
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+కృత్రిమ మేధ అనువాదం (KokunoYumeto సంకలనం)\\
+సవరణ\gitRel: \gitAbbrevHash{} (\gitBranch)\\
+\gitAuthorDate
 
 \end{raggedleft}
 
@@ -93,7 +74,7 @@
 % make links red green
 \hypersetup{urlcolor=[rgb]{0.5,0,0}}
 
-\pagestyle{headings}
+\pagestyle{giheadings}
 
 \tableofcontents*
 

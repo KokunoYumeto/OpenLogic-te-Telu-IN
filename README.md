@@ -1,61 +1,40 @@
-# Open Logic — తెలుగు
+# Open Logic Text: తెలుగు అనువాదం
 
-## సంకలనం మరియు సవరణ
+ఇది [Open Logic Text](https://openlogicproject.org/)కు తెలుగు అనువాదం. మూలగ్రంథం స్వేచ్ఛగా ఉపయోగించగల, భాగాలుగా విడదీయగల తర్కశాస్త్ర గ్రంథం; ఆకారిక తర్కంలో ప్రాథమిక కోర్సు చదివిన విద్యార్థుల కోసం వ్రాయబడింది. విషయాలు: సమితులు, సంబంధాలు, ప్రమేయాలు; ప్రతిజ్ఞావాక్య తర్కం, ప్రథమ-క్రమ తర్కం; నమూనా సిద్ధాంతం; గణనీయత; ట్యూరింగ్ యంత్రాలు; అసంపూర్ణత; ద్వితీయ-క్రమ తర్కం; లాంబ్డా కలనం; బహుమూల్య, మోడల్, అంతఃప్రజ్ఞావాద తర్కాలు, ప్రతివాస్తవాలు; నిరూపణ సిద్ధాంతం; సమితి సిద్ధాంతం; నిరూపణ పద్ధతులు, తర్కశాస్త్ర చరిత్ర.
 
-ఈ తెలుగు సంచిక అప్‌స్ట్రీమ్ Open Logic Project ఆంగ్ల పాఠ్యం (`a699128f`) నుంచి కృత్రిమ మేధ (AI) ద్వారా అనువదించబడింది. స్వతంత్ర మానవ లేదా మాతృభాషా సమీక్ష జరిగిందని ఇందులో దావా చేయబడలేదు.
+**[పూర్తి పాఠాన్ని డౌన్‌లోడ్ చేయండి (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/open-logic-complete-te.pdf)**
 
-ఈ రిపోజిటరీని OpenLogic లో locale/te గా క్లోన్ చేయండి. కింది ఆదేశాలు పూర్తి పాఠాన్ని, డీబగ్ సంచికను, ఒక అధ్యాయాన్ని సంకలనం చేస్తాయి. content/ ఫైళ్ల సవరణలకు పుల్ రిక్వెస్ట్ పంపండి. పదజాలానికి TERMS.tsv చూడండి; “X పదాన్ని Y గా అనువదించాలి” అని సూచించవచ్చు.
+## సంకలనం
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
-```
-
-
-# Open Logic — Telugu
-
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/te`. Start the following commands in `locale/te`. The root `latexmkrc` selects xelatex; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+ఈ రిపోజిటరీ OpenLogic స్థానికీకరణల అమరికను అనుసరిస్తుంది ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): దీనిని OpenLogic రిపోజిటరీలో `locale/te`గా క్లోన్ చేయండి. XeLaTeX, latexmk ఉన్న తాజా TeX పంపిణీ కావాలి. `latexmkrc` ఫైలు XeLaTeXను ఎంచుకొని PDF పేర్లకు `-te` చేరుస్తుంది. తెలుగు ఫాంట్లు `fonts/`లో ఉన్నాయి.
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN te
+cd te
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -xelatex sets
-latexmk -xelatex basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+చివరి రెండు పంక్తులు ఒక అధ్యాయాన్ని సంకలనం చేస్తాయి. విభాగాన్ని లేదా భాగాన్ని కూడా అదే విధంగా సంకలనం చేయవచ్చు.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. This release is aligned to the accepted upstream English baseline `a699128f` (`722/722` units).
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/te` of an OpenLogic checkout and run `latexmk` (XeLaTeX) as above, on the complete text or on any section, chapter or part. It compiles with the version of OpenLogic that uses `cleveref` and with the one that uses `zref-clever`. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
-The original credits and licenses remain in this repository. This Telugu edition is AI-translated from the upstream Open Logic Project English text at commit `a699128f` (with earlier translation work by GPT-5.6 Sol and GPT-6 Sol (OpenAI Codex), at reasoning effort ultra, and later work on versions 1.0.x by GPT-6.1 Sol (OpenAI Codex), at reasoning effort ultra; the v1.1.0 revision, layout migration and documentation by GPT-6 Astra (ChatGPT Pro mode); and restoration to `a699128f`, typography fixes, and visual verification by Gemini 4 Neon (Google) at extra high effort with review by Claude Opus 5.5 (Anthropic) at effort max). No independent human or native-speaker review is claimed.
+## సవరణలు
 
-## Provenance and earlier instructions
+పాఠపు సవరణలను `content/`లోని ఫైళ్లపై *pull request*గా పంపండి. ఒక పదాన్ని వేరుగా అనువదించాలని అనిపిస్తే *issue* తెరవండి: “Xను Yగా అనువదించాలి”. పారిభాషిక పదాలు `open-logic-config.sty`, [TERMS.tsv](TERMS.tsv) ఫైళ్లలో ఉన్నాయి.
 
-The supplied release instructions and credits are preserved byte for byte:
+## కృతజ్ఞతలు, అనుమతి
 
-- [README-RECONSTRUCTION.md](edition/README-RECONSTRUCTION.original.md)
-- [README.md](edition/README.original.md)
+మూలగ్రంథం [Open Logic Project](https://openlogicproject.org/), దాని సహకారుల రచన. ప్రతి భాగపు మూలం `content/`లోని ఫైళ్లలో ఉంది.
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+అనువాదం, పునఃపరిశీలన, అక్షరకూర్పు కృత్రిమ మేధ చేసినవి (KokunoYumeto సంకలనం); ఏ మనిషీ సమీక్షించలేదు. అనువాదం: OpenAI Codexలో GPT-5.6 Sol, GPT-6 Sol, GPT-6.1 Sol (Ultra). డిసెంబర్ 2026 ఆంగ్ల పాఠానికి అనుగుణం: GPT-6 Astra (ChatGPT Pro మోడ్), Gemini 4 Neon (Google, effort extra high). ప్రస్తుత అమరిక: Claude Opus 5.5 (Anthropic, effort max). పాత సంచికలు, వాటి గమనికలు, రికార్డులు [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/tree/archive/edition-2026-12) శాఖలోను, [విడుదలలలోను](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases) ఉన్నాయి.
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+ఈ పాఠం [క్రియేటివ్ కామన్స్ అట్రిబ్యూషన్ 4.0 అంతర్జాతీయ అనుమతి](https://creativecommons.org/licenses/by/4.0/deed.te) కింద లభిస్తుంది. [ఛాయాచిత్రాలకు](https://github.com/OpenLogicProject/photos) వేరే షరతులు ఉన్నాయి; అవి పుస్తకం చివర ఛాయాచిత్రాల మూలాలలో ఉన్నాయి. ఫాంట్లు SIL Open Font License కింద ఉన్నాయి (`fonts/OFL.txt`).
 
-[Published editions](EDITIONS.tsv)
-
-[LICENSE.md](LICENSE.md)
-
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
-
-New documentation: CC BY 4.0.
-
-
-## అవుట్‌పుట్ ఫైళ్లు / Output filenames (26.12)
-
-- `open-logic-complete-te.pdf`
-- `open-logic-debug-te.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-te.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
+[ఇతర అనువాదాలు](https://kokunoyumeto.github.io/OpenLogic-translations/)

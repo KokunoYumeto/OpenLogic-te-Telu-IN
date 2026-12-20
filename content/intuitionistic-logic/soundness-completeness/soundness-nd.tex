@@ -12,8 +12,8 @@
 
 ఇప్పుడు సంబంధ నమూనాల అర్థవిచారం ప్రకారం సహజ నిగమనం
 నిర్దుష్టమైనదని నిరూపిస్తాం. అంటే పరికల్పనల సమితి నుంచి
-\tetoken{ఒక సూత్రం}{!!a{formula}} \tetoken{వ్యుత్పాదించదగినదైతే}{!!{derivable}},
-ఆ సమితి నుంచి ఆ \tetoken{సూత్రం}{!!{formula}} అనుగమిస్తుందని చూపుతాం.
+!!a{formula} వ్యుత్పాదించదగినదైతే,
+ఆ సమితి నుంచి ఆ !!{formula} అనుగమిస్తుందని చూపుతాం.
 
 \begin{thm}[నిర్దుష్టత]
   \ollabel{thm:soundness}
@@ -23,27 +23,27 @@
 \begin{proof}
   $\Gamma \Proves !A$ అయితే $\Gamma \Entails !A$
   అని నిరూపిస్తాం. ఇందుకు $\Gamma$ నుంచి~$!A$ను ఇచ్చే
-  \tetoken{వ్యుత్పత్తి}{!!{derivation}} నిర్మాణంపై ఆగమనం వాడతాం.
+  !!{derivation} నిర్మాణంపై ఆగమనం వాడతాం.
 
   \begin{enumerate}
-  \item \tetoken{వ్యుత్పత్తిలో}{!!{derivation}}
+  \item వ్యుత్పత్తిలో
     పరికల్పన~$!A$ ఒక్కటే ఉంటే, $!A \Proves !A$.
     ఈ సందర్భంలో $!A \Entails !A$ అని చూపాలి.
     $\mSat{M}{!A}[w]$ అనుకుందాం. అప్పుడు స్పష్టంగానే
     $\mSat{M}{!A}[w]$.
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}} చివర
+  \item !!{derivation} చివర
     $\Intro{\land}$ ఉంటే:
-    \iftag{probAnd}{అభ్యాసం.}{\tetoken{ఉపసంహరించని}{!!{undischarged}}
+    \iftag{probAnd}{అభ్యాసం.}{!!{undischarged}
       పరికల్పనల సమితి~$\Gamma$ నుంచి పూర్వాధారం $!B$ను,
-      \tetoken{ఉపసంహరించని}{!!{undischarged}}
+      !!{undischarged}
       పరికల్పనల సమితి~$\Delta$ నుంచి పూర్వాధారం~$!C$ను
-      ఇచ్చే \tetoken{వ్యుత్పత్తులు}{!!{derivation}s}
+      ఇచ్చే !!{derivation}s
       $\Gamma \Proves !B$, $\Delta \Proves !C$ అని
       చూపుతాయి. ఆగమన పరికల్పన ప్రకారం $\Gamma
       \Entails !B$, $\Delta \Entails !C$. మొత్తం
-      \tetoken{వ్యుత్పత్తిలోని}{!!{derivation}}
-      \tetoken{ఉపసంహరించని}{!!{undischarged}}
+      వ్యుత్పత్తిలోని
+      !!{undischarged}
       పరికల్పనలు $\Gamma$, $\Delta$ కలిపినవే
       కాబట్టి $\Gamma \cup \Delta \Entails !A \land !B$
       అని చూపాలి.
@@ -54,13 +54,13 @@
       అలాగే $\mSat{M}{!C}[w]$. కనుక
       $\mSat{M}{!B \land !C}[w]$.}
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}} చివర
+  \item !!{derivation} చివర
     $\Elim{\land}$ ఉంటే:
     \iftag{probAnd}{అభ్యాసం.}{$\Gamma$ అనే
-      \tetoken{ఉపసంహరించని}{!!{undischarged}}
+      !!{undischarged}
       పరికల్పనల నుంచి పూర్వాధారం $!B
         \land !C$ను పొందే
-      \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+      !!{derivation}
       $\Gamma \Proves !B \land !C$ అని చూపుతుంది.
       ఆగమన పరికల్పన ప్రకారం $\Gamma \Entails !B
       \land !C$. $\Gamma \Entails !B$ అని
@@ -72,11 +72,11 @@
       $\Elim\land$ చివర~$!C$ వస్తే $\Gamma
       \Entails !C$.}
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}} చివర
+  \item !!{derivation} చివర
     $\Intro{\lor}$ ఉంటే:
     \iftag{probOr}{అభ్యాసం.}{పూర్వాధారం $!B$ అని,
-      $!B$తో ముగిసే \tetoken{వ్యుత్పత్తిలోని}{!!{derivation}}
-      \tetoken{ఉపసంహరించని}{!!{undischarged}}
+      $!B$తో ముగిసే వ్యుత్పత్తిలోని
+      !!{undischarged}
       పరికల్పనలు $\Gamma$ అని అనుకుందాం. అప్పుడు
       $\Gamma \Proves !B$; ఆగమన పరికల్పన ప్రకారం
       $\Gamma \Entails !B$. $\Gamma \Entails !B
@@ -86,15 +86,15 @@
         \lor !C}[w]$ కూడా. అదేవిధంగా పూర్వాధారం~$!C$
       అయితే $\Gamma \Entails !C$.}
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+  \item !!{derivation}
     చివర~$\Elim{\lor}$ ఉంటే:
     \iftag{probOr}{అభ్యాసం.}{మూడు పూర్వాధారాలకు
-      \tetoken{ఉపసంహరించని}{!!{undischarged}} పరికల్పనలు~$\Gamma$ నుంచి
-      $!B \lor !C$కు, \tetoken{ఉపసంహరించని}{!!{undischarged}}
+      !!{undischarged} పరికల్పనలు~$\Gamma$ నుంచి
+      $!B \lor !C$కు, !!{undischarged}
       పరికల్పనలు $\Delta_1 \cup \{!B\}$ నుంచి $!D$కు,
-      \tetoken{ఉపసంహరించని}{!!{undischarged}}
+      !!{undischarged}
       పరికల్పనలు~$\Delta_2 \cup \{!C\}$ నుంచి
-      $!D$కు వరుసగా \tetoken{వ్యుత్పత్తులు}{!!{derivation}s} ఉన్నాయి.
+      $!D$కు వరుసగా !!{derivation}s ఉన్నాయి.
       కాబట్టి $\Gamma \Proves
       !B \lor !C$, $\Delta_1 \cup \{!B\} \Proves !D$,
       $\Delta_2
@@ -121,11 +121,11 @@
     $\mSat{M}{!D}[w]$. ఏ సందర్భంలోనైనా
     కోరినట్లుగా $\mSat{M}{!D}[w]$.}
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+  \item !!{derivation}
     చివర $\Intro{\lif}$ ద్వారా~$!B\lif !C$
     వస్తే, పూర్వాధారం~$!C$. దాని
-    \tetoken{వ్యుత్పత్తిలోని}{!!{derivation}}
-    \tetoken{ఉపసంహరించని}{!!{undischarged}}
+    వ్యుత్పత్తిలోని
+    !!{undischarged}
     పరికల్పనలు~$\Gamma \cup \{!B\}$. కాబట్టి
     $\Gamma \cup \{!B\} \Proves !C$; ఆగమన
     పరికల్పన ప్రకారం $\Gamma \cup \{!B\}
@@ -141,11 +141,11 @@
     $\Gamma \cup \{!B\} \Entails !C$ కాబట్టి
     కావలసినట్లే $\mSat{M}{!C}[w']$.
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+  \item !!{derivation}
     చివర $\Elim{\lif}$ ద్వారా~$!C$ వస్తే,
     పూర్వాధారాలు $!B \lif !C$, $!B$.
-    వాటి \tetoken{వ్యుత్పత్తులు}{!!{derivation}s}
-    వరుసగా \tetoken{ఉపసంహరించని}{!!{undischarged}}
+    వాటి !!{derivation}s
+    వరుసగా !!{undischarged}
     పరికల్పనలు $\Gamma$, $\Delta$ నుంచి వస్తాయి.
     కాబట్టి $\Gamma \Proves !B \lif !C$,
     $\Delta
@@ -168,11 +168,11 @@
     \Entails !B$ కాబట్టి $\mSat{M}{!B}[w]$.
     కనుక కావలసినట్లే $\mSat{M}{!C}[w]$.
 
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+  \item !!{derivation}
     చివర $\FalseInt$ ద్వారా~$!A$ వస్తే,
     పూర్వాధారం $\lfalse$. ఆ పూర్వాధారం
-    \tetoken{వ్యుత్పత్తిలోని}{!!{derivation}}
-    \tetoken{ఉపసంహరించని}{!!{undischarged}}
+    వ్యుత్పత్తిలోని
+    !!{undischarged}
     పరికల్పనలు~$\Gamma$. అప్పుడు $\Gamma
     \Proves \lfalse$. ఆగమన పరికల్పన ప్రకారం
     $\Gamma \Entails \lfalse$. $\Gamma
@@ -186,9 +186,9 @@
     నిర్వచనం ప్రకారం $\mSat/{M}{\lfalse}[w]$
     కావడంతో ఇది అసాధ్యం. కనుక $\Gamma
     \Entails !A$.
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+  \item !!{derivation}
     చివర $\Intro\lnot$ ఉంటే: అభ్యాసం.
-  \item \tetoken{వ్యుత్పత్తి}{!!{derivation}}
+  \item !!{derivation}
     చివర $\Elim\lnot$ ఉంటే: అభ్యాసం.
   \end{enumerate}
 \end{proof}
@@ -203,9 +203,9 @@
 \end{prob}
 
 \begin{prob}
-  కింది \tetoken{సూత్రాలు}{!!{formula}s}
+  కింది !!{formula}s
   అంతఃప్రజ్ఞావాద తర్కంలో
-  \tetoken{వ్యుత్పాదించదగినవి}{!!{derivable}} కావని చూపండి:
+  వ్యుత్పాదించదగినవి కావని చూపండి:
   \begin{enumerate}
     \item $(!A \lif !B) \lor (!B \lif !A)$
     \item $(\lnot\lnot !A \lif !A) \lif (!A \lor \lnot !A)$

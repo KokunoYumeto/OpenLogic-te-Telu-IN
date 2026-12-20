@@ -10,8 +10,8 @@
 \section{$\Th{Q}$ నమూనాలు}
 
 \begin{explain}
-$\Struct{N}$ సత్యం చేసే \tetoken{వాక్యాలనే}{!!{sentence}s} సత్యం
-చేసే అప్రామాణిక \tetoken{నిర్మాణాలు}{!!{structure}s} ఉన్నాయని మనకు
+$\Struct{N}$ సత్యం చేసే వాక్యాలనే సత్యం
+చేసే అప్రామాణిక !!{structure}s ఉన్నాయని మనకు
 తెలుసు. అంటే, $\Th{TA}$కు అప్రామాణిక నమూనాలు ఉన్నాయి. $\Sat{N}{\Th{Q}}$
 కాబట్టి $\Th{TA}$కు ఉన్న ప్రతి నమూనా $\Th{Q}$కు కూడా నమూనా.
 $\Th{Q}$, $\Th{TA}$ కంటే చాలా బలహీనమైనది; ఉదాహరణకు
@@ -26,7 +26,7 @@ $\Th{PA}$కు కూడా, నమూనాలు కాలేవు. $\Th{Q}$
 
 \begin{ex}
 \ollabel{ex:model-K-of-Q}
-$\Domain{K}=\Nat\cup\{a\}$ గల \tetoken{నిర్మాణం}{!!{structure}}~
+$\Domain{K}=\Nat\cup\{a\}$ గల !!{structure}~
 $\Struct{K}$ను పరిశీలించండి. దాని అర్థనిర్దేశాలు ఇవి:
 \begin{align*}
   \Assign{\Obj{0}}{K} & = 0\\
@@ -86,7 +86,7 @@ $x\nsless y$గా రాద్దాం. ఈ సంక్షిప్తీక�
 $n$, $m\in\Nat$లకు $n\nsless m$ అవడం సరిగ్గా $n<m$ అయినప్పుడే;
 ప్రతి $x\in\Domain{K}$కూ $x\nsless a$.
 
-$\nssucc$ \tetoken{ఒకటి-ఒకటి}{!!{injective}} కాబట్టి
+$\nssucc$ !!{injective} కాబట్టి
 $\Sat{K}{\lforall[x][\lforall[y][(\eq[x'][y']\lif\eq[x][y])]]}$.
 $\Struct{K}$లో $0$ ఏ $\nssucc$-ఉత్తరవర్తీ కాదు కాబట్టి
 $\Sat{K}{\lforall[x][\eq/[\Obj 0][x']]}$. ప్రతి $n>0$కు
@@ -136,12 +136,12 @@ $\Th{Q}\Proves/\lforall[x][\lnot x<x]$.
     \lexists[z][\eq[(z' + x)][y]])]] \tag{$!Q_8$}
 \end{align*}
 $\prime$ను మాత్రమే కలిగి, $\Struct{N}$లో సత్యమై $\Struct{K}$లో
-అసత్యమయ్యే \tetoken{ఒక వాక్యాన్ని}{!!a{sentence}} కనుగొనండి.
+అసత్యమయ్యే ఒక వాక్యాన్ని కనుగొనండి.
 \end{prob}
 
 \begin{ex}
 \ollabel{ex:model-L-of-Q} $\Domain{L}=\Nat\cup\{a,b\}$ గల
-\tetoken{నిర్మాణం}{!!{structure}}~$\Struct{L}$ను పరిశీలించండి.
+!!{structure}~$\Struct{L}$ను పరిశీలించండి.
 $\Assign{\prime}{L}=\nssucc$, $\Assign{+}{L}=\nsplus$ అర్థనిర్దేశాలు
 ఇలా ఉన్నాయి:
 \[
@@ -161,7 +161,7 @@ $\Assign{\prime}{L}=\nssucc$, $\Assign{+}{L}=\nsplus$ అర్థనిర్�
   b & b & b & a
 \end{array}
 \]
-$\nssucc$ \tetoken{ఒకటి-ఒకటి}{!!{injective}}, $0$ దాని వ్యాప్తిలో
+$\nssucc$ !!{injective}, $0$ దాని వ్యాప్తిలో
 లేదు, $0$ తప్ప ప్రతి $x\in\Domain{L}$ దాని వ్యాప్తిలో ఉంది కాబట్టి
 $!Q_1$--$!Q_3$లు $\Struct{L}$లో సత్యం. ప్రతి $x$కూ
 $x\nsplus0=x$ కాబట్టి $!Q_4$ కూడా సత్యం. $!Q_5$ కోసం
@@ -208,10 +208,10 @@ $b^\nssucc=a$ అయ్యే $\Th{Q}$ నమూనా ఏదైనా ఉంద
 \end{prob}
 
 \begin{explain}
-అప్రామాణిక \tetoken{మూలకాలు}{!!{element}s}, ప్రామాణిక మూలకాలకు
+అప్రామాణిక !!{element}s, ప్రామాణిక మూలకాలకు
 “ఆవల” ఉండే $\Th{Q}$ నమూనాలను మనం స్పష్టంగా నిర్మించాం. వాస్తవానికి,
 ఆ మూలకాలు ఆవలే ఉండాలని స్వీకృతాల నుంచి వస్తుంది. ఒక అప్రామాణిక
-\tetoken{మూలకం}{!!{element}}~$x$ ఎప్పుడూ ${}\nsless 0$ కాదు; ఎందుకంటే $\Th{Q}\Proves\lforall[x][\lnot x<0]$
+!!{element}~$x$ ఎప్పుడూ ${}\nsless 0$ కాదు; ఎందుకంటే $\Th{Q}\Proves\lforall[x][\lnot x<0]$
 (\olref[inc][req][min]{lem:less-zero} చూడండి). అలాగే ప్రతి $n$కూ
 $\Th{Q}\Proves\lforall[x][(x<\num{n}'\lif
 (\eq[x][\num{0}]\lor\eq[x][\num{1}]\lor\dots\lor

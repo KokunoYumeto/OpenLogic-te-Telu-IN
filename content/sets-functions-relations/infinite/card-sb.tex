@@ -11,8 +11,8 @@
 ష్రోడర్--బెర్న్‌స్టైన్ నిరూపణ
 (\olref[sfr][siz][sb]{thm:schroder-bernstein}):
 $\cardle{A}{B}$ మరియు $\cardle{B}{A}$ అయితే $\cardeq{A}{B}$;
-అంటే, \tetoken{ఒకటి-ఒకటి ప్రమేయాలు}{!!{injection}s} $f \colon A \to B$, $g \colon B \to A$
-ఇచ్చినప్పుడు \tetoken{ఒక ద్విగుణ ప్రమేయం}{!!a{bijection}} $h \colon A \to B$ ఉంటుంది.
+అంటే, !!{injection}s $f \colon A \to B$, $g \colon B \to A$
+ఇచ్చినప్పుడు !!a{bijection} $h \colon A \to B$ ఉంటుంది.
 
 ఈ అధ్యాయంలో డెడెకిండ్ చెప్పిన \emph{సంవృతుల} భావనను అనుసరించాం.
 నిజానికి ఈ భావనను ఉపయోగించి డెడెకిండ్ ష్రోడర్--బెర్న్‌స్టైన్‌కు ఒక
@@ -54,7 +54,7 @@ $\cardeq{A}{B}$ మరియు~$\cardeq{}{C}$.
 \end{prop}
 
 \begin{proof}
-\tetoken{ఒక ద్విగుణ ప్రమేయం}{!!a{bijection}} $f \colon C \to A$ ఇచ్చినప్పుడు,
+!!a{bijection} $f \colon C \to A$ ఇచ్చినప్పుడు,
 $F = \Closureofunder{f}{C \setminus B}$గా తీసుకుని, ప్రవేశం $C$ గల
 $g$ అనే ప్రమేయాన్ని ఇలా నిర్వచించండి:
 \[
@@ -64,9 +64,9 @@ $g$ అనే ప్రమేయాన్ని ఇలా నిర్వచి�
 			x & \text{లేకపోతే}
 		\end{cases}
 \]
-$g$, $C \to B$ అనే \tetoken{ఒక ద్విగుణ ప్రమేయం}{!!a{bijection}} అని చూపుతాం (అంటే,
+$g$, $C \to B$ అనే !!a{bijection} అని చూపుతాం (అంటే,
 $\cardeq{B}{C}$). దాని నుంచి $\comp{f^{-1}}{g} \colon A \to B$
-ఒక \tetoken{ద్విగుణ ప్రమేయం}{!!a{bijection}} అని వస్తుంది; దీనితో నిరూపణ
+ఒక !!{bijection} అని వస్తుంది; దీనితో నిరూపణ
 పూర్తవుతుంది ($\cardeq{A}{B}$).
 
 మొదట $x \in F$, కానీ $y\notin F$ అయితే $g(x) \neq g(y)$ అని
@@ -77,9 +77,9 @@ $y = f(x) \in F$; ఇది విరోధం.
 
 ఇప్పుడు $g(x) = g(y)$ అనుకుందాం. పై వాదన ప్రకారం $x \in F$ కావడం
 అంటే $y \in F$ కావడమే. $x, y \in F$ అయితే,
-$f(x) = g (x) = g(y) = f(y)$; $f$ \tetoken{ఒక ద్విగుణ ప్రమేయం}{!!a{bijection}} కనుక $x = y$.
+$f(x) = g (x) = g(y) = f(y)$; $f$ !!a{bijection} కనుక $x = y$.
 $x, y \notin F$ అయితే $x = g(x) = g(y) = y$. కాబట్టి $g$ ఒక
-\tetoken{ఒకటి-ఒకటి ప్రమేయం}{!!a{injection}}.
+!!{injection}.
 
 ఇక $\ran{g} = B$ అని చూపాలి. $x \in B \subseteq C$ అనుకుందాం. $x \notin F$ అయితే
 $g(x) = x$. $x \in F$ అయితే, ఏదో $y \in F$కు $x = f(y)$;
@@ -93,18 +93,18 @@ $g(y) = f(y) = x$.
 నిర్వచిస్తామని గుర్తు చేసుకోండి.
 
 \begin{proof}[ష్రోడర్--బెర్న్‌స్టైన్ నిరూపణ]
-$f \colon A \to B$, $g \colon B \to A$లు \tetoken{ఒకటి-ఒకటి ప్రమేయాలు}{!!{injection}s} అనుకుందాం.
+$f \colon A \to B$, $g \colon B \to A$లు !!{injection}s అనుకుందాం.
 $\funimage{f}{A} \subseteq B$ కనుక
 $\funimage{g}{\funimage{f}{A}} \subseteq g[B] \subseteq A$.
 అంతేకాక $g$, $f$ రెండూ ఒకటి-ఒకటి కనుక
 $\comp{f}{g} \colon A \to \funimage{g}{\funimage{f}{A}}$ ఒక
-\tetoken{ఒకటి-ఒకటి ప్రమేయం}{!!{injection}}; నిజానికి దాని సహప్రవేశాన్ని నిర్వచించిన తీరు వల్ల
-$\comp{f}{g}$ ఒక \tetoken{ద్విగుణ ప్రమేయం}{!!a{bijection}}. అందువల్ల
+!!{injection}; నిజానికి దాని సహప్రవేశాన్ని నిర్వచించిన తీరు వల్ల
+$\comp{f}{g}$ ఒక !!{bijection}. అందువల్ల
 $\cardeq{\funimage{g}{\funimage{f}{A}}}{A}$. కాబట్టి
-\olref{sbhelper} ప్రకారం \tetoken{ఒక ద్విగుణ ప్రమేయం}{!!a{bijection}}
+\olref{sbhelper} ప్రకారం !!a{bijection}
 $h \colon A \to \funimage{g}{B}$ ఉంది. అంతేకాక $g^{-1}$ అనేది
-$\funimage{g}{B} \to B$ అనే \tetoken{ఒక ద్విగుణ ప్రమేయం}{!!a{bijection}}. కాబట్టి
-$\comp{h}{g^{-1}} \colon A \to B$ ఒక \tetoken{ద్విగుణ ప్రమేయం}{!!a{bijection}}.
+$\funimage{g}{B} \to B$ అనే !!a{bijection}. కాబట్టి
+$\comp{h}{g^{-1}} \colon A \to B$ ఒక !!{bijection}.
 \end{proof}
 
 \end{document}
