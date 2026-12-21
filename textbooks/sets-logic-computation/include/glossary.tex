@@ -1,0 +1,504 @@
+\newglossaryentry{dtheorem}{
+  name = {నిగమన సిద్ధాంతం},
+  description = {ఒక పరికల్పన నుంచి ఒక వాక్యం యొక్క అర్థపర అనుగమనాన్నీ
+    నిరూపణీయతనూ, అనుగుణమైన సోపాధికం యొక్క అర్థపర అనుగమనంతోనూ
+    నిరూపణీయతతోనూ సంబంధిస్తుంది. అర్థపర రూపంలో
+    (\olref[fol][syn][sem]{thm:sem-deduction}), $\Gamma \cup \{!A\}
+    \Entails !B$ అవుతుంది అప్పుడే, అప్పుడు మాత్రమే $\Gamma \Entails !A
+    \lif !B$ అని అది చెబుతుంది. నిరూపణ-సిద్ధాంత రూపంలో, $\Gamma \cup
+    \{!A\} \Proves !B$ అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
+    $\Gamma \Proves !A \lif !B$ అని అది చెబుతుంది}}
+
+\newglossaryentry{set-extensionality} {
+  name={సమితుల సమానత్వ సూత్రం},
+  description={$A$,~$B$ సమితులు సర్వసమానం, $A = B$, అప్పుడే, అప్పుడు
+    మాత్రమే~$A$లోని ప్రతి మూలకమూ~$B$లో కూడా మూలకం అవుతుంది,
+    తిరుగుదిశలోనూ అంతే (\olref[sfr][set][bas]{sec} చూడండి)}}
+
+\newglossaryentry{sat-extensionality}{
+        name = {విస్తారత (సంతృప్తి యొక్క)},
+        description = {సూత్రం~$!A$ సంతృప్తిపరచబడుతుందో లేదో అనేది~$!A$లో వాస్తవంగా కనిపించే తార్కికేతర సంకేతాలకూ స్వేచ్ఛా చరాలకూ
+        ఇచ్చే నిర్దేశాలపై మాత్రమే ఆధారపడుతుంది}}
+
+\newglossaryentry{set} {
+  name={సమితి},
+  description={వస్తువుల సమూహం; దాన్ని నిర్దేశించిన విధానంతో గానీ,
+    సమితిలోని వస్తువుల క్రమంతో గానీ, అవి ఎన్నిసార్లు ఉన్నాయన్న దానితో
+    గానీ సంబంధం లేకుండా పరిగణిస్తాం (\olref[sfr][set][bas]{sec}
+    చూడండి)} }
+
+\newglossaryentry{symmetric} {
+  name={సౌష్ఠవ},
+  description={$R$ సౌష్ఠవ సంబంధం అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
+    $Rxy$ ఉన్నప్పుడల్లా $Ryx$ కూడా ఉంటుంది
+    (\olref[sfr][rel][prp]{sec} చూడండి)} }
+
+\newglossaryentry{cp} {
+  name={కార్టీజియన్ లబ్ధం},
+  symbol = {\ensuremath{A \times B}},
+  description={$A$, $B$ల మూలకాల జతలన్నింటి సమితి; $A
+    \times B = \Setabs{\tuple{x, y}}{x \in A \text{ మరియు } y \in B}$
+    (\olref[sfr][set][pai]{sec} చూడండి)} }
+
+\newglossaryentry{subset} {
+  name={ఉపసమితి},
+  plural={ఉపసమితులు},
+  symbol = {\ensuremath{A \subseteq B}},
+  description = {తన ప్రతి మూలకమూ ఇచ్చిన సమితి~$B$లో కూడా మూలకంగా ఉండే
+    సమితి (\olref[sfr][set][sub]{sec} చూడండి)}  }
+
+\newglossaryentry{finsequence} {
+  name = {క్రమం (పరిమిత)},
+  symbol = {\ensuremath{A^*}},
+  description = {$A$లోని మూలకాల పరిమిత సంకేతమాల; ఏదో ఒక $n$కు
+    $A^n$లోని ఒక మూలకం (\olref[sfr][set][imp]{sec} చూడండి)}}
+
+\newglossaryentry{infsequence} {
+  name = {క్రమం (అనంత)},
+  symbol = {\ensuremath{A^\omega}},
+  description = {$A$లోని మూలకాల, ఖాళీలు లేని, అంతం లేని క్రమం;
+    ఔపచారికంగా, $s\colon \PosInt \to A$ అనే ప్రమేయం
+    (\olref[sfr][set][imp]{sec} చూడండి)}}
+
+\newglossaryentry{ps} {
+  name={ఘాత సమితి},
+  symbol = {\ensuremath{\Pow{A}}},
+  description={సమితి~$A$ యొక్క \glspl{subset} అన్నీ కలిసి ఏర్పడే సమితి,
+    $\Pow{A} = \Setabs{x}{x \subseteq A}$ (\olref[sfr][set][sub]{sec}
+    చూడండి)} }
+
+\newglossaryentry{union} {
+  name={సమ్మేళనం},
+  symbol = {\ensuremath{A \cup B}},
+  description={$A$, $B$ల మూలకాలన్నీ కలిపిన సమితి: $A
+    \cup B = \Setabs{x}{x \in A \lor x\in B}$ (\olref[sfr][set][uni]{sec}
+    చూడండి)} }
+
+\newglossaryentry{intersection} {
+  name={ఛేదనం},
+  symbol = {\ensuremath{A \cap B}},
+  description={$A$,~$B$ రెండింటిలోనూ మూలకాలుగా ఉండే వస్తువులన్నింటి
+    సమితి: $A \cap B = \Setabs{x}{x \in A \land x\in B}$
+    (\olref[sfr][set][uni]{sec} చూడండి)} }
+
+\newglossaryentry{difference} {
+  name={సమితుల భేదం},
+  symbol = {\ensuremath{A \setminus B}},
+  description={$B$లో మూలకాలు కాని, $A$లోని మూలకాలన్నింటి సమితి:
+    $A \setminus B = \Setabs{x}{x \in A \text{ మరియు }
+    x \notin B}$ (\olref[sfr][set][uni]{sec} చూడండి)} }
+
+\newglossaryentry{disjoint}{
+  name={వియుక్త},
+  description={ఉమ్మడి మూలకాలు లేని రెండు సమితులు
+    (\olref[sfr][set][uni]{sec} చూడండి)}}
+
+\newglossaryentry{composition} {
+  name={సంయుక్తం},
+  symbol = {\ensuremath{g \circ f}},
+  description={$f$, $g$లను ``గొలుసులా కలపడం'' వల్ల వచ్చే ప్రమేయం;
+    $(g \circ f)(x) = g(f(x))$ (\olref[sfr][fun][cmp]{sec} చూడండి)} }
+
+\newglossaryentry{function} {
+  name={ప్రమేయం},
+  plural={ప్రమేయాలు},
+  symbol = {\ensuremath{f \colon A \to B}},
+  description={\gls{fdomain}~$A$లోని ప్రతి మూలకాన్ని సహప్రవేశం~$B$లోని
+    ఒక మూలకానికి పంపే కేటాయింపు (\olref[sfr][fun][bas]{sec} చూడండి)} }
+
+\newglossaryentry{fdomain} {
+  name = {ప్రవేశం (ప్రమేయపు)},
+  symbol = {\ensuremath{\dom{f}}},
+  description = {ఒక (పాక్షిక) ప్రమేయం నిర్వచితమయ్యే వస్తువుల సమితి
+    (\olref[sfr][fun][bas]{sec} చూడండి)}}
+
+\newglossaryentry{range}{
+  name = {వ్యాప్తి},
+  symbol = {\ensuremath{\ran{f}}},
+  description = {$f$ వాస్తవంగా అవుట్‌పుట్‌గా ఇచ్చే, సహప్రవేశం యొక్క
+    ఉపసమితి; $\ran{f} = \Setabs{y \in B}{f(x) = y \text{ ఏదో ఒక $x \in
+        A$కు}}$ (\olref[sfr][fun][bas]{sec} చూడండి)}}
+
+\newglossaryentry{graph} {
+  name={గ్రాఫు (ప్రమేయపు)},
+  description={$f\colon A \pto B$ అయితే, $R_f
+    = \Setabs{\tuple{x,y}}{f(x) = y}$ అని నిర్వచించే సంబంధం
+    $R_f \subseteq A \times B$ (\olref[sfr][fun][rel]{sec} చూడండి)} }
+
+\newglossaryentry{inverse} {
+  name={విలోమ ప్రమేయం},
+  description={$f\colon A \to B$ ఒక \gls{bijection} అయితే, $f^{-1} \colon
+    B \to A$ అనేది $f^-1(y) =$ ($f(x) = y$ అయ్యే ఏకైక $x \in
+    A$ ఏదైతే అది) అయ్యే ప్రమేయం (\olref[sfr][fun][inv]{sec} చూడండి)} }
+
+\newglossaryentry{pf} {
+  name={పాక్షిక ప్రమేయం},
+    symbol = {\ensuremath{f \colon A \pto B}},
+  description={పాక్షిక ప్రమేయం అంటే~$A$లోని ప్రతి మూలకానికీ~$B$లోని
+    అత్యధికంగా ఒక మూలకాన్ని కేటాయించే కేటాయింపు. $f$, $x \in A$కు~$B$లోని ఒక మూలకాన్ని కేటాయిస్తే $f(x)$ నిర్వచితం; లేకపోతే
+    అనిర్వచితం (\olref[sfr][fun][par]{sec} చూడండి)} }
+
+\newglossaryentry{tc} {
+  name={సంక్రామక సంవృతి},
+  symbol = {\ensuremath{R^+}},
+  description={$R$ను కలిగి ఉండే అతి చిన్న \gls{transitive} సంబంధం
+    (\olref[sfr][rel][ops]{sec} చూడండి)} }
+
+\newglossaryentry{ir} {
+  name={విలోమ సంబంధం},
+  symbol = {\ensuremath{R^{-1}}},
+  description={``తిప్పివేసిన'' సంబంధం $R$; $R^{-1} =
+    \Setabs{\tuple{y, x}}{\tuple{x, y} \in R}$
+    (\olref[sfr][rel][ops]{sec} చూడండి)} }
+
+\newglossaryentry{preorder} {
+  name={పూర్వక్రమం},
+  description={\gls{reflexive}, \gls{transitive} సంబంధం
+    (\olref[sfr][rel][ord]{sec} చూడండి)} }
+
+\newglossaryentry{po} {
+  name={పాక్షిక క్రమం},
+  description={\gls{reflexive}, \gls{anti-symmetric},
+    \gls{transitive} సంబంధం (\olref[sfr][rel][ord]{sec} చూడండి)} }
+
+\newglossaryentry{to} {
+  name={సంపూర్ణ క్రమం},
+  description={\gls{lo} చూడండి}}
+
+\newglossaryentry{irreflexive} {
+  name={అస్వావర్తన},
+  description={ఏ $x \in A$కూ $Rxx$ కాకపోతే, $R$ అస్వావర్తన సంబంధం
+    (\olref[sfr][rel][ord]{sec} చూడండి)} }
+
+\newglossaryentry{asymmetric} {
+  name={ఏకదిశ},
+  description={$Rxy$, $Ryx$ రెండూ ఉండే జత $x,y\in A$ ఏదీ లేకపోతే, $R$
+    ఏకదిశ సంబంధం (\olref[sfr][rel][ord]{sec} చూడండి)} }
+
+\newglossaryentry{so} {
+  name={కఠిన క్రమం},
+  description={\gls{irreflexive}, \gls{asymmetric},
+    \gls{transitive} సంబంధం (\olref[sfr][rel][ord]{sec} చూడండి)} }
+
+\newglossaryentry{slo} {
+  name={కఠిన రేఖీయ క్రమం},
+  description={సంయుక్త \gls{so} (\olref[sfr][rel][ord]{sec}
+    చూడండి)} }
+
+\newglossaryentry{lo} {
+  name={రేఖీయ క్రమం},
+  description={సంయుక్త \gls{po} (\olref[sfr][rel][ord]{sec}
+    చూడండి)} }
+
+\newglossaryentry{br} {
+  name={ద్విస్థానిక సంబంధం},
+  description={$A^{2}$ యొక్క ఒక ఉపసమితి; $\tuple{x, y} \in R$కు బదులుగా
+    $Rxy$ (లేదా $xRy$) అని రాస్తాం (\olref[sfr][rel][set]{sec}
+    చూడండి)} }
+
+\newglossaryentry{reflexive} {
+  name={స్వావర్తన},
+  description={$R$ స్వావర్తన సంబంధం అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
+    ప్రతి $x \in A$కూ $Rxx$ (\olref[sfr][rel][prp]{sec} చూడండి)} }
+
+\newglossaryentry{transitive} {
+  name={సంక్రామక},
+  description={$R$ సంక్రామక సంబంధం అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
+    $Rxy$, $Ryz$ ఉన్నప్పుడల్లా $Rxz$ కూడా ఉంటుంది
+    (\olref[sfr][rel][prp]{sec} చూడండి)} }
+
+\newglossaryentry{anti-symmetric} {
+  name={ప్రతిసౌష్ఠవ},
+  description={$R$ ప్రతిసౌష్ఠవ సంబంధం అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
+    $Rxy$, $Ryx$ రెండూ ఉన్నప్పుడల్లా $x=y$; మరోలా చెప్పాలంటే:
+    $x\neq y$ అయితే $Rxy$ కాదు, లేదా $Ryx$ కాదు
+    (\olref[sfr][rel][prp]{sec} చూడండి)} }
+
+\newglossaryentry{connected} {
+  name={సంయుక్త},
+  description={$x \neq y$ అయిన అన్ని $x, y\in A$లకూ $Rxy$ గానీ~$Ryx$
+    గానీ ఉంటే, $R$ సంయుక్త సంబంధం (\olref[sfr][rel][prp]{sec}
+    చూడండి)} }
+
+\newglossaryentry{er} {
+  name={తుల్యతా సంబంధం},
+  description={స్వావర్తన, సౌష్ఠవ, సంక్రామక సంబంధం
+    (\olref[sfr][rel][prp]{sec} చూడండి)} }
+
+\newglossaryentry{sf} {
+  name={సంగ్రస్త},
+  description={$f \colon A \to B$ సంగ్రస్త ప్రమేయం అవుతుంది అప్పుడే,
+    అప్పుడు మాత్రమే~$f$ యొక్క వ్యాప్తి~$B$ అంతా అవుతుంది, అంటే ప్రతి
+    $y \in B$కూ~$f(x) = y$ అయ్యే $x \in A$ కనీసం ఒకటి ఉంటుంది
+    (\olref[sfr][fun][kin]{sec} చూడండి)} }
+
+\newglossaryentry{if} {
+  name={ఒకటి-ఒకటి},
+  description={$f \colon A \to B$ ఒకటి-ఒకటి ప్రమేయం అవుతుంది అప్పుడే,
+    అప్పుడు మాత్రమే ప్రతి $y \in B$కూ~$f(x) = y$ అయ్యే $x \in A$
+    అత్యధికంగా ఒకటి ఉంటుంది; తుల్యంగా, $x \neq x'$ అయినప్పుడల్లా
+    $f(x) \neq f(x')$ అయితే (\olref[sfr][fun][kin]{sec} చూడండి)} }
+
+\newglossaryentry{bijection} {
+  name={ద్విగుణ ప్రమేయం},
+  description={సంగ్రస్త, ఒకటి-ఒకటి రెండూ అయిన ప్రమేయం
+    (\olref[sfr][fun][kin]{sec} చూడండి)} }
+
+\newglossaryentry{enumeration} {
+  name={లెక్కింపు},
+  description={సమితి~$A$లోని మూలకాలన్నింటితో కూడిన, అనంతమైనది కూడా
+    కాగల జాబితా; ఔపచారికంగా, సంగ్రస్త ప్రమేయం $f\colon \Nat \to A$
+    (\olref[sfr][siz][enm]{sec} చూడండి)} }
+
+\newglossaryentry{equinumerous} {
+  name={సమసంఖ్యాకం},
+  description={$A$, $B$ సమసంఖ్యాకం అవుతాయి అప్పుడే, అప్పుడు మాత్రమే
+    $A$ నుంచి $B$కు సర్వత్ర నిర్వచిత ద్విగుణ ప్రమేయం ఉంటుంది
+    (\olref[sfr][siz][equ]{sec} చూడండి)} }
+
+\newglossaryentry{finitely satisfiable} {
+  name={పరిమితంగా సంతృప్తిపరచదగినది},
+  description={$\Gamma$ పరిమితంగా సంతృప్తిపరచదగినది అవుతుంది అప్పుడే,
+    అప్పుడు మాత్రమే ప్రతి పరిమిత $\Gamma_0 \subseteq \Gamma$
+    సంతృప్తిపరచదగినది (\olref[fol][com][com]{sec} చూడండి)} }
+
+\newglossaryentry{mcs} {
+  name={సంపూర్ణ అవిరుద్ధ సమితి},
+  description={వాక్యాల సమితి సంపూర్ణమైనదీ అవిరుద్ధమైనదీ అవుతుంది
+    అప్పుడే, అప్పుడు మాత్రమే అది అవిరుద్ధమైనదై, ప్రతి వాక్యం~$!A$కూ $!A$
+    గానీ $\lnot !A$ గానీ ఆ సమితిలో ఉంటుంది (\olref[fol][com][ccs]{sec}
+    చూడండి)} }
+
+\newglossaryentry{mos} {
+  name={నమూనా},
+  description={$\Gamma$లోని ప్రతి వాక్యమూ సత్యమయ్యే నిర్మాణం~$\Gamma$కు
+    ఒక నమూనా (\olref[fol][mat][exs]{sec} చూడండి)} }
+
+\newglossaryentry{closed} {
+  name={సంవృతం},
+  description={వాక్యాల సమితి~$\Gamma$ సంవృతం అవుతుంది అప్పుడే, అప్పుడు
+    మాత్రమే $\Gamma \Entails !A$ అయినప్పుడల్లా $!A \in \Gamma$.
+    $\Setabs{!A}{\Gamma \Entails !A}$ అనే సమితి~$\Gamma$ యొక్క సంవృతి
+    (\olref[fol][mat][int]{sec} చూడండి)} }
+
+\newglossaryentry{derivability} {
+  name={వ్యుత్పాద్యత},
+  symbol = {\ensuremath{\Gamma \Proves !A}},
+  description={సీక్వెంట్ కలనంలో, $\Gamma_0 \subseteq \Gamma$ అనేది~$\Gamma$లోని వాక్యాల పరిమిత క్రమం అయ్యేలా \gls{sequent}
+    $\Gamma_0 \Sequent !A$కు ఒక \gls{derivation} ఉంటే, $!A$~$\Gamma$
+    నుంచి వ్యుత్పాదించదగినది (\olref[fol][seq][ptn]{sec} చూడండి). సహజ
+    నిగమనంలో, అంత్య-సూత్రం~$!A$ అయి, ప్రతి పరికల్పనా ఉపసంహరించబడినదో
+    లేదా~$\Gamma$లో ఉన్నదో అయిన వ్యుత్పత్తి ఉంటే, $!A$~$\Gamma$ నుంచి
+    వ్యుత్పాదించదగినది (\olref[fol][ntd][ptn]{sec} చూడండి)} }
+
+\newglossaryentry{theorem} {
+  name={సిద్ధాంతం},
+  symbol = {\ensuremath{\Proves !A}},
+  description={సీక్వెంట్ కలనంలో, $\Sequent !A$ అనే సీక్వెంట్‌కు వ్యుత్పత్తి
+    ఉంటే, సూత్రం~$!A$ (తర్కపు) సిద్ధాంతం (\olref[fol][seq][ptn]{sec}
+    చూడండి). సహజ నిగమనంలో, \gls{discharged} పరికల్పనలు మాత్రమే ఉండే
+    $!A$ వ్యుత్పత్తి ఉంటే, సూత్రం~$!A$ సిద్ధాంతం
+    (\olref[fol][ntd][ptn]{sec} చూడండి). $\Gamma \Proves !A$ అయితే, $!A$
+    సిద్ధాంతం~$\Gamma$ యొక్క సిద్ధాంతం అని కూడా అంటాం} }
+
+\newglossaryentry{consistent} {
+  name={అవిరుద్ధమైనది},
+  description={సీక్వెంట్ కలనంలో, వాక్యాల సమితి~$\Gamma$ అవిరుద్ధమైనది
+    అవుతుంది అప్పుడే, అప్పుడు మాత్రమే $\Gamma_0 \subseteq \Gamma$ అయ్యే ఏ
+    \gls{sequent} $\Gamma_0 \Sequent \quad$కూ \gls{derivation} ఉండదు
+    (\olref[fol][seq][ptn]{sec} చూడండి). సహజ నిగమనంలో, $\Gamma$
+    అవిరుద్ధమైనది అవుతుంది అప్పుడే, అప్పుడు మాత్రమే $\Gamma \Proves/
+    \lfalse$ (\olref[fol][ntd][ptn]{sec} చూడండి). $\Gamma$ అవిరుద్ధమైనది
+    కాకపోతే, అది వైరుధ్యభరితమైనది.} }
+
+\newglossaryentry{inconsistent} {
+  name={వైరుధ్యభరితమైనది},
+  description = {\gls{consistent} చూడండి}}
+
+\newglossaryentry{derivation} {
+  name={వ్యుత్పత్తి},
+  plural={వ్యుత్పత్తులు},
+  description={సీక్వెంట్ కలనంలో, ప్రతి సీక్వెంట్ ఒక ప్రారంభ సీక్వెంట్
+    గానీ, తనకు నేరుగా పైనున్న సీక్వెంట్ల నుంచి ఒక నిగమన నియమం ద్వారా
+    అనుగమించేది గానీ అయ్యే సీక్వెంట్ల వృక్షం (\olref[fol][seq][rul]{sec}
+    చూడండి). సహజ నిగమనంలో, ప్రతి సూత్రం ఒక పరికల్పన గానీ, తనకు నేరుగా
+    పైనున్న సూత్రాల నుంచి ఒక నిగమన నియమం ద్వారా అనుగమించేది గానీ అయ్యే
+    సూత్రాల వృక్షం (\olref[fol][ntd][rul]{sec} చూడండి)} }
+
+\newglossaryentry{eigenvariable}{
+  name = {ఐగెన్ చరం},
+  description = {సీక్వెంట్ కలనంలో, $\LeftR{\lexists}$ లేదా
+    $\RightR{\lforall}$ నిగమనపు పూర్వాధారంలో ఉండి, నిష్కర్షలో
+    కనిపించకూడని ప్రత్యేక స్థిరసంకేతం (\olref[fol][seq][rul]{sec}
+    చూడండి). సహజ నిగమనంలో, $\Elim{\lexists}$ లేదా $\Intro{\lforall}$
+    నిగమనపు పూర్వాధారంలో ఉండి, నిష్కర్షలో గానీ \gls{undischarged}
+    పరికల్పన దేనిలో గానీ కనిపించకూడని ప్రత్యేక స్థిరసంకేతం
+    (\olref[fol][ntd][rul]{sec} చూడండి)}}
+
+\newglossaryentry{discharged}{
+  name = {ఉపసంహరించిన},
+  description = {!!a{derivation}లోని ఒక \gls{assumption}ను దాని కింద
+    ఉన్న ఒక నిగమన నియమం ఉపసంహరించవచ్చు (అప్పుడు ఆ నియమానికీ
+    పరికల్పనకూ సరిపోలే ఒకే గుర్తు ఇవ్వబడుతుంది, ఉదాహరణకు $[!A]^2$).
+    అది ఉపసంహరించబడకపోతే, దాన్ని ఉపసంహరించని పరికల్పన అంటాం
+    (\olref[fol][ntd][rul]{sec} చూడండి)}}
+
+\newglossaryentry{undischarged}{
+  name = {ఉపసంహరించని},
+  description = {\gls{discharged} చూడండి}}
+
+\newglossaryentry{assumption}{
+  name = {పరికల్పన},
+  description = {!!a{derivation}లో అన్నిటికంటే పైన ఉండే సూత్రం, దీన్నే
+    ప్రారంభ సూత్రం అని కూడా అంటారు. అది \gls{discharged} పరికల్పన
+    కావచ్చు, ఉపసంహరించని పరికల్పన కావచ్చు (\olref[fol][ntd][rul]{sec}
+    చూడండి)}}
+
+\newglossaryentry{soundness} {
+  name={నిర్దుష్టత},
+  description={!!a{derivation} వ్యవస్థకు ఉండే ధర్మం: $\Gamma \Proves !A$
+    అయినప్పుడల్లా $\Gamma \Entails !A$ అయితే, ఆ వ్యవస్థ నిర్దుష్టమైనది
+    (\olref[fol][seq][sou]{sec}, \olref[fol][ntd][sou]{sec} చూడండి)} }
+
+\newglossaryentry{sequent}{
+  name={సీక్వెంట్},
+  description = {$\Gamma$, $\Delta$ వాక్యాల పరిమిత క్రమాలుగా ఉండే
+    $\Gamma \Sequent \Delta$ రూపంలోని వ్యక్తీకరణ (\olref[fol][seq][rul]{sec}
+    చూడండి)} }
+
+
+\newglossaryentry{sentence} {
+  name={వాక్యం},
+  plural={వాక్యాలు},
+  description={\gls{free} కనిపించే చరం ఏదీ లేని సూత్రం.
+    (\olref[fol][syn][fvs]{sec} చూడండి)} }
+
+\newglossaryentry{variable assignment} {
+  name={చర నిర్దేశం},
+  plural={చర నిర్దేశాలు},
+  description={ప్రతి చరాన్ని~$\Domain M$లోని ఒక మూలకానికి పంపే
+    \gls{function} (\olref[fol][syn][sat]{sec} చూడండి)} }
+
+\newglossaryentry{$x$-variant} {
+  name={$x$-భేదరూపం},
+  sort={x-భేదరూపం},
+  description={రెండు \glspl{variable assignment}~$x$కు కేటాయించే దానిలో
+    తప్ప మరెందులోనూ భిన్నంగా లేకపోతే, అవి $x$-భేదరూపాలు, $s \sim_x
+    s'$ (\olref[fol][syn][sat]{sec} చూడండి)} }
+
+\newglossaryentry{valid} {
+  name={చెల్లుబాటు},
+  symbol = {\ensuremath{\Entails !A}},
+  description={వాక్యం $!A$ \emph{చెల్లుబాటు అవుతుంది} అప్పుడే, అప్పుడు
+    మాత్రమే ప్రతి \gls{structure}~$\Struct M$కు $\Sat{M}{!A}$
+    (\olref[fol][syn][sem]{sec} చూడండి)} }
+
+\newglossaryentry{entailment} {
+  name={అర్థపర అనుగమనం},
+  symbol = {\ensuremath{\Gamma \Entails !A}},
+  description={వాక్యాల సమితి~$\Gamma$ నుంచి వాక్యం~$!A$ అర్థపరంగా
+    అనుగమిస్తుంది అప్పుడే, అప్పుడు మాత్రమే $\Sat{M}{\Gamma}$ అయ్యే ప్రతి
+    \gls{structure}~$\Struct M$కు $\Sat{M}{!A}$
+    (\olref[fol][syn][sem]{sec} చూడండి)} }
+
+\newglossaryentry{satisfiable} {
+  name={సంతృప్తిపరచదగినది},
+  description={ఏదో ఒక \gls{structure}~$\Struct M$కు $\Sat{M}{\Gamma}$
+    అయితే, వాక్యాల సమితి~$\Gamma$ సంతృప్తిపరచదగినది; లేకపోతే అది
+    సంతృప్తిపరచదగనిది (\olref[fol][syn][sem]{sec} చూడండి)} }
+
+\newglossaryentry{cs} {
+    name={ఆవృతమైనది},
+    description={వ్యక్తిక్షేత్రంలోని ప్రతి మూలకమూ ఏదో ఒక సంవృత పదానికి
+      విలువ అయ్యే \gls{structure} (\olref[fol][syn][str]{sec} చూడండి)} }
+
+\newglossaryentry{subformula} {
+  name={ఉపసూత్రం},
+  description={స్వయంగా ఒక సూత్రమైన, సూత్రంలోని భాగం
+    (\olref[fol][syn][sbf]{sec} చూడండి)} }
+
+\newglossaryentry{free for} {
+  name={ప్రతిస్థాపనకు స్వేచ్ఛగా},
+  description={$!A$లో~$x$ \gls{free} కనిపించే స్థానాలలో ఏదీ~$t$లోని
+    ఒక చరాన్ని బంధించే పరిమాణీకరణికపు పరిధిలో లేకపోతే, పదం~$t$ $!A$లో
+    $x$కు బదులుగా ప్రతిస్థాపనకు స్వేచ్ఛగా ఉంటుంది
+    (\olref[fol][syn][sub]{sec} చూడండి)} }
+
+\newglossaryentry{church-turing thesis} {
+  name={చర్చ్--ట్యూరింగ్ సిద్ధాంతప్రతిపాదన},
+  description={ప్రభావక ప్రక్రియతో గణించగల ఏదైనా ట్యూరింగ్-గణనీయం అని
+    చెబుతుంది (\olref[tur][mac][ctt]{sec} చూడండి)} }
+
+\newglossaryentry{completeness} {
+  name={సంపూర్ణత},
+  description={!!a{derivation} వ్యవస్థకు ఉండే ధర్మం; $\Gamma$ నుంచి $!A$
+    అర్థపరంగా అనుగమించినప్పుడల్లా $\Gamma \Proves !A$ను స్థాపించే
+    వ్యుత్పత్తి కూడా ఉంటే, ఆ వ్యవస్థ సంపూర్ణమైనది; తుల్యంగా,
+    \gls{consistent} అయిన ప్రతి వాక్యాల సమితీ \gls{satisfiable} అయితే
+    అప్పుడే, అప్పుడు మాత్రమే అది సంపూర్ణమైనది
+    (\olref[fol][com][int]{sec} చూడండి)} }
+
+\newglossaryentry{formula} {
+  name={సూత్రం},
+  description={సంబంధాలను లేదా ధర్మాలను వ్యక్తం చేసే, లేదా సత్యమో
+    అసత్యమో అయ్యే, మొదటిస్థాయి విధేయ భాష~$\Lang L$లోని వ్యక్తీకరణలు
+    (\olref[fol][syn][frm]{sec} చూడండి)} }
+
+\newglossaryentry{structure} {
+  name={నిర్మాణం},
+  symbol = {\ensuremath{\Struct{M}}},
+  description={ఒక \gls{sdomain}, భాషలోని స్థిరసంకేతాలకూ విధేయ
+    సంకేతాలకూ ప్రమేయ సంకేతాలకూ ఇచ్చే నిర్దేశాలు అనే వాటితో కూడిన,
+    మొదటిస్థాయి విధేయ భాషకు అర్థనిర్దేశం (\olref[fol][syn][str]{sec}
+    చూడండి)} }
+
+\newglossaryentry{sdomain} {
+  name = {వ్యక్తిక్షేత్రం (నిర్మాణపు)},
+  symbol = {\ensuremath{\Domain{M}}},
+  description = {ఒక \gls{structure} తన నిర్దేశాలనూ చరాల విలువలనూ
+    తీసుకునే, ఖాళీ కాని సమితి (\olref[fol][syn][str]{sec} చూడండి)} }
+
+\newglossaryentry{halting problem} {
+  name={నిలుపు సమస్య},
+  description={(ఏ $e$, $n$కైనా)~$n$ గీతల ఇన్‌పుట్‌పై ట్యూరింగ్
+    యంత్రం~$M_e$ ఆగుతుందో లేదో నిర్ణయించే సమస్య
+    (\olref[tur][und][hal]{sec} చూడండి)} }
+
+\newglossaryentry{bound} {
+  name={బద్ధమైనది},
+  description={అదే చరాన్ని ఉపయోగించే పరిమాణీకరణికపు పరిధిలో ఒక చరం
+    కనిపించే స్థానం (\olref[fol][syn][fvs]{sec} చూడండి)}
+}
+
+\newglossaryentry{free} {
+  name={స్వేచ్ఛగా},
+    description={\gls{bound} కాని, ఒక చరం కనిపించే స్థానం
+    (\olref[fol][syn][fvs]{sec} చూడండి)}
+}
+
+\newglossaryentry{compactness theorem} {
+  name = {సంహతత్వ సిద్ధాంతం},
+  description = {\gls{finitely satisfiable} అయిన ప్రతి వాక్యాల సమితీ
+    సంతృప్తిపరచదగినదని చెబుతుంది (\olref[fol][com][com]{sec} చూడండి)}}
+
+\newglossaryentry{ls}{
+  name = {లొవెన్‌హైమ్--స్కోలెమ్ సిద్ధాంతం},
+  description = {సంతృప్తిపరచదగిన ప్రతి వాక్యాల సమితికీ లెక్కించదగిన
+    నమూనా ఉంటుందని చెబుతుంది (\olref[fol][com][dls]{sec} చూడండి)}}
+
+\newglossaryentry{Church-Turing Theorem}{
+  name = {చర్చ్--ట్యూరింగ్ సిద్ధాంతం},
+  description = {మొదటిస్థాయి విధేయ తర్కంలోని ఇచ్చిన వాక్యం \gls{valid}
+    అవుతుందో లేదో నిర్ణయించే ట్యూరింగ్ యంత్రం ఏదీ లేదని చెబుతుంది
+    (\olref[tur][und][uns]{sec} చూడండి)}}
+
+\newglossaryentry{decision problem}{
+  name = {నిర్ణయ సమస్య},
+  description = {మొదటిస్థాయి విధేయ తర్కంలోని ఇచ్చిన వాక్యం \gls{valid}
+    అవుతుందో లేదో నిర్ణయించే సమస్య (\gls{Church-Turing
+    Theorem} చూడండి)}}
+
+\newglossaryentry{completeness-theorem}{
+  name = {సంపూర్ణతా సిద్ధాంతం},
+  description = {మొదటిస్థాయి విధేయ తర్కం సంపూర్ణమైనదని చెబుతుంది:
+    \gls{consistent} అయిన ప్రతి వాక్యాల సమితీ \gls{satisfiable}}}

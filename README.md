@@ -4,6 +4,8 @@
 
 **[పూర్తి పాఠాన్ని డౌన్‌లోడ్ చేయండి (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/open-logic-complete-te.pdf)**
 
+**పాఠ్యపుస్తకం:** [*సమితులు, తర్కం, గణన*](textbooks/sets-logic-computation), రిచర్డ్ జాక్ రచించిన *Sets, Logic, Computation*కు అనువాదం: [తెరపై చదవడానికి (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/slc-screen-te.pdf), [ముద్రణకు (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/slc-print-te.pdf), [ముఖచిత్రం (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/slc-print-cover-te.pdf).
+
 ## సంకలనం
 
 ఈ రిపోజిటరీ OpenLogic స్థానికీకరణల అమరికను అనుసరిస్తుంది ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): దీనిని OpenLogic రిపోజిటరీలో `locale/te`గా క్లోన్ చేయండి. XeLaTeX, latexmk ఉన్న తాజా TeX పంపిణీ కావాలి. `latexmkrc` ఫైలు XeLaTeXను ఎంచుకొని PDF పేర్లకు `-te` చేరుస్తుంది. తెలుగు ఫాంట్లు `fonts/`లో ఉన్నాయి.
