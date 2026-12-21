@@ -12,7 +12,7 @@
 
 \begin{defn}
 \ollabel{def:MaxCon}
-సూత్రాల సమితి $\Gamma$ అవిరుద్ధమైనదని అనుకుందాం. $\Gamma \subseteq \Delta$ అయ్యే ప్రతి అవిరుద్ధ సమితి $\Delta$కూ $\Gamma = \Delta$ అయితే, $\Gamma$ను \emph{గరిష్ఠ అవిరుద్ధ సమితి} అంటాం.
+సూత్రాల సమితి $\Gamma$ అవిరుద్ధమైనదని అనుకుందాం. $\Gamma \subseteq \Delta$ అయ్యే ప్రతి అవిరుద్ధ సమితి $\Delta$కూ $\Gamma = \Delta$ అయితే, దానిని \emph{గరిష్ఠ అవిరుద్ధ సమితి} అంటాం.
 \end{defn}
 
 \begin{lem}[సత్య ఉపసిద్ధాంతం]
@@ -27,7 +27,7 @@ $\Gamma$ గరిష్ఠ అవిరుద్ధ సమితి అను�
 
 \begin{proof}
 \begin{enumerate}
-\item $!A \in \Gamma$, $\lnot !A \in \Gamma$ రెండూ అయితే $\Gamma$ వైరుధ్యభరితమవుతుంది. మరోవైపు, $!A$, $\lnot!A$ రెండూ $\Gamma$లో లేకపోతే, \olref[pl][axd][prv]{prop:provability-exhaustive} ప్రకారం $\Gamma\cup\{!A\}$, $\Gamma \cup \{\lnot !A\}$ రెండింటిలో కనీసం ఒకటి అవిరుద్ధమైనది. అప్పుడు $\Gamma$ గరిష్ఠమైనది కాదు.
+\item $!A \in \Gamma$ అనుకుందాం. $\lnot !A \in \Gamma$ కూడా అయితే $\Gamma$ వైరుధ్యభరితమవుతుంది; అలాగే $!A$, $\lnot!A$ రెండూ $\Gamma$లో లేకపోతే, \olref[pl][axd][prv]{prop:provability-exhaustive} ప్రకారం $\Gamma\cup\{!A\}$, $\Gamma \cup \{\lnot !A\}$ రెండింటిలో ఒకటి అవిరుద్ధమైనది, అంటే $\Gamma$ గరిష్ఠమైనది కాదు. రెండవ దిశను కూడా అదే విధంగా నిరూపిస్తాం.
 \item $!A \in \Gamma$ అయితే $\Gamma \Proves !A$ అని స్పష్టమే. ఇక $\Gamma \Proves !A$ అనుకుందాం. $!A \notin \Gamma$ అయితే \olref{lem:truth-1} ప్రకారం $\lnot !A \in \Gamma$. అప్పుడు $\Gamma \Proves !A$, $\Gamma \Proves \lnot !A$ రెండూ వస్తాయి. ఇది విరోధం.
 \item అభ్యాసం.
 \end{enumerate}
