@@ -4,7 +4,7 @@
 
 **[పూర్తి పాఠాన్ని డౌన్‌లోడ్ చేయండి (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/open-logic-complete-te.pdf)**
 
-**పాఠ్యపుస్తకం:**
+**పాఠ్యపుస్తకాలు:**
 
 - [*సమితులు, తర్కం, గణన*](textbooks/sets-logic-computation), రిచర్డ్ జాక్ రచించిన *Sets, Logic, Computation*కు అనువాదం: [తెరపై చదవడానికి (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/slc-screen-te.pdf), [ముద్రణకు (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/slc-print-te.pdf), [ముఖచిత్రం (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/slc-print-cover-te.pdf).
 - [*అసంపూర్ణత, గణనీయత*](textbooks/incompleteness-computability) (*Incompleteness and Computability*): [తెరపై చదవడానికి (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/ic-screen-te.pdf), [ముద్రణకు (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/ic-print-te.pdf), [ముఖచిత్రం (PDF)](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN/releases/latest/download/ic-print-cover-te.pdf).
