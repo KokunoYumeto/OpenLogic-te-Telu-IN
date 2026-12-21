@@ -1,0 +1,280 @@
+% !TeX root = ic-screen.tex
+
+% ic.tex
+%
+% driver file ic.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{సారాంశం}\addcontentsline{toc}{section}{సారాంశం}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\olimport*[incompleteness/introduction]{introduction}
+
+\olimport*[computability/recursive-functions]{recursive-functions}
+
+\olimport*[incompleteness/arithmetization-syntax]{arithmetization-syntax}
+
+\olimport*[incompleteness/representability-in-q]{representability-in-q}
+
+\olimport*[incompleteness/incompleteness-provability]{incompleteness-provability}
+
+\chapter{గణనీయత, అసంపూర్ణత}\label{comp-inc:chap}
+
+\olimport*[computability/computability-theory]{introduction}
+\olimport*[computability/computability-theory]{coding-computations}
+\olimport*[computability/computability-theory]{normal-form}
+\olimport*[computability/computability-theory]{s-m-n}
+\olimport*[computability/computability-theory]{universal-part-function}
+\olimport*[computability/computability-theory]{no-universal-function}
+\olimport*[computability/computability-theory]{halting-problem}
+%\olimport*[computability/computability-theory]{russells-paradox}
+\olimport*[computability/computability-theory]{computable-sets}
+\olimport*[computability/computability-theory]{ce-sets}
+\olimport*[computability/computability-theory]{equiv-ce-defs}
+\olimport*[computability/computability-theory]{non-comp-set}
+\olimport*[computability/computability-theory]{complement-ce}
+\olimport[include]{ce-theories}
+\olimport[include]{g1-halting-problem}
+
+\OLEndChapterHook
+
+\chapter{అంకగణిత నమూనాలు}\label{mod:chap}
+
+\olimport*[model-theory/models-of-arithmetic]{introduction}
+
+\olimport*[model-theory/basics]{reducts-and-expansions}
+
+\olimport*[model-theory/basics]{isomorphism}
+
+\olimport*[model-theory/basics]{theory-of-m}
+
+\olimport*[model-theory/models-of-arithmetic]{standard-models}
+
+\olimport*[model-theory/models-of-arithmetic]{non-standard-models}
+
+\olimport*[model-theory/models-of-arithmetic]{models-of-q}
+
+\olimport*[model-theory/models-of-arithmetic]{models-of-pa}
+
+\olimport*[model-theory/models-of-arithmetic]{computable-models}
+
+\OLEndChapterHook
+
+\chapter{ద్వితీయ-స్థాయి తర్కం}\label{sol:chap}
+
+\olimport*[second-order-logic/syntax-and-semantics]{introduction}
+
+\let\oldolsection\olsection
+\let\olsection\nosection
+\olimport*[second-order-logic/sol-and-set-theory]{introduction}
+\let\olsection\oldolsection
+
+\olimport*[second-order-logic/syntax-and-semantics]{terms-formulas}
+
+\olimport*[second-order-logic/syntax-and-semantics]{satisfaction}
+
+\olimport*[second-order-logic/syntax-and-semantics]{semantic-notions}
+
+\olimport*[second-order-logic/syntax-and-semantics]{expressive-power}
+
+\olimport*[second-order-logic/syntax-and-semantics]{inf-count}
+
+\olimport*[second-order-logic/metatheory]{second-order-arithmetic}
+
+\olimport*[second-order-logic/metatheory]{undecidability-and-axiomatizability}
+
+\olimport*[second-order-logic/metatheory]{compactness}
+
+\olimport*[second-order-logic/metatheory]{loewenheim-skolem}
+
+\olimport*[second-order-logic/sol-and-set-theory]{comparing-sets}
+
+\olimport*[second-order-logic/sol-and-set-theory]{cardinalities}
+
+\olimport*[second-order-logic/sol-and-set-theory]{power-of-continuum}
+
+\OLEndChapterHook
+
+\chapter{లాంబ్డా కలనశాస్త్రం}\label{lambda:chap}
+
+\olimport*[lambda-calculus/introduction]{overview}
+
+\olimport*[lambda-calculus/introduction]{syntax}
+
+\olimport*[lambda-calculus/introduction]{reduction}
+
+\olimport*[lambda-calculus/introduction]{church-rosser}
+
+\olimport*[lambda-calculus/introduction]{currying}
+
+\olsection{లాంబ్డాతో నిర్వచనీయత}
+
+\let\oldolsection\olsection
+\def\olsection#1{}
+\olimport*[lambda-calculus/lambda-definability]{introduction}
+\let\olsection\oldolsection
+
+\olimport*[lambda-calculus/lambda-definability]{arithmetical-functions}
+\olimport*[lambda-calculus/lambda-definability]{pairs}
+\olimport*[lambda-calculus/lambda-definability]{truth-values}
+%\olimport{lists}
+\olimport*[lambda-calculus/lambda-definability]{primitive-recursive-functions}
+\olimport*[lambda-calculus/lambda-definability]{fixpoints}
+\olimport*[lambda-calculus/lambda-definability]{minimization}
+\olimport*[lambda-calculus/lambda-definability]{partial-recursive-functions}
+\olimport*[lambda-calculus/lambda-definability]{lambda-definable-recursive}
+
+\OLEndChapterHook
+
+\appendix
+
+\input{include/ic-derivations}
+
+\let\intro\comment
+\let\endintro\endcomment
+
+\chapter{మొదటిస్థాయి విధేయ తర్కం}\label{fol:chap}
+
+\olimport*[first-order-logic/syntax-and-semantics]{first-order-languages}
+
+\olimport*[first-order-logic/syntax-and-semantics]{terms-formulas}
+
+\olimport*[first-order-logic/syntax-and-semantics]{free-vars-sentences}
+
+\olimport*[first-order-logic/syntax-and-semantics]{substitution}
+
+\olimport*[first-order-logic/syntax-and-semantics]{structures}
+
+\olimport*[first-order-logic/syntax-and-semantics]{satisfaction}
+
+\olimport*[first-order-logic/syntax-and-semantics]{assignments}
+
+\olimport*[first-order-logic/syntax-and-semantics]{extensionality}
+
+\olimport*[first-order-logic/syntax-and-semantics]{semantic-notions}
+
+\section{సిద్ధాంతాలు}
+
+\begin{defn}
+!!{sentence}s గల సమితి~$\Gamma$ విషయంలో,
+$\Gamma \Entails !A$ అయినప్పుడల్లా $!A \in \Gamma$ అయితే, అప్పుడు మాత్రమే దాన్ని \emph{సంవృతం} అంటాం.
+!!{sentence}s గల సమితి~$\Gamma$ యొక్క \emph{సంవృతి} $\Setabs{!A}{\Gamma \Entails !A}$.
+
+$\Gamma$ అనేది వాక్యాల
+సమితి~$\Delta$తో \emph{స్వీకృతీకరించబడింది} అని అంటాం, $\Gamma$ అనేది~$\Delta$ యొక్క సంవృతి అయితే.
+\end{defn}
+
+\begin{ex}
+భాష~$\Lang L_<$లో కఠిన రేఖీయ క్రమాల సిద్ధాంతం
+కింది సమితితో స్వీకృతీకరించబడింది
+\begin{align*}
+& \lforall[x][\lnot x < x], \\
+& \lforall[x][\lforall[y][((x < y \lor y <
+    x) \lor x = y)]], \\
+& \lforall[x][\lforall[y][\lforall[z][((x < y
+      \land y < z) \lif x < z)]]]
+\end{align*}
+ఉద్దేశించిన !!{structure}s ఏవో ఇది పూర్తిగా నిర్దేశిస్తుంది: ప్రతి కఠిన
+రేఖీయ క్రమమూ ఈ స్వీకృత వ్యవస్థకు ఒక నమూనా; విపర్యయంగా, $R$
+అనేది ఒక సమితి $X$పై రేఖీయ క్రమం అయితే, $\Struct M$ అనే నిర్మాణంలో
+$\Domain M = X$, $\Assign{<}{M} = R$ అయితే, అది ఈ సిద్ధాంతానికి ఒక నమూనా.
+\end{ex}
+
+\begin{ex}
+$\Obj 1$ (!!{constant}), $\cdot$
+(ద్విస్థాన !!{function}) ఉన్న భాషలో సమూహాల సిద్ధాంతం కింది వాక్యాలతో స్వీకృతీకరించబడింది
+\begin{align*}
+& \lforall[x][(x \cdot \Obj 1) = x]\\
+& \lforall[x][\lforall[y][\lforall[z][\eq[(x \cdot (y \cdot z))][((x
+          \cdot y) \cdot z)]]]]\\
+& \lforall[x][\lexists[y][(x \cdot y) = \Obj 1]]
+\end{align*}
+\end{ex}
+
+\begin{ex}
+పియానో అంకగణిత సిద్ధాంతం, అంకగణిత భాష
+$\Lang L_A$లోని కింది వాక్యాలతో స్వీకృతీకరించబడింది.
+\begin{align*}
+& \lnot\lexists[x][x' = \Obj 0]\\
+& \lforall[x][\lforall[y][(x' = y' \lif x = y)]]\\
+& \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y]])]]\\
+& \lforall[x][\eq[(x + \Obj 0)][x]]\\
+& \lforall[x][\lforall[y][\eq[(x + y')][(x + y)']]]\\
+& \lforall[x][\eq[(x \times \Obj 0)][\Obj 0]]\\
+& \lforall[x][\lforall[y][\eq[(x \times y')][((x \times y) + x)]]]\\
+\intertext{దీనితో పాటు కింది రూపంలోని వాక్యాలన్నీ}
+& (!A(\Obj 0) \land \lforall[x][(!A(x) \lif !A(x'))]) \lif \lforall[x][!A(x)]
+\end{align*}
+చివరి రూపంలోని వాక్యాలు అనంత సంఖ్యలో ఉన్నాయి కాబట్టి, ఈ
+స్వీకృత వ్యవస్థ అనంతమైనది. ఈ చివరి రూపాన్ని
+\emph{ఆగమన పథకం} అంటారు. (నిజానికి, మనం ఇక్కడ చూపించినదానికంటే ఆగమన పథకం కొంచెం
+సంక్లిష్టమైనది.)
+
+మూడవ స్వీకృతం~$<$కు ఒక \emph{స్పష్ట నిర్వచనం}.
+\end{ex}
+
+\OLEndChapterHook
+
+\chapter{సహజ నిగమనం}\label{nd:chap}
+
+\olimport*[first-order-logic/proof-systems]{natural-deduction}[\nosection]
+
+\olimport*[first-order-logic/natural-deduction]{rules-and-proofs}
+
+\olimport*[first-order-logic/natural-deduction]{propositional-rules}
+
+\olimport*[first-order-logic/natural-deduction]{quantifier-rules}
+
+\olimport*[first-order-logic/natural-deduction]{derivations}
+
+\olimport*[first-order-logic/natural-deduction]{proving-things}
+
+\olimport*[first-order-logic/natural-deduction]{proving-things-quant}
+
+\olimport*[first-order-logic/natural-deduction]{identity}
+
+\olimport*[first-order-logic/natural-deduction]{proof-theoretic-notions}
+
+\olimport*[first-order-logic/natural-deduction]{soundness}
+
+\OLEndChapterHook
+
+%\olimport[additions]{computing-recursive}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\def\figurename{పటం}
+
+\chapter{జీవిత చరిత్రలు}\label{bios:chap}
+
+\olimport*[history/biographies]{alonzo-church}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{rozsa-peter}
+
+\olimport*[history/biographies]{julia-robinson}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\backmatter
+
+\clearpage
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic.bib}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

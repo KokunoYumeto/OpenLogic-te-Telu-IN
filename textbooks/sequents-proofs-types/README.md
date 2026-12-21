@@ -1,0 +1,62 @@
+# సీక్వెంట్లు, నిరూపణలు, రకాలు
+
+*సీక్వెంట్లు, నిరూపణలు, రకాలు* అనేది రిచర్డ్ జాక్ రచించిన, Open Logic Project ఆధారంగా
+రూపొందిన నిరూపణ సిద్ధాంతంపై పాఠ్యపుస్తకమైన
+[*Sequents, Proofs, Types*](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)కు
+తెలుగు అనువాదం. ఇది ఇంకా చాలావరకు తయారవుతున్న పని!
+
+అనువాదం కృత్రిమ మేధ చేసినది; ఏ మనిషీ దాన్ని సమీక్షించలేదు. ఈ పుస్తకపు సొంత పాఠాలను (ముందుమాట, పరిచయం, ఈ పుస్తకానికే చెందిన శీర్షికలు) Claude
+Opus 5.5 (Anthropic, effort xhigh) అనువదించింది;
+అధ్యాయాలు KokunoYumeto సంకలనంలోని [Open Logic Project తెలుగు
+అనువాదం](https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN) నుంచి తీసుకున్నవి; వాటిని అనువదించిన మోడళ్ల పేర్లు దాని
+READMEలో ఉన్నాయి.
+
+ఈ డైరెక్టరీలో ఈ పుస్తకానికి మాత్రమే చెందిన LaTeX ఫైళ్లు, చిత్రాలు మాత్రమే
+ఉన్నాయి. మిగతా విషయమంతా
+[*Open Logic Text*](https://github.com/OpenLogicProject/OpenLogic/)లోనూ
+దాని తెలుగు అనువాదంలోనూ ఉంది.
+
+దీన్ని సంకలనం చేయడానికి:
+
+- [GitHub](https://github.com/OpenLogicProject/OpenLogic/) నుంచి
+  *Open Logic Text*ను డౌన్‌లోడ్ చేసుకోండి;
+  [ఛాయాచిత్రాలను](https://github.com/OpenLogicProject/photos) `assets/photos`లోనూ
+  [చిత్తరువులను](https://github.com/OpenLogicProject/portraits) `assets/portraits`లోనూ
+  ఉంచండి.
+- తెలుగు అనువాదాన్ని ఆ ప్రతిలో `locale/te`గా క్లోన్ చేయండి.
+- `locale/te/textbooks/sequents-proofs-types/`లో
+  `latexmk -r ../../latexmkrc spt-screen.tex`ను, లేదా కేవలం `make`ను నడపండి.
+
+git ద్వారా:
+```
+git clone https://github.com/OpenLogicProject/OpenLogic.git
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/portraits.git
+git clone https://github.com/OpenLogicProject/photos.git
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-te-Telu-IN.git te
+cd te/textbooks/sequents-proofs-types
+latexmk -r ../../latexmkrc spt-screen.tex
+```
+
+`spt-screen.tex` తెరపై చదవడానికి రంగుల రూపాన్ని (`spt-screen-te.pdf`),
+`spt-print.tex` ముద్రణకు నలుపు-తెలుపు రూపాన్ని (`spt-print-te.pdf`)
+తయారుచేస్తాయి. రెండూ అసలు పుస్తకం ఉన్న `spt.tex`ను లోడ్ చేస్తాయి; అది
+`locale/te/content/`లోని అనువదించిన పాఠాలను చేర్చుకుంటుంది.
+
+[![క్రియేటివ్ కామన్స్ అనుమతి](https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by.png)](https://creativecommons.org/licenses/by/4.0/deed.te)
+
+[రిచర్డ్ జాక్](https://richardzach.org/) రచించిన
+[*Sequents, Proofs, Types*](https://builds.openlogicproject.org/textbooks/sequents-proofs-types/)
+[క్రియేటివ్ కామన్స్ అట్రిబ్యూషన్ 4.0 అంతర్జాతీయ
+అనుమతి](https://creativecommons.org/licenses/by/4.0/deed.te) కింద
+లభిస్తుంది; ఈ అనువాదం కూడా అంతే. ముఖచిత్రంలోని చిత్తరువులు మాథ్యూ లెడ్‌బీటర్ వేసినవి, CC BY-NC 4.0 అనుమతి కింద ఉన్నాయి.
+
+---
+title: 'సీక్వెంట్లు, నిరూపణలు, రకాలు: నిరూపణ సిద్ధాంతానికి ఒక బహిరంగ పరిచయం'
+lang: te
+author:
+- Open Logic Project
+description: |
+  Open Logic Project ఆధారంగా రూపొందిన నిరూపణ సిద్ధాంత పాఠ్యపుస్తకం Sequents, Proofs, Typesకు కృత్రిమ మేధ చేసిన తెలుగు అనువాదం
+---

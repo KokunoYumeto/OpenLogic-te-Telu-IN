@@ -157,3 +157,12 @@
 
 % అక్షరకూర్పు: పంక్తులలో కొంత వెసులుబాటు
 \setlength{\emergencystretch}{3em}
+
+% \coloneq (:=), which Richard's math font newtxmath provides and set theory's \defis uses; this
+% localization typesets mathematics in Palatino (mathpazo), which has no \coloneq
+\providecommand*{\coloneq}{\mathrel{\mathop:}=}
+
+% అధ్యాయ, భాగ శీర్షికల మొదటి పదం కూడా తెలుగు పద విభజన నియమాల ప్రకారం విరగవచ్చు; లేకపోతే «అంతఃప్రజ్ఞావాద»
+% వంటి పొడవైన పదాలు (44pt) కుడి అంచు దాటుతాయి.
+\ifdefined\chaptitlefont\expandafter\def\expandafter\chaptitlefont\expandafter{\chaptitlefont\hskip 0pt\relax}\fi
+\ifdefined\parttitlefont\expandafter\def\expandafter\parttitlefont\expandafter{\parttitlefont\hskip 0pt\relax}\fi

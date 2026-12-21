@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{సారాంశం}\addcontentsline{toc}{section}{సారాంశం}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{ఉపోద్ఘాతం}
+
+\olchapter{his}{set}{చరిత్ర, అపోహలు}
+
+సమితి సిద్ధాంతపు తాత్త్విక ప్రాముఖ్యాన్ని అర్థం చేసుకోవడానికి,
+అసలు సమితి సిద్ధాంతం ఎందుకు పుట్టిందో కొంత అవగాహన ఉంటే సహాయపడుతుంది. దాన్ని
+అర్థం చేసుకోవడానికి, గణితపు చరిత్ర గురించీ
+అపోహల గురించీ కొంచెం ఆలోచించడం సహాయపడుతుంది. కాబట్టి, సమితి
+సిద్ధాంతాన్ని చర్చించడం మొదలుపెట్టే ముందే, చాలా క్లుప్తమైన ``చరిత్ర''తో మొదలుపెడతాం. కాని
+దీన్ని హెచ్చరిక ఉద్ధరణ చిహ్నాలలో పెట్టాం, ఎందుకంటే అది చాలా క్లుప్తమైనది, అత్యంత ఎంపిక చేసినది,
+కొంతవరకు వివాదాస్పదమైనది.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{మార్గపటం}
+
+మునుపటి విభాగం నుంచి నేర్చుకోవలసిన దానిలో ఒక భాగం ఏమిటంటే, గణిత
+చరిత్రను చాలావరకు విజేతలే రాశారు. వారికి పదును పెట్టుకోవలసిన
+గొడ్డళ్లు ఉన్నాయి; తాత్త్విక, గణిత గొడ్డళ్లు. గణిత చరిత్రను
+గంభీరంగా అధ్యయనం చేయడం గంభీరంగా కష్టమైనది (ఫలదాయకమైనది కూడా); అంతేకాక
+మినర్వా గుడ్లగూబ సంధ్యవేళలోనే ఎగురుతుంది.
+
+అయినప్పటికీ, ``విచిత్ర'' ఫలితాలు
+ఆకర్షణీయమైన కొత్త గణిత సాధనాల అభివృద్ధికీ,
+గణిత కఠినత ప్రమాణాల పునరాలోచనకూ దారితీశాయనేది నిర్వివాదం. ఉదాహరణకు, అవి
+సాతత్యాన్ని (``వాస్తవ రేఖ''ను) ఒక ప్రత్యేక
+పద్ధతిలో భావించడాన్నీ, ప్రమేయాలను బిందువు-బిందువుగా ఇచ్చే ప్రతిచిత్రణలుగా భావించడాన్నీ కోరాయి. అలాగే,
+చివరకు, ఈ సాధనాలన్నింటి పూర్తి అభివృద్ధికి సమితి సిద్ధాంతపు
+కఠినమైన అభివృద్ధి అవసరమైంది. ఈ పుస్తకంలోని మిగతా భాగం ఆ
+అభివృద్ధిలో కొంత భాగాన్ని వివరిస్తుంది.
+
+\Olref[sfr][][]{part} \emph{అమాయక} సమితి
+సిద్ధాంతపు ఒక రూపాన్ని ప్రదర్శిస్తుంది; ఇప్పుడే వర్ణించిన గణితాన్నంతటినీ
+అభివృద్ధి చేయడానికి అది సులువుగా సరిపోతుంది. దీనికి కొంత సమయం పడుతుంది. కాని,
+\olref[sfr][][]{part} ముగిసేసరికి, వాస్తవ సంఖ్యలను కొన్ని సమితులుగా
+ఎలా పరిగణించాలో, వాటిపై ప్రమేయాలను
+---స్థలాన్ని నింపే వక్రరేఖలతో సహా---\emph{మరిన్ని} సమితులుగా ఎలా పరిగణించాలో అర్థం చేసుకునే స్థితిలో ఉంటాం.
+
+కాని ఈ సమితి సిద్ధాంతపు \emph{అమాయకత్వం}
+\olref[sth][][]{part}లో బయటపడుతుంది, మనం సమితి సిద్ధాంత వైరుధ్యాభాసాలను ఎదుర్కొని,
+విషయాలను మరింత కచ్చితంగా వర్ణించవలసిన అవసరాన్ని గ్రహించినప్పుడు. ఆ దశలో,
+సమితులకు స్వీకృతాధార నిర్వహణను అభివృద్ధి చేయవలసి వస్తుంది; దాన్ని ఉపయోగించి
+మన అమాయక ఫలితాలన్నింటినీ తిరిగి పొందగలం, (ఆశాజనకంగా)
+వైరుధ్యాభాసాలను తప్పించుకుంటూ. (గణిత కఠినత గుడ్లగూబ కూడా
+సంధ్యవేళలోనే ఎగురుతుంది.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{అమాయక సమితి సిద్ధాంతం}
+
+\section*{\Olref[sfr][][]{part}కు పరిచయం}
+
+\olref[sfr][][]{part}లో, సమితులను అమాయక, అనౌపచారిక
+పద్ధతిలో పరిశీలిస్తాం. \Olref[sfr][set][]{chap} మౌలిక ఆలోచనను పరిచయం చేస్తుంది: సమితులు
+విస్తారపరంగా పరిగణించిన సమూహాలు; అంతేకాక అది కొన్ని చాలా
+ప్రాథమిక క్రియలను పరిచయం చేస్తుంది. తరువాత \zcref[range]{sfr:rel::chap,sfr:fun::chap}
+సంబంధాల గురించీ (అందువల్ల)
+ప్రమేయాల గురించీ మాట్లాడటానికి సమితి సిద్ధాంతం ఎలా వీలు కల్పిస్తుందో వివరిస్తాయి.
+
+ఆ తరువాత \zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} అమాయక సమితి సిద్ధాంతపు
+తొలి విజయాల్లో కొన్నింటిని పరిశీలిస్తాయి.
+\olref[sfr][siz][]{chap}లో, సమితులను వాటి పరిమాణం విషయంలో
+ఎలా పోల్చాలో అన్వేషిస్తాం. \olref[sfr][arith][]{chap}లో,
+పూర్ణ సంఖ్యలను, అకరణీయ సంఖ్యలను, వాస్తవ సంఖ్యలను సమితి సిద్ధాంతం, దానితో పాటు
+ప్రాథమిక అంకగణితానికి ఎలా తగ్గించవచ్చో అన్వేషిస్తాం. \olref[sfr][infinite][]{chap}లో,
+సమితి సిద్ధాంతంలోనే ప్రాథమిక అంకగణితాన్ని ఎలా అమలుపరచవచ్చో పరిశీలిస్తాం.
+
+మళ్లీ చెబుతున్నాం, ఇదంతా \emph{అమాయకంగా} జరుగుతుంది. కాని
+\olref[sfr][][]{part}లో మనం చేసే ప్రతిదాన్నీ పూర్తి కఠినతతో చేయవచ్చు,
+\olref[sth][][]{part}లో మనం పరిచయం చేసే ఔపచారిక సమితి సిద్ధాంతంలో.
+
+\olchapter{sfr}{set}{ప్రారంభం}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{సంబంధాలు}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{ప్రమేయాలు}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{సమితుల పరిమాణం}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{అంకగణితీకరణ}
+
+\olref[his][set][]{chap}లో, చారిత్రక నేపథ్యంలో కొంత భాగాన్ని
+పరిశీలించాం---అసలు సమితి సిద్ధాంతం మనకు \emph{ఎందుకు} ఉందో అనే విషయంలో.
+తరువాత \zcref[range]{sfr:set::chap,sfr:siz::chap} అమాయక సమితి
+సిద్ధాంతపు కొన్ని సూత్రాలను వివరంగా చర్చించాయి. కాబట్టి ఇప్పుడు మనకు,
+అమాయకంగా, సంబంధాలనూ ప్రమేయాలనూ ఎలా నిర్మించాలో, సమితుల
+పరిమాణాలను ఎలా పోల్చాలో, \emph{అలాంటి విషయాలు} అర్థమయ్యాయి.
+
+ఇది మన చేతిలో ఉండటంతో, సమితి సిద్ధాంతపు కొన్ని తొలి
+విజయాలను సమీపించవచ్చు: గణితంలోని పెద్ద భాగాలను (ఒక అర్థంలో)
+సమితి సిద్ధాంతానికీ అంకగణితానికీ తగ్గించడం. ఈ అధ్యాయపు లక్ష్యం
+అదే.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{అనంత సమితులు}
+
+మునుపటి అధ్యాయంలో, అనేక
+విషయాలను---పూర్ణ సంఖ్యలు, అకరణీయ సంఖ్యలు, వాస్తవ సంఖ్యలు---కొంత అమాయక సమితి
+సిద్ధాంతాన్నీ సహజ సంఖ్యలనూ ఊహిస్తూ ఎలా నిర్మించాలో చూపాం. ఈ అధ్యాయపు ప్రశ్న ఇది:
+సమితి సిద్ధాంతాన్ని ఉపయోగించి సహజ సంఖ్యల సమితినే \emph{స్వయంగా}
+నిర్మించగలమా?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{దశలవారీ భావన}
+
+\section*{\Olref[sth][][]{part}కు పరిచయం}
+
+\Olref[sfr][][]{part} సమితులను అమాయక, అనౌపచారిక పద్ధతిలో చర్చించింది. దీన్ని
+ఇప్పుడు బిగించి, సమితులకు ఒక ఔపచారిక సిద్ధాంతాన్ని ఇచ్చే సమయం వచ్చింది.
+\olref[sth][][]{part} లక్ష్యం అదే.
+
+మన ఔపచారిక సిద్ధాంతం ఒకే ఒక ద్విస్థాన
+విధేయం $\in$ గల మొదటిస్థాయి సిద్ధాంతం. సభ్యత్వ సంబంధపు
+ప్రవర్తనను నియంత్రించే అనేక స్వీకృతాలను నిర్దేశిస్తాం. అయితే, ఈ
+స్వీకృతాలను మనకు అవసరమైనప్పుడు మాత్రమే పరిచయం చేస్తాం; వాటిని ఎదుర్కొన్నప్పుడు
+వాటిని ఎలా సమర్థించవచ్చో పరిశీలిస్తాం. ఫలితంగా, మన స్వీకృతాలను
+తరువాతి అధ్యాయాలు \emph{అంతటా} పరిచయం చేస్తాం.
+
+అయినా, అన్ని స్వీకృతాల జాబితా ఒకే చోట
+ఉంటే పాఠకులకు సహాయకరంగా ఉండవచ్చు. కాబట్టి, మనం పరిశీలించబోయే
+\olref[sth][][]{part}లోని \emph{అన్ని} స్వీకృతాలు ఇవిగో. \olref[sfr][][]{part}లోలాగే,
+చిన్న అక్షరాల, పెద్ద అక్షరాల ఎంపికకు మార్గదర్శి
+చదవడానికి సౌలభ్యం మాత్రమే:
+
+\begin{defish}
+\emph{సమితుల సమానత్వ సూత్రం.}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{సమ్మేళనం.}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+అంటే, $\bigcup A$ ఉంటుంది, ఏ సమితి~$A$కైనా.
+\end{defish}
+
+\begin{defish}
+\emph{జంటలు.}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+అంటే, $\{a, b\}$ ఉంటుంది, ఏ $a$,~$b$లకైనా.
+\end{defish}
+
+\begin{defish}
+\emph{ఘాత సమితులు.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+అంటే, $\Pow{A}$ ఉంటుంది, ఏ సమితి~$A$కైనా.
+\end{defish}
+
+\begin{defish}
+\emph{అనంతత్వం.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+అంటే, $\emptyset$ను !!a{element}గా కలిగి ఉండే,
+$x \mapsto x \cup \{x\}$ కింద సంవృతమైన ఒక సమితి ఉంటుంది.
+\end{defish}
+
+\begin{defish}
+\emph{పునాది.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+అంటే, $A = \emptyset$ లేదా $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{సుక్రమపరచడం.}
+ప్రతి సమితి $A$కూ, $A$ను సుక్రమపరచే ఒక సంబంధం ఉంటుంది.
+(దీన్ని మొదటిస్థాయి విధేయ తర్కంలో రాసి చూపడం, శ్రమపడదగనంత బాధాకరమైనది.)
+\end{defish}
+
+\begin{defish}
+\emph{వేరుచేసే పథకం.}
+ఏ సూత్రం $\phi(x)$ అయినా, అది~``$S$''ను కలిగి ఉండకపోతే:
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+అంటే, $\Setabs{x \in A}{\phi(x)}$ ఉంటుంది, ఏ సమితి~$A$కైనా.
+\end{defish}
+
+\begin{defish}
+\emph{ప్రతిస్థాపన పథకం.} ఏ సూత్రం $\phi(x, y)$ అయినా, అది~``$B$''ను కలిగి ఉండకపోతే:
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+అంటే, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ ఉంటుంది, ఏ $A$కైనా, $\phi$ ``ప్రమేయాత్మకమైనది'' అయితే.
+\end{defish}
+
+రెండు పథకాలలోనూ, సూత్రాలు పరామితులను కలిగి ఉండవచ్చు. నిజానికి,
+\olref[sth][][]{part} అంతటా, ఏ సూత్రమైనా
+పరామితులను కలిగి ఉండవచ్చనే సంప్రదాయాన్ని అనుసరిస్తాం. (చూడండి
+\olref[sfr][infinite][induction]{sec}; ఒక సూత్రం పరామితులను కలిగి ఉండవచ్చు అనడంలో
+అర్థం ఏమిటో అక్కడ గుర్తుచేసుకోవచ్చు.)
+
+\begin{description}
+\item[$\Zminus$] అంటే సమితుల సమానత్వ సూత్రం, సమ్మేళనం, జంటలు, ఘాత సమితులు, అనంతత్వం, వేరుచేయడం.
+\item[$\Z$] అంటే $\Zminus$తో పాటు పునాది.
+\item[$\ZFminus$] అంటే $\Z$తో పాటు ప్రతిస్థాపన.
+\item[$\ZF$] అంటే $\ZFminus$తో పాటు పునాది.
+\item[$\ZFC$] అంటే $\ZF$తో పాటు సుక్రమపరచడం.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{$\Z$ వైపు అడుగులు}
+
+మునుపటి అధ్యాయంలో, సమితి యొక్క దశలవారీ భావనను
+పరిశీలించాం. ఈ అధ్యాయంలో, సెర్మెలో సమితి సిద్ధాంతపు, అంటే
+$\Z$ యొక్క, స్వీకృతాలలో చాలావాటిని వెలికితీయడానికి ప్రయత్నిస్తాం. ఈ విధానానికి స్ఫూర్తి \emph{పూర్తిగా}
+\citet{Boolos1971}, \citet{Scott1974},
+\citet{Shoenfield:AST} నుంచి వచ్చింది.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{కార్డినల్ అంకగణితం}
+
+\olref[sth][cardinals][]{chap}లో, కార్డినల్ సంఖ్యల సిద్ధాంతాన్ని అభివృద్ధి చేశాం.
+కార్డినల్ అంకగణిత సిద్ధాంతాన్ని స్థూలంగా వివరించడం మన తదుపరి అడుగు. ఈ
+అధ్యాయం కొన్ని ప్రాథమిక వాస్తవాలను క్లుప్తంగా సంగ్రహిస్తుంది, ఆ తరువాత
+కొన్ని కష్టాలను సూచిస్తుంది; అవి ఆకర్షణీయమైనవిగా,
+తాత్త్వికంగా సుసంపన్నమైనవిగా తేలుతాయి.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{అనుబంధం}\addcontentsline{toc}{part}{అనుబంధం}
+\def\figurename{పటం}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{జీవిత చరిత్రలు}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

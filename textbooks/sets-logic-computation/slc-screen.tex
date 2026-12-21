@@ -308,6 +308,10 @@
 \def\OLP@pdftok@s#1{\usetoken{s}{#1}}
 \makeatother
 
+% the translated title needs a smaller title font on the cover than the English one (Richard sets
+% 40pt/45pt on his IC screen cover); size from tb7/te/COVER_FONTS.tsv
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{49pt}{53pt}\sffamily\bfseries}
+
 \begin{document}
 \raggedbottom
 
