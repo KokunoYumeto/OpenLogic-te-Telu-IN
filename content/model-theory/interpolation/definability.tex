@@ -18,7 +18,7 @@ $R$కు \emph{స్పష్ట} నిర్వచనం ఇస్తాం.
 !!{predicate}~$P$ను కలిగిన
 !!{language}కు చెందిన సిద్ధాంతం~$\Sigma(P)$లో సంకేత రూపంలో
 ఇచ్చిన స్పష్ట నిర్వచనం అందులో ఉంటే (లేదా కనీసం ఆ సిద్ధాంతం నుంచి ఆ నిర్వచనం
-అనుగమిస్తే), ఆ సిద్ధాంతం $P$ను స్పష్టంగా నిర్వచిస్తుందని చెప్పవచ్చు.
+అనుగమిస్తే), ఆ సిద్ధాంతం $P$ను స్పష్టంగా నిర్వచిస్తుందని చెప్పవచ్చు. అంటే,
 \[
 \Sigma(P) \Entails \lforall[x_1][\dots
   \lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1, \dots,
@@ -92,8 +92,8 @@ $\Lang{L}$కు చేర్చుతాం. అప్పుడు
 \Sigma(P) \cup \Sigma(P') \Entails
 \Atom{P}{c_1, \dots, c_n} \to  \Atom{P'}{c_1, \dots, c_n}.
 \]
-సంహతత్వం వల్ల $\Delta_0 \subseteq \Sigma(P)$,
-$\Delta_1 \subseteq \Sigma(P')$ అనే పరిమిత సమితులు ఉండి,
+సంహతత్వం వల్ల కింది అనుగమనం చెల్లే $\Delta_0 \subseteq \Sigma(P)$,
+$\Delta_1 \subseteq \Sigma(P')$ అనే పరిమిత సమితులు ఉంటాయి:
 \[
 \Delta_0 \cup \Delta_1 \Entails
 \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}.
@@ -118,7 +118,7 @@ $!A(P) \in \Delta_0$ లేదా $!A(P') \in \Delta_1$ అయ్యే అన�
 \end{align*}
 ఈ రెండు అనుగమనాల్లో మొదటిదాని నుంచి $!D(P) \Entails
 \Atom{P}{c_1,\dots, c_n} \lif !C(c_1,\dots, c_n)$ వస్తుంది.
-రెండవ అనుగమనం కోసం, $\Lang{L} \cup \{P\}$-నమూనా
+రెండవ అనుగమనం నుంచి, $\Lang{L} \cup \{P\}$-నమూనా
 $\Expan{M}{R} \Entails !A(P)$ అయినప్పుడు, అప్పుడు మాత్రమే అనురూప
 $\Lang{L} \cup \{P'\}$-నమూనా $\Expan{M}{R} \models !A(P')$ కాబట్టి,
 $!C(c_1,\dots, c_n) \Entails !D(P) \lif

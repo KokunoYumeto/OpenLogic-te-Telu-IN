@@ -46,7 +46,7 @@ $\Lang{L_A}$కు గల నిర్మాణం~$\Struct{M}$ ప్రామ�
 వ్యక్తి క్షేత్రంలోని మూలకాలన్నింటినీ
 ప్రామాణిక సంఖ్యాపదాలు $\num{0}$, $\num{1}$, $\num{2}$, \dots,
 అంటే $\Obj{0}$, $\Obj{0}'$, $\Obj{0}''$ మొదలైన పదాలతో
-సూచించవచ్చు. దీని అర్థం $\Domain{M}$లోని
+సూచించవచ్చు. సహజంగానే, దీని అర్థం $\Domain{M}$లోని
 !!{element}s స్వయంగా సంఖ్యలే అని కాదు;
 $\Domain{N}$లోని సంఖ్యలను గుర్తించినట్లే వీటినీ గుర్తించగలమని మాత్రమే.
 \end{explain}
@@ -106,7 +106,7 @@ $g$ ఒక సమరూపత అని కూడా నిర్ధారిం
   $g(\Assign{+}{N}(n,m))=\Assign{+}{M}(g(n),g(m))$.
 \item $g(\Assign{\times}{N}(n,m))
   =\Assign{\times}{M}(g(n),g(m))$: అభ్యాసం.
-\item $\tuple{n,m}\in\Assign{<}{N}$ అయ్యేది $n<m$ అయితేనే.
+\item $\tuple{n,m}\in\Assign{<}{N}$ అవుతుంది అప్పుడే, అప్పుడు మాత్రమే $n<m$.
   $n<m$ అయితే $\Th{Q}\Proves\num{n}<\num{m}$, అలాగే
   $\Sat{M}{\num{n}<\num{m}}$. కనుక
   $\tuple{\Value{\num{n}}{M},\Value{\num{m}}{M}}\in\Assign{<}{M}$,
@@ -114,8 +114,8 @@ $g$ ఒక సమరూపత అని కూడా నిర్ధారిం
   $\Th{Q}\Proves\lnot\num{n}<\num{m}$, అందువల్ల
   $\Sat/{M}{\num{n}<\num{m}}$. కనుక మునుపటిలాగే
   $\tuple{g(n),g(m)}\notin\Assign{<}{M}$. రెండింటినీ కలిపితే,
-  $\tuple{n,m}\in\Assign{<}{N}$ అయ్యేది
-  $\tuple{g(n),g(m)}\in\Assign{<}{M}$ అయితేనే.
+$\tuple{n,m}\in\Assign{<}{N}$ అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
+$\tuple{g(n),g(m)}\in\Assign{<}{M}$.
 \end{enumerate}
 \end{proof}
 

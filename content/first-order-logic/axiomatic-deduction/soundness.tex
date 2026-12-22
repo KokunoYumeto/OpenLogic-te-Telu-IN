@@ -21,7 +21,7 @@
 \begin{enumerate}
 \item !!{derivable} ప్రతి~$!A$ చెల్లుబాటు అవుతుంది;
 \item ఇతర సూత్రాల సమితి~$\Gamma$ నుంచి $!A$ వ్యుత్పాదించదగినదైతే,
-  అది వాటి నుంచి అర్థపరంగా అనుగమిస్తుంది;
+  అది వాటి నుంచి అర్థపరంగా అనుగమిస్తుంది కూడా;
 \item సూత్రాల సమితి~$\Gamma$ వైరుధ్యభరితమైతే, అది సంతృప్తిపరచలేనిది.
 \end{enumerate}
 ఇవి ఒక !!{derivation} వ్యవస్థకు ముఖ్యమైన ధర్మాలు. వీటిలో ఏదైనా
@@ -95,10 +95,10 @@ $\Sat{M'}{\Gamma \cup \{!C\}}$. $\Gamma \cup \{!C\} \Entails
 \olref[syn][ass]{prop:sentence-sat-true} వల్ల
 $\Sat{M'}{!B(c)}[s]$. \olref[syn][ext]{prop:ext-formulas} వల్ల
 $\Sat{M'}{!B(x)}[s]$ నెరవేరడానికి అవసరమైన మరియు సరిపడే షరతు $\Sat{M'}{!B(c)}[s]$ నెరవేరడం
-($!B(c)$ అంటే $\Subst{!B(x)}{c}{x}$ అని గుర్తుచేసుకోండి). కాబట్టి
+($!B(c)$ అంటే కేవలం $\Subst{!B(x)}{c}{x}$ అని గుర్తుచేసుకోండి). కాబట్టి
 $\Sat{M'}{!B(x)}[s]$. $c$ అనేది~$!B(x)$లో కనిపించదు కనుక,
 \olref[syn][ext]{prop:extensionality} వల్ల $\Sat{M}{!B(x)}[s]$.
-$s$ ఏ చర నిర్దేశమైనా కావచ్చు కనుక
+కానీ $s$ ఏ చర నిర్దేశమైనా కావచ్చు కనుక
 $\Sat{M}{\lforall[x][!B(x)]}$. ఈ విధంగా $\Gamma \cup \{!C\}
 \Entails \lforall[x][!B(x)]$. \olref[syn][sem]{thm:sem-deduction}
 వల్ల $\Gamma \Entails !C \lif \lforall[x][!B(x)]$.
@@ -124,7 +124,7 @@ $\Gamma$ సంతృప్తిపరచదగినదైతే, అది �
 \end{cor}
 
 \begin{proof}
-విపర్యయ పద్ధతిలో నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదని అనుకుందాం.
+ప్రతివిపర్యయాన్ని నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదని అనుకుందాం.
 అప్పుడు $\Gamma \Proves \lfalse$. అంటే~$\Gamma$ నుంచి $\lfalse$కు
 ఒక !!{derivation} ఉంది. \olref{thm:soundness} వల్ల, $\Gamma$ను
 సంతృప్తిపరిచే ఏ

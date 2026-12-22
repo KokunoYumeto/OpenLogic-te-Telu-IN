@@ -198,7 +198,7 @@ proof / theorem	నిరూపణ / సిద్ధాంతం
 logic	తర్కం
 natural number / integer / positive integer	సహజ సంఖ్య / పూర్ణ సంఖ్య / ధన పూర్ణ సంఖ్య
 empty set / union / intersection / difference / disjoint	శూన్య సమితి / సమ్మేళనం / ఛేదనం / భేదం / వియుక్త
-rational / irrational / real number	కరణీయ సంఖ్య / అకరణీయ సంఖ్య / వాస్తవ సంఖ్య
+rational / irrational / real number	అకరణీయ సంఖ్య / కరణీయ సంఖ్య / వాస్తవ సంఖ్య
 finite / infinite / string / sequence / alphabet	పరిమిత / అనంత (witness synonym అపరిమిత) / సంకేతమాల / క్రమం / వర్ణమాల
 ordered pair / tuple / Cartesian product	క్రమయుగ్మం / క్రమిత బహుళకం / కార్టీజియన్ లబ్ధం
 Russell's paradox / contradiction / comprehension / axiom	రసెల్ వైరుధ్యం / విరోధం / ధర్మసంగ్రహం / స్వీకృతం

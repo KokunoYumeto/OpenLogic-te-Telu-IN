@@ -12,7 +12,7 @@
 
 \begin{defn}
 \ollabel{def:MaxCon}
-సూత్రాల సమితి $\Gamma$ అవిరుద్ధమైనదని అనుకుందాం. $\Gamma \subseteq \Delta$ అయ్యే ప్రతి అవిరుద్ధ సమితి $\Delta$కూ $\Gamma = \Delta$ అయితే, దానిని \emph{గరిష్ఠ అవిరుద్ధ సమితి} అంటాం.
+సూత్రాల సమితి $\Gamma$ అవిరుద్ధమైనదై, $\Gamma \subseteq \Delta$ అయ్యే ఏ అవిరుద్ధ సమితి $\Delta$కైనా $\Gamma = \Delta$ అయితే, $\Gamma$ను \emph{గరిష్ఠ అవిరుద్ధ సమితి} అంటాం.
 \end{defn}
 
 \begin{lem}[సత్య ఉపసిద్ధాంతం]
@@ -33,7 +33,7 @@ $\Gamma$ గరిష్ఠ అవిరుద్ధ సమితి అను�
 \end{enumerate}
 \end{proof}
 
-\olref{lem:truth}లోని \olref{lem:truth-2}లో ఎడమ నుంచి కుడికి ఉన్న దిశను తీసుకుంటే, $\Gamma$ \emph{నిగమనం పట్ల సంవృతమైనది} అని తెలుస్తుంది. అంటే, ఏ~$!A$కైనా $\Gamma \Proves !A$ అయితే $!A \in \Gamma$.
+\olref{lem:truth}లోని \olref{lem:truth-2}లో ఎడమ నుంచి కుడికి ఉన్న దిశను తీసుకుంటే, $\Gamma$ \emph{నిగమన పరంగా సంవృతమైనది} అని తెలుస్తుంది. అంటే, ఏ~$!A$కైనా $\Gamma \Proves !A$ అయితే $!A \in \Gamma$.
 
 \begin{prob}
 \olref{lem:truth} నిరూపణను పూర్తి చేయండి.
@@ -50,7 +50,7 @@ $\Gamma$ అవిరుద్ధమైనదైతే, $\Gamma$ సంతృప
 \Gamma_0 & = \Gamma\\
 \Gamma_{n+1} &  =
 \begin{cases}
-  \Gamma_n \cup \{!A_n\} & \text{$\Gamma_n \cup \{!A_n\}$ అవైరుధ్యమైనదైతే;}\\
+  \Gamma_n \cup \{!A_n\} & \text{$\Gamma_n \cup \{!A_n\}$ అవిరుద్ధమైనదైతే;}\\
   \Gamma_n \cup \{\lnot !A_n\} & \text{లేకపోతే}.
 \end{cases}
 \end{align*}

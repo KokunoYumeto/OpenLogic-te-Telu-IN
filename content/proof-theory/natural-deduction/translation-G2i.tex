@@ -18,7 +18,7 @@ $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$ అయితే, $\Log{N2i}
 \end{prop}
 
 \begin{proof}
-  $\pi$ అనేది \Log{G2ci}లో $\Gamma \Sequent \Delta$కు గల !!{proof} అయితే,~$\Gamma$కు అనురూపమైన~$\Gamma'$,~\Log{N2i}లో~$\Gamma' \Sequent !C$కు గల !!{proof}~$\delta$ ఉన్నాయని చూపుదాం. దీన్ని నిరూపణ ఎత్తు $n = \pheight{\pi}$పై ఆగమన పద్ధతిలో నిరూపిద్దాం.
+  $\pi$ అనేది \Log{G2ci}లో $\Gamma \Sequent \Delta$కు గల !!{proof} అయితే,~$\Gamma$కు అనురూపమైన~$\Gamma'$,~\Log{N2i}లో~$\Gamma' \Sequent !C$కు గల !!{proof}~$\delta$ ఉన్నాయని చూపుదాం. దీన్ని $n = \pheight{\pi}$పై ఆగమన పద్ధతిలో నిరూపిద్దాం.
 
   $n = 0$ అయితే~$\pi$ ఒక స్వీకృతం. అది $\lfalse \Sequent
   \quad$ స్వీకృతం అయితే~$\delta$ అనేది $x:\lfalse \Sequent \lfalse$ స్వీకృతం. అంటే $\Gamma' = \{x:\lfalse\}$, $!C \ident \lfalse$. $\pi$ అనేది $!A \Sequent !A$ రూపపు స్వీకృతం అయితే~$\delta$ అనేది $x: !A \Sequent !A$.
@@ -45,7 +45,7 @@ $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$ అయితే, $\Log{N2i}
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
-    $\pi_1$కు ఆగమన పరికల్పనను వర్తింపజేస్తే~$\Gamma' \Sequent !C$కు !!a{proof} వస్తుంది. దానినే~$\delta$గా తీసుకుంటాం. $\Gamma'$ అనేది~$\Gamma$కు అనురూపమైతే,~$!A,
+    $\pi_1$కు ఆగమన పరికల్పనను వర్తింపజేస్తే~$\Gamma' \Sequent !C$కు !!a{proof} వస్తుంది. దానినే~$\delta$గా తీసుకుంటాం. గమనించండి: $\Gamma'$ అనేది~$\Gamma$కు అనురూపమైతే,~$!A,
     \Gamma$కూ అనురూపమే:~$\Gamma'$లోని $x : !A$ రూపపు మూలకాల సంఖ్య~$\Gamma$లోని~$!A$ ప్రతుల సంఖ్యను మించదు. కాబట్టి $\Gamma \cup \{!A\}$లోని $!A$ ప్రతుల సంఖ్యనూ మించదు.
     \item $R$ అనేది \LeftR{\Contraction} అయితే~$\pi$ ఇలా ముగుస్తుంది:
     \[
@@ -119,7 +119,7 @@ $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$ అయితే, $\Log{N2i}
     \DisplayProof
     \]
     ఆగమన పరికల్పన ప్రకారం~$x:
-    !A, \Gamma' \Sequent !C$కు లేదా $\Gamma' \Sequent !C$కు !!a{proof}~$\delta_1$ ఉంది. $\Gamma'$ అనేది~$\Gamma$కు అనురూపం. రెండో సందర్భంలో~$\delta$గా~$\delta_1$ను తీసుకోవచ్చు. మొదటి సందర్భంలో~$x:!A$ అంత్య సీక్వెంట్‌లో ఉంది కనుక~$\delta_1$లో~$x$ ఉపసంహరణ గుర్తు గల ఏ నిగమనంలోనూ $x:!A$ క్రియాశీల సూత్రం కాదు. ప్రతి $x:!A
+    !A, \Gamma' \Sequent !C$కు లేదా $\Gamma' \Sequent !C$కు !!a{proof}~$\delta_1$ ఉంది. $\Gamma'$ అనేది~$\Gamma$కు అనురూపం. రెండో సందర్భంలో~$\delta$గా~$\delta_1$ను తీసుకోవచ్చు. మొదటి సందర్భంలో, $x:!A$ అంత్య సీక్వెంట్‌లో ఉంది కనుక~$\delta_1$లో~$x$ ఉపసంహరణ గుర్తు గల ఏ నిగమనంలోనూ $x:!A$ క్రియాశీల సూత్రం కాదని గమనించండి. ప్రతి $x:!A
     \Sequent !A$ స్వీకృతం స్థానంలో !!{proof}~$\delta_2$ను ఉంచండి:
     \[
     \Axiom$x: !A \land !B \fCenter !A \land !B$

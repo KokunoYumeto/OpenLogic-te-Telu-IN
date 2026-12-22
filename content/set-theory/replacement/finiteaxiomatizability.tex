@@ -11,7 +11,7 @@ $\ZF$ \emph{లోపల} చేసేది కాదు. ఇది $\ZF$ \emph
 \begin{thm}\ollabel{zfnotfinitely}
 	$\ZF$ను పరిమిత సంఖ్యలో స్వీకృతాలతో నిర్దేశించలేం. మరింత సాధారణంగా, $\Th{T}$ పరిమితమై $\Th{T} \Proves \ZF$ అయితే $\Th{T}$ వైరుధ్యం గలది.
 	
-	(ఇక్కడ తర్కేతర ప్రాథమిక సంకేతంగా $\in$ ఒక్కటే గల మొదటిస్థాయి విధేయ తర్కపు వాక్యాలనే పరిగణిస్తున్నాం. అలాగే ప్రతి $\phi \in \ZF$కు $\Th{T} \Proves \phi$ అని సూచించడానికి $\Th{T} \Proves \ZF$ అని రాస్తాం.)
+	(ఇక్కడ అవ్యక్తంగా తర్కేతర ప్రాథమిక సంకేతంగా $\in$ ఒక్కటే గల మొదటిస్థాయి విధేయ తర్కపు వాక్యాలనే పరిగణిస్తున్నాం. అలాగే ప్రతి $\phi \in \ZF$కు $\Th{T} \Proves \phi$ అని సూచించడానికి $\Th{T} \Proves \ZF$ అని రాస్తాం.)
 \end{thm}
 \begin{proof}
 	$\Th{T} \Proves \ZF$ అయ్యే పరిమిత సిద్ధాంతం $\Th{T}$ను
@@ -35,7 +35,7 @@ $\ZF$ \emph{లోపల} చేసేది కాదు. ఇది $\ZF$ \emph
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	$\psi(X)$లోని సంయోగంలో మొదటి సూత్రాన్ని బట్టి,
+	$\psi(X)$లోని మొదటి సంయోజ్యాన్ని బట్టి,
 	$\Th{T} \Proves \sigma$ అయిన ప్రతిసారీ
 	$\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$ వస్తుంది.
 	కాబట్టి \eqref{Mpsi} ప్రకారం:
@@ -43,7 +43,7 @@ $\ZF$ \emph{లోపల} చేసేది కాదు. ఇది $\ZF$ \emph
 		\Th{T} &\Proves \forall X(\psi(X) \lif (\exists N \psi(N))^X)\\
 	\intertext{దీన్ని, మరోసారి \eqref{Mpsi}ను వాడితే:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \psi(N))^M)
-	\intertext{ముఖ్యంగా:}
+	\intertext{ప్రత్యేకించి, అప్పుడు:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)((N\text{ సంక్రామక సమితి})^N \land (\theta^N)^M))
 	\intertext{కాబట్టి సంక్రామక సమితుల గురించిన ప్రాథమిక తర్కంతో:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ సంక్రామక సమితి} \land \theta^N))
@@ -64,7 +64,7 @@ $\ZF$ \emph{లోపల} చేసేది కాదు. ఇది $\ZF$ \emph
 	
 	\olref{zfnotfinitely}లోలాగే, $\Th{T} \Proves \sigma$ అయినప్పుడల్లా $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$ అనే పథకాన్ని స్థాపించవచ్చు. తరువాత \olref{zfnotfinitely}లోలాగే నిరూపణను ముగించవచ్చు.
 	
-	అయితే ఈ పథకాన్ని స్థాపించడానికి \olref{zfnotfinitely}కంటే కొంచెం ఎక్కువ పని కావాలి. ఎందుకంటే వేరుచేసే స్వీకృతాల పథకం నుంచి వచ్చే స్వీకృతాలు $\Th{T}$లో ఉన్నా $\theta$లోని సంయోగంలో భాగాలు కావు. కానీ వేరుచేసే స్వీకృతాల పథకం నుంచి వచ్చే ప్రతి స్వీకృతం $\sigma$కు $\Th{T} \Proves \forall X(X\text{ సంక్రామక సమితి} \lif \sigma^X)$ అని నిరూపించి ఈ అడ్డంకిని దాటవచ్చు. ఆ నిరూపణను పాఠకులకు వదిలేస్తాం.
+	అయితే ఈ పథకాన్ని స్థాపించడానికి \olref{zfnotfinitely}కంటే కొంచెం ఎక్కువ పని కావాలి. ఎందుకంటే వేరుచేసే స్వీకృతాల పథకం నుంచి వచ్చే స్వీకృతాలు $\Th{T}$లో ఉన్నా $\theta$కు సంయోజ్యాలు కావు. కానీ వేరుచేసే స్వీకృతాల పథకం నుంచి వచ్చే ప్రతి స్వీకృతం $\sigma$కు $\Th{T} \Proves \forall X(X\text{ సంక్రామక సమితి} \lif \sigma^X)$ అని నిరూపించి ఈ అడ్డంకిని దాటవచ్చు. ఆ నిరూపణను పాఠకులకు వదిలేస్తాం.
 \end{proof}
 \begin{prob}
 	వేరుచేసే స్వీకృతాల పథకం నుంచి వచ్చే ప్రతి స్వీకృతం $\sigma$కు $\Z \Proves \forall X(X\text{ సంక్రామక సమితి} \lif \sigma^X)$ అని చూపండి. (ఈ పథకాన్ని \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}లో వాడాం.)

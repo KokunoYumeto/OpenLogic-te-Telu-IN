@@ -94,7 +94,7 @@ $!A$కు ఒక వ్యుత్పత్తిని $\delta$ అందా�
   \end{prooftree}
   ఆగమన పరికల్పన ప్రకారం $\delta_1$లో !!{undischarged} పరికల్పనలైన
   $\Gamma$ నుంచి $!A \land !B$ అనుగమిస్తుంది.
-  \iftag{FOL}{!!a{structure}~$\Struct{M}$ను}{ఒక సత్యమూల్య కేటాయింపు~$\pAssign{v}$ను}
+  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}ను
   పరిశీలించండి.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ అయితే
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ అని చూపాలి.
@@ -185,7 +185,7 @@ $!A$కు ఒక వ్యుత్పత్తిని $\delta$ అందా�
   పరికల్పనల సమితి $\Gamma$ నుంచి అనుగమిస్తుంది. $\Sat{M}{\Gamma}$ అయ్యే ఒక
   నిర్మాణం $\Struct{M}$ను పరిశీలించండి. మనం
   $\Sat{M}{\lforall[x][!A(x)]}$ అని చూపాలి. $\lforall[x][!A(x)]$
-  ఒక !!{sentence} కనుక ప్రతి చర నిర్దేయం~$s$కు
+  ఒక !!{sentence} కనుక ప్రతి చర నిర్దేశం~$s$కు
   $\Sat{M}{!A(x)}[s]$ అని చూపాలి
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ అంతా వాక్యాలతోనే
   కూడి ఉంది కనుక ప్రతి $!B \in \Gamma$కు
@@ -202,7 +202,7 @@ $!A$కు ఒక వ్యుత్పత్తిని $\delta$ అందా�
   $\Sat{M'}{!A(x)}[s]$ నెరవేరడానికి అవసరమైన మరియు సరిపడే షరతు $\Sat{M'}{!A(a)}$ నెరవేరడం.
   కనుక $\Sat{M'}{!A(x)}[s]$. $!A(x)$లో $a$ కనిపించదు కనుక
   \olref[syn][ext]{prop:extensionality} ప్రకారం
-  $\Sat{M}{!A(x)}[s]$. $s$ ఏ చర నిర్దేయమైనా కావచ్చు కనుక
+  $\Sat{M}{!A(x)}[s]$. $s$ ఏ చర నిర్దేశమైనా కావచ్చు కనుక
   $\Sat{M}{\lforall[x][!A(x)]}$.
 
 \item చివరి నిగమనం \Intro{\lexists}: అభ్యాసం.
@@ -302,7 +302,7 @@ $\Gamma$ సంతృప్తిపరచదగినదైతే అది అ
 \end{cor}
 
 \begin{proof}
-ప్రతివర్తనాన్ని నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదనుకుందాం.
+ప్రతివిపర్యయాన్ని నిరూపిస్తాం. $\Gamma$ అవిరుద్ధమైనది కాదనుకుందాం.
 అప్పుడు $\Gamma \Proves \lfalse$; అంటే $\Gamma$లోని
 !!{undischarged} పరికల్పనల నుంచి $\lfalse$ యొక్క ఒక !!{derivation}
 ఉంటుంది. \olref{thm:soundness} ప్రకారం $\Gamma$ను సంతృప్తిపరచే ఏ
