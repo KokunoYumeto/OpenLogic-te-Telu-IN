@@ -320,11 +320,11 @@
   డౌన్‌లోడ్:\\[.5ex]
   \url{\OLPsourcelink}}
 \renewcommand*{\olacknowledgements}
-  {\mbox{ఓపెన్} లాజిక్ ప్రాజెక్ట్, కాల్గరీ విశ్వవిద్యాలయపు
-  \href{https://taylorinstitute.ucalgary.ca/}{టేలర్ బోధన, అభ్యసన సంస్థ}
-  మరియు ఆల్బర్టా ప్రభుత్వ పెట్టుబడితో సాధ్యమైన ఆల్బర్టా బహిరంగ విద్యా
-  వనరుల (ABOER) కార్యక్రమం అందించిన ఉదారమైన తోడ్పాటుకు కృతజ్ఞతలు
-  తెలియజేయాలనుకుంటోంది.}
+  {\mbox{ఓపెన్} లాజిక్ ప్రాజెక్ట్, కాల్గరీ విశ్వవిద్యాలయపు టేలర్ బోధన, అభ్యసన
+  సంస్థ మరియు ఆల్బర్టా ప్రభుత్వ పెట్టుబడితో సాధ్యమైన ఆల్బర్టా బహిరంగ విద్యా
+  వనరుల (ABOER) కార్యక్రమం అందించిన ఉదారమైన తోడ్పాటుకు, అలాగే కెనడా
+  ప్రకృతి శాస్త్రాలు మరియు ఇంజనీరింగ్ పరిశోధన మండలి (NSERC) తోడ్పాటుకు
+  కృతజ్ఞతలు తెలియజేయాలనుకుంటోంది.}
 \renewcommand*{\olillustrations}
   {ముఖచిత్రాలు \href{http://mattleadbeater.com}{మాథ్యూ లీడ్‌బీటర్}
   గీసినవి; అవి
@@ -332,41 +332,60 @@
   అట్రిబ్యూషన్-నాన్‌కమర్షియల్ 4.0 అంతర్జాతీయ అనుమతి} కింద
   ఉపయోగించబడ్డాయి.}
 
-% The words of the bibliography, see `open-logic-locale.sty` in the main
-% directory; those not given here are the same as in English.
+% The words of the bibliography, for biblatex (it has no file for this
+% language: British English is the base)
+\DeclareLanguageMapping{telugu}{british}
+\DefineBibliographyStrings{telugu}{%
+  bibliography = {గ్రంథసూచి},
+  and = {మరియు},
+  andothers = {తదితరులు},
+  andmore = {తదితరులు},
+  editor = {సంపా.},
+  editors = {సంపా.},
+  byeditor = {సంపా.},
+  edition = {కూర్పు},
+  volume = {సంపుటం},
+  jourvol = {సంపుటం},
+  number = {సం.},
+  chapter = {\chaptername},
+  page = {పు.},
+  pages = {పు.},
+  phdthesis = {పీహెచ్.డి. సిద్ధాంత వ్యాసం},
+  mathesis = {స్నాతకోత్తర పరిశోధన వ్యాసం},
+  techreport = {సాంకేతిక నివేదిక},
+  nodate = {తే.లే.},
+  correctedreprint = {సవరించిన పునర్ముద్రణ},
+  audiorecording = {ఆడియో రికార్డింగ్},
+  audiobooks = {పబ్లిక్ డొమైన్ ఆడియో పుస్తకాల సేకరణ},
+  interview = {ఇంటర్వ్యూ},
+  motionpicture = {చలనచిత్రం},
+  podcast = {పాడ్‌కాస్ట్ ఆడియో},
+  videointerview = {వీడియో ఇంటర్వ్యూ},
+  videolecture = {వీడియో ఉపన్యాసం},
+  englishtranslationin = {ఆంగ్ల అనువాదం:},
+  translationin = {అనువాదం:},
+  reprintedtranslatedin = {పునర్ముద్రణ, అనువాదం:},
+  correctedreprintof = {సవరించిన పునర్ముద్రణ:},}
 
-\setlocalecaption{telugu}{biband}{మరియు}
-\setlocalecaption{telugu}{bibcomma}{}
-\setlocalecaption{telugu}{bibetal}{తదితరులు}
-\setlocalecaption{telugu}{bibeditor}{సంపా.}
-\setlocalecaption{telugu}{bibeditors}{సంపా.}
-\setlocalecaption{telugu}{bibedby}{సంపా.}
-\setlocalecaption{telugu}{bibedition}{కూర్పు.}
-\setlocalecaption{telugu}{bibvolume}{సంపుటం}
-\setlocalecaption{telugu}{bibVolume}{సంపుటం}
-\setlocalecaption{telugu}{bibnumber}{సం.}
-\setlocalecaption{telugu}{bibNumber}{సం.}
-\setlocalecaption{telugu}{bibchapter}{\chaptername}
-\setlocalecaption{telugu}{bibpages}{పు.}
-\setlocalecaption{telugu}{bibof}{\unskip:}
-\setlocalecaption{telugu}{bibin}{\unskip:}
-\setlocalecaption{telugu}{bibIn}{\ignorespaces}
-\setlocalecaption{telugu}{bibtechrep}{సాంకేతిక నివేదిక}
-\setlocalecaption{telugu}{bibmthesis}{స్నాతకోత్తర పరిశోధన వ్యాసం}
-\setlocalecaption{telugu}{bibphdthesis}{పీహెచ్.డి. సిద్ధాంత వ్యాసం}
-\setlocalecaption{telugu}{bibdissertation}{సిద్ధాంత వ్యాసం}
-\setlocalecaption{telugu}{bibnodate}{తే.లే.}
-\setlocalecaption{telugu}{bibcorrectedreprint}{సవరించిన పునర్ముద్రణ}
-\setlocalecaption{telugu}{bibaudiorecording}{ఆడియో రికార్డింగ్}
-\setlocalecaption{telugu}{bibaudiobooks}{పబ్లిక్ డొమైన్ ఆడియో పుస్తకాల సేకరణ}
-\setlocalecaption{telugu}{bibinterview}{ఇంటర్వ్యూ}
-\setlocalecaption{telugu}{bibmotionpicture}{చలనచిత్రం}
-\setlocalecaption{telugu}{bibpodcast}{పాడ్‌కాస్ట్ ఆడియో}
-\setlocalecaption{telugu}{bibvideointerview}{వీడియో ఇంటర్వ్యూ}
-\setlocalecaption{telugu}{bibvideolecture}{వీడియో ఉపన్యాసం}
+\DefineBibliographyExtras{telugu}{%
+  \let\finalandcomma=\empty
+  \protected\def\mkbibordinal#1{#1వ}%
+}
+% accents as commands, so that they stand right in the fonts of this edition
+\ExecuteBibliographyOptions{texencoding=ascii}
+% no word for "In:"
+\renewbibmacro*{in:}{}
 
-\def\bibtranslationin#1{ఆంగ్ల అనువాదం: #1}
-\def\bibtranslatedin#1{అనువాదం: #1}
-\def\bibreprintedin#1{పునర్ముద్రణ, అనువాదం: #1}
-\def\bibcorrectedreprintof#1{#1కు సవరించిన పునర్ముద్రణ}
-\def\bibordinal#1{#1వ}
+% The imprint of the textbooks is longer here than in English, because it names
+% the models that made the translation. All of it is set in the size of the
+% licence at its foot, so that it stays on one page.
+
+\makeatletter
+\newcommand{\olp@imprint}[1]{{\fontsize{8.5pt}{11pt}\selectfont#1\par}}
+\AtBeginDocument{%
+  \@for\olp@part:=olacknowledgements,olillustrations,olcolophon,olbookrevision\do{%
+    \expandafter\let\csname olp@full@\olp@part\expandafter\endcsname
+      \csname\olp@part\endcsname
+    \expandafter\edef\csname\olp@part\endcsname{\noexpand\olp@imprint{%
+      \expandafter\noexpand\csname olp@full@\olp@part\endcsname}}}}
+\makeatother
