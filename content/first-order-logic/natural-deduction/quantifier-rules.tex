@@ -54,8 +54,8 @@ $\lexists[x][!A(x)]$లో గానీ, నిష్కర్ష~$!C$లో గ
 పరికల్పనలో గానీ ($!A(a)$ పరికల్పనలు తప్ప) కనిపించని ఒక !!{constant}.
 \Elim{\lexists} నిగమనానికి సంబంధించిన \emph{ఐగెన్ చరం} అని $a$ను అంటాం.
 
-ఒక ఐగెన్ చరం పూర్వాధారాల్లో గానీ, \Intro{\lforall} లేదా \Elim{\lexists} నిగమనపు పూర్వాధారాలకు దారితీసే
-వ్యుత్పత్తుల్లో ఉపసంహరించని ఏ పరికల్పనలో గానీ కనిపించకూడదనే షరతును \emph{ఐగెన్ చర షరతు} అంటాం.
+\Intro{\lforall}, \Elim{\lexists} నిగమనాల్లో $a$పై ఉన్న ఈ పరిమితులను
+\emph{ఐగెన్ చర షరతు} అంటాం.
 
 \begin{explain}
 !!{variable}~$x$ స్వేచ్ఛగా ఉన్న ఒక సూత్రాన్ని $!A$ సూచిస్తే దాన్ని $!A(x)$గా
@@ -93,7 +93,7 @@ $\lforall[x][\Atom{\Obj P}{a,x}]$ను $\Intro\lforall$ ఉపయోగిం�
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 అయితే $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.

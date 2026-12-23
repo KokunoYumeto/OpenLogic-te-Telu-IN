@@ -94,7 +94,7 @@ $!A$కు ఒక వ్యుత్పత్తిని $\delta$ అందా�
   \end{prooftree}
   ఆగమన పరికల్పన ప్రకారం $\delta_1$లో !!{undischarged} పరికల్పనలైన
   $\Gamma$ నుంచి $!A \land !B$ అనుగమిస్తుంది.
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}ను
+  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}ను
   పరిశీలించండి.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ అయితే
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ అని చూపాలి.
@@ -189,7 +189,7 @@ $!A$కు ఒక వ్యుత్పత్తిని $\delta$ అందా�
   $\Sat{M}{!A(x)}[s]$ అని చూపాలి
   (\olref[syn][ass]{prop:sat-quant}). $\Gamma$ అంతా వాక్యాలతోనే
   కూడి ఉంది కనుక ప్రతి $!B \in \Gamma$కు
-  $\Sat{M}{!B}[s]$ (\olref[syn][sat]{defn:satisfaction}).
+  $\Sat{M}{!B}[s]$ (\olref[syn][ass]{defn:sat}, \olref[syn][ass]{defn:satisfaction}).
   $\Assign{a}{M'} = s(x)$ కావడం తప్ప $\Struct{M}$లాగే ఉండే
   $\Struct{M'}$ను తీసుకోండి. $a$ అనేది $\Gamma$లో కనిపించదు కనుక
   \olref[syn][ext]{cor:extensionality-sent} ప్రకారం
@@ -212,7 +212,7 @@ $!A$కు ఒక వ్యుత్పత్తిని $\delta$ అందా�
 \end{enumerate}
 
 ఇప్పుడు అనేక పూర్వాధారాలు గల సాధ్యమైన నిగమనాలను పరిశీలిద్దాం:
-\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif},
+\Elim{\lor}, \Intro{\land}, \Elim{\lnot}, \iftag{FOL}{\Elim{\lif},
   \Elim{\lexists}}{\Elim{\lif}}.
 \begin{enumerate}
 

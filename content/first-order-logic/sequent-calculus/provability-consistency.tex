@@ -51,24 +51,24 @@ $\Gamma \Proves !A$.
 \end{prop}
 
 \begin{proof}
-మొదట $\Gamma \Proves !A$ అనుకుందాం. అంటే $\Gamma \Sequent !A$కు ఒక
-!!{derivation}~$\pi_0$ ఉంది. ఒక $\LeftR{\lnot}$ నియమాన్ని
-చేర్చితే~$\lnot !A, \Gamma \Sequent \quad$కు ఒక
+మొదట $\Gamma \Proves !A$ అనుకుందాం. అంటే ఏదో పరిమిత ఉపసమితి $\Gamma_0 \subseteq \Gamma$కు
+$\Gamma_0 \Sequent !A$ యొక్క ఒక !!{derivation}~$\pi_0$ ఉంది. ఒక $\LeftR{\lnot}$ నియమాన్ని
+చేర్చితే~$\lnot !A, \Gamma_0 \Sequent \quad$కు ఒక
 !!{derivation} వస్తుంది. అంటే $\Gamma \cup \{\lnot !A\}$
 వైరుధ్యభరితం.
 
-$\Gamma \cup \{\lnot !A\}$ వైరుధ్యభరితమైతే, $\lnot !A, \Gamma
-\Sequent \quad$కు ఒక !!{derivation}~$\pi_1$ ఉంటుంది.
-కిందిది $\Gamma \Sequent !A$కు ఒక !!{derivation}:
+$\Gamma \cup \{\lnot !A\}$ వైరుధ్యభరితమైతే, ఏదో పరిమిత ఉపసమితి $\Gamma_0 \subseteq \Gamma$కు $\lnot !A, \Gamma_0
+\Sequent \quad$ యొక్క ఒక !!{derivation}~$\pi_1$ ఉంటుంది.
+కిందిది $\Gamma_0 \Sequent !A$కు ఒక !!{derivation}:
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 
