@@ -21,9 +21,9 @@
 \begin{prop}
 సూత్రం $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 చర నిర్దేశం~$s$ ఇచ్చినప్పుడు, $s(X)$ అనంతమైనప్పుడు, అప్పుడు మాత్రమే
 ఈ సూత్రం సంతృప్తమవుతుంది.
@@ -32,9 +32,10 @@
 \begin{prop}
 సూత్రం $\fn{Count}(X) \ident $
 \begin{multline*}
+\lforall[x][\lnot X(x)] \lor {} \\
 \lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 చర నిర్దేశం~$s$ ఇచ్చినప్పుడు, $s(X)$
 లెక్కించదగినదైనప్పుడు, అప్పుడు మాత్రమే ఈ సూత్రం
@@ -51,12 +52,12 @@
 లెక్కించదగినది (అంటే, పరిమాణం~$\aleph_0$ గలది) కాకుండా ఒక సమితికి
 ఉండగల అతి చిన్న పరిమాణం అది. “$X$ పరిమాణం $\aleph_0$” అన్నది
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$గా నిర్వచించవచ్చు.
-$X$ పరిమాణం $\aleph_1$ కావడానికి, దాని ఉపసమితులన్నీ పరిమితమైనవి లేదా పరిమాణం~$\aleph_0$ గలవి అయి ఉండి,
-అది స్వయంగా పరిమాణం~$\aleph_0$ కాకపోవడం అవసరం, సరిపోతుంది. కాబట్టి దీన్ని కింది సూత్రంతో
+$X$ పరిమాణం $\aleph_1$ కావడానికి, అది అనంతమైనదై, పరిమాణం~$\aleph_0$ కాకుండా ఉండి, దానితో సమసంఖ్యాకం కాని దాని ప్రతి ఉపసమితి
+పరిమితమైనది లేదా పరిమాణం~$\aleph_0$ గలది కావడం అవసరం, సరిపోతుంది. కాబట్టి దీన్ని కింది సూత్రంతో
 వ్యక్తం చేయవచ్చు:
-$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$.
+$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$.
 పరిమాణం $\aleph_2$ కావడాన్నీ, ఆ తరువాతి పరిమాణాలనూ ఇదే విధంగా నిర్వచిస్తాం.
 
 ఇక్కడ ప్రత్యేకంగా గమనించాల్సింది అవిచ్ఛిన్న సమితి పరిమాణం.
