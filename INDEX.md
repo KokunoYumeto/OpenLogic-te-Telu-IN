@@ -30,7 +30,7 @@ Open Logic Text [అనేక భాషలలో](https://builds.openlogicprojec
 
 ### [*అసంపూర్ణత, గణనీయత (Incompleteness and Computability)*](textbooks/incompleteness-computability/)
 
-[![](textbooks/incompleteness-computability/ic.png)](textbooks/incompleteness-computability/)*అసంపూర్ణత, గణనీయత* అనేది రిచర్డ్ జాక్ రచించిన, గ్యోడెల్ అసంపూర్ణతా సిద్ధాంతాలపైనా గణనీయతా
+[![](textbooks/incompleteness-computability/ic.png)](textbooks/incompleteness-computability/)*అసంపూర్ణత, గణనీయత* అనేది రిచర్డ్ జాక్ రచించిన, గోడెల్ అసంపూర్ణతా సిద్ధాంతాలపైనా గణనీయతా
 సిద్ధాంతంపైనా పాఠ్యపుస్తకమైన [*Incompleteness and Computability*](https://ic.openlogicproject.org/)కు
 తెలుగు అనువాదం. Open Logic Project ఆధారంగా, కాల్గరీ విశ్వవిద్యాలయపు Logic III కోర్సు కోసం ఇది
 రూపొందింది. పునరావృత్త ప్రమేయాల సిద్ధాంతం, వాక్యనిర్మాణపు అంకగణితీకరణ, మొదటి, రెండవ
@@ -67,7 +67,7 @@ Open Logic Text [అనేక భాషలలో](https://builds.openlogicprojec
 ### [*మధ్యస్థాయి తర్కం (Intermediate Logic)*](textbooks/intermediate-logic/)
 
 [![](textbooks/intermediate-logic/il.png)](textbooks/intermediate-logic/)*మధ్యస్థాయి తర్కం* అనేది మైకేల్ హాలెట్, రిచర్డ్ జాక్ రచించిన, ప్రాథమిక సమితి సిద్ధాంతం, మొదటిస్థాయి
-విధేయ తర్కం, గ్యోడెల్ అసంపూర్ణతా సిద్ధాంతాలపై పాఠ్యపుస్తకమైన
+విధేయ తర్కం, గోడెల్ అసంపూర్ణతా సిద్ధాంతాలపై పాఠ్యపుస్తకమైన
 [*Intermediate Logic*](https://builds.openlogicproject.org/textbooks/intermediate-logic/)కు తెలుగు
 అనువాదం. Open Logic Project ఆధారంగా, మెక్‌గిల్ విశ్వవిద్యాలయపు Intermediate Logic కోర్సు కోసం
 ఇది రూపొందింది.

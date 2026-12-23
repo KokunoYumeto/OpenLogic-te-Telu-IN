@@ -47,10 +47,8 @@ $s$ అనేది~$\Lang L$లోని ఒక సంకేతమైతే, �
 \item $s$ అనేది $i$-వ చరం~$\Obj v_i$ అయితే, $\scode s = \tuple{1, i}$.
 \item $s$ అనేది $i$-వ !!{constant}~$\Obj c_i$ అయితే,
   $\scode s = \tuple{2, i}$.
-\item $s$ అనేది $i$-వ $n$-స్థానిక !!{function}
-  ~$\Obj f_i^n$ అయితే, $\scode s = \tuple{3, n, i}$.
-\item $s$ అనేది $i$-వ $n$-స్థానిక !!{predicate}
-  ~$\Obj P_i^n$ అయితే, $\scode s = \tuple{4, n, i}$.
+\item $s$ అనేది $i$-వ $n$-స్థానిక !!{function}~$\Obj f_i^n$ అయితే, $\scode s = \tuple{3, n, i}$.
+\item $s$ అనేది $i$-వ $n$-స్థానిక !!{predicate}~$\Obj P_i^n$ అయితే, $\scode s = \tuple{4, n, i}$.
 \end{enumerate}
 \end{defn}
 
@@ -67,15 +65,15 @@ $s$ అనేది~$\Lang L$లోని ఒక సంకేతమైతే, �
 \end{prop}
 
 \begin{defn}
-$s_0, \dots, s_{n-1}$ సంకేతాల క్రమమైతే, దాని \emph{గ్యోడెల్ సంఖ్య}
+$s_0, \dots, s_{n-1}$ సంకేతాల క్రమమైతే, దాని \emph{గోడెల్ సంఖ్య}
 $\tuple{\scode{s_0}, \dots, \scode{s_{n-1}}}$.
 \end{defn}
 
 \begin{explain}
-\emph{సంకేతసంఖ్యలు}, \emph{గ్యోడెల్ సంఖ్యలు} వేర్వేరు విషయాలని గమనించండి.
+\emph{సంకేతసంఖ్యలు}, \emph{గోడెల్ సంఖ్యలు} వేర్వేరు విషయాలని గమనించండి.
 ఉదాహరణకు, చరం~$\Obj v_5$కు $\scode{\Obj v_5} = \tuple{1, 5} =
 2^2\cdot 3^6$ అనే సంకేతసంఖ్య ఉంది. కానీ చరం~$\Obj v_5$ను పదంగా పరిగణిస్తే, అది కూడా (పొడవు~$1$ గల) సంకేతాల క్రమమే. \emph{పదం}~$\Obj v_5$ యొక్క
-\emph{గ్యోడెల్ సంఖ్య}~$\Gn{\Obj v_5}$ అనేది $\tuple{\scode{\Obj v_5}} =
+\emph{గోడెల్ సంఖ్య}~$\Gn{\Obj v_5}$ అనేది $\tuple{\scode{\Obj v_5}} =
 2^{\scode{\Obj v_5} + 1} = 2^{2^2\cdot 3^6 + 1}$.
 \end{explain}
 
@@ -88,7 +86,7 @@ $k_0$, \dots, $k_{n-1}$ సంఖ్యల క్రమమైతే, ప్ర�
 \]
 ఇక్కడ $p_i$ అనేది $i$-వ ప్రధాన సంఖ్య ($p_0 = 2$తో మొదలవుతుంది). కాబట్టి,
 ఉదాహరణకు, సూత్రం $\eq[\Obj v_0][\Obj 0]$, లేదా మరింత స్పష్టంగా
-${\eq}(\Obj v_0,\Obj c_0)$ అనే సూత్రానికి కింది గ్యోడెల్ సంఖ్య ఉంటుంది.
+${\eq}(\Obj v_0,\Obj c_0)$ అనే సూత్రానికి కింది గోడెల్ సంఖ్య ఉంటుంది.
 \[
 \tuple{\scode{\eq},\scode{(},\scode{\Obj v_0},\scode{,}, \scode{\Obj
     c_0},\scode{)}}.
