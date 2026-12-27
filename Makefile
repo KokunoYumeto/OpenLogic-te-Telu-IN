@@ -38,8 +38,10 @@ clean-all:
 
 index.html: FORCE_MAKE
 	cp INDEX.md index-te.md
-	echo "<h2>భాగాలు, అధ్యాయాలు, విభాగాలు</h2>" >> index-te.md
-	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-te.pdf>/g' >> index-te.md
+# The list of every part, chapter and section is left out: its links need a PDF of every section (make everything).
+# To print it again, take the # off the next two lines.
+#	echo "<h2>భాగాలు, అధ్యాయాలు, విభాగాలు</h2>" >> index-te.md
+#	../../misc/htmltoc content content | sed -e "1d" -e 's/\.pdf>/-te.pdf>/g' >> index-te.md
 	echo "<p>Git సవరణ <code>" >> index-te.md
 	grep shash .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/\1/' >>index-te.md
 	grep authsdate .git/gitHeadInfo.gin |sed 's/[^{]*{\([^}]*\)},/(\1)/' >> index-te.md
