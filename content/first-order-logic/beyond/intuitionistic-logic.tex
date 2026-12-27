@@ -134,6 +134,8 @@ $!A$ను సంతృప్తిపరుస్తుందనే నిర�
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -213,6 +215,8 @@ $\mModel M = \tuple{W, R, V}$లో ఒక సమితి~$W$, ఒక కని
 \item $\mSat{M}{(!A \lif !B)}[w]$ అవుతుంది అప్పుడే, అప్పుడు మాత్రమే
   $w' \geq w$, $\mSat{M}{!A}[w']$ అయిన ప్రతిసారీ $\mSat{M}{!B}[w']$ అవుతుంది.
 \end{enumerate}
+($\lnot !A$, $\ltrue$, $!A \liff !B$లను వరుసగా $!A \lif \lfalse$,
+$\lfalse \lif \lfalse$, $(!A \lif !B) \land (!B \lif !A)$గా చదవండి.)
 ఒక ప్రతినిదర్శనాన్ని ఇచ్చే క్రిప్కె నిర్మాణాన్ని రూపొందించి,
 $\lnot (p \land q) \lif (\lnot p \lor \lnot q)$ అంతఃప్రజ్ఞావాద
 తర్కంలో చెల్లుబాటు కాదని చూపడానికి ప్రయత్నించడం మంచి అభ్యాసం.

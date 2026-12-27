@@ -130,12 +130,16 @@ $!A$ సామాన్య జ్ఞానమవుతుందా?
 ప్రకటించడం సాధ్యం. ఉదాహరణకు,
 \olref{fig:announcement-example}లో~$w_1$ వద్ద
 $p \land \lnot \Knows_b p$ను ప్రకటిస్తే
-ఏమవుతుందో చూడండి. నిజానికి $\mModel M \mid p$,
-$\mModel M \mid (p \land \lnot \Knows_b p)$
-ఒకే నమూనా. అయితే ఇంతకుముందే గమనించినట్లు
-$\mSat{M \mid p}{\Knows_b
-p}[w'_1]$. అందువల్ల $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1]$;
+ఏమవుతుందో చూడండి. $\mSat{M}{\Knows_b p}[w_3]$ కనుక,
+$\mModel M \mid (p \land \lnot \Knows_b p)$ అనేది~$w'_3$ లేని
+$\mModel M \mid p$ నమూనాయే. ఈ రెండు నమూనాల్లోనూ~$w'_1$ నుంచి
+$b$-ప్రాప్యమైన లోకం $w'_1$ ఒక్కటే; కాబట్టి
+$\mSat{M \mid p}{\Knows_b p}[w'_1]$ అయినట్లే
+$\mSat{M \mid (p \land \lnot \Knows_b p)}{\Knows_b p}[w'_1]$ కూడా.
+అందువల్ల
+\[
+\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot (p \land \lnot \Knows_b p)}[w'_1],
+\]
 అంటే, ప్రకటించిన తరువాత అసత్యమయ్యే
 !!a{formula} ఇది.
 

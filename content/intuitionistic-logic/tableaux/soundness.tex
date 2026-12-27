@@ -35,7 +35,7 @@
   ఏ టాబ్లోలోనైనా
   కనీసం ఒక వివృత శాఖ ఉండాలి.
 
-  మోడల్ సందర్భంలో ఈ పద్ధతిని
+  అంతఃప్రజ్ఞావాద సందర్భంలో ఈ పద్ధతిని
   వర్తింపజేయాలంటే ``సంతృప్తిపరచదగినది''
   అనే నిర్వచనాన్ని సంబంధ నమూనాలకూ
   పూర్వసూచికలకూ విస్తరించాలి.
@@ -47,8 +47,8 @@
   $P \subseteq (\PosInt)^*
   \setminus \{\emptyseq\}$ అని,
   $\mModel{M}$ ఒక నమూనా అని అనుకుందాం.
-  $\sigma$, $\sigma.n$ రెండూ~$P$లో
-  ఉన్నప్పుడల్లా $Rf(\sigma)f(\sigma.n)$
+  $\sigma$, $\sigma'$ రెండూ~$P$లో
+  ఉండి, $\sigma'$ అనేది~$\sigma$ను విస్తరించినప్పుడల్లా $Rf(\sigma)f(\sigma')$
   అయితే, ప్రమేయం~$f\colon P \to W$ను
   $\mModel{M}$లో~$P$కు \emph{అర్థనిర్దేశం} అంటాం.
 
@@ -64,11 +64,9 @@
   \end{enumerate}
 \end{defn}
 
-$R$ స్వావర్తనమైనదీ సంక్రామకమైనదీ. $\sigma.{*}$
-అనేది $\sigma$, $\sigma.n_1$,
-$\sigma.n_1.n_2$, \dots{} ను సూచిస్తుంది.
-అందువల్ల $Rf(\sigma)f(\sigma.{*})$ కూడా
-నెరవేరుతుందని గమనించండి.
+అందువల్ల $\sigma$, $\sigma.{*}$ రెండూ~$P$లో ఉన్నప్పుడల్లా
+$Rf(\sigma)f(\sigma.{*})$ నెరవేరుతుంది; ఖాళీ విస్తరణ సందర్భంలో
+ఇది~$R$ స్వావర్తనత్వం నుంచి కూడా వస్తుంది.
 
 \begin{defn}
   $\Gamma$ పూర్వసూచిక గల
@@ -99,16 +97,18 @@ $\sigma.n_1.n_2$, \dots{} ను సూచిస్తుంది.
 
 \begin{proof}
   ఎల్లప్పుడూ $\mSat/{M}{\lfalse}[f(\sigma)]$
-  కాబట్టి $\sFmla{\True}{\lfalse}$
+  కాబట్టి $\sFmla{\True}{\lfalse}[\sigma]$
   ఉన్న $\Gamma$ను సంతృప్తిపరచలేం.
 
-  $\mModel{M}$ అనే నమూనాలో $P(\Gamma)$కు
-  అర్థనిర్దేశం~$f$ ఇచ్చినప్పుడు
+  అలాగే $\mSat{M}{!A}[f(\sigma)]$,
+  $\mSat/{M}{!A}[f(\sigma.{*})]$ రెండూ నెరవేరేలా
+  ఒక నమూనా~$\mModel{M}$, దానిలో $P(\Gamma)$కు ఒక
+  అర్థనిర్దేశం~$f$ ఉండజాలవు.
   $\mSat{M}{!A}[f(\sigma)]$ అయితే,
   \olref[sem][rel]{prop:true-monotonic}
-  ప్రకారం, $Rf(\sigma)(\sigma.{*})$
+  ప్రకారం, $Rf(\sigma)f(\sigma.{*})$
   కావడంతో
-  $\mSat{M}{!A}[f(\sigma)]$.
+  $\mSat{M}{!A}[f(\sigma.{*})]$.
   కాబట్టి $\mSat{M}{!A}[f(\sigma)]$,
   $\mSat/{M}{!A}[f(\sigma.{*})]$
   రెండూ కలిసి ఉండలేవు.
@@ -210,7 +210,7 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$
   $\sFmla{\True}{!B}[\sigma]$,
   $\sFmla{\True}{!C}[\sigma]$
   రెండింటినీ సంతృప్తిపరుస్తుంది.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$కు
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$కు
   $\TRule{\False}{\lor}$ వర్తింపజేసి
   శాఖను విస్తరించండి:
   అభ్యాసం.
@@ -229,7 +229,8 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$
   $\mModel{M}$, $P(\Gamma)$కు
   అర్థనిర్దేశం~$f$ ఉన్నాయి; ముఖ్యంగా
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$.
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$
   సంతృప్తిపరచదగినదని చూపాలి.
   ఇందుకోసం $P(\Gamma)
   \cup \{\sigma.n\}$కు అర్థనిర్దేశాన్ని
@@ -244,7 +245,14 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$
   = w$ అని నిర్దేశిద్దాం.
   $f'(\sigma) = f(\sigma)$,
   $Rf(\sigma)w$ కాబట్టి
-  $Rf'(\sigma)f'(\sigma.n)$;
+  $Rf'(\sigma)f'(\sigma.n)$.
+  $\sigma$ ఏదైనా $\sigma' \in P(\Gamma)$ను విస్తరిస్తే,
+  $Rf(\sigma')f(\sigma)$; $R$ సంక్రామకమైనది కనుక
+  $Rf'(\sigma')f'(\sigma.n)$ కూడా.
+  $P(\Gamma)$లోని ఏ పూర్వసూచికా~$\sigma.n$ను విస్తరించదు:
+  పరికల్పనలన్నిటికీ ఒకే పూర్వసూచిక ఉంది కనుక, $\sigma.n.k$ అనే
+  పూర్వసూచికను అప్పటికే $\sigma.n$ కనిపించే శాఖపై మాత్రమే
+  ప్రవేశపెట్టగలం; కానీ $\sigma.n$ కొత్తది.
   అందువల్ల $f'$,
   $P(\Gamma) \cup \{\sigma.n\}$కు
   అర్థనిర్దేశం. స్పష్టంగా
@@ -254,10 +262,9 @@ $\sFmla{S}{!A}[\sigma] \in \Gamma$
   P(\Gamma)$లకు $f(\sigma') = f'(\sigma')$
   కాబట్టి $\mSat{M}{\Gamma}[f']$.
   అందువల్ల $\mModel{M}, f'$
-  అనేవి $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
-  ను సంతృప్తిపరుస్తాయి.
+  అనేవి $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$ను సంతృప్తిపరుస్తాయి.
 \end{enumerate}
-ఇప్పుడు రెండు పూర్వాధారాలు గల నిగమనాలను
+ఇప్పుడు ఒక శాఖను రెండుగా చీల్చే నిగమనాలను
 పరిశీలిద్దాం.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$కు
@@ -321,7 +328,7 @@ $\Gamma \Entails !A$.
   !!{tableau}
   ఉంది కాబట్టి దాన్ని సంతృప్తిపరచలేం.
   ఇది విరోధం. కాబట్టి
-  మొత్తానికి $\Gamma \Proves !A$ కావాలి.
+  మొత్తానికి $\Gamma \Entails !A$ కావాలి.
 \end{proof}
 
 \begin{cor}

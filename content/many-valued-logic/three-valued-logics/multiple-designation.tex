@@ -22,8 +22,8 @@
 \emph{వైరుధ్యాభాస తర్కం}~$\LogLP$ను కింది
 మాత్రికతో నిర్వచిస్తాం:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ సంయోజకాలతో కూడిన
-  ప్రామాణిక ప్రతిజ్ఞావాక్య భాష $\Lang L_0$.
+  \item $\lnot$, $\land$, $\lor$, $\lif$ సంయోజకాలు మాత్రమే గల,
+  $\Lang L_0$ యొక్క ఉపభాష.
   \item సత్యమూల్యాల సమితి $V = \{\True, \Undef, \False\}$.
   \item $\True$, $\Undef$లు నిర్దేశిత విలువలు;
   అంటే $V^+ = \{\True, \Undef\}$.
@@ -36,9 +36,9 @@
 హాల్డెన్ ప్రతిపాదించిన \emph{అర్థరహిత తర్కం}~$\LogHal$ను
 కింది మాత్రికతో నిర్వచిస్తాం:
 \begin{enumerate}
-  \item $\lnot$, $\land$, $\lor$, $\lif$ సంయోజకాలతో పాటు
-  $1$-స్థానిక సంయోజకం~$+$ గల ప్రామాణిక
-  ప్రతిజ్ఞావాక్య భాష $\Lang L_0$.
+  \item $\lnot$, $\land$, $\lor$, $\lif$ సంయోజకాలు మాత్రమే గల,
+  $\Lang L_0$ యొక్క ఉపభాషకు $1$-స్థానిక సంయోజకం~$+$ను
+  చేర్చగా వచ్చే భాష.
   \item సత్యమూల్యాల సమితి $V = \{\True, \Undef, \False\}$.
   \item $\True$, $\Undef$లు నిర్దేశిత విలువలు;
   అంటే $V^+ = \{\True, \Undef\}$.
@@ -106,7 +106,10 @@ $\LogLP$లో నిర్దేశితం కాని ఏకైక సత�
   \begin{enumerate}
     \item ఆగమన ఆధారం: $!A \ident p$.
     \olref[syn][val]{defn:pValue} ప్రకారం
-    $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$,
+    $\pValue v(!A)[\LogKs] = \pAssign v(p)$,
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$; పైగా
+    $\pAssign v(p) \in \{\True, \False\}$ అయితే
+    $\pAssign {v'}(p) = \pAssign v(p)$.
     ఇది (a), (b) రెండింటినీ అనుగమింపజేస్తుంది.
 
     ఆగమన దశలో కింది సందర్భాలను పరిశీలిద్దాం.
@@ -131,8 +134,7 @@ $\LogLP$లో నిర్దేశితం కాని ఏకైక సత�
       \item $\pValue v(!B \land !C)[\LogKs] = \False$
       అనుకుందాం. $\tf{\land}[\LogKs]$ నిర్వచనం
       ప్రకారం $\pValue v(!B)[\LogKs]  =
-      \False$ లేదా $\pValue v(!B)[\LogKs]  =
-      \False$. ఆగమన పరికల్పనలోని (a) ప్రకారం
+      \False$ లేదా $\pValue v(!C)[\LogKs]  = \False$. ఆగమన పరికల్పనలోని (a) ప్రకారం
       $\pValue {v'}(!B)[\LogCL]  = \False$
       లేదా $\pValue {v'}(!C)[\LogCL]  = \False$;
       కాబట్టి $\pValue {v'}(!B \land
@@ -140,8 +142,7 @@ $\LogLP$లో నిర్దేశితం కాని ఏకైక సత�
       \item $\pValue v(!B \land !C)[\LogKs] = \True$
       అనుకుందాం. $\tf{\land}[\LogKs]$ నిర్వచనం
       ప్రకారం $\pValue v(!B)[\LogKs]  =
-      \True$ మరియు $\pValue v(!B)[\LogKs]  =
-      \True$. ఆగమన పరికల్పనలోని (b) ప్రకారం
+      \True$ మరియు $\pValue v(!C)[\LogKs]  = \True$. ఆగమన పరికల్పనలోని (b) ప్రకారం
       $\pValue {v'}(!B)[\LogCL]  = \True$
       మరియు $\pValue {v'}(!C)[\LogCL]  = \True$;
       కాబట్టి $\pValue {v'}(!B \land
@@ -196,7 +197,7 @@ $\lnot !A, !A \Entails !B$ అన్ని సందర్భాల్లోన�
   \end{enumerate}
 \end{prob}
 
-$\LogLuk[3]$లో $\Undef$ను నిర్దేశిత విలువగా చేస్తే ఏమవుతుంది?
+$\Undef$ నిర్దేశిత విలువగా ఉన్న ఆసక్తికరమైన తర్కాలు ఇంకా ఉన్నాయి; ఉదాహరణకు,~$\LogRM[3]$.
 
 \begin{defn}
   \emph{మూడు-విలువల ఆర్-మింగిల్ తర్కం}~$\LogRM[3]$ను కింది మాత్రికతో
@@ -208,7 +209,18 @@ $\LogLuk[3]$లో $\Undef$ను నిర్దేశిత విలువగ
     \item సత్యమూల్యాల సమితి $V = \{\True, \Undef, \False\}$.
     \item $\True$, $\Undef$లు నిర్దేశిత విలువలు;
     అంటే $V^+ = \{\True, \Undef\}$.
-    \item సత్యమూల్య ప్రమేయాలు \L ukasiewicz తర్కం~$\LogLuk[3]$లో ఉన్నట్లే ఉంటాయి.
+    \item $\lif$ యొక్క సత్యమూల్య ప్రమేయాన్ని కింది పట్టిక ఇస్తుంది:
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    మిగతా సత్యమూల్య ప్రమేయాలు \L ukasiewicz తర్కం~$\LogLuk[3]$లో ఉన్నట్లే
+    ఉంటాయి (ఇక్కడ $\tf{\lfalse} = \False$).
   \end{enumerate}
   %
 %

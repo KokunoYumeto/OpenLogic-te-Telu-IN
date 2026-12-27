@@ -47,7 +47,7 @@ $!T(M, w) \Entails !E(M, w)$ అని వస్తుంది; అంటే $!
 !!a{structure}~$\Struct{M}$ను వర్ణిస్తాం: దాని వ్యక్తి క్షేత్రం $\Nat$;
 $\Obj Q_q$, $\Obj S_\sigma$లన్నిటికీ అర్థనిర్దేశాలను ఇన్‌పుట్~$w$పై $M$
 నడకలోని స్థితివిన్యాసాలను బట్టి ఇస్తాం. ఉదాహరణకు,
-$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ అయితే, అప్పుడే మాత్రమే $T$ను ఇన్‌పుట్~$w$పై
+$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ అయితే, అప్పుడే మాత్రమే $M$ను ఇన్‌పుట్~$w$పై
 $n$ దశలు నడిపిన తరువాత అది స్థితి~$q$లో ఉండి గడి~$m$ను చదువుతుంది.
 ఇప్పుడు పరికల్పన ప్రకారం $!T(M, w) \Entails !E(M, w)$; నిర్మాణం వల్ల
 $\Sat{M}{!T(M,w)}$; కాబట్టి $\Sat{M}{!E(M,w)}$. కానీ
@@ -65,7 +65,7 @@ $!C(M, w, n)$ను కింది వాక్యంగా ఉంచుదా�
 \]
 ఇక్కడ $n$ సమయంలో $M$ స్థితి $q$. సమయం~$n$లో $M$ గడి~$m$ను చదువుతోంది.
 $0 \le i \le k$ అయిన ప్రతి గడి~$i$లో సమయం~$n$లో సంకేతం~$\sigma_i$ ఉంటుంది.
-సమయం~$0$ వద్ద టేపుపై ఉన్న అత్యంత కుడి ఖాళీ-కాని గడి, లేదా $n$ దశల తరువాత
+పూర్తి ఇన్‌పుట్ పదం~$w$ పొడవు, సమయం~$n$ వరకు (ప్రారంభ స్థానం~$1$తో సహా)
 టేపు శీర్షం సందర్శించిన అత్యంత కుడి గడి---ఈ రెండింటిలో ఏది పెద్దదైతే అదే $k$.
 \end{defn}
 
@@ -90,11 +90,10 @@ $\Obj Q_{q}(\num{m}, \num{n})$, $\Obj S_{\sigma}(\num{m}, \num{n})$ అనే
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
 ఎందుకంటే
-$\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m}, \num{n})
-\Entails \bigvee_{\tuple{q, \sigma} \in X}
-(\Obj Q_q(\num{m}, \num{n}) \land
-\Obj S_{\sigma}(\num{m}, \num{n}))$, ఎందుకంటే
-$\tuple{q',\sigma'} \in X$.
+$\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$, ఎందుకంటే
+$\tuple{q,\sigma} \in X$.
 \end{proof}
 
 \begin{explain}
@@ -105,20 +104,26 @@ $!T(M,w) \Entails !C(M,w,n)$ అని చూపుతాం.
 
 \begin{lem}
 \ollabel{lem:config}
-ప్రతి $n$కు, $M$ $n$ దశల తరువాత ఆగకపోతే,
+ప్రతి $n$కు, $n$వ దశకు ముందు $M$ ఆగిపోకపోతే,
 $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-ఆగమన ఆధారం: $n=0$ అయితే, $!C(M,w,0)$లోని సంయోజ్యాలు
+ఆగమన ఆధారం: $n = 0$ అయి, $w$ ఖాళీ కాకపోతే, $!C(M,w,0)$లోని సంయోజ్యాలు
 $!T(M,w)$లో కూడా సంయోజ్యాలు కాబట్టి దాని నుంచి అనుగమిస్తాయి.
+$w$ ఖాళీ అయితే, $!C(M, w, 0)$లో $\Obj S_\TMblank(\num{1}, \num{0})$,
+$\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x, \num{0}))]$ ఉంటాయి;
+$!T(M, w)$లో మాత్రం
+$\lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{0}))]$ ఉంటుంది.
+ఈ చివరిదాని నుంచి మొదటి రెండూ అనుగమిస్తాయి; ఎందుకంటే~$<$ స్వీకృతాల
+ప్రకారం $\num{0} < \num{1}$, అలాగే $\num{1} < x$ అయినప్పుడల్లా $\num{0} < x$.
 
 ఆగమన పరికల్పన: $M$ $n$వ దశకు ముందే ఆగకపోతే,
 $!T(M,w) \Entails !C(M,w,n)$. $!C(M,w,n)$ ఒక ఆగే స్థితివిన్యాసాన్ని
 వర్ణించకపోతే, $!T(M,w) \Entails !C(M,w,n+1)$ అని చూపాలి.
 
-$n > 0$ అనీ, $n$ దశల తరువాత ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ స్థితి~$q$లో
-ఉండి గడి~$m$ను చదువుతోందనీ అనుకుందాం. $n$ దశల తరువాత $M$ ఆగదు కనుక,
+$n$ దశల తరువాత ఇన్‌పుట్~$w$పై ప్రారంభించిన $M$ స్థితి~$q$లో
+ఉండి గడి~$m$ను చదువుతోందని అనుకుందాం. $n$ దశల తరువాత $M$ ఆగదు కనుక,
 $M$ ప్రోగ్రాములో కింది మూడు రూపాల్లో ఒకదానికి చెందిన నిర్దేశం ఉండాలి:
 
 \begin{enumerate}
@@ -199,33 +204,30 @@ $\lforall[x][(\num{k}'<x \lif \Obj S_\TMblank(x,\num{n}'))]$ లభిస్త�
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{$!T(M,w)$లో ఒక సంయోజ్యం. $m>0$ అయితే, $l=m-1$గా ఉంచుదాం
   (అంటే, $m=l+1$). పై వాక్యంలోని మొదటి సంయోజ్యం కిందిదాన్ని
   అనుగమింపజేస్తుంది:}
-& (\Obj Q_{q}(\num{l}', \num{n}) \land
-\Obj S_{\sigma}(\num{l}', \num{n})) \lif {} \\
-& \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land
-\Obj S_{\sigma'}(\num{l}', \num{n}') \land
-!A(\num{l}, \num{n}))
+& (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
+\lif {} \\
+& \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{లేకపోతే $l=m=0$గా ఉంచి, రెండవ సంయోజ్యం అనుగమింపజేసే కింది
   వాక్యాన్ని పరిశీలిద్దాం:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land
-\Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad (\Obj Q_{q_j}(\num{0}, \num{n}') \land
-\Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n})))
 \intertext{ముందటి విధంగానే, రెండు వాక్యాల్లో ఏదైనా కిందిదాన్ని
   అనుగమింపజేస్తుంది:}
-& \Obj Q_{q'}(\num{l}, \num{n}') \land
-  \Obj S_{\sigma'}(\num{m}, \num{n}') \land {}\\
-& \qquad \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
-  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {} \\
-& \qquad \lforall[x][(\num{k} < x
+&  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
+  \num{n}') \land {}\\
+&\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\
+& \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 (మొదటి సందర్భంలో $\num{l}' \ident \num{l+1} \ident \num{m}$;
@@ -243,7 +245,8 @@ $!C(M,w,n+1)$.
 \end{prob}
 
 \begin{prob}
-$\Obj S_{\sigma_i}(\num{i},\num{n})$, $!A(m,n)$ల నుండి
+$\Obj S_{\sigma_i}(\num{i},\num{n})$, $!A(\num{m}, \num{n})$ల నుండి,
+$!T(M, w)$లోని~$<$ స్వీకృతాలను కూడా ఉపయోగించి,
 $\Obj S_{\sigma_i}(\num{i},\num{n}')$కు !!a{derivation} ఇవ్వండి
 ($i\neq m$, అంటే $i<m$ లేదా $m<i$ అని అనుకోండి).
 \end{prob}

@@ -34,9 +34,10 @@ $\tf{\star}[\Log L](x,y) = \tf{\star}[\LogCL](x,y)$.
     \item\ollabel{prop:lif} $\tf{\lif}[\Log L](x,y) = \tf{\lif}[\LogCL](x,y)$,
     $x, y \in \{\True, \False\}$ అయితే.
   \end{enumerate}
-  అప్పుడు, $\pAssign
+  అప్పుడు, ప్రతి !!{propositional variable}~$p$కూ $\pAssign
   v(p) \in \{\True,\False\}$ అయ్యేలా~$V$లోకి ఉండే
-  ఏ సత్యమూల్య కేటాయింపు~$\pAssign v$కైనా,
+  ఏ సత్యమూల్య కేటాయింపు~$\pAssign v$కైనా, ఈ సంయోజకాలను మాత్రమే
+  ఉపయోగించి !!{propositional variable}s నుంచి నిర్మించిన ప్రతి !!{formula}~$!A$కూ
   $\pValue v[\Log L](!A) = \pValue
   v[\LogCL](!A)$.
 \end{prop}
@@ -92,7 +93,7 @@ $!A \ident (!B \lor !C)$, $!A \ident (!B \lif !C)$ సందర్భాలు
   $\pValue v[\Log L](!A) = \True$, ఇంకా
   $\pValue v[\Log L](!B) = \False$.
   $\True \in V^+$, $\False \notin V^+$ కనుక
-  $\pAssign v \Entails[\Log L] \Gamma$ మరియు $\pAssign v \Entails/[\Log L] !B$;
+  $\pSat{v}{\Gamma}[\Log L]$ మరియు $\pSat/{v}{!B}[\Log L]$;
   అంటే $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

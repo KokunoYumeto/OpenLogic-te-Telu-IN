@@ -28,10 +28,11 @@
 
 \begin{defn}
   \emph{ప్రామాణిక అనువాదం}~$\ST_x(!A)$ను ఆగమన
-  పద్ధతిలో కిందిలా నిర్వచిస్తాం:
+  పద్ధతిలో కిందిలా నిర్వచిస్తాం. మోడల్ నిబంధనల్లో, అవసరమైతే బద్ధ చరాల
+  పేర్లు మార్చి, $y$ను కొత్త చరంగా ఎంచుకోండి:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -97,9 +98,10 @@ $\ST_x(!A)$ సంతృప్తమయ్యే షరతులూ ఒకటే
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ అయ్యేది, $i = 1$, \dots,~$n$కు
-  $\Assign{P_i}{M'} \subseteq W$ అయ్యే ప్రతి
-  !!{structure}~$\mModel{M'}$లోనూ,
+  $\Sat{F'}{!A'}$ అయ్యేది, $\Domain{M'}=W$, $\Assign{Q}{M'}=R$ అయి,
+  $i = 1$, \dots,~$n$కు
+  $\Assign{P_i}{M'} \subseteq W$ అయ్యే, $\Struct{F'}$ యొక్క ప్రతి
+  విస్తరణ~$\Struct{M'}$లోనూ,
   $s(x) \in W$ అయ్యే ప్రతి $s$కూ
   $\Sat{M'}{\ST_x(!A)}[s]$ నెరవేరినప్పుడు, అప్పుడే మాత్రమే.
   \olref{prop:st} ప్రకారం, ఈ షరతు నెరవేరేది $\mModel{F}$పై
@@ -112,7 +114,7 @@ $\ST_x(!A)$ సంతృప్తమయ్యే షరతులూ ఒకటే
   చట్రాల వర్గం~$\mClass{F}$ను \emph{ద్వితీయ-స్థాయి
     నిర్వచనీయమైనది} అంటాం, ఒకే ద్విస్థాన
   !!{predicate}~$P$ ఉండి,
-  పరిమాణకాలు ఏకస్థానిక సమితి చరాలపై మాత్రమే ఉండే
+  ద్వితీయ-స్థాయి పరిమాణకాలు ఏకస్థానిక సమితి చరాలపై మాత్రమే ఉండే
   ద్వితీయ-స్థాయి భాషలో ఒక
   !!{sentence}~$!A$ ఉండి,
   $\mModel{F} = \tuple{W, R} \in \mClass{F}$ అయ్యేది
@@ -152,10 +154,11 @@ $\lforall[x][\Atom{Q}{x,x}]$ అనే
 $x \in W$కూ ప్రతి సమితి~$X \subseteq W$కూ, ఉదాహరణకు
 $R = \Assign{Q}{M}$ అయినప్పుడు
 $\Setabs{z}{Rxz}$ అనే సమితికీ, నెరవేరాలి. కనుక
-$s(x) \in W$, $s(X) = \Setabs{z}{Rxz}$ అయ్యే
+$s(x) \in W$, $s(X) =
+\Setabs{z}{R s(x) z}$ అయ్యే
 ప్రతి~$s$కు
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{X}{y})] \lif \Atom{X}{x}}$ నిలుస్తుంది.
+    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$ నిలుస్తుంది.
 కానీ $s(X)$ను ఎంచుకున్న విధం వల్ల ఇది
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$

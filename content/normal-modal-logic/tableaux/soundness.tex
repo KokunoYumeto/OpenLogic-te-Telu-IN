@@ -81,13 +81,17 @@
   ఏదో !!{formula}~$!A$,
   పూర్వసూచిక~$\sigma$ కోసం $\Gamma$లో
   $\sFmla{\True}{!A}[\sigma]$, $\sFmla{\False}{!A}[\sigma]$
-  రెండూ ఉంటే $\Gamma$ సంతృప్తిపరచలేనిది.
+  రెండూ ఉంటే\iftag{prvFalse}{, లేదా $\sFmla{\True}{\lfalse}[\sigma]$ ఉంటే}{}\iftag{prvTrue}{, లేదా $\sFmla{\False}{\ltrue}[\sigma]$ ఉంటే}{} $\Gamma$ సంతృప్తిపరచలేనిది.
 \end{prop}
 
 \begin{proof}
   $\mSat{M}{!A}[f(\sigma)]$,
   $\mSat/{M}{!A}[f(\sigma)]$ రెండూ అయ్యే నమూనా~$\mModel{M}$,
-  $P(\Gamma)$ అర్థనిర్దేశం~$f$ ఉండవు.
+  $P(\Gamma)$ అర్థనిర్దేశం~$f$ ఉండవు.\iftag{prvFalse}{ ఎల్లప్పుడూ
+  $\mSat/{M}{\lfalse}[f(\sigma)]$ కాబట్టి, $\mModel{M}$
+  $\sFmla{\True}{\lfalse}[\sigma]$ను కూడా సంతృప్తిపరచజాలదు.}{}\iftag{prvTrue}{ ఎల్లప్పుడూ
+  $\mSat{M}{\ltrue}[f(\sigma)]$ కాబట్టి, $\mModel{M}$
+  $\sFmla{\False}{\ltrue}[\sigma]$ను కూడా సంతృప్తిపరచజాలదు.}{}
 \end{proof}
 
 \begin{thm}[నిర్దుష్టత]
@@ -134,8 +138,7 @@
 సంతృప్తిపరచదగినదని చూపాలి. శాఖ విడిపోతే, ఫలితంగా
 వచ్చే రెండు శాఖల్లో కనీసం ఒకటి సంతృప్తిపరచదగినదని
 చూపాలి.
-\tagfalse{prvDiamond}
-మొదట ఒకే పూర్వాధారం గల నిగమనాలను పరిశీలిద్దాం.
+మొదట శాఖను విడదీయని నియమాలను పరిశీలిద్దాం.
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$కు
   $\TRule{\True}{\lnot}$ వర్తింపజేసి శాఖను విస్తరిస్తాం.
@@ -157,7 +160,7 @@
   $\mSat{M}{!C}[f(\sigma)]$. అందువల్ల~$f$ను బట్టి $\mModel{M}$,
   $\sFmla{\True}{!B}[\sigma]$, $\sFmla{\True}{!C}[\sigma]$
   రెండింటినీ సంతృప్తిపరుస్తుంది.
-\item $\sFmla{\False}{!B \lor !C} \in \Gamma$కు
+\item $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$కు
   $\TRule{\False}{\lor}$ వర్తింపజేసి శాఖను విస్తరిస్తాం:
   అభ్యాసం.
 \item $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$కు
@@ -187,7 +190,7 @@
 \item $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$కు
   $\TRule{\False}{\Box}$ వర్తింపజేసి శాఖను విస్తరిస్తాం:
   \iftag{probBox}{అభ్యాసం.}{దీనివల్ల కొత్త
-    !!{signed formula}~$\sFmla{\False}{!A}[\sigma.n]$ వస్తుంది;
+    !!{signed formula}~$\sFmla{\False}{!B}[\sigma.n]$ వస్తుంది;
     ఇక్కడ $\sigma.n$ శాఖపై కొత్త పూర్వసూచిక, అంటే
     $\sigma.n \notin P(\Gamma)$.
     $\Gamma$ సంతృప్తిపరచదగినది కాబట్టి,
@@ -215,7 +218,7 @@
 \item $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$కు
   $\TRule{\True}{\Diamond}$ వర్తింపజేసి శాఖను విస్తరిస్తాం:
   \iftag{probDiamond}{అభ్యాసం.}{దీనివల్ల కొత్త
-    !!{signed formula}~$\sFmla{\True}{!A}[\sigma.n]$ వస్తుంది;
+    !!{signed formula}~$\sFmla{\True}{!B}[\sigma.n]$ వస్తుంది;
     $\sigma.n$ శాఖపై కొత్త పూర్వసూచిక, అంటే
     $\sigma.n \notin P(\Gamma)$.
     $\Gamma$ సంతృప్తిపరచదగినది కాబట్టి,
@@ -251,7 +254,7 @@
     సంతృప్తిపరుస్తుంది.}
   }{}
 \end{enumerate}
-ఇప్పుడు రెండు పూర్వాధారాలు గల నిగమనాలను పరిశీలిద్దాం.
+ఇప్పుడు శాఖను విడదీసే నియమాలను పరిశీలిద్దాం.
 \begin{enumerate}
 \item $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$కు
   $\TRule{\False}{\land}$ వర్తింపజేస్తే శాఖ రెండుగా విడిపోతుంది:
@@ -298,7 +301,7 @@ $\Gamma \Proves !A$ అయితే $\Gamma \Entails !A$.
   \olref{thm:tableau-soundness} ప్రకారం సంవృత
   !!{tableau} ఉన్న~$\Delta$
   సంతృప్తిపరచలేనిది; ఇది విరోధం. కనుక
-  $\Gamma \Proves !A$ తప్పనిసరి.
+  $\Gamma \Entails !A$ తప్పనిసరి.
 \end{proof}
 
 \begin{cor}

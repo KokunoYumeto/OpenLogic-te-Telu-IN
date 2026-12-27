@@ -145,6 +145,15 @@ $\iftag{FOL}{\Gamma'}{\Gamma}$ను !!a{complete}, పరిమితంగా
 \olref[ccs]{prop:ccs}\iftag{FOL}{, \olref[hen]{prop:saturated-instances}}{} స్థానంలో
 \olref{prop:fsat-ccs}\iftag{FOL}{, \olref{prop:fsat-instances}లను వరుసగా}{ను}
 ఉంచితే అదే నిరూపణ వర్తిస్తుంది.
+\iftag{FOL}{$\Gamma$లో~$\eq$ ఉంటే, వాటికి బదులుగా
+  \olref[ide]{defn:term-model-factor}లోని
+  !!{structure}~$\Struct{\equivclass{M}{\approx}}$ను,
+  \olref[ide]{lem:truth}ను ఉపయోగిస్తాం. !!{complete}, పరిమితంగా
+  సంతృప్తిపరచదగిన~$\Gamma^*$కు కూడా \olref[ide]{prop:approx-equiv}
+  వర్తిస్తుంది: అక్కడ పేర్కొన్న ధర్మాల్లో ఏదైనా నెరవేరకపోతే,
+  సంతృప్తిపరచలేని పరిమిత ఉపసమితి~$\Gamma^*$కు ఉండేది; ఉదాహరణకు, $\approx$
+  సంక్రామకం కాకపోతే
+  $\{\eq[t][t'], \eq[t'][t''], \eq/[t][t'']\}$.}{}
 \end{proof}
 
 \tagprob{FOL}

@@ -130,8 +130,8 @@ $\Struct M(\Gamma^*)$ అనేది \olref{defn:termmodel}లోని పద 
     $\Sat{M(\Gamma^*)}{\lexists[x][!A(x)]}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు:
     కనీసం ఒక చర నిర్దేశం~$s$కు $\Sat{M(\Gamma^*)}{!A(x)}[s]$ కావడం.
     $\Domain{M(\Gamma^*)}$ అనేది~$\Lang{L}$లోని సంవృత పదాల సమితి కనుక,
-    ఇది $s(x) = t$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$ అయ్యే కనీసం ఒక సంవృత పదం~$t$
-    ఉండటానికి తుల్యం. \olref[fol][syn][ext]{prop:ext-formulas} ప్రకారం,
+    ఇది $s(x) = t$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$ అయ్యే ఒక చర నిర్దేశం~$s$,
+    ఒక సంవృత పదం~$t$ ఉండటానికి తుల్యం. \olref[fol][syn][ext]{prop:ext-formulas} ప్రకారం,
     $s(x) = t$ అయినప్పుడు $\Sat{M(\Gamma^*)}{!A(x)}[s]$ కావడం
     $\Sat{M(\Gamma^*)}{!A(t)}[s]$ కావడానికి తుల్యం. $!A(t)$ ఒక వాక్యం కనుక,
     \olref[fol][syn][ass]{prop:sentence-sat-true} ప్రకారం
@@ -141,7 +141,7 @@ $\Struct M(\Gamma^*)$ అనేది \olref{defn:termmodel}లోని పద 
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ కావడానికి అవసరమైన మరియు సరిపడే షరతు:
     ప్రతి చర నిర్దేశం~$s$కు $\Sat{M(\Gamma^*)}{!A(x)}[s]$ కావడం.
     $\Domain{M(\Gamma^*)}$ అనేది~$\Lang{L}$లోని సంవృత పదాల సమితి అని గుర్తుంచుకోండి.
-    కాబట్టి ప్రతి సంవృత పదం~$t$కు $s(x) = t$ అయ్యే చర నిర్దేశం ఉంటుంది.
+    కాబట్టి ప్రతి సంవృత పదం~$t$కు $s(x) = t$ అయ్యే చర నిర్దేశం~$s$ ఉంటుంది.
     ఏ చర నిర్దేశానికైనా $s(x)$ ఏదో ఒక సంవృత పదం~$t$.
     \olref[fol][syn][ext]{prop:ext-formulas} ప్రకారం,
     $s(x) = t$ అయినప్పుడు $\Sat{M(\Gamma^*)}{!A(x)}[s]$ కావడం
@@ -242,20 +242,20 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ కావడాని�
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$
-      కావడానికి అవసరమైన మరియు సరిపడే షరతు: ప్రతి పదం~$t$కూ
+      కావడానికి అవసరమైన మరియు సరిపడే షరతు: ప్రతి సంవృత పదం~$t$కూ
       $\Sat{M(\Gamma^*)}{!B(t)}$ కావడం (\olref{prop:quant-termmodel}).
-      ఆగమన పరికల్పన ప్రకారం ఇది ప్రతి పదం~$t$కూ $!B(t) \in
+      ఆగమన పరికల్పన ప్రకారం ఇది ప్రతి సంవృత పదం~$t$కూ $!B(t) \in
       \Gamma^*$ కావడానికి సరిసమానం; \olref[hen]{prop:saturated-instances}
-      ప్రకారం, ఇది $\lforall[x][!A(x)] \in \Gamma^*$ కావడానికి
+      ప్రకారం, ఇది $\lforall[x][!B(x)] \in \Gamma^*$ కావడానికి
       సరిసమానం.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$
-      కావడానికి అవసరమైన మరియు సరిపడే షరతు: కనీసం ఒక పదం~$t$కు
+      కావడానికి అవసరమైన మరియు సరిపడే షరతు: కనీసం ఒక సంవృత పదం~$t$కు
       $\Sat{M(\Gamma^*)}{!B(t)}$ కావడం (\olref{prop:quant-termmodel}).
-      ఆగమన పరికల్పన ప్రకారం ఇది కనీసం ఒక పదం~$t$కు $!B(t) \in
+      ఆగమన పరికల్పన ప్రకారం ఇది కనీసం ఒక సంవృత పదం~$t$కు $!B(t) \in
       \Gamma^*$ కావడానికి సరిసమానం. \olref[hen]{prop:saturated-instances}
       ప్రకారం, ఇది $\lexists[x][!B(x)] \in \Gamma^*$ కావడానికి
       సరిసమానం.}}}{}

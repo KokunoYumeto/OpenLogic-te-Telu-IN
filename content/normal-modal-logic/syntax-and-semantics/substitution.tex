@@ -11,10 +11,10 @@
 \olsection{ఏకకాల ప్రతిస్థాపన}
 
 !!{formula}~$!A$కు ఒక \emph{నిదర్శనం} ఎలా
-ఏర్పడుతుందో చూద్దాం. $!A$లో ఒక
-!!{propositional variable} ఎక్కడెక్కడ
-కనిపిస్తుందో, ఆ చోట్లన్నింటిలోనూ దాని స్థానంలో ఒకే
-సూత్రాన్ని పెడతాం. అలా వచ్చిన సూత్రమే నిదర్శనం.
+ఏర్పడుతుందో చూద్దాం. $!A$లో ఒకటి లేదా అంతకంటే ఎక్కువ
+!!{propositional variable}s ఎక్కడెక్కడ
+కనిపిస్తాయో, ఆ చోట్లన్నింటిలోనూ వాటి స్థానంలో వాటివాటికి ఎంచుకున్న
+సూత్రాలను ఏకకాలంలో పెడతాం. అలా వచ్చిన సూత్రమే నిదర్శనం.
 చెల్లుబాటునూ వ్యుత్పాద్యతనూ చర్చించేటప్పుడు
 సూత్రాల నిదర్శనాల గురించి తరచుగా మాట్లాడతాం. అందువల్ల
 ఈ భావనను కచ్చితంగా నిర్వచిద్దాం.
@@ -103,14 +103,14 @@
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ను
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$తో
        పోల్చండి. రెండోది ఇలా ఉంటుంది:}
-    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ అంటే,}\\
+    & \Subst{(\Diamond(p_2 \lif p_3) \lif \Box(\Diamond(p_2 \lif p_3) \land p_2))}{\lnot\Box p_1}{p_2}, \text{ అంటే,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{అలాగే
       $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$తో
       పోలిస్తే:}
-    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ అంటే,}\\
+    & \Subst{(p_1 \lif \Box(p_1 \land \lnot\Box p_1))}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ అంటే,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).

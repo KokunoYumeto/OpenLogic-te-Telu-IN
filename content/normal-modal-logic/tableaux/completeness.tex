@@ -44,25 +44,26 @@ $\sFmla{\True}{p}[\sigma]$ ఆ శాఖలో ఉన్నప్పుడు, �
 \end{defn}
 
 \begin{explain}
-ఉదాహరణకు, సంపూర్ణ శాఖలో $\sFmla{\True}{!B \land !C}$
+ఉదాహరణకు, సంపూర్ణ శాఖలో $\sFmla{\True}{!B
+  \land !C}[\sigma]$
 ఉంటే $\sFmla{\True}{!B}[\sigma]$,
 $\sFmla{\True}{!C}[\sigma]$ రెండూ ఉంటాయి.
 $\sFmla{\True}{!B \lor !C}[\sigma]$ ఉంటే
-$\sFmla{\False}{!B}[\sigma]$, $\sFmla{\True}{!C}[\sigma]$
+$\sFmla{\True}{!B}[\sigma]$, $\sFmla{\True}{!C}[\sigma]$
 లలో కనీసం ఒకటి ఉంటుంది.
-\iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma]$}
-{$\sFmla{\True}{\Diamond}[\sigma]$} ఉంటే, కనీసం ఒక~$n$కు
-\iftag{prvBox}{$\sFmla{\False}{\Box}[\sigma.n]$}
-{$\sFmla{\True}{\Diamond}[\sigma.n]$} కూడా ఉంటుంది.
-అలాగే \iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma]$}
-{$\sFmla{\False}{\Diamond}[\sigma]$} ఉంటే,
+\iftag{prvBox}{$\sFmla{\False}{\Box !B}[\sigma]$}
+{$\sFmla{\True}{\Diamond !B}[\sigma]$} ఉంటే, కనీసం ఒక~$n$కు
+\iftag{prvBox}{$\sFmla{\False}{!B}[\sigma.n]$}
+{$\sFmla{\True}{!B}[\sigma.n]$} కూడా ఉంటుంది.
+అలాగే \iftag{prvBox}{$\sFmla{\True}{\Box !B}[\sigma]$}
+{$\sFmla{\False}{\Diamond !B}[\sigma]$} ఉంటే,
 శాఖపై $\sigma.n$ కనిపించే ప్రతి~$n$కు
-\iftag{prvBox}{$\sFmla{\True}{\Box}[\sigma.n]$}
-{$\sFmla{\False}{\Diamond}[\sigma.n]$} కూడా ఉంటుంది.
+\iftag{prvBox}{$\sFmla{\True}{!B}[\sigma.n]$}
+{$\sFmla{\False}{!B}[\sigma.n]$} కూడా ఉంటుంది.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  ప్రతి పరిమిత $\Gamma$కు, ప్రతి శాఖా సంపూర్ణంగా ఉండే
+  ప్రతి పరిమిత $\Gamma$కు, ప్రతి శాఖా సంవృతంగా లేదా సంపూర్ణంగా ఉండే
   !!{tableau} ఉంటుంది.
 \end{prop}
 
@@ -81,21 +82,20 @@ $\sFmla{\False}{!B}[\sigma]$, $\sFmla{\True}{!C}[\sigma]$
   పూర్వసూచికలు రెండూ పరిమిత సంఖ్యలోనే ఉన్నందున, ఈ
   ప్రక్రియ చివరకు మొదటి శాఖను విస్తరించే (బహుశా అనేక)
   శాఖలను ఇస్తుంది. వాటిలో ప్రతి శాఖకూ ఇదే ప్రక్రియను
-  మళ్లీ వర్తింపజేద్దాం. అయితే నిర్మాణం ప్రకారం ప్రతి శాఖా సంవృతమవుతుంది.
+  మళ్లీ వర్తింపజేద్దాం. నిర్మాణం ప్రకారం, వివృతంగా మిగిలే ప్రతి శాఖా సంపూర్ణమవుతుంది.
 \end{proof}
 
 \begin{thm}[సంపూర్ణత]
   \ollabel{thm:tableau-completeness}
-  $\Gamma$కు సంవృత !!{tableau} లేకపోతే,
+  $\Gamma$ పరిమితమై, దానికి సంవృత !!{tableau} లేకపోతే,
   $\Gamma$ సంతృప్తిపరచదగినది.
 \end{thm}
 
 \begin{proof}
 పై ప్రతిపాదన ప్రకారం, $\Gamma$కు ప్రతి శాఖా
-సంపూర్ణంగా ఉండే !!{tableau} ఉంది.
+సంవృతంగా లేదా సంపూర్ణంగా ఉండే !!{tableau} ఉంది.
 దానికి సంవృత !!{tableau} లేదు కనుక,
-కనీసం ఒక శాఖ వివృతంగానూ సంపూర్ణంగానూ ఉండే
-!!{tableau} ఉంది. ఆ శాఖపైని పూర్వసూచిక
+కనీసం ఒక శాఖ వివృతంగానూ సంపూర్ణంగానూ ఉంటుంది. ఆ శాఖపైని పూర్వసూచిక
 గల సూత్రాల సమితి~$\Delta$,
 దానిలోని పూర్వసూచికల సమితి~$P(\Delta)$ అనుకుందాం.
 
@@ -116,6 +116,12 @@ $\sFmla{\False}{!A}[\sigma] \in \Delta$ అయితే
 $\mSat/{M(\Delta)}{!A}[\sigma]$ అనీ చూపుదాం.
 
 \begin{enumerate}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\sFmla{\True}{\indfrm}[\sigma]
+    \notin \Delta$; ఎందుకంటే అది ఉంటే శాఖ సంవృతమయ్యేది. పైగా నిర్వచనం ప్రకారం
+    $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\sFmla{\False}{\indfrm}[\sigma]
+    \notin \Delta$; ఎందుకంటే అది ఉంటే శాఖ సంవృతమయ్యేది. పైగా నిర్వచనం ప్రకారం
+    $\mSat{M(\Delta)}{\indfrm}[\sigma]$.}}{}
   \item \indcase{!A}{p}{$\sFmla{\True}{\indfrm}[\sigma] \in \Delta$
     అయితే,~$V$ నిర్వచనం ప్రకారం $\sigma \in V(p)$;
     అందువల్ల $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
@@ -152,7 +158,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ అనీ చూపుదాం.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$.
       ఆగమన పరికల్పన ప్రకారం
       $\mSat/{M(\Delta)}{!B}[\sigma]$ లేదా
-      $\mSat/{M(\Delta)}{!B}[\sigma]$; కనుక
+      $\mSat/{M(\Delta)}{!C}[\sigma]$; కనుక
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.
       }}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{అభ్యాసం.}{
@@ -171,7 +177,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ అనీ చూపుదాం.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ రెండూ.
       ఆగమన పరికల్పన ప్రకారం
       $\mSat/{M(\Delta)}{!B}[\sigma]$,
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ రెండూ; కనుక
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ రెండూ; కనుక
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.
       }}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{అభ్యాసం.}{
@@ -190,7 +196,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$ అనీ చూపుదాం.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ రెండూ.
       ఆగమన పరికల్పన ప్రకారం
       $\mSat{M(\Delta)}{!B}[\sigma]$,
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ రెండూ; కనుక
+      $\mSat/{M(\Delta)}{!C}[\sigma]$ రెండూ; కనుక
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.
       }}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{అభ్యాసం.}{
@@ -242,7 +248,7 @@ $\mSat{M(\Delta)}{\Gamma}$.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-$\Gamma \Entails !A$ అయితే $\Gamma \Proves !A$.
+$\Gamma$ పరిమితమై, $\Gamma \Entails !A$ అయితే $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{cor}

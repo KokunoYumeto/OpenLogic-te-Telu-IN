@@ -79,7 +79,7 @@
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{$\pSat{v}{}$ నిర్వచనం ప్రకారం}.
+        &\qquad \text{$\mSat{M}{}[w]$ నిర్వచనం ప్రకారం}.
       \end{align*}}
 }{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
@@ -131,7 +131,7 @@
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
+        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
         \text{రెండూ } \pSat{v}{!B} \text{ మరియు } \pSat{v}{!C}\\
         & \text{లేదా రెండూ } \pSat/{v}{!B} \text{ మరియు } \pSat/{v}{!C}\\
         &\qquad \text{$\pSat{v}{}$ నిర్వచనం ప్రకారం}\\

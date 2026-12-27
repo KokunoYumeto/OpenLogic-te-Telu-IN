@@ -48,15 +48,15 @@ $\mSat{M^\Sigma}{!A}[\Delta]$ అయితే, అప్పుడు మాత�
   $\Box !A \in \Delta$ అయితే $!A \in \Delta'$ అని అది చెబుతుంది.
   $\Box!A \in \Delta$ అయ్యే ప్రతి సూత్రానికీ $!A \in \Delta'$ అయితే, అప్పుడు మాత్రమే
   $R^\Sigma\Delta\Delta'$ అని నిర్ణయిస్తే ఇది నెరవేరుతుంది.
-  ఈ తుల్యతలో కుడివైపు ఉన్న షరతును
+  ఈ తుల్యతలో ముందు ఉన్న షరతును
   $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$
   అని సంక్షిప్తంగా రాయవచ్చు.}{కుడి నుంచి ఎడమకు దిశను
   పరిశీలిద్దాం. ఏ $!A$, $R^\Sigma\Delta\Delta'$ అయ్యే ఏ
   $\Delta'$కైనా, $!A \in \Delta'$ అయితే $\Diamond!A \in
   \Delta$ అని అది చెబుతుంది. $!A \in \Delta'$ అయ్యే ప్రతి సూత్రానికీ
-$\Diamond!A \in \Delta$ అయినప్పుడల్లా $R^\Sigma\Delta\Delta'$
-నెరవేరుతుందని నిర్ణయిస్తే ఇది నెరవేరుతుంది.
-  ఈ తుల్యతలో కుడివైపు ఉన్న షరతును $\Setabs{\Diamond!A}{!A \in \Delta'}
+$\Diamond!A \in \Delta$ అయితే, అప్పుడు మాత్రమే $R^\Sigma\Delta\Delta'$
+అని నిర్ణయిస్తే ఇది నెరవేరుతుంది.
+  ఈ తుల్యతలో ముందు ఉన్న షరతును $\Setabs{\Diamond!A}{!A \in \Delta'}
   \subseteq \Delta$ అని సంక్షిప్తంగా రాయవచ్చు.}
 
 ఇప్పుడు $R^\Sigma$కు ఇచ్చిన ఈ నిర్వచనాన్ని పరిశీలిద్దాం.
@@ -100,10 +100,10 @@ $\Box\Box^{-1}\Gamma \subseteq \Gamma$ అని గమనించండి:
 
 \begin{proof}
   $\Gamma \Proves[\Sigma] !A$ అయితే, $!B_1$, \dots, $!B_k
-  \in \Gamma$ ఉండి, $\Sigma \Proves !B_1 \lif (!B_2 \lif
-  \cdots (!B_n \lif !A)\cdots)$. $\Sigma$ నార్మల్ కనుక
-  \RK{} నియమం ప్రకారం $\Sigma \Proves \Box!B_1 \lif
-  (\Box!B_2 \lif \cdots (\Box!B_n \lif \Box!A)\cdots)$.
+  \in \Gamma$ ఉండి, $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
+  (!B_k \lif !A)\cdots)$. $\Sigma$ నార్మల్ కనుక
+  \RK{} నియమం ప్రకారం $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
+  \Box!A)\cdots)$.
   స్పష్టంగా $\Box!B_1$, \dots, $\Box!B_k \in \Box\Gamma$;
   కనుక నిర్వచనం ప్రకారం $\Box\Gamma \Proves[\Sigma] \Box !A$.
 \end{proof}

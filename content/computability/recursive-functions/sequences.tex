@@ -145,7 +145,11 @@ $s$కు అత్యధికంగా $k$ ప్రధాన కారణా�
 అత్యధికంగా $p_{k-1}$, $s$ యొక్క ప్రధాన కారణాంక విభజనలో ప్రతి ఘాతం అత్యధికంగా
 $x+1$. మరో మాటలో,
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) =
+\begin{cases}
+1 & \text{$k=0$ అయితే},\\
+p_{k-1}^{k \cdot (x+1)} & \text{$k>0$ అయితే},
+\end{cases}
 \]
 అని నిర్వచిస్తే, పైన వర్ణించిన క్రమం~$s$ యొక్క సంఖ్యా సంకేతం
 అత్యధికంగా $\fn{sequenceBound}(x,k)$.
@@ -159,8 +163,9 @@ $x+1$. మరో మాటలో,
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 
 \begin{prob}
@@ -182,7 +187,7 @@ $x+1$. మరో మాటలో,
 
 \begin{prop}
   \ollabel{prop:subseq}
-  $s$ యొక్క $i$వ మూలకం వద్ద మొదలై పొడవు~$n$ ఉన్న ఉపక్రమాన్ని తిరిగి
+  $s$ యొక్క $i$వ మూలకం వద్ద మొదలై పొడవు~$n$ ఉన్న ఉపక్రమాన్ని, అలాంటిది లేకపోతే~$0$ను, తిరిగి
   ఇచ్చే ప్రమేయం $\fn{subseq}(s,i,n)$ ఆదిమ పునరావృత్త ప్రమేయం.
 \end{prop}
 

@@ -27,8 +27,9 @@ $\Log{K}$లోని ప్రతిజ్ఞావాక్య నియమా
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     మరియు }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{నియమం}{నియమాలు}.
-  ఈ నియమాలను కూడా ఒక్కసారి వర్తింపజేస్తే సరిపోతుంది
-(అవి ఒక్క కొత్త పూర్వసూచికను ఇస్తాయి).
+  \iftag{notprvBox,notprvDiamond}{ఈ నియమాన్ని}{ఈ నియమాల్లో ప్రతిదాన్నీ}
+  కూడా ఒక్కసారి వర్తింపజేస్తే సరిపోతుంది
+(అది ఒక్క కొత్త పూర్వసూచికనే ఇస్తుంది).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     మరియు }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{నియమాన్ని}{నియమాలను}
@@ -43,10 +44,9 @@ $\Log{K}$లోని ప్రతిజ్ఞావాక్య నియమా
   సమితిని సంతృప్తిపరిచే నమూనాను నేరుగా నిర్మించి ఇస్తుంది.
   కాబట్టి $\Gamma \Entails !A$ అయితే సంవృత
   !!{tableau} ఉంటుంది, అందువల్ల $\Gamma \Proves !A$ అనే విషయం మాత్రమే కాదు;
-  సరైన పద్ధతిలో సంవృత
+  పరిమిత $\Gamma$కు సరైన పద్ధతిలో సంవృత
   !!{tableau} కోసం వెతికి,
-  చివరికి ``సంపూర్ణ''
-  !!{tableau} వస్తే,
+  వివృతమూ సంపూర్ణమూ అయిన శాఖ లభిస్తే,
   $\Gamma \Entails/ !A$ అని తెలియడమే కాకుండా నిజానికి
   ప్రతినమూనానూ నిర్మించగలం.
 \end{explain}
@@ -84,7 +84,7 @@ $\Log{K}$లోని ప్రతిజ్ఞావాక్య నియమా
   $2$వ పంక్తిలోని పూర్వసూచిక గల
   సూత్రాన్ని
   $\sFmla{\True}{\Box(p \lor q)}[1]$ పరిశీలిద్దాం.
-  సంవృత !!{tableau} నిర్మాణం ప్రకారం, శాఖపై ఉపయోగించిన ప్రతి పూర్వసూచికకు, అంటే
+  సంపూర్ణ !!{tableau} నిర్మాణం ప్రకారం, శాఖపై ఉపయోగించిన ప్రతి పూర్వసూచికకు, అంటే
   $1.1$, $1.2$ రెండింటికీ $\TRule{\True}{\Box}$
   నియమాన్ని వర్తింపజేయాలి:
   \begin{oltableau}
@@ -221,12 +221,12 @@ $\Log{K}$లోని ప్రతిజ్ఞావాక్య నియమా
   తరువాత గుర్తు పెట్టని ఒకే పంక్తిని, అంటే
   $3$వ పంక్తిలోని పూర్వసూచిక గల
   సూత్రాన్ని
-  $\sFmla{\True}{\Diamond(p \land q)}[1]$
-  పరిశీలిద్దాం. సంవృత !!{tableau} నిర్మాణం ప్రకారం, శాఖపై ఉపయోగించిన ప్రతి పూర్వసూచికకు,
+  $\sFmla{\False}{\Diamond(p \land q)}[1]$
+  పరిశీలిద్దాం. సంపూర్ణ !!{tableau} నిర్మాణం ప్రకారం, శాఖపై ఉపయోగించిన ప్రతి పూర్వసూచికకు,
   అంటే $1.1$, $1.2$ రెండింటికీ
-  $\TRule{\True}{\Diamond}$ నియమాన్ని వర్తింపజేయాలి:
+  $\TRule{\False}{\Diamond}$ నియమాన్ని వర్తింపజేయాలి:
   \begin{oltableau}
-    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
+    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -304,7 +304,7 @@ $\Log{K}$లోని ప్రతిజ్ఞావాక్య నియమా
   సత్యమూల్య కేటాయింపు $V(p) = \{1.1\}$ (6వ పంక్తిలో
   $\sFmla{\True}{p}[1.1]$ ఉంది కాబట్టి),
   $V(q) = \{1.2\}$ (7వ పంక్తిలో
-  $\sFmla{\True}{q}[1.1]$ ఉంది కాబట్టి) గల
+  $\sFmla{\True}{q}[1.2]$ ఉంది కాబట్టి) గల
   నమూనాను నిర్వచిద్దాం.
   నమూనాను \olref{fig:counter-Diamond}లో చూపాం.
   అది $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$కు
