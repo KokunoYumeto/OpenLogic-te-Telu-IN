@@ -12,6 +12,9 @@
 
 \olsection{\usetoken{S}{derivation} ఉదాహరణలు}
 
+స్వీకృతాధారిత వ్యుత్పత్తులను కనుక్కోవడం చాలా కష్టమన్న విషయం బాగా తెలిసిందే.
+తిరుగులేని సిద్ధ పద్ధతులేవీ లేవు, కానీ కొన్ని ఉదాహరణలను చూద్దాం.
+
 
 \begin{ex}
 మనం $(\lnot !D \lor !E) \lif (!D \lif !E)$ను నిరూపించాలని
@@ -31,11 +34,11 @@ $!C$ను $!D \lif !E$గా తీసుకోవడం ఒక మార్గ
 \olref[prp]{ax:lif1} రూపమని సులభంగా చూడవచ్చు. కాబట్టి మన
 !!{derivation} ఇదే:
 \begin{derivation}
-  1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\
-  2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\
+  1. &  $\lnot !D \lif (!D \lif !E)$ & \olref[prp]{ax:lnot2} \\*
+  2. & $(\lnot !D \lif (!D \lif !E)) \lif {}$\\*
   &\qquad $((!E \lif (!D \lif !E)) \lif ((\lnot !D \lor !E) \lif (!D \lif !E)))$ & \olref[prp]{ax:lor3}\\
   3. & $(!E \lif (!D \lif !E)) \lif ((\lnot !D \lor !E) \lif (!D \lif !E))$ & 1, 2, \MP\\
-  4. & $!E \lif (!D \lif !E)$ & \olref[prp]{ax:lif1}\\
+  4. & $!E \lif (!D \lif !E)$ & \olref[prp]{ax:lif1}\\*
   5. & $(\lnot !D \lor !E) \lif (!D \lif !E)$ & 3, 4, \MP
 \end{derivation}
 \end{ex}
@@ -72,11 +75,11 @@ $!D \lif !B$—రెండూ కూడా వ్యుత్పాదించ
 $!D \lif !B$ కూడా \olref[prp]{ax:lif1} యొక్క మరొక రూపం అవుతుంది.
 కాబట్టి మన !!{derivation} ఇదే:
 \begin{derivation}
-  1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\
-  2. & $(!D \lif ((!D \lif !D) \lif !D)) \lif {}$\\
+  1. & $!D \lif ((!D \lif !D) \lif !D)$ & \olref[prp]{ax:lif1}\\*
+  2. & $(!D \lif ((!D \lif !D) \lif !D)) \lif {}$\\*
   & \qquad $((!D \lif (!D \lif !D)) \lif (!D \lif !D))$ & \olref[prp]{ax:lif2}\\
   3. & $(!D \lif (!D \lif !D)) \lif (!D \lif !D)$ & 1, 2, \MP\\
-  4. & $!D \lif (!D \lif !D)$ & \olref[prp]{ax:lif1}\\
+  4. & $!D \lif (!D \lif !D)$ & \olref[prp]{ax:lif1}\\*
   5. & $!D \lif !D$ & 3, 4, \MP
 \end{derivation}
 \end{ex}
@@ -87,13 +90,13 @@ $!D \lif !B$ కూడా \olref[prp]{ax:lif1} యొక్క మరొక ర�
 $\Gamma = \{!A \lif !B, !B \lif !C\}$ నుంచి $!A \lif !C$ను
 వ్యుత్పాదించగలమని చూపుదాం.
 \begin{derivation}
-  1. & $!A \lif !B$ & \Hyp\\
+  1. & $!A \lif !B$ & \Hyp\\*
   2. & $!B \lif !C$ & \Hyp\\
   3. & $(!B \lif !C) \lif (!A \lif (!B \lif !C))$ & \olref[prp]{ax:lif1} \\
   4. & $!A \lif (!B \lif !C)$ & 2, 3, \MP\\
-  5. & $(!A \lif (!B \lif !C)) \lif {}$\\
+  5. & $(!A \lif (!B \lif !C)) \lif {}$\\*
   & \qquad $((!A \lif !B) \lif (!A \lif !C))$ & \olref[prp]{ax:lif2}\\
-  6. & $((!A \lif !B) \lif (!A \lif !C))$ & 4, 5, \MP\\
+  6. & $((!A \lif !B) \lif (!A \lif !C))$ & 4, 5, \MP\\*
   7. & $!A \lif !C$ & 1, 6, \MP
 \end{derivation}
 ``\Hyp'' (``పరికల్పన''కు సంకేతం) అని గుర్తించిన పంక్తులు, ఆ పంక్తిలోని
